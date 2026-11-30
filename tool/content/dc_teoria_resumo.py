@@ -1,7 +1,7 @@
 # -- coding: utf-8 --
 """Direito Constitucional · Teoria da Constituição — RESUMO (revisão)."""
 from common import *
-from dc_teoria_aprof import TOPIC
+from dc_teoria_aprof import TOPIC, TOPIC_PM
 
 MATERIAL = material(
     "dc-teoria-01", "DC", TOPIC, "resumo",
@@ -12,6 +12,7 @@ MATERIAL = material(
     RES_ITEMS("concepções, classificações, histórico, elementos e estrutura"),
     "Tópico do edital: Constituição: conceito, classificação, histórico, elementos e estrutura — Direito Constitucional",
     "Base: Constituição Federal de 1988 e doutrina constitucional.", 40)
+MATERIAL["topicIds"].append(TOPIC_PM)
 
 THEORY = [
     exam("O que a banca cobra",

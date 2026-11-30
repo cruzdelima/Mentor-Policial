@@ -3,6 +3,7 @@
 from common import *
 
 TOPIC = "CBMPE26_TEN:eca-estatuto-da-juventude-e-lei-maria-da-penha"
+TOPIC_PM = "PMPE26_TEN:eca-estatuto-da-juventude-e-lei-maria-da-penha"  # mesmo assunto no edital do CFO PMPE 2026
 
 MATERIAL = material(
     "dc-eca-mulher-02", "DC", TOPIC, "aprofundado",
@@ -19,6 +20,7 @@ MATERIAL = material(
      ("05", "Questões", "20 itens certo/errado + gabarito comentado")],
     "Tópico do edital: ECA (Lei 8.069/1990), Estatuto da Juventude (Lei 12.852/2013) e Lei Maria da Penha (Lei 11.340/2006) — Direito Constitucional",
     "Base: Leis 8.069/1990, 12.852/2013 e 11.340/2006, Constituição Federal (arts. 226 a 228) e súmulas do STJ.", 180)
+MATERIAL["topicIds"].append(TOPIC_PM)
 
 THEORY = [
     exam("Como estudar este material",

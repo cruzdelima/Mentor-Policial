@@ -132,6 +132,27 @@ void main() {
     expect(p.examDate, isNull);
   });
 
+  test('pós-edital: CFO PMPE segue o edital e compartilha os materiais de DC com o CBMPE', () {
+    final c = catalog.cargo('PMPE26_TEN');
+    expect(c.isContest, isTrue);
+    expect(catalog.careerOfOption(c.id)!.code, 'PM');
+    expect(c.contest!.totalQuestions, 70);
+    expect(c.contest!.examDate, DateTime(2027, 2, 21));
+    final p = profileFor('PMPE26_TEN');
+    expect(p.baseOptionId, 'PM_CFO');
+    final t = Planner.buildTrail(catalog, p, const {});
+    expect(t.activeTopics.map((x) => x.id).toSet(), c.contest!.topicIds.toSet());
+    final lp = t.units.where((u) => u.subject.id == 'LP' && u.isTheory).map((u) => u.topic.id).toList();
+    expect(lp.take(4).toList(), ['LP-05', 'LP-15', 'LP-21', 'LP-22']);
+    // Os assuntos exclusivos de DC têm o mesmo material nos dois editais.
+    for (final m in content.all.where((m) => m.id.startsWith('dc-controle-'))) {
+      expect(m.topicIds, containsAll(['CBMPE26_TEN:controle-de-constitucionalidade', 'PMPE26_TEN:controle-de-constitucionalidade']));
+    }
+    // O ciclo básico do PM continua sem assuntos exclusivos.
+    final pm = Planner.buildTrail(catalog, profileFor('PM_CFO'), const {});
+    expect(pm.activeTopics.any((x) => x.contest != null), isFalse);
+  });
+
   test('catálogo extra: área, matéria, cargo, concurso e ocultos', () {
     final ex = {
       'areas': [

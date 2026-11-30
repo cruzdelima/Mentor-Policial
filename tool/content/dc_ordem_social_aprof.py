@@ -3,6 +3,7 @@
 from common import *
 
 TOPIC = "CBMPE26_TEN:ordem-social"
+TOPIC_PM = "PMPE26_TEN:ordem-social"  # mesmo assunto no edital do CFO PMPE 2026
 
 MATERIAL = material(
     "dc-ordem-social-02", "DC", TOPIC, "aprofundado",
@@ -19,6 +20,7 @@ MATERIAL = material(
      ("05", "Questões", "20 itens certo/errado + gabarito comentado")],
     "Tópico do edital: Ordem social — Direito Constitucional",
     "Base: Constituição Federal de 1988, arts. 193 a 232, e jurisprudência do STF.", 150)
+MATERIAL["topicIds"].append(TOPIC_PM)
 
 THEORY = [
     exam("Como estudar este material",

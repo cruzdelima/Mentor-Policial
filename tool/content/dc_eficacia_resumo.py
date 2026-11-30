@@ -1,7 +1,7 @@
 # -- coding: utf-8 --
 """Direito Constitucional · Eficácia e aplicabilidade das normas constitucionais — RESUMO (revisão)."""
 from common import *
-from dc_eficacia_aprof import TOPIC
+from dc_eficacia_aprof import TOPIC, TOPIC_PM
 
 MATERIAL = material(
     "dc-eficacia-01", "DC", TOPIC, "resumo",
@@ -12,6 +12,7 @@ MATERIAL = material(
     RES_ITEMS("plena, contida e limitada, com os exemplos clássicos"),
     "Tópico do edital: Eficácia e aplicabilidade das normas constitucionais — Direito Constitucional",
     "Base: Constituição Federal de 1988 e doutrina de José Afonso da Silva.", 35)
+MATERIAL["topicIds"].append(TOPIC_PM)
 
 THEORY = [
     exam("O que a banca cobra",

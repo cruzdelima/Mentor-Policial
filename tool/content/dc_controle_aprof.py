@@ -3,6 +3,7 @@
 from common import *
 
 TOPIC = "CBMPE26_TEN:controle-de-constitucionalidade"
+TOPIC_PM = "PMPE26_TEN:controle-de-constitucionalidade"  # mesmo assunto no edital do CFO PMPE 2026
 
 MATERIAL = material(
     "dc-controle-02", "DC", TOPIC, "aprofundado",
@@ -19,6 +20,7 @@ MATERIAL = material(
      ("05", "Questões", "20 itens certo/errado + gabarito comentado")],
     "Tópico do edital: Controle de constitucionalidade: conceito, sistemas, momentos, controle difuso e concentrado, ADI, ADO, ADC e ADPF — Direito Constitucional",
     "Base: Constituição Federal de 1988 (arts. 97, 102, 103 e 125), Leis 9.868/1999 e 9.882/1999 e jurisprudência do STF.", 180)
+MATERIAL["topicIds"].append(TOPIC_PM)
 
 THEORY = [
     exam("Como estudar este material",

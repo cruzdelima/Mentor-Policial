@@ -3,6 +3,7 @@
 from common import *
 
 TOPIC = "CBMPE26_TEN:teoria-da-constituicao-conceito-classificacao-e"
+TOPIC_PM = "PMPE26_TEN:teoria-da-constituicao-conceito-classificacao-e"  # mesmo assunto no edital do CFO PMPE 2026
 
 MATERIAL = material(
     "dc-teoria-02", "DC", TOPIC, "aprofundado",
@@ -19,6 +20,7 @@ MATERIAL = material(
      ("05", "Questões", "20 itens certo/errado + gabarito comentado")],
     "Tópico do edital: Constituição: conceito, classificação, histórico, elementos e estrutura — Direito Constitucional",
     "Base: Constituição Federal de 1988, doutrina constitucional e jurisprudência do STF.", 150)
+MATERIAL["topicIds"].append(TOPIC_PM)
 
 THEORY = [
     exam("Como estudar este material",

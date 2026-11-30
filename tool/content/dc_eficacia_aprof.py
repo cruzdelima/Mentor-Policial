@@ -3,6 +3,7 @@
 from common import *
 
 TOPIC = "CBMPE26_TEN:eficacia-e-aplicabilidade-das-normas-constitucio"
+TOPIC_PM = "PMPE26_TEN:eficacia-e-aplicabilidade-das-normas-constitucio"  # mesmo assunto no edital do CFO PMPE 2026
 
 MATERIAL = material(
     "dc-eficacia-02", "DC", TOPIC, "aprofundado",
@@ -19,6 +20,7 @@ MATERIAL = material(
      ("05", "Questões", "20 itens certo/errado + gabarito comentado")],
     "Tópico do edital: Eficácia e aplicabilidade das normas constitucionais — Direito Constitucional",
     "Base: Constituição Federal de 1988, doutrina de José Afonso da Silva e jurisprudência do STF.", 120)
+MATERIAL["topicIds"].append(TOPIC_PM)
 
 THEORY = [
     exam("Como estudar este material",

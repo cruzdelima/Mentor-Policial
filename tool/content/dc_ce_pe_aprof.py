@@ -3,6 +3,7 @@
 from common import *
 
 TOPIC = "CBMPE26_TEN:constituicao-do-estado-de-pernambuco"
+TOPIC_PM = "PMPE26_TEN:constituicao-do-estado-de-pernambuco"  # mesmo assunto no edital do CFO PMPE 2026
 
 MATERIAL = material(
     "dc-ce-pe-02", "DC", TOPIC, "aprofundado",
@@ -19,6 +20,7 @@ MATERIAL = material(
      ("05", "Questões", "20 itens certo/errado + gabarito comentado")],
     "Tópico do edital: Constituição do Estado de Pernambuco — Direito Constitucional",
     "Base: Constituição do Estado de Pernambuco de 1989, com emendas até a EC 71/2026, e Constituição Federal de 1988.", 150)
+MATERIAL["topicIds"].append(TOPIC_PM)
 
 THEORY = [
     exam("Como estudar este material",

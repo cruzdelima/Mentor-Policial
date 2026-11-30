@@ -3,6 +3,7 @@
 from common import *
 
 TOPIC = "CBMPE26_TEN:poder-constituinte-e-mutacao-constitucional"
+TOPIC_PM = "PMPE26_TEN:poder-constituinte-e-mutacao-constitucional"  # mesmo assunto no edital do CFO PMPE 2026
 
 MATERIAL = material(
     "dc-constituinte-02", "DC", TOPIC, "aprofundado",
@@ -19,6 +20,7 @@ MATERIAL = material(
      ("05", "Questões", "20 itens certo/errado + gabarito comentado")],
     "Tópico do edital: Poder constituinte; mutação, recepção, repristinação e desconstitucionalização — Direito Constitucional",
     "Base: Constituição Federal de 1988 (art. 60; ADCT, art. 3º), jurisprudência do STF e doutrina.", 150)
+MATERIAL["topicIds"].append(TOPIC_PM)
 
 THEORY = [
     exam("Como estudar este material",

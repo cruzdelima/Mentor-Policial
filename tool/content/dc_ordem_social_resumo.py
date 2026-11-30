@@ -1,7 +1,7 @@
 # -- coding: utf-8 --
 """Direito Constitucional · Ordem social — RESUMO (revisão)."""
 from common import *
-from dc_ordem_social_aprof import TOPIC
+from dc_ordem_social_aprof import TOPIC, TOPIC_PM
 
 MATERIAL = material(
     "dc-ordem-social-01", "DC", TOPIC, "resumo",
@@ -12,6 +12,7 @@ MATERIAL = material(
     RES_ITEMS("seguridade, educação, comunicação, meio ambiente, família e indígenas"),
     "Tópico do edital: Ordem social — Direito Constitucional",
     "Base: Constituição Federal de 1988, arts. 193 a 232.", 40)
+MATERIAL["topicIds"].append(TOPIC_PM)
 
 THEORY = [
     exam("O que a banca cobra",

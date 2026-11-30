@@ -1,7 +1,7 @@
 # -- coding: utf-8 --
 """Direito Constitucional · Controle de constitucionalidade — RESUMO (revisão)."""
 from common import *
-from dc_controle_aprof import TOPIC
+from dc_controle_aprof import TOPIC, TOPIC_PM
 
 MATERIAL = material(
     "dc-controle-01", "DC", TOPIC, "resumo",
@@ -12,6 +12,7 @@ MATERIAL = material(
     RES_ITEMS("difuso e concentrado, ADI, ADC, ADO, ADPF e legitimados"),
     "Tópico do edital: Controle de constitucionalidade — Direito Constitucional",
     "Base: Constituição Federal de 1988, Leis 9.868/1999 e 9.882/1999 e jurisprudência do STF.", 45)
+MATERIAL["topicIds"].append(TOPIC_PM)
 
 THEORY = [
     exam("O que a banca cobra",

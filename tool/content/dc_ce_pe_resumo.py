@@ -1,7 +1,7 @@
 # -- coding: utf-8 --
 """Direito Constitucional · Constituição do Estado de Pernambuco — RESUMO (revisão)."""
 from common import *
-from dc_ce_pe_aprof import TOPIC
+from dc_ce_pe_aprof import TOPIC, TOPIC_PM
 
 MATERIAL = material(
     "dc-ce-pe-01", "DC", TOPIC, "resumo",
@@ -12,6 +12,7 @@ MATERIAL = material(
     RES_ITEMS("Poderes, militares do Estado e segurança pública (arts. 100 a 105)"),
     "Tópico do edital: Constituição do Estado de Pernambuco — Direito Constitucional",
     "Base: Constituição do Estado de Pernambuco, com emendas até a EC 71/2026.", 40)
+MATERIAL["topicIds"].append(TOPIC_PM)
 
 THEORY = [
     exam("O que a banca cobra",

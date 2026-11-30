@@ -1,7 +1,7 @@
 # -- coding: utf-8 --
 """Direito Constitucional · ECA, Estatuto da Juventude e Lei Maria da Penha — RESUMO (revisão)."""
 from common import *
-from dc_eca_mulher_aprof import TOPIC
+from dc_eca_mulher_aprof import TOPIC, TOPIC_PM
 
 MATERIAL = material(
     "dc-eca-mulher-01", "DC", TOPIC, "resumo",
@@ -12,6 +12,7 @@ MATERIAL = material(
     RES_ITEMS("idades, apreensão, medidas, jovens e violência doméstica"),
     "Tópico do edital: ECA, Estatuto da Juventude e Lei Maria da Penha — Direito Constitucional",
     "Base: Leis 8.069/1990, 12.852/2013 e 11.340/2006 e súmulas do STJ.", 45)
+MATERIAL["topicIds"].append(TOPIC_PM)
 
 THEORY = [
     exam("O que a banca cobra",

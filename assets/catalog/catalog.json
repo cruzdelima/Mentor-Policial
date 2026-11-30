@@ -1,5 +1,5 @@
 {
- "version": "2026.11.2",
+ "version": "2026.11.3",
  "careers": [
   {
    "code": "PF",
@@ -3483,6 +3483,660 @@
       },
       {
        "ref": "DPM-13"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "PMPE26_TEN",
+   "career": "PM",
+   "base": "PM_CFO",
+   "name": "CFO PMPE 2026 — 2º Tenente (QOPM)",
+   "orgao": "Polícia Militar de Pernambuco",
+   "uf": "PE",
+   "banca": "Instituto AOCP",
+   "examDate": "2027-02-21",
+   "editalUrl": "https://www.institutoaocp.org.br/",
+   "vagas": "40",
+   "status": "aberto",
+   "notes": "Prova objetiva com 70 questões de 5 alternativas (Bloco I: 30, Bloco II: 20, Bloco III: 20) e redação (30 pontos). Exige 30% de cada bloco e do total, sem zerar disciplina. A legislação penal especial (abuso de autoridade, drogas, Maria da Penha, crime organizado etc.) é cobrada dentro de Direito Penal e Processual Penal. Requisitos: curso superior em Direito (na matrícula do CFO), CNH B, 18 a 30 anos, altura mínima de 1,65 m (homens) e 1,60 m (mulheres). Confira sempre o edital e as retificações.",
+   "subjects": [
+    {
+     "id": "LP",
+     "weight": 3,
+     "questions": 10,
+     "topics": [
+      {
+       "ref": "LP-05"
+      },
+      {
+       "ref": "LP-15"
+      },
+      {
+       "ref": "LP-21"
+      },
+      {
+       "ref": "LP-22"
+      },
+      {
+       "ref": "LP-01"
+      },
+      {
+       "ref": "LP-02"
+      },
+      {
+       "ref": "LP-03"
+      },
+      {
+       "ref": "LP-06"
+      },
+      {
+       "ref": "LP-07"
+      },
+      {
+       "ref": "LP-13"
+      },
+      {
+       "ref": "LP-08"
+      },
+      {
+       "ref": "LP-09"
+      },
+      {
+       "ref": "LP-10"
+      },
+      {
+       "ref": "LP-23"
+      },
+      {
+       "ref": "LP-16"
+      },
+      {
+       "ref": "LP-14"
+      },
+      {
+       "ref": "LP-11"
+      },
+      {
+       "ref": "LP-12"
+      },
+      {
+       "ref": "LP-04"
+      },
+      {
+       "ref": "LP-18"
+      },
+      {
+       "ref": "LP-19"
+      },
+      {
+       "ref": "LP-24"
+      }
+     ]
+    },
+    {
+     "id": "LE",
+     "weight": 2,
+     "questions": 5,
+     "topics": [
+      {
+       "ref": "LE-01"
+      },
+      {
+       "ref": "LE-02"
+      },
+      {
+       "ref": "LE-03"
+      },
+      {
+       "ref": "LE-04"
+      },
+      {
+       "ref": "LE-05"
+      },
+      {
+       "ref": "LE-06"
+      },
+      {
+       "ref": "LE-07"
+      }
+     ]
+    },
+    {
+     "id": "RLM",
+     "weight": 2,
+     "questions": 5,
+     "topics": [
+      {
+       "ref": "RLM-01"
+      },
+      {
+       "ref": "RLM-02"
+      },
+      {
+       "ref": "RLM-06"
+      },
+      {
+       "ref": "RLM-05"
+      },
+      {
+       "ref": "RLM-03"
+      },
+      {
+       "ref": "RLM-04"
+      },
+      {
+       "ref": "RLM-07"
+      },
+      {
+       "ref": "RLM-11"
+      },
+      {
+       "ref": "RLM-12"
+      }
+     ]
+    },
+    {
+     "id": "EST",
+     "weight": 2,
+     "questions": 5,
+     "topics": [
+      {
+       "ref": "EST-01"
+      },
+      {
+       "ref": "EST-02"
+      },
+      {
+       "ref": "EST-06"
+      },
+      {
+       "ref": "EST-03"
+      },
+      {
+       "ref": "EST-04"
+      },
+      {
+       "name": "Testes de hipóteses: teste t, teste F e análise da variância",
+       "size": "M"
+      },
+      {
+       "ref": "EST-07"
+      }
+     ]
+    },
+    {
+     "id": "INFO",
+     "weight": 2,
+     "questions": 5,
+     "topics": [
+      {
+       "ref": "INFO-06"
+      },
+      {
+       "ref": "INFO-07"
+      },
+      {
+       "ref": "INFO-10"
+      },
+      {
+       "ref": "INFO-11"
+      },
+      {
+       "ref": "INFO-12"
+      },
+      {
+       "ref": "INFO-14"
+      },
+      {
+       "ref": "INFO-13"
+      },
+      {
+       "ref": "INFO-01"
+      },
+      {
+       "ref": "INFO-02"
+      },
+      {
+       "name": "Windows 11: Prompt de Comando",
+       "size": "P"
+      },
+      {
+       "ref": "INFO-04"
+      },
+      {
+       "ref": "INFO-05"
+      },
+      {
+       "name": "Apresentações (PowerPoint e Impress)",
+       "size": "P"
+      }
+     ]
+    },
+    {
+     "id": "DC",
+     "weight": 2,
+     "questions": 5,
+     "topics": [
+      {
+       "name": "Teoria da Constituição: conceito, classificação e estrutura",
+       "size": "P"
+      },
+      {
+       "name": "Poder constituinte e mutação constitucional",
+       "size": "P"
+      },
+      {
+       "name": "Eficácia e aplicabilidade das normas constitucionais",
+       "size": "P"
+      },
+      {
+       "name": "Controle de constitucionalidade",
+       "size": "G"
+      },
+      {
+       "ref": "DC-02"
+      },
+      {
+       "ref": "DC-03"
+      },
+      {
+       "ref": "DC-04"
+      },
+      {
+       "ref": "DC-05"
+      },
+      {
+       "ref": "DC-06"
+      },
+      {
+       "ref": "DC-01"
+      },
+      {
+       "ref": "DC-07"
+      },
+      {
+       "ref": "DC-08"
+      },
+      {
+       "ref": "DC-09"
+      },
+      {
+       "ref": "DC-10"
+      },
+      {
+       "ref": "DC-11"
+      },
+      {
+       "ref": "DC-12"
+      },
+      {
+       "ref": "DC-13"
+      },
+      {
+       "name": "Ordem social",
+       "size": "M"
+      },
+      {
+       "name": "Constituição do Estado de Pernambuco",
+       "size": "M"
+      }
+     ]
+    },
+    {
+     "id": "DA",
+     "weight": 2,
+     "questions": 5,
+     "topics": [
+      {
+       "ref": "DA-01"
+      },
+      {
+       "ref": "DA-02"
+      },
+      {
+       "ref": "DA-06"
+      },
+      {
+       "ref": "DA-03"
+      },
+      {
+       "ref": "DA-07"
+      },
+      {
+       "ref": "DA-10"
+      },
+      {
+       "ref": "DA-09"
+      },
+      {
+       "ref": "DA-13"
+      },
+      {
+       "name": "Processo administrativo estadual (Lei 11.781/2000)",
+       "size": "M"
+      },
+      {
+       "ref": "DA-11"
+      },
+      {
+       "ref": "DA-04"
+      },
+      {
+       "name": "Estatuto dos Servidores Públicos de Pernambuco (Lei 6.123/1968)",
+       "size": "G"
+      },
+      {
+       "name": "Estatuto dos Policiais Militares de Pernambuco (Lei 6.783/1974)",
+       "size": "G"
+      },
+      {
+       "name": "Lei de Acesso à Informação e LGPD",
+       "size": "M"
+      },
+      {
+       "ref": "DA-08"
+      },
+      {
+       "name": "Intervenção do Estado na propriedade",
+       "size": "M"
+      }
+     ]
+    },
+    {
+     "id": "DP",
+     "weight": 2,
+     "questions": 5,
+     "topics": [
+      {
+       "ref": "DP-02"
+      },
+      {
+       "ref": "DP-03"
+      },
+      {
+       "ref": "DP-06"
+      },
+      {
+       "ref": "DP-04"
+      },
+      {
+       "ref": "DP-05"
+      },
+      {
+       "ref": "DP-07"
+      },
+      {
+       "ref": "DP-08"
+      },
+      {
+       "ref": "DP-09"
+      },
+      {
+       "ref": "DP-10"
+      },
+      {
+       "ref": "DP-11"
+      },
+      {
+       "ref": "DP-12"
+      },
+      {
+       "ref": "DP-13"
+      },
+      {
+       "ref": "DP-14"
+      },
+      {
+       "ref": "DP-01"
+      }
+     ]
+    },
+    {
+     "id": "DPP",
+     "weight": 2,
+     "questions": 5,
+     "topics": [
+      {
+       "ref": "DPP-01"
+      },
+      {
+       "ref": "DPP-02"
+      },
+      {
+       "ref": "DPP-09"
+      },
+      {
+       "ref": "DPP-03"
+      },
+      {
+       "ref": "DPP-10"
+      },
+      {
+       "ref": "DPP-04"
+      },
+      {
+       "ref": "DPP-05"
+      },
+      {
+       "ref": "DPP-06"
+      },
+      {
+       "ref": "DPP-07"
+      },
+      {
+       "ref": "DPP-08"
+      },
+      {
+       "name": "Questões e processos incidentes",
+       "size": "P"
+      },
+      {
+       "name": "Medidas assecuratórias",
+       "size": "P"
+      },
+      {
+       "name": "Sujeitos do processo e comunicação dos atos",
+       "size": "P"
+      },
+      {
+       "name": "Procedimentos ordinário, sumário e sumaríssimo",
+       "size": "M"
+      },
+      {
+       "name": "Nulidades",
+       "size": "M"
+      },
+      {
+       "name": "Sentença, recursos e ações autônomas de impugnação",
+       "size": "G"
+      }
+     ]
+    },
+    {
+     "id": "LPE",
+     "weight": 1,
+     "questions": 0,
+     "topics": [
+      {
+       "ref": "LPE-05"
+      },
+      {
+       "name": "Racismo e injúria racial (Lei 7.716/1989)",
+       "size": "P"
+      },
+      {
+       "ref": "LPE-03"
+      },
+      {
+       "name": "Crimes de trânsito (Lei 9.503/1997)",
+       "size": "M"
+      },
+      {
+       "ref": "LPE-04"
+      },
+      {
+       "ref": "LPE-12"
+      },
+      {
+       "ref": "LPE-02"
+      },
+      {
+       "ref": "LPE-07"
+      },
+      {
+       "ref": "LPE-01"
+      },
+      {
+       "name": "Lei Henry Borel (Lei 14.344/2022)",
+       "size": "P"
+      },
+      {
+       "name": "Marco Legal do Combate ao Crime Organizado (Lei 15.358/2026)",
+       "size": "M"
+      },
+      {
+       "ref": "LPE-06"
+      },
+      {
+       "ref": "LPE-09"
+      },
+      {
+       "ref": "LPE-08"
+      }
+     ]
+    },
+    {
+     "id": "DH",
+     "weight": 3,
+     "questions": 10,
+     "topics": [
+      {
+       "ref": "DH-03"
+      },
+      {
+       "name": "Declaração sobre a eliminação da intolerância religiosa (ONU, 1981)",
+       "size": "P"
+      },
+      {
+       "ref": "DH-07"
+      },
+      {
+       "name": "Convenção sobre os Direitos da Criança (Decreto 99.710/1990)",
+       "size": "P"
+      },
+      {
+       "name": "ECA, Estatuto da Juventude e Lei Maria da Penha",
+       "size": "G"
+      },
+      {
+       "ref": "DH-04"
+      },
+      {
+       "name": "Estatuto da Pessoa Idosa (Lei 10.741/2003)",
+       "size": "M"
+      },
+      {
+       "ref": "DH-06"
+      },
+      {
+       "name": "Pessoa com deficiência: convenções e Estatuto (Lei 13.146/2015)",
+       "size": "M"
+      },
+      {
+       "name": "Pacto Internacional sobre Direitos Civis e Políticos",
+       "size": "P"
+      },
+      {
+       "ref": "DH-02"
+      },
+      {
+       "name": "Lei Orgânica Nacional das PMs e CBMs (Lei 14.751/2023)",
+       "size": "M"
+      },
+      {
+       "ref": "DH-08"
+      }
+     ]
+    },
+    {
+     "id": "DPM",
+     "weight": 2,
+     "questions": 5,
+     "topics": [
+      {
+       "ref": "DPM-01"
+      },
+      {
+       "ref": "DPM-02"
+      },
+      {
+       "ref": "DPM-03"
+      },
+      {
+       "ref": "DPM-04"
+      },
+      {
+       "ref": "DPM-05"
+      },
+      {
+       "ref": "DPM-06"
+      },
+      {
+       "ref": "DPM-07"
+      },
+      {
+       "ref": "DPM-08"
+      },
+      {
+       "ref": "DPM-09"
+      },
+      {
+       "ref": "DPM-10"
+      },
+      {
+       "ref": "DPM-11"
+      },
+      {
+       "ref": "DPM-12"
+      },
+      {
+       "ref": "DPM-13"
+      }
+     ]
+    },
+    {
+     "id": "DPPM",
+     "weight": 2,
+     "questions": 5,
+     "topics": [
+      {
+       "ref": "DPPM-03"
+      },
+      {
+       "ref": "DPPM-01"
+      },
+      {
+       "ref": "DPPM-02"
+      },
+      {
+       "name": "Questões prejudiciais e incidentes no CPPM",
+       "size": "P"
+      },
+      {
+       "ref": "DPPM-04"
+      },
+      {
+       "name": "Citação, intimação e atos probatórios no CPPM",
+       "size": "M"
+      },
+      {
+       "name": "Processo ordinário no CPPM",
+       "size": "M"
+      },
+      {
+       "ref": "DPPM-05"
       }
      ]
     }

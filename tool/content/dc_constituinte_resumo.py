@@ -1,7 +1,7 @@
 # -- coding: utf-8 --
 """Direito Constitucional · Poder constituinte e mutação constitucional — RESUMO (revisão)."""
 from common import *
-from dc_constituinte_aprof import TOPIC
+from dc_constituinte_aprof import TOPIC, TOPIC_PM
 
 MATERIAL = material(
     "dc-constituinte-01", "DC", TOPIC, "resumo",
@@ -12,6 +12,7 @@ MATERIAL = material(
     RES_ITEMS("originário, derivado, difuso, art. 60 e direito intertemporal"),
     "Tópico do edital: Poder constituinte; mutação, recepção, repristinação e desconstitucionalização — Direito Constitucional",
     "Base: Constituição Federal de 1988 (art. 60; ADCT, art. 3º) e jurisprudência do STF.", 40)
+MATERIAL["topicIds"].append(TOPIC_PM)
 
 THEORY = [
     exam("O que a banca cobra",

@@ -118,7 +118,7 @@ for c in contests:
                 assert t['ref'].split('-')[0] == sj['id'], (t['ref'], sj['id'])
 
 catalog = {
-    'version': '2026.11.2',
+    'version': '2026.11.3',
     'careers': careers,
     'subjects': subjects,
     'topics': topics,
