@@ -11,6 +11,7 @@ import 'package:mentor_policial/core/catalog.dart';
 import 'package:mentor_policial/core/dates.dart';
 import 'package:mentor_policial/core/models.dart';
 import 'package:mentor_policial/core/planner.dart';
+import 'package:mentor_policial/core/stats.dart';
 import 'package:mentor_policial/data/storage.dart';
 import 'package:mentor_policial/state/app_state.dart';
 import 'package:mentor_policial/ui/pages/content_checklist.dart';
@@ -106,6 +107,52 @@ void main() {
         }
       }
     }
+  });
+
+  test('assuntos já estudados saem do plano conforme o nível escolhido', () {
+    final p = pfProfile();
+    final base = Planner.buildTrail(catalog, p, const {});
+    final ov = {
+      'LP-01': TopicOverride(prior: Prior.theory),
+      'LP-02': TopicOverride(prior: Prior.theoryQuestions),
+      'LP-03': TopicOverride(prior: Prior.all),
+      'LP-04': TopicOverride(prior: Prior.theoryReviews),
+    };
+    final t = Planner.buildTrail(catalog, p, ov);
+    expect(t.units.length, base.units.length - 6);
+    expect(t.theoryOf('LP-01'), isNull);
+    expect(t.questionsOf('LP-01'), isNotNull);
+    expect(t.questionsOf('LP-02'), isNull);
+    expect(t.questionsOf('LP-03'), isNull);
+    expect(t.questionsOf('LP-04'), isNotNull);
+    for (final id in ['LP-01', 'LP-02', 'LP-03', 'LP-04']) {
+      expect(t.isActive(id), isTrue, reason: id);
+    }
+    expect(t.reviewOnly, ['LP-02']);
+    expect(t.inReviews('LP-04'), isFalse);
+    expect(t.inReviews('LP-01'), isTrue);
+
+    final data = UserData(profile: p, anchorDate: p.startDate, overrides: ov);
+    final s = Schedule(catalog: catalog, trail: t, profile: p, data: data, today: p.startDate);
+    // Teoria + revisões: o assunto não aparece nas revisões.
+    expect(s.unitsInRange(p.startDate, DateTime(2027, 12, 31)).where((u) => u.topic.id == 'LP-04'), isEmpty);
+    // Teoria + questões: fica a revisão em rodízio no dia de revisão.
+    final sat = s.dayPlan(DateTime(2026, 11, 21));
+    expect(sat.kind, DayKind.review);
+    final pre = sat.tasks.where((x) => x.code == 'REVPRE').single;
+    expect(pre.topicIds, ['LP-02']);
+    // O 1º dia começa direto nas questões de LP-01.
+    expect(s.dayPlan(DateTime(2026, 11, 16)).units.first.id, 'LP-01:Q');
+
+    final st = Stats(catalog, data, t, p.startDate);
+    expect(st.topic['LP-01']!.theory, isTrue);
+    expect(st.topic['LP-03']!.status, TopicStatus.consolidated);
+    expect(st.topic['LP-05']!.status, TopicStatus.toStudy);
+
+    // Salva e lê de volta.
+    final back = UserData.fromJson(data.toJson());
+    expect(back.overrides['LP-02']!.prior, Prior.theoryQuestions);
+    expect(TopicOverride.fromJson(const {'skip': false}).prior, Prior.none);
   });
 
   testWidgets('primeiro acesso: do nome ao QG', (tester) async {
@@ -239,6 +286,45 @@ void main() {
     await tester.tap(find.text('NOVO LANÇAMENTO').first);
     await tester.pumpAndSettle();
     expect(find.text('SALVAR'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('QUESTÕES NO APP abre direto nas questões; JÁ ESTUDEI marca e replaneja', (tester) async {
+    await setWindow(tester);
+    final p = pfProfile();
+    final app = controllerWith(UserData(profile: p, anchorDate: p.startDate, planSignature: p.planSignature));
+    app.reviewer = true; // ortografia ainda está em revisão: visão do dono
+    await tester.pumpWidget(MentorApp(controller: app));
+    app.goTo(AppPage.missions, day: DateTime(2026, 11, 16));
+    await tester.pumpAndSettle();
+    expect(find.text('QUESTÕES NO APP'), findsWidgets);
+    await tester.tap(find.text('QUESTÕES NO APP').first);
+    await tester.pumpAndSettle();
+    expect(app.page, AppPage.materials);
+    expect(find.text('CORRIGIR E LANÇAR NO DIÁRIO'), findsOneWidget);
+    // Estudar no app continua abrindo a teoria.
+    app.goTo(AppPage.missions, day: DateTime(2026, 11, 16));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('ESTUDAR NO APP').first);
+    await tester.pumpAndSettle();
+    expect(find.text('CORRIGIR E LANÇAR NO DIÁRIO'), findsNothing);
+
+    // Edital › JÁ ESTUDEI: marca a matéria toda e salva.
+    final before = app.trail!.units.length;
+    app.goTo(AppPage.edital);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('JÁ ESTUDEI'));
+    await tester.pumpAndSettle();
+    expect(find.text('ASSUNTOS QUE VOCÊ JÁ ESTUDOU'), findsOneWidget);
+    await tester.tap(find.text('APLICAR A TODOS').first);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Teoria e questões').last);
+    await tester.pumpAndSettle();
+    await tester.tap(find.textContaining('SALVAR ('));
+    await tester.pumpAndSettle();
+    expect(app.trail!.prior, isNotEmpty);
+    expect(app.trail!.units.length, before - 2 * app.trail!.prior.length);
+    expect(find.textContaining('JÁ ESTUDEI: TEORIA + QUESTÕES'), findsWidgets);
     expect(tester.takeException(), isNull);
   });
 

@@ -83,13 +83,18 @@ class Stats {
     for (final t in catalog.topics) {
       final ts = topic[t.id] ??= TopicStats();
       final active = trail.isActive(t.id);
+      // Já estudado antes do Taticum: a teoria conta como feita (e o resto, conforme o que o aluno marcou).
+      final prior = trail.priorOf(t.id);
+      if (prior != Prior.none) ts.theory = true;
+      final reviewed = ts.reviews >= 2 || prior == Prior.theoryReviews || prior == Prior.all;
+      final practiced = ts.questions > 0 || prior == Prior.theoryQuestions || prior == Prior.all;
       if (!active) {
         ts.status = TopicStatus.outOfCycle;
       } else if (!ts.theory && ts.questions == 0) {
         ts.status = TopicStatus.toStudy;
       } else if (ts.questions > 0 && ts.correct < 0.7 * ts.questions) {
         ts.status = TopicStatus.reinforce;
-      } else if (ts.theory && ts.questions > 0 && ts.reviews >= 2) {
+      } else if (ts.theory && practiced && reviewed) {
         ts.status = TopicStatus.consolidated;
       } else {
         ts.status = TopicStatus.inProgress;

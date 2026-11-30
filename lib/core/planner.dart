@@ -2,6 +2,7 @@
 ///
 /// Regras (as mesmas da planilha Taticum):
 ///  * Cada tópico do edital vira 2 missões: teoria + resumo e um bloco de questões.
+///  * O que o aluno já estudou antes ([Prior]) sai do plano: só a teoria, teoria e revisões, teoria e questões ou tudo.
 ///  * A duração depende do tamanho do tópico (P/M/G) e do nível do aluno.
 ///  * Matérias de peso 3 começam no dia 1; peso 2 entram após [weight2AfterHours] h; peso 1 após [weight1AfterHours] h.
 ///  * Dentro disso, as matérias se alternam de forma proporcional ao peso (fila justa ponderada).
@@ -63,7 +64,7 @@ class SubjectPlan {
 }
 
 class Trail {
-  Trail({required this.units, required this.subjects, required this.activeTopics, required this.v2, required this.v3}) {
+  Trail({required this.units, required this.subjects, required this.activeTopics, required this.v2, required this.v3, this.prior = const {}}) {
     var acc = 0;
     for (var i = 0; i < units.length; i++) {
       units[i].seq = i + 1;
@@ -79,13 +80,25 @@ class Trail {
   final List<Topic> activeTopics;
   final double v2;
   final double v3;
+
+  /// Assuntos que o aluno já tinha estudado (e o que saiu do plano de cada um).
+  final Map<String, Prior> prior;
   late final int totalMinutes;
   final Map<String, Unit> _byId = {};
 
   Unit? unit(String id) => _byId[id];
   Unit? theoryOf(String topicId) => _byId['$topicId:T'];
   Unit? questionsOf(String topicId) => _byId['$topicId:Q'];
-  bool isActive(String topicId) => _byId.containsKey('$topicId:T');
+
+  /// O assunto faz parte do ciclo do aluno (com missões ou marcado como já estudado).
+  bool isActive(String topicId) => _byId.containsKey('$topicId:T') || _byId.containsKey('$topicId:Q') || prior.containsKey(topicId);
+  Prior priorOf(String topicId) => prior[topicId] ?? Prior.none;
+
+  /// O assunto entra nas revisões (24h, semanal, 30 dias e questões de revisão).
+  bool inReviews(String topicId) => priorOf(topicId).keepsReviews;
+
+  /// Assuntos que ficaram só com a revisão (teoria e questões já feitas antes), na ordem do ciclo.
+  List<String> get reviewOnly => [for (final t in activeTopics) if (prior[t.id] == Prior.theoryQuestions) t.id];
 }
 
 /// Uma tarefa de um dia (revisão, simulado, lei seca...).
@@ -162,12 +175,15 @@ class Planner {
     final prm = cat.params;
     final lv = p.level.clamp(0, 2);
     final active = <Topic>[];
+    final prior = <String, Prior>{};
     for (final t in cat.topics) {
       final s = cat.subjectOrNull(t.subjectId);
       if (s == null || s.weightFor(p.optionId) <= 0) continue;
       if (!cat.topicApplies(t, p.careerCode, p.optionId)) continue;
       if (ov[t.id]?.skip ?? false) continue;
       active.add(t);
+      final pr = ov[t.id]?.prior ?? Prior.none;
+      if (pr != Prior.none) prior[t.id] = pr;
     }
     // Pós-edital: a ordem dentro de cada matéria é a do edital.
     if (cat.cargoOrNull(p.optionId)?.isContest ?? false) {
@@ -193,15 +209,18 @@ class Planner {
       final theory = prm.theoryMinutes[si][lv];
       final qn = prm.questions[si];
       final qmin = (qn * prm.minutesPerQuestion[lv]).round();
-      final w = theory + qmin;
+      final pr = prior[t.id] ?? Prior.none;
+      final withTheory = pr == Prior.none;
+      final withQuestions = pr.keepsQuestions;
+      final w = (withTheory ? theory : 0) + (withQuestions ? qmin : 0);
       final x = cum[t.subjectId] ?? 0;
       final off = sp.weight >= 3 ? 0.0 : (sp.weight == 2 ? v2 : v3);
       final key = ((off + (x + w / 2) / sp.weight) * 100).round();
       cum[t.subjectId] = x + w;
       sp.topics++;
       sp.minutes += w;
-      units.add(Unit(topic: t, subject: sp.subject, phase: Phase.theory, minutes: theory, questions: 0, size: size, key: key));
-      units.add(Unit(topic: t, subject: sp.subject, phase: Phase.questions, minutes: qmin, questions: qn, size: size, key: key));
+      if (withTheory) units.add(Unit(topic: t, subject: sp.subject, phase: Phase.theory, minutes: theory, questions: 0, size: size, key: key));
+      if (withQuestions) units.add(Unit(topic: t, subject: sp.subject, phase: Phase.questions, minutes: qmin, questions: qn, size: size, key: key));
     }
     units.sort((a, b) {
       final c = a.key.compareTo(b.key);
@@ -216,7 +235,7 @@ class Planner {
     for (final sp in list) {
       sp.entry = sp.weight >= 3 ? 'dia 1' : (sp.weight == 2 ? 'após ${fmtH(prm.weight2AfterHours)} h' : 'após ${fmtH(prm.weight1AfterHours)} h');
     }
-    return Trail(units: units, subjects: list, activeTopics: active, v2: v2, v3: v3);
+    return Trail(units: units, subjects: list, activeTopics: active, v2: v2, v3: v3, prior: prior);
   }
 }
 
@@ -325,6 +344,7 @@ class Schedule {
     bool inRange(DateTime d) => !d.isBefore(a) && !d.isAfter(b);
     final out = <Unit>[];
     for (final u in trail.units) {
+      if (!trail.inReviews(u.topic.id)) continue;
       final done = data.unitDone[u.id];
       if (done != null) {
         if (inRange(done.date)) out.add(u);
@@ -483,6 +503,22 @@ class Schedule {
           detail: 'Reler resumos ${_range(week)}: ${_topicNames(wIds)}',
           topicIds: wIds,
           minutes: (profile.hoursPerDay * 60 * 0.35).round(),
+          diaryType: 'Revisão',
+        ));
+      }
+      // Assuntos que o aluno já tinha estudado (teoria e questões) e quis manter nas revisões: rodízio semanal.
+      final pre = trail.reviewOnly;
+      if (pre.isNotEmpty) {
+        const per = 4;
+        final rounds = (pre.length / per).ceil();
+        final ids = pre.skip(((w - 1) % rounds) * per).take(per).toList();
+        tasks.add(DayTask(
+          key: '$iso|REVPRE',
+          code: 'REVPRE',
+          title: 'Revisão do que você já estudou',
+          detail: 'Reler resumos: ${_topicNames(ids)}',
+          topicIds: ids,
+          minutes: 10 * ids.length,
           diaryType: 'Revisão',
         ));
       }

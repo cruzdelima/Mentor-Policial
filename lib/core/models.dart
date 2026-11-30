@@ -152,19 +152,61 @@ class DiaryEntry {
       };
 }
 
+/// O que o aluno já fez de um assunto antes (por exemplo, antes de começar no Taticum). Essa parte sai do plano.
+enum Prior {
+  /// Ainda não estudou: plano completo (teoria, questões e revisões).
+  none('', 'Não estudei', 'Plano completo: teoria, questões e revisões.'),
+
+  /// Já estudou a teoria: sai a missão de teoria; ficam as questões e as revisões.
+  theory('T', 'Só a teoria', 'Sai a missão de teoria. Ficam as questões e as revisões.'),
+
+  /// Teoria e revisões: sai a teoria e o assunto não entra nas revisões; ficam as questões.
+  theoryReviews('TR', 'Teoria e revisões', 'Sai a teoria e o assunto não entra nas revisões. Ficam só as questões.'),
+
+  /// Teoria e questões: saem as duas missões; o assunto continua nas revisões (rodízio no dia de revisão).
+  theoryQuestions('TQ', 'Teoria e questões', 'Saem a teoria e as questões. Fica só a revisão, em rodízio no dia de revisão.'),
+
+  /// Tudo: o assunto sai do plano (continua no edital como já estudado).
+  all('ALL', 'Teoria, questões e revisões', 'O assunto sai do plano por completo e fica marcado como já estudado.');
+
+  const Prior(this.code, this.label, this.detail);
+  final String code;
+  final String label;
+  final String detail;
+
+  static Prior of(String? code) => Prior.values.firstWhere((p) => p.code == (code ?? ''), orElse: () => Prior.none);
+
+  /// A missão de questões continua no plano.
+  bool get keepsQuestions => this == none || this == theory || this == theoryReviews;
+
+  /// O assunto continua nas revisões.
+  bool get keepsReviews => this == none || this == theory || this == theoryQuestions;
+
+  /// Missões que saem do plano (de 2: teoria e questões).
+  int get removedUnits => this == none ? 0 : (keepsQuestions ? 1 : 2);
+}
+
 class TopicOverride {
-  TopicOverride({this.skip = false, this.size, this.notes = ''});
+  TopicOverride({this.skip = false, this.size, this.notes = '', this.prior = Prior.none});
 
-  factory TopicOverride.fromJson(Map<String, dynamic> j) =>
-      TopicOverride(skip: j['skip'] as bool? ?? false, size: j['size'] as String?, notes: j['notes'] as String? ?? '');
+  factory TopicOverride.fromJson(Map<String, dynamic> j) => TopicOverride(
+        skip: j['skip'] as bool? ?? false,
+        size: j['size'] as String?,
+        notes: j['notes'] as String? ?? '',
+        prior: Prior.of(j['prior'] as String?),
+      );
 
+  /// Fora do edital do aluno: o assunto sai do ciclo.
   bool skip;
   String? size;
   String notes;
 
-  bool get isEmpty => !skip && size == null && notes.isEmpty;
+  /// O que o aluno já estudou deste assunto antes.
+  Prior prior;
 
-  Map<String, dynamic> toJson() => {'skip': skip, 'size': size, 'notes': notes};
+  bool get isEmpty => !skip && size == null && notes.isEmpty && prior == Prior.none;
+
+  Map<String, dynamic> toJson() => {'skip': skip, 'size': size, 'notes': notes, if (prior != Prior.none) 'prior': prior.code};
 }
 
 /// Conclusão de uma missão (unidade da trilha) ou de uma tarefa do dia.

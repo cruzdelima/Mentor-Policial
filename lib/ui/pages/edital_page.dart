@@ -2,9 +2,11 @@ import 'package:flutter/material.dart';
 
 import '../../core/catalog.dart';
 import '../../core/dates.dart';
+import '../../core/models.dart';
 import '../../core/stats.dart';
 import '../../state/app_state.dart';
 import '../dialogs.dart';
+import '../prior_dialog.dart';
 import '../theme.dart';
 import '../widgets.dart';
 
@@ -23,6 +25,13 @@ class _EditalPageState extends State<EditalPage> {
   @override
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
+    if (app.pendingPriorPicker) {
+      // Escolhido no primeiro acesso: abre a tela "Já estudei" assim que o EDITAL aparecer.
+      app.pendingPriorPicker = false;
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) showPriorDialog(context);
+      });
+    }
     final cat = app.catalog;
     final st = app.stats!;
     final trail = app.trail!;
@@ -62,7 +71,15 @@ class _EditalPageState extends State<EditalPage> {
         title: 'Edital verticalizado',
         subtitle: '${app.cargo.name}${contest == null ? '' : ' · PÓS-EDITAL${contest.examDate == null ? '' : ' · prova ${fmtDate(contest.examDate!)}'}${contest.totalQuestions > 0 ? ' · ${contest.totalQuestions} questões' : ''}'}'
             ' · ${st.activeTopics} assuntos no ${contest == null ? 'ciclo' : 'edital'} · teoria ${pct(st.theoryShare)} · '
-            '${st.reinforce} para reforçar · ${st.consolidated} consolidados',
+            '${st.reinforce} para reforçar · ${st.consolidated} consolidados'
+            '${trail.prior.isEmpty ? '' : ' · ${trail.prior.length} já estudados antes'}',
+        actions: [
+          OutlinedButton.icon(
+            onPressed: () => showPriorDialog(context, subjectId: subjectId != null && trail.activeTopics.any((t) => t.subjectId == subjectId) ? subjectId : null),
+            icon: const Icon(Icons.playlist_add_check, size: 18),
+            label: const Text('JÁ ESTUDEI'),
+          ),
+        ],
       ),
       Expanded(
         child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -228,7 +245,11 @@ class _TopicRow extends StatelessWidget {
     final skipped = ov?.skip ?? false;
     final size = ov?.size ?? t.size;
     final theory = app.trail!.theoryOf(t.id);
-    final planned = theory == null ? null : app.schedule!.plannedDate(theory);
+    final questions = app.trail!.questionsOf(t.id);
+    final prior = app.trail!.priorOf(t.id);
+    // Sem a teoria no plano (já estudada antes), o previsto é o das questões.
+    final mission = theory ?? questions;
+    final planned = mission == null ? null : app.schedule!.plannedDate(mission);
     final materials = app.content.forTopic(t.id);
     final sub = app.catalog.subject(t.subjectId);
     final hasNotes = (ov?.notes ?? '').isNotEmpty;
@@ -239,7 +260,9 @@ class _TopicRow extends StatelessWidget {
       prev = 'pulado';
     } else if (!active) {
       prev = '—';
-    } else if (ts.theory) {
+    } else if (theory == null && (questions == null || app.data.unitDone.containsKey(questions.id))) {
+      prev = prior == Prior.none ? 'feito' : 'já estudado';
+    } else if (theory != null && ts.theory) {
       prev = 'feito';
     } else if (planned == null) {
       prev = '—';
@@ -267,6 +290,10 @@ class _TopicRow extends StatelessWidget {
                 ),
               ],
               if (hasNotes) ...[const SizedBox(width: 6), Tooltip(message: ov!.notes, child: const Icon(Icons.sticky_note_2_outlined, size: 16, color: AppColors.amber))],
+              if (prior != Prior.none && !skipped) ...[
+                const SizedBox(width: 8),
+                Tooltip(message: 'Já estudado antes: ${prior.detail}', child: Pill('JÁ ESTUDEI: ${priorShort(prior)}', color: priorColor(prior))),
+              ],
             ]),
             if (t.scope.isNotEmpty) Text('só para: ${t.scope.join(', ')}', style: AppText.small(AppColors.dim).copyWith(fontSize: 11)),
           ]),
@@ -294,7 +321,8 @@ class _TopicRow extends StatelessWidget {
             ),
           ),
         ),
-        if (!narrow) SizedBox(width: 84, child: Text(prev, style: AppText.small(prev == 'feito' ? AppColors.green : AppColors.muted), textAlign: TextAlign.center)),
+        if (!narrow)
+          SizedBox(width: 84, child: Text(prev, style: AppText.small(prev == 'feito' || prev == 'já estudado' ? AppColors.green : AppColors.muted), textAlign: TextAlign.center)),
         SizedBox(width: 54, child: Center(child: ts.theory ? const Icon(Icons.check_circle, size: 18, color: AppColors.green) : Text('—', style: AppText.small(AppColors.dim)))),
         SizedBox(width: 70, child: Text(ts.questions == 0 ? '—' : thousands(ts.questions), style: AppText.body(txt), textAlign: TextAlign.center)),
         SizedBox(
@@ -321,6 +349,8 @@ class _TopicRow extends StatelessWidget {
                   if (ok) app.setSkip(t.id, true);
                 case 'unskip':
                   app.setSkip(t.id, false);
+                case 'prior':
+                  if (context.mounted) await _priorDialog(context, t, prior);
                 case 'notes':
                   if (context.mounted) await _notesDialog(context, t, ov?.notes ?? '');
                 case 'material':
@@ -330,6 +360,7 @@ class _TopicRow extends StatelessWidget {
             itemBuilder: (_) => [
               if (!skipped && active) const PopupMenuItem(value: 'skip', child: Text('Pular (fora do meu edital)')),
               if (skipped) const PopupMenuItem(value: 'unskip', child: Text('Voltar para o ciclo')),
+              if (!skipped && active) PopupMenuItem(value: 'prior', child: Text(prior == Prior.none ? 'Já estudei este assunto…' : 'Já estudei: mudar ou desfazer…')),
               const PopupMenuItem(value: 'notes', child: Text('Anotações')),
               if (materials.isNotEmpty) const PopupMenuItem(value: 'material', child: Text('Abrir material do app')),
             ],
@@ -337,6 +368,41 @@ class _TopicRow extends StatelessWidget {
         ),
       ]),
     );
+  }
+
+  /// Um assunto: o que o aluno já estudou e o que sai do plano.
+  Future<void> _priorDialog(BuildContext context, Topic t, Prior current) async {
+    final app = AppScope.read(context);
+    final r = await showDialog<Prior>(
+      context: context,
+      builder: (ctx) => SimpleDialog(
+        title: Text('JÁ ESTUDEI: ${t.name.toUpperCase()}', style: AppText.h2()),
+        children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(24, 0, 24, 8),
+            child: Text('Escolha o que você já fez deste assunto. Essa parte sai do plano e o cronograma é recalculado.', style: AppText.small()),
+          ),
+          for (final p in Prior.values)
+            SimpleDialogOption(
+              onPressed: () => Navigator.pop(ctx, p),
+              child: SizedBox(
+                width: 460,
+                child: Row(children: [
+                  Icon(p == current ? Icons.radio_button_checked : Icons.radio_button_unchecked, size: 20, color: p == current ? AppColors.gold : AppColors.muted),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      Text(p.label, style: AppText.strong(p == Prior.none ? AppColors.text : priorColor(p))),
+                      Text(p.detail, style: AppText.small()),
+                    ]),
+                  ),
+                ]),
+              ),
+            ),
+        ],
+      ),
+    );
+    if (r != null && r != current) app.setPrior(t.id, r);
   }
 
   Future<void> _notesDialog(BuildContext context, Topic t, String current) async {

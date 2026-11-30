@@ -421,7 +421,8 @@ class MissionCard extends StatelessWidget {
                   Padding(
                     padding: const EdgeInsets.only(right: 8),
                     child: OutlinedButton.icon(
-                      onPressed: () => app.goTo(AppPage.materials, materialId: materials.first.id),
+                      // Missão de questões: abre direto nas questões do material.
+                      onPressed: () => app.goTo(AppPage.materials, materialId: materials.first.id, quiz: !u.isTheory),
                       icon: const Icon(Icons.auto_stories_outlined, size: 17, color: AppColors.teal),
                       label: Text(u.isTheory ? 'ESTUDAR NO APP' : 'QUESTÕES NO APP'),
                     ),
@@ -477,7 +478,7 @@ class TaskTile extends StatelessWidget {
   static (IconData, Color) look(String code) => switch (code) {
         'REV24' => (Icons.history, AppColors.amber),
         'LEI' => (Icons.gavel, AppColors.teal),
-        'REV_SEM' || 'GERAL' => (Icons.autorenew, AppColors.amber),
+        'REV_SEM' || 'GERAL' || 'REVPRE' => (Icons.autorenew, AppColors.amber),
         'SIM' => (Icons.timer_outlined, AppColors.red),
         'QREV' || 'POS' => (Icons.fact_check_outlined, AppColors.blue),
         'ERROS' => (Icons.report_outlined, AppColors.red),
@@ -494,7 +495,7 @@ class TaskTile extends StatelessWidget {
     final rest = t.code == 'REST';
     final done = app.isTaskDone(t.key);
     final (icon, color) = look(t.code);
-    final review = const {'REV24', 'REV_SEM', 'REV30'}.contains(t.code) ? app.content.reviewFor(t.topicIds) : null;
+    final review = const {'REV24', 'REV_SEM', 'REV30', 'REVPRE'}.contains(t.code) ? app.content.reviewFor(t.topicIds) : null;
     return Container(
       padding: EdgeInsets.symmetric(horizontal: 14, vertical: compact ? 8 : 11),
       decoration: BoxDecoration(

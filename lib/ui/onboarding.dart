@@ -23,6 +23,9 @@ class _OnboardingState extends State<Onboarding> {
   late Profile draft;
   bool _init = false;
 
+  /// "Já estudei parte do conteúdo": ao terminar, abre a tela para marcar esses assuntos.
+  bool markPrior = false;
+
   static const steps = ['Apresentação', 'Esfera', 'Concurso', 'Cargo', 'Rotina', 'Plano'];
 
   @override
@@ -68,7 +71,12 @@ class _OnboardingState extends State<Onboarding> {
     } else {
       draft.name = name.text.trim();
       draft.targetName = target.text.trim();
-      AppScope.read(context).completeOnboarding(draft);
+      final app = AppScope.read(context);
+      app.completeOnboarding(draft);
+      if (markPrior) {
+        app.pendingPriorPicker = true;
+        app.goTo(AppPage.edital);
+      }
     }
   }
 
@@ -307,6 +315,27 @@ class _OnboardingState extends State<Onboarding> {
           ),
         ),
       ]),
+      const SizedBox(height: 16),
+      Panel(
+        accent: AppColors.teal,
+        child: InkWell(
+          onTap: () => setState(() => markPrior = !markPrior),
+          child: Row(children: [
+            Checkbox(value: markPrior, onChanged: (v) => setState(() => markPrior = v ?? false)),
+            const SizedBox(width: 6),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text('Já estudei parte do conteúdo', style: AppText.strong()),
+                Text(
+                  'Ao iniciar, abrimos o edital para você marcar os assuntos que já estudou e escolher o que sai do plano: '
+                  'só a teoria, teoria e revisões, teoria e questões ou tudo. Dá para fazer depois em EDITAL › JÁ ESTUDEI.',
+                  style: AppText.small(),
+                ),
+              ]),
+            ),
+          ]),
+        ),
+      ),
     ]);
   }
 }

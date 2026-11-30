@@ -19,7 +19,7 @@ import '../data/content.dart';
 import '../data/storage.dart';
 import 'cloud_sync.dart';
 
-const kAppVersion = '0.12.1';
+const kAppVersion = '0.13.0';
 const kAppChannel = 'Beta de testes';
 
 /// Última versão publicada (GitHub Releases). O app compara a tag (ex.: v0.3.0) com [kAppVersion].
@@ -269,6 +269,12 @@ class AppController extends ChangeNotifier {
 
   AppPage page = AppPage.qg;
   String? pendingMaterialId;
+
+  /// Abrir o material pendente direto nas questões (missão de questões).
+  bool pendingQuiz = false;
+
+  /// Abrir a tela "Já estudei" ao chegar no EDITAL (escolhido no primeiro acesso).
+  bool pendingPriorPicker = false;
   DateTime? missionsFocus;
 
   DateTime get today => dateOnly(clock());
@@ -426,9 +432,10 @@ class AppController extends ChangeNotifier {
     if (persist) storage.save(data);
   }
 
-  void goTo(AppPage p, {String? materialId, DateTime? day}) {
+  void goTo(AppPage p, {String? materialId, DateTime? day, bool quiz = false}) {
     page = p;
     pendingMaterialId = materialId;
+    pendingQuiz = materialId != null && quiz;
     missionsFocus = day;
     notifyListeners();
   }
@@ -566,6 +573,18 @@ class AppController extends ChangeNotifier {
 
   void setSkip(String topicId, bool skip) {
     _ov(topicId).skip = skip;
+    _replanQuiet();
+    _changed();
+  }
+
+  /// Marca o que o aluno já estudou do assunto: essa parte sai do plano e o cronograma é recalculado.
+  void setPrior(String topicId, Prior prior) => setPriors({topicId: prior});
+
+  void setPriors(Map<String, Prior> priors) {
+    if (priors.isEmpty) return;
+    for (final e in priors.entries) {
+      _ov(e.key).prior = e.value;
+    }
     _replanQuiet();
     _changed();
   }

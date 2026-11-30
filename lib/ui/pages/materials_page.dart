@@ -23,6 +23,9 @@ class MaterialsPage extends StatefulWidget {
 class _MaterialsPageState extends State<MaterialsPage> {
   MaterialInfo? open;
 
+  /// Abrir direto na aba de questões.
+  bool openQuiz = false;
+
   /// Pasta (matéria) aberta; null = lista de pastas.
   String? folder;
 
@@ -32,11 +35,21 @@ class _MaterialsPageState extends State<MaterialsPage> {
     if (app.pendingMaterialId != null) {
       final id = app.pendingMaterialId;
       app.pendingMaterialId = null;
+      openQuiz = app.pendingQuiz;
+      app.pendingQuiz = false;
       open = app.content.items.where((m) => m.id == id).firstOrNull ?? open;
       if (open != null) folder = open!.subjectId;
     }
     if (open != null) {
-      return MaterialReader(key: ValueKey(open!.id), info: open!, onClose: () => setState(() => open = null));
+      return MaterialReader(
+        key: ValueKey('${open!.id}${openQuiz ? '|quiz' : ''}'),
+        info: open!,
+        startOnQuiz: openQuiz,
+        onClose: () => setState(() {
+          open = null;
+          openQuiz = false;
+        }),
+      );
     }
     final items = app.content.items;
     final opt = app.profile.optionId;
@@ -460,9 +473,12 @@ class _UserMaterialRow extends StatelessWidget {
 // ======================================================================== leitor
 
 class MaterialReader extends StatefulWidget {
-  const MaterialReader({super.key, required this.info, required this.onClose});
+  const MaterialReader({super.key, required this.info, required this.onClose, this.startOnQuiz = false});
   final MaterialInfo info;
   final VoidCallback onClose;
+
+  /// Abre direto na aba de questões (ao vir de uma missão de questões).
+  final bool startOnQuiz;
 
   @override
   State<MaterialReader> createState() => _MaterialReaderState();
@@ -482,8 +498,13 @@ class _MaterialReaderState extends State<MaterialReader> {
 
   void _load() {
     final app = AppScope.read(context);
+    final quizFirst = widget.startOnQuiz && material == null && tab == 0;
     app.content.open(widget.info, app.bundle).then((m) {
-      if (mounted) setState(() => material = m);
+      if (!mounted) return;
+      setState(() {
+        material = m;
+        if (quizFirst && m.quiz != null) tab = m.sections.length;
+      });
     }, onError: (Object e) {
       if (mounted) setState(() => error = e);
     });
