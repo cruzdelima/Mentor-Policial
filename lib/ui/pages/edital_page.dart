@@ -290,11 +290,12 @@ class _TopicRow extends StatelessWidget {
                 ),
               ],
               if (hasNotes) ...[const SizedBox(width: 6), Tooltip(message: ov!.notes, child: const Icon(Icons.sticky_note_2_outlined, size: 16, color: AppColors.amber))],
-              if (prior != Prior.none && !skipped) ...[
-                const SizedBox(width: 8),
-                Tooltip(message: 'Já estudado antes: ${prior.detail}', child: Pill('JÁ ESTUDEI: ${priorShort(prior)}', color: priorColor(prior))),
-              ],
             ]),
+            if (prior != Prior.none && !skipped)
+              Padding(
+                padding: const EdgeInsets.only(top: 4),
+                child: Tooltip(message: 'Já estudado antes: ${prior.detail}', child: Pill('JÁ ESTUDEI: ${priorShort(prior)}', color: priorColor(prior))),
+              ),
             if (t.scope.isNotEmpty) Text('só para: ${t.scope.join(', ')}', style: AppText.small(AppColors.dim).copyWith(fontSize: 11)),
           ]),
         ),
