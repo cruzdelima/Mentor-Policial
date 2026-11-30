@@ -115,6 +115,11 @@ AOCP_INTRO = {
     'CONT': ("Sua banca: Instituto AOCP",
              "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Contabilidade, "
              "o AOCP alterna conceitos e pequenos cálculos; confira cada alternativa contra a definição da norma."),
+    'DA': ("Sua banca: Instituto AOCP",
+           "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito "
+           "Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da "
+           "lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta "
+           "acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."),
 }
 
 AOCP_HOW = {
@@ -136,6 +141,12 @@ AOCP_HOW = {
             "Sem desconto por erro: elimine o que souber e marque a mais provável."],
     'CONT': ["Refaça os cálculos com calma: as alternativas erradas trazem os resultados de erros comuns.",
              "Sem desconto por erro: nunca deixe em branco."],
+    'DA': ["As alternativas erradas trocam **um conceito por outro vizinho**: descentralização × desconcentração, autorização × permissão, "
+           "anulação × revogação, poder hierárquico × disciplinar. Defina o conceito pedido antes de ler as opções.",
+           "Na letra da lei, a troca costuma estar em **prazos** (5 anos, 120 dias), **quem decide** (autoridade × chefe imediato) e "
+           "expressões como “sempre”, “em qualquer caso” ou “exclusivamente”.",
+           "No comando “assinale a alternativa **incorreta**”, julgue cada alternativa com C ou E: a resposta é a única E.",
+           "Sem desconto por erro: elimine o que souber e marque a mais provável."],
 }
 
 

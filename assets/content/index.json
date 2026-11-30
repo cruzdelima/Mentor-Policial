@@ -1762,6 +1762,44 @@
    ]
   },
   {
+   "id": "da-estado-02",
+   "folder": "administrativo_estado_aprofundado",
+   "title": "Estado, governo e Administração Pública",
+   "subtitle": "Direito Administrativo · Noções introdutórias",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-01"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-estado-01",
+   "folder": "administrativo_estado",
+   "title": "Estado, governo e Administração Pública",
+   "subtitle": "Direito Administrativo · Noções introdutórias",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-01"
+   ],
+   "kind": "resumo",
+   "minutes": 35,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
    "id": "rlm-proposicoes-02",
    "folder": "raciocinio_proposicoes_aprofundado",
    "title": "Proposições e conectivos lógicos",

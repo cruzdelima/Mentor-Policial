@@ -19,7 +19,17 @@ class ContestsPage extends StatelessWidget {
     final app = AppScope.of(context);
     final cat = app.catalog;
     final mine = app.cargo.isContest ? app.cargo : null;
-    final others = cat.contests.where((c) => c.id != mine?.id).toList();
+    // Concursos da carreira do aluno primeiro (ex.: o bombeiro vê o CFO CBMPE antes do CFO PMPE); depois, pela data da prova.
+    final myCareer = app.profile.careerCode;
+    int rank(Cargo c) => cat.careerOfOption(c.id)?.code == myCareer ? 0 : 1;
+    final others = cat.contests.where((c) => c.id != mine?.id).toList()
+      ..sort((a, b) {
+        final r = rank(a).compareTo(rank(b));
+        if (r != 0) return r;
+        final da = a.contest?.examDate, db = b.contest?.examDate;
+        if (da == null || db == null) return da == null ? (db == null ? 0 : 1) : -1;
+        return da.compareTo(db);
+      });
     final isAdmin = AccountScope.maybeOf(context)?.isAdmin ?? false;
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       PageHeader(

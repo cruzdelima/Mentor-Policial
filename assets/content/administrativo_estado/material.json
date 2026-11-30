@@ -1,0 +1,294 @@
+{
+ "id": "da-estado-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-01"
+ ],
+ "kind": "resumo",
+ "title": "Estado, governo e Administração Pública",
+ "subtitle": "Direito Administrativo · Noções introdutórias",
+ "minutes": 35,
+ "pdf": "administrativo_estado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Sentido **subjetivo × objetivo**, **governo × Administração**, **supremacia × indisponibilidade** e a **LINDB**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceitos de base"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Resumo"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "Fontes",
+       "**Lei** (primária); jurisprudência, doutrina e costumes (secundárias; costume nunca contra a lei). Sem código único"
+      ],
+      [
+       "Controle",
+       "**Jurisdição única** (sistema inglês): tudo pode ir ao Judiciário"
+      ],
+      [
+       "Estado",
+       "Pessoa jurídica de direito público: **povo, território, governo soberano**"
+      ],
+      [
+       "Função administrativa",
+       "Típica do Executivo, mas exercida pelos **três Poderes**"
+      ],
+      [
+       "Governo",
+       "Função **política**, discricionária, fixa diretrizes"
+      ],
+      [
+       "Administração",
+       "Execução **neutra**, técnica, subordinada à lei"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Sentidos de Administração Pública"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Subjetivo** (orgânico, formal): **quem** — órgãos, agentes e entidades. Maiúsculas. Critério **formal**: direta + autarquias, fundações públicas, empresas públicas e sociedades de economia mista. Concessionárias **não** integram.",
+      "**Objetivo** (material, funcional): **a atividade** — fomento, polícia administrativa, serviço público, intervenção. Minúsculas."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Regime jurídico-administrativo"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Pilar",
+      "Gera",
+      "Exemplos"
+     ],
+     "widths": [
+      0.34,
+      0.18,
+      0.48
+     ],
+     "rows": [
+      [
+       "Supremacia do interesse público",
+       "Prerrogativas",
+       "Desapropriação, cláusulas exorbitantes, autoexecutoriedade"
+      ],
+      [
+       "Indisponibilidade do interesse público",
+       "Sujeições",
+       "Licitação, concurso, motivação, prestação de contas"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. LINDB (Lei 13.655/2018)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Art. 20: considerar as **consequências práticas**; nada de decidir só com valores abstratos.",
+      "Art. 21: invalidação deve indicar as **consequências** e a forma de regularização.",
+      "Art. 22: considerar as **dificuldades reais do gestor**.",
+      "Art. 23: orientação nova exige **regime de transição**.",
+      "Art. 24: não invalidar situação constituída por **mudança posterior de orientação**.",
+      "Art. 26: **compromisso** com interessados. Art. 29: **consulta pública** prévia a atos normativos.",
+      "Art. 28: agente responde por **dolo ou erro grosseiro**."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Subjetivo = **quem**; objetivo = **o quê**.",
+      "Função administrativa nos **três Poderes**.",
+      "Concessionária **não** é Administração indireta.",
+      "Supremacia → **prerrogativas**; indisponibilidade → **sujeições**.",
+      "Costume **contra a lei** não vale.",
+      "Jurisdição **única**.",
+      "LINDB art. 20: **consequências práticas**.",
+      "LINDB art. 28: **dolo ou erro grosseiro**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ADMINISTRAÇÃO PÚBLICA",
+  "rootSub": "noções introdutórias",
+  "left": [
+   {
+    "label": "Fontes",
+    "items": [
+     "Lei: fonte primária",
+     "Jurisprudência e doutrina",
+     "Costume nunca contra a lei"
+    ]
+   },
+   {
+    "label": "Estado",
+    "items": [
+     "Povo, território, governo",
+     "Pessoa jurídica de direito público",
+     "Poderes e funções"
+    ]
+   },
+   {
+    "label": "Governo",
+    "items": [
+     "Função política",
+     "Fixa diretrizes",
+     "Responsabilidade política"
+    ]
+   },
+   {
+    "label": "Controle",
+    "items": [
+     "Jurisdição única",
+     "Sistema inglês",
+     "Art. 5º, XXXV"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Sentido subjetivo",
+    "items": [
+     "Quem exerce",
+     "Órgãos, agentes, entidades",
+     "Critério formal"
+    ]
+   },
+   {
+    "label": "Sentido objetivo",
+    "items": [
+     "A atividade",
+     "Fomento e polícia",
+     "Serviço público e intervenção"
+    ]
+   },
+   {
+    "label": "Regime jurídico",
+    "items": [
+     "Supremacia: prerrogativas",
+     "Indisponibilidade: sujeições",
+     "Princípios implícitos"
+    ]
+   },
+   {
+    "label": "LINDB",
+    "items": [
+     "Consequências práticas",
+     "Regime de transição",
+     "Dolo ou erro grosseiro"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Administração Pública em sentido objetivo corresponde à própria atividade administrativa.",
+    "comment": "**Certo.** Sentido material ou funcional."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As concessionárias de serviço público integram a Administração Pública em sentido subjetivo.",
+    "comment": "**Errado.** Não integram: o critério é formal."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O Poder Judiciário exerce função administrativa quando organiza seus serviços e realiza concursos.",
+    "comment": "**Certo.** É função atípica do Judiciário."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O dever de licitar decorre do princípio da supremacia do interesse público.",
+    "comment": "**Errado.** Decorre da indisponibilidade do interesse público (sujeição)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A Administração pode valer-se de costumes como fonte do Direito Administrativo, desde que não contrariem a lei.",
+    "comment": "**Certo.** Costume secundum ou praeter legem."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O governo exerce atividade neutra e hierarquizada, enquanto a Administração exerce função política.",
+    "comment": "**Errado.** Invertido: governo é político; Administração, neutra e subordinada."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A LINDB determina que a decisão administrativa considere as consequências práticas de sua adoção.",
+    "comment": "**Certo.** Art. 20."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Pela LINDB, o agente público responde pessoalmente por qualquer erro em suas decisões técnicas.",
+    "comment": "**Errado.** Só por dolo ou erro grosseiro (art. 28)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "No Brasil vigora o sistema de jurisdição única, de modo que as decisões administrativas podem ser revistas pelo Judiciário.",
+    "comment": "**Certo.** Art. 5º, XXXV."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O Direito Administrativo brasileiro está reunido em um código nacional, aplicável a todos os entes.",
+    "comment": "**Errado.** Não há codificação; cada ente tem suas leis, respeitadas as competências da União."
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal; LINDB, arts. 20 a 30; Di Pietro e Bandeira de Mello.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

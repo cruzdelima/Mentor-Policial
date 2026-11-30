@@ -77,6 +77,7 @@ MODULES = [
     'dc_ordem_social_aprof', 'dc_ordem_social_resumo',
     'dc_ce_pe_aprof', 'dc_ce_pe_resumo',
     'dc_eca_mulher_aprof', 'dc_eca_mulher_resumo',
+    'da_estado_aprof', 'da_estado_resumo',
     'rlm_proposicoes_aprof', 'rlm_proposicoes_resumo',
     'rlm_tabela_aprof', 'rlm_tabela_resumo',
     'rlm_equivalencias_aprof', 'rlm_equivalencias_resumo',
