@@ -1,0 +1,267 @@
+{
+ "id": "da-lai-lgpd-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "PMPE26_TEN:lei-de-acesso-a-informacao-e-lgpd"
+ ],
+ "kind": "resumo",
+ "title": "Lei de Acesso à Informação e LGPD",
+ "subtitle": "Direito Administrativo · Informação e dados pessoais",
+ "minutes": 30,
+ "pdf": "administrativo_lai_lgpd.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Prazos** da LAI, **graus de sigilo**, **conceitos** da LGPD e a **exceção da segurança pública**."
+    },
+    {
+     "t": "h2",
+     "text": "1. LAI (Lei 12.527/2011)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.34,
+      0.66
+     ],
+     "rows": [
+      [
+       "Princípio",
+       "Publicidade **regra**, sigilo **exceção**"
+      ],
+      [
+       "Pedido",
+       "Qualquer interessado; **sem motivos**"
+      ],
+      [
+       "Resposta",
+       "Imediata ou até **20 + 10** dias"
+      ],
+      [
+       "Recurso",
+       "**10 dias** à autoridade superior; decide em **5**"
+      ],
+      [
+       "Custo",
+       "**Gratuito** (salvo reprodução)"
+      ],
+      [
+       "Sigilo",
+       "Ultrassecreta **25**; secreta **15**; reservada **5** anos"
+      ],
+      [
+       "Dados pessoais",
+       "Restritos por até **100 anos**"
+      ],
+      [
+       "Militar que nega informação",
+       "Transgressão **média ou grave**"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Violação de direitos humanos por agentes públicos **não** pode ser mantida em sigilo."
+    },
+    {
+     "t": "h2",
+     "text": "2. LGPD (Lei 13.709/2018)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Direito fundamental (**EC 115/2022**); competência privativa da **União**.",
+      "**Controlador** decide; **operador** executa; **encarregado** faz a ponte com titulares e **ANPD** (autarquia especial).",
+      "**Sensíveis**: raça, religião, opinião política, sindicato, saúde, vida sexual, **genético e biométrico**.",
+      "Bases legais: consentimento, obrigação legal, **políticas públicas**, contrato, proteção da vida, legítimo interesse e outras.",
+      "Princípios: finalidade, adequação, **necessidade** (mínimo), segurança, prevenção, não discriminação.",
+      "**Não se aplica**: segurança pública, defesa, segurança do Estado, **investigação e repressão penal** (lei específica); fins particulares; jornalísticos, artísticos e acadêmicos.",
+      "Multas da ANPD: até **2% do faturamento**, limite **R$ 50 milhões**; **não** se aplicam a órgãos públicos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "LAI: pedido **sem motivo**.",
+      "Resposta: **20 + 10** dias.",
+      "Recurso: **10** dias; decisão em **5**.",
+      "Sigilo: **25 / 15 / 5** anos.",
+      "Informação pessoal: **100 anos**.",
+      "Controlador **decide**; operador **executa**.",
+      "Biometria = dado **sensível**.",
+      "Investigação penal: **fora** da LGPD."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INFORMAÇÃO E DADOS",
+  "rootSub": "LAI · LGPD",
+  "left": [
+   {
+    "label": "LAI: regra",
+    "items": [
+     "Publicidade é regra",
+     "Transparência ativa",
+     "Transparência passiva"
+    ]
+   },
+   {
+    "label": "Pedido",
+    "items": [
+     "Sem exigir motivos",
+     "Vinte mais dez dias",
+     "Recurso em dez dias"
+    ]
+   },
+   {
+    "label": "Sigilo",
+    "items": [
+     "Ultrassecreta: 25 anos",
+     "Secreta: 15 anos",
+     "Reservada: 5 anos"
+    ]
+   },
+   {
+    "label": "Limites",
+    "items": [
+     "Dados pessoais: 100 anos",
+     "Direitos humanos: sem sigilo",
+     "Militar: transgressão"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "LGPD: agentes",
+    "items": [
+     "Controlador decide",
+     "Operador executa",
+     "Encarregado e ANPD"
+    ]
+   },
+   {
+    "label": "Dados",
+    "items": [
+     "Pessoal e sensível",
+     "Biometria é sensível",
+     "Anonimizado fica fora"
+    ]
+   },
+   {
+    "label": "Bases legais",
+    "items": [
+     "Consentimento",
+     "Obrigação legal",
+     "Políticas públicas"
+    ]
+   },
+   {
+    "label": "Fora da LGPD",
+    "items": [
+     "Segurança pública",
+     "Investigação penal",
+     "Fins jornalísticos"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Pela LAI, é vedado exigir do requerente os motivos do pedido de acesso à informação.",
+    "comment": "**Certo.** Art. 10, § 3º."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O prazo para resposta a pedido de acesso à informação é de trinta dias, improrrogável.",
+    "comment": "**Errado.** Até 20 dias, prorrogáveis por mais 10."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A informação classificada como reservada tem prazo máximo de restrição de cinco anos.",
+    "comment": "**Certo.** Art. 24."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As informações pessoais têm acesso restrito por até cinquenta anos.",
+    "comment": "**Errado.** Até cem anos."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O controlador é quem toma as decisões sobre o tratamento de dados pessoais.",
+    "comment": "**Certo.** Art. 5º, VI."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O dado biométrico não é considerado dado sensível pela LGPD.",
+    "comment": "**Errado.** É sensível (art. 5º, II)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A LGPD não se aplica ao tratamento de dados realizado para fins exclusivos de investigação e repressão de infrações penais.",
+    "comment": "**Certo.** Art. 4º, III."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O consentimento é a única hipótese que autoriza o tratamento de dados pela Administração Pública.",
+    "comment": "**Errado.** A Administração pode tratar dados para executar políticas públicas e cumprir obrigações legais."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Recusar-se a fornecer informação requerida configura, para o militar, transgressão média ou grave.",
+    "comment": "**Certo.** Art. 32, § 1º, I."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "As multas da LGPD aplicam-se aos órgãos públicos.",
+    "comment": "**Errado.** Não se aplicam (art. 52, § 3º)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Lei 12.527/2011; Lei 13.709/2018; Constituição Federal, art. 5º, LXXIX.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

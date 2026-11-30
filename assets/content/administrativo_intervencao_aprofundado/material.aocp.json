@@ -1,0 +1,470 @@
+{
+ "id": "da-intervencao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "PMPE26_TEN:intervencao-do-estado-na-propriedade"
+ ],
+ "kind": "aprofundado",
+ "title": "Intervenção do Estado na propriedade",
+ "subtitle": "Direito Administrativo · Intervenção na propriedade",
+ "minutes": 140,
+ "pdf": "administrativo_intervencao_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra o **quadro das modalidades**: quem é afetado (geral × específico), se gera **direito real** e se cabe **indenização**. Na desapropriação, decore os **prazos de caducidade** (5 e 2 anos), a regra da indenização **prévia, justa e em dinheiro** e as exceções (títulos da dívida e confisco). A **requisição** interessa ao policial: é o uso de bem particular em **iminente perigo público**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Fundamentos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O direito de **propriedade** é garantido (art. 5º, XXII), mas a propriedade deve atender à sua **função social** (art. 5º, XXIII).",
+      "A intervenção decorre da **supremacia do interesse público** e do **poder de polícia**.",
+      "Compete **privativamente à União** legislar sobre **desapropriação** e **requisições civis e militares** (art. 22, II e III).",
+      "Divisão clássica: intervenção **restritiva** (o dono continua dono, mas com limitações: limitação, servidão, requisição, ocupação, tombamento) × **supressiva** (o Estado transfere a propriedade para si: **desapropriação**)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Modalidades restritivas"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Modalidade",
+      "Conceito",
+      "Alcance",
+      "Indenização"
+     ],
+     "widths": [
+      0.16,
+      0.42,
+      0.18,
+      0.24
+     ],
+     "rows": [
+      [
+       "**Limitação administrativa**",
+       "Imposição **geral e abstrata**, por lei ou ato normativo, que condiciona o uso da propriedade (gabarito de prédios, recuo, zoneamento)",
+       "**Geral** (indeterminados)",
+       "Em regra, **não**"
+      ],
+      [
+       "**Servidão administrativa**",
+       "**Direito real público** que autoriza o Poder Público a usar imóvel **específico** para serviço público (passagem de fios, aqueduto, placas). Instituída por **acordo** ou **sentença**, com registro",
+       "**Específico**",
+       "Só se houver **dano efetivo**"
+      ],
+      [
+       "**Requisição administrativa**",
+       "Uso de **bens móveis, imóveis ou serviços** particulares em caso de **iminente perigo público** (art. 5º, XXV)",
+       "Específico",
+       "**Ulterior**, se houver **dano**"
+      ],
+      [
+       "**Ocupação temporária**",
+       "Uso transitório de **imóvel** particular (em regra, terreno não edificado vizinho a obra pública) para apoio à execução de obras e serviços (DL 3.365/1941, art. 36)",
+       "Específico",
+       "Pode haver, se houver dano"
+      ],
+      [
+       "**Tombamento**",
+       "Proteção do **patrimônio histórico, artístico e cultural** (DL 25/1937; art. 216, § 1º)",
+       "Específico (pode ser geral, de um bairro)",
+       "Em regra, **não**; só se esvaziar o direito"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Requisição (art. 5º, XXV) — interessa à atividade policial",
+     "text": "No caso de **iminente perigo público**, a autoridade competente poderá usar de propriedade particular, assegurada ao proprietário **indenização ulterior, se houver dano**. É ato **autoexecutório** (não precisa de ordem judicial), **transitório** e unilateral. Ex.: uso de veículo particular para socorrer vítimas, ocupação de imóvel em enchente."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Tombamento**: pode ser **voluntário** (a pedido ou com anuência do dono) ou **compulsório**; **provisório** (com a notificação, já produz efeitos) ou **definitivo** (com a inscrição no **Livro do Tombo**). Pode ser feito pela União, Estados, DF e Municípios. O bem tombado não pode ser destruído, demolido ou mutilado, nem reparado sem autorização; o dono continua proprietário e pode vendê-lo.",
+      "O STF admite que um **ente menor tombe bem de ente maior** (ex.: Município tombar bem do Estado), para proteger o patrimônio cultural.",
+      "**Servidão × limitação**: a servidão onera imóvel **determinado** e gera **direito real** em favor do Poder Público; a limitação é geral e não gera direito real."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Desapropriação"
+    },
+    {
+     "t": "p",
+     "text": "É a **transferência compulsória** da propriedade particular (ou pública de ente menor) para o Poder Público, por **necessidade ou utilidade pública** ou **interesse social**, mediante **justa e prévia indenização em dinheiro**, ressalvados os casos previstos na Constituição (art. 5º, XXIV). É forma **originária** de aquisição da propriedade: o bem chega ao Poder Público livre de ônus."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Fundamento",
+      "Indenização",
+      "Quem"
+     ],
+     "widths": [
+      0.24,
+      0.3,
+      0.26,
+      0.2
+     ],
+     "rows": [
+      [
+       "**Comum (ordinária)**",
+       "Necessidade ou utilidade pública (DL 3.365/1941) ou interesse social (Lei 4.132/1962)",
+       "**Prévia, justa e em dinheiro**",
+       "Todos os entes"
+      ],
+      [
+       "**Urbanística sancionatória** (art. 182, § 4º, III)",
+       "Imóvel urbano **não edificado, subutilizado ou não utilizado**, após parcelamento compulsório e IPTU progressivo",
+       "**Títulos da dívida pública**, resgate em até **10 anos**",
+       "**Município**"
+      ],
+      [
+       "**Rural para reforma agrária** (art. 184)",
+       "Imóvel rural que **não cumpre a função social**",
+       "**Títulos da dívida agrária**, resgate em até **20 anos**; benfeitorias **úteis e necessárias** em **dinheiro**",
+       "**União**"
+      ],
+      [
+       "**Confiscatória (expropriação)** (art. 243)",
+       "Propriedades com **culturas ilegais de plantas psicotrópicas** ou exploração de **trabalho escravo**",
+       "**Sem indenização**",
+       "União"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "São **insuscetíveis** de desapropriação para reforma agrária a **pequena e a média propriedade rural**, desde que o proprietário não possua outra, e a **propriedade produtiva** (art. 185)."
+    },
+    {
+     "t": "h3",
+     "text": "Procedimento"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Fase",
+      "Regra"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Declaratória**",
+       "Ato do Poder Executivo (decreto) ou do Legislativo declarando o bem de utilidade pública ou de interesse social. Autoriza as autoridades a **penetrar no imóvel** e fixa o estado do bem"
+      ],
+      [
+       "**Caducidade**",
+       "Utilidade pública: a desapropriação deve ser efetivada em **5 anos**, sob pena de caducidade (só nova declaração após **1 ano**). Interesse social: **2 anos**"
+      ],
+      [
+       "**Executória**",
+       "**Administrativa** (acordo amigável) ou **judicial** (ação de desapropriação)"
+      ],
+      [
+       "**Imissão provisória na posse**",
+       "Se o expropriante alegar **urgência** e **depositar** o valor, o juiz o imite na posse; requerida em até **120 dias** da alegação de urgência"
+      ],
+      [
+       "**Contestação**",
+       "Na ação, só se discute **vício do processo** e o **preço**; qualquer outra questão vai em ação direta (art. 20 do DL 3.365/1941)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Podem ser desapropriados **quaisquer bens**: móveis, imóveis, direitos. **Bens públicos**: a União pode desapropriar bens dos Estados, DF e Municípios; os Estados, bens dos Municípios — sempre precedido de **autorização legislativa** (DL 3.365/1941, art. 2º, § 2º). O inverso não é permitido.",
+      "**Juros compensatórios** (pela perda antecipada da posse): **6% ao ano** (STF, ADI 2.332). **Juros moratórios**: pelo atraso no pagamento."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Situações especiais"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Desapropriação indireta**: o Poder Público se **apossa** do bem **sem** o devido processo. O dono não pode reaver o bem (já afetado ao interesse público), mas tem direito à **indenização** por ação própria. Prescrição: **10 anos** (STJ).",
+      "**Tredestinação**: dar ao bem destino diferente do declarado. É **lícita** se houver outra **finalidade pública** (ex.: escola no lugar de hospital); **ilícita** se o bem for desviado do interesse público, o que gera **retrocessão** (direito do ex-proprietário de reaver o bem ou ser indenizado).",
+      "**Desapropriação por zona**: abrange área contígua necessária ao desenvolvimento da obra ou as zonas que se valorizarem extraordinariamente."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As alternativas erradas trocam **um conceito por outro vizinho**: descentralização × desconcentração, autorização × permissão, anulação × revogação, poder hierárquico × disciplinar. Defina o conceito pedido antes de ler as opções.",
+      "Na letra da lei, a troca costuma estar em **prazos** (5 anos, 120 dias), **quem decide** (autoridade × chefe imediato) e expressões como “sempre”, “em qualquer caso” ou “exclusivamente”.",
+      "No comando “assinale a alternativa **incorreta**”, julgue cada alternativa com C ou E: a resposta é a única E.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Limitação** (geral, sem indenização) × **servidão** (específica, direito real, indeniza se houver dano).",
+      "**Requisição**: iminente perigo público; indenização **ulterior**, se houver dano; autoexecutória.",
+      "**Tombamento**: provisório e definitivo; não retira a propriedade; em regra, sem indenização.",
+      "**Desapropriação**: prévia, justa e em dinheiro; exceções: art. 182 (títulos, 10 anos, Município), art. 184 (TDA, 20 anos, União), art. 243 (sem indenização).",
+      "**Caducidade**: 5 anos (utilidade pública) e 2 anos (interesse social).",
+      "**Contestação** limitada a vício processual e preço; **imissão** com urgência e depósito."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No caso de iminente perigo público, a autoridade competente poderá usar de propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano.",
+    "comment": "**Certo.** Art. 5º, XXV: requisição administrativa.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A requisição administrativa depende de prévia autorização judicial e de indenização prévia.",
+    "comment": "**Errado.** É autoexecutória e a indenização é ulterior, se houver dano.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A limitação administrativa é imposição geral e abstrata que, em regra, não gera direito à indenização.",
+    "comment": "**Certo.** Atinge proprietários indeterminados.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A servidão administrativa tem caráter geral e não constitui direito real.",
+    "comment": "**Errado.** A servidão incide sobre imóvel determinado e constitui direito real público.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O tombamento não transfere a propriedade do bem ao Poder Público, que apenas impõe restrições ao seu uso e conservação.",
+    "comment": "**Certo.** O proprietário continua dono e pode alienar o bem.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Somente a União pode realizar tombamento de bens de valor histórico.",
+    "comment": "**Errado.** União, Estados, DF e Municípios podem tombar.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A desapropriação por necessidade ou utilidade pública, ou por interesse social, exige justa e prévia indenização em dinheiro, ressalvados os casos previstos na Constituição.",
+    "comment": "**Certo.** Art. 5º, XXIV.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A desapropriação de imóvel rural para fins de reforma agrária é de competência dos estados e indenizada em dinheiro.",
+    "comment": "**Errado.** É de competência da União e indenizada em títulos da dívida agrária, resgatáveis em até 20 anos; benfeitorias úteis e necessárias em dinheiro.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "As propriedades onde forem localizadas culturas ilegais de plantas psicotrópicas serão expropriadas sem qualquer indenização ao proprietário.",
+    "comment": "**Certo.** Art. 243.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A declaração de utilidade pública caduca se a desapropriação não for efetivada no prazo de dez anos.",
+    "comment": "**Errado.** O prazo de caducidade é de cinco anos (DL 3.365/1941, art. 10).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "Nos termos do art. 5º, XXV, da Constituição, no caso de iminente perigo público, a autoridade competente poderá",
+    "options": [
+     "desapropriar o bem, mediante indenização prévia.",
+     "usar de propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano.",
+     "tombar o bem, sem indenização.",
+     "instituir servidão por decreto, com indenização prévia.",
+     "confiscar o bem, sem indenização."
+    ],
+    "comment": "**Gabarito: B.** É a requisição administrativa, autoexecutória e transitória.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "D",
+    "text": "A imposição geral, gratuita e abstrata que condiciona o exercício do direito de propriedade, como a fixação de recuos e gabaritos, é a",
+    "options": [
+     "servidão administrativa.",
+     "requisição.",
+     "ocupação temporária.",
+     "limitação administrativa.",
+     "desapropriação."
+    ],
+    "comment": "**Gabarito: D.** Atinge proprietários indeterminados e, em regra, não gera indenização.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "A servidão administrativa caracteriza-se por",
+    "options": [
+     "constituir direito real público sobre imóvel determinado, com indenização apenas se houver dano efetivo.",
+     "ser imposição geral e abstrata.",
+     "transferir a propriedade ao Poder Público.",
+     "pressupor iminente perigo público.",
+     "ser sempre gratuita, ainda que cause prejuízo."
+    ],
+    "comment": "**Gabarito: A.** Ex.: passagem de linhas de transmissão de energia.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "Sobre o tombamento, é correto afirmar que",
+    "options": [
+     "transfere a propriedade do bem ao ente que o realizou.",
+     "só pode ser feito pela União.",
+     "sempre gera indenização ao proprietário.",
+     "impede a alienação do bem.",
+     "impõe restrições para proteger o patrimônio cultural, sem retirar a propriedade, e pode ser feito por qualquer ente federativo."
+    ],
+    "comment": "**Gabarito: E.** Decreto-Lei 25/1937 e art. 216, § 1º, da CF.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "A desapropriação de imóvel rural que não cumpra sua função social, para fins de reforma agrária,",
+    "options": [
+     "compete aos Estados e é indenizada em dinheiro.",
+     "compete aos Municípios.",
+     "compete à União e é indenizada em títulos da dívida agrária, resgatáveis em até 20 anos.",
+     "é feita sem indenização.",
+     "alcança a propriedade produtiva."
+    ],
+    "comment": "**Gabarito: C.** Art. 184; benfeitorias úteis e necessárias são pagas em dinheiro; a propriedade produtiva é insuscetível (art. 185).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "Serão expropriadas, sem qualquer indenização ao proprietário, as propriedades rurais e urbanas onde forem localizadas",
+    "options": [
+     "áreas de preservação ambiental.",
+     "culturas ilegais de plantas psicotrópicas ou exploração de trabalho escravo.",
+     "dívidas tributárias.",
+     "construções irregulares.",
+     "imóveis abandonados por mais de cinco anos."
+    ],
+    "comment": "**Gabarito: B.** Art. 243 da Constituição.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "D",
+    "text": "A declaração de utilidade pública para fins de desapropriação caducará se a desapropriação não for efetivada no prazo de",
+    "options": [
+     "um ano.",
+     "dois anos.",
+     "três anos.",
+     "cinco anos.",
+     "dez anos."
+    ],
+    "comment": "**Gabarito: D.** Decreto-Lei 3.365/1941, art. 10. Para interesse social, o prazo é de dois anos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "Na ação de desapropriação, a contestação",
+    "options": [
+     "só poderá versar sobre vício do processo judicial ou impugnação do preço.",
+     "pode discutir qualquer matéria, inclusive a utilidade pública.",
+     "é vedada.",
+     "deve ser apresentada no Tribunal de Contas.",
+     "suspende automaticamente a imissão na posse."
+    ],
+    "comment": "**Gabarito: A.** Art. 20 do Decreto-Lei 3.365/1941.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "E",
+    "text": "Em relação à desapropriação de bens públicos, é correto afirmar que",
+    "options": [
+     "os Municípios podem desapropriar bens dos Estados.",
+     "os Estados podem desapropriar bens da União.",
+     "nenhum bem público pode ser desapropriado.",
+     "dispensa autorização legislativa.",
+     "a União pode desapropriar bens dos Estados e dos Municípios, mediante autorização legislativa."
+    ],
+    "comment": "**Gabarito: E.** Decreto-Lei 3.365/1941, art. 2º, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "C",
+    "text": "O apossamento de bem particular pelo Poder Público sem o devido processo legal, com sua afetação a uma finalidade pública, configura",
+    "options": [
+     "requisição.",
+     "tombamento.",
+     "desapropriação indireta, cabendo ao proprietário pleitear indenização.",
+     "servidão voluntária.",
+     "limitação administrativa."
+    ],
+    "comment": "**Gabarito: C.** O proprietário não pode reaver o bem afetado.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal de 1988, arts. 5º, XXII a XXV, 22, II e III, 182, 184, 185, 216 e 243.",
+  "Decreto-Lei 3.365/1941; Lei 4.132/1962; Decreto-Lei 25/1937.",
+  "STF: ADI 2.332 (juros compensatórios).",
+  "Doutrina: Carvalho Filho, Manual de direito administrativo; Di Pietro, Direito administrativo.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

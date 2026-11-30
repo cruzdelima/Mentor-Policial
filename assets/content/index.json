@@ -2104,6 +2104,158 @@
    ]
   },
   {
+   "id": "da-improbidade-02",
+   "folder": "administrativo_improbidade_aprofundado",
+   "title": "Improbidade administrativa (Lei 8.429/1992)",
+   "subtitle": "Direito Administrativo · Improbidade",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-11"
+   ],
+   "kind": "aprofundado",
+   "minutes": 140,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-improbidade-01",
+   "folder": "administrativo_improbidade",
+   "title": "Improbidade administrativa (Lei 8.429/1992)",
+   "subtitle": "Direito Administrativo · Improbidade",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-11"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-licitacoes-02",
+   "folder": "administrativo_licitacoes_aprofundado",
+   "title": "Licitações e contratos (Lei 14.133/2021)",
+   "subtitle": "Direito Administrativo · Licitações e contratos",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-13"
+   ],
+   "kind": "aprofundado",
+   "minutes": 180,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-licitacoes-01",
+   "folder": "administrativo_licitacoes",
+   "title": "Licitações e contratos (Lei 14.133/2021)",
+   "subtitle": "Direito Administrativo · Licitações e contratos",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-13"
+   ],
+   "kind": "resumo",
+   "minutes": 40,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-intervencao-02",
+   "folder": "administrativo_intervencao_aprofundado",
+   "title": "Intervenção do Estado na propriedade",
+   "subtitle": "Direito Administrativo · Intervenção na propriedade",
+   "subjectId": "DA",
+   "topicIds": [
+    "PMPE26_TEN:intervencao-do-estado-na-propriedade"
+   ],
+   "kind": "aprofundado",
+   "minutes": 140,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-intervencao-01",
+   "folder": "administrativo_intervencao",
+   "title": "Intervenção do Estado na propriedade",
+   "subtitle": "Direito Administrativo · Intervenção na propriedade",
+   "subjectId": "DA",
+   "topicIds": [
+    "PMPE26_TEN:intervencao-do-estado-na-propriedade"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-lai-lgpd-02",
+   "folder": "administrativo_lai_lgpd_aprofundado",
+   "title": "Lei de Acesso à Informação e LGPD",
+   "subtitle": "Direito Administrativo · Informação e dados pessoais",
+   "subjectId": "DA",
+   "topicIds": [
+    "PMPE26_TEN:lei-de-acesso-a-informacao-e-lgpd"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-lai-lgpd-01",
+   "folder": "administrativo_lai_lgpd",
+   "title": "Lei de Acesso à Informação e LGPD",
+   "subtitle": "Direito Administrativo · Informação e dados pessoais",
+   "subjectId": "DA",
+   "topicIds": [
+    "PMPE26_TEN:lei-de-acesso-a-informacao-e-lgpd"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
    "id": "rlm-proposicoes-02",
    "folder": "raciocinio_proposicoes_aprofundado",
    "title": "Proposições e conectivos lógicos",

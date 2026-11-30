@@ -1,0 +1,279 @@
+{
+ "id": "da-intervencao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "PMPE26_TEN:intervencao-do-estado-na-propriedade"
+ ],
+ "kind": "resumo",
+ "title": "Intervenção do Estado na propriedade",
+ "subtitle": "Direito Administrativo · Intervenção na propriedade",
+ "minutes": 30,
+ "pdf": "administrativo_intervencao.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Quadro das **modalidades**, **requisição**, **tombamento** e **desapropriação** (espécies e prazos)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Restritivas"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Modalidade",
+      "Resumo"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "Limitação",
+       "**Geral**, abstrata; em regra **sem** indenização"
+      ],
+      [
+       "Servidão",
+       "Imóvel **específico**; **direito real**; indeniza se houver dano"
+      ],
+      [
+       "Requisição",
+       "**Iminente perigo público**; bens e serviços; indenização **ulterior**, se dano; autoexecutória"
+      ],
+      [
+       "Ocupação temporária",
+       "Uso transitório de imóvel vizinho a obra pública"
+      ],
+      [
+       "Tombamento",
+       "Patrimônio cultural; provisório ou definitivo; **não** tira a propriedade; em regra sem indenização; qualquer ente"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Desapropriação"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Indenização"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "Comum (utilidade pública / interesse social)",
+       "**Prévia, justa e em dinheiro**"
+      ],
+      [
+       "Urbana sancionatória (Município, art. 182)",
+       "Títulos da dívida pública, **10 anos**"
+      ],
+      [
+       "Reforma agrária (União, art. 184)",
+       "TDA, **20 anos**; benfeitorias úteis e necessárias em dinheiro"
+      ],
+      [
+       "Confisco (art. 243)",
+       "**Nenhuma** (psicotrópicos ilegais, trabalho escravo)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Legislar: **União** (art. 22, II).",
+      "Caducidade: **5 anos** (utilidade pública); **2 anos** (interesse social).",
+      "Contestação: só **vício processual** e **preço**.",
+      "Imissão provisória: **urgência + depósito**; requerer em **120 dias**.",
+      "Bens públicos: ente **maior** desapropria do **menor**, com autorização legislativa.",
+      "Indireta: apossamento sem processo → só indenização.",
+      "Tredestinação **lícita** (outra finalidade pública) × **ilícita** (gera retrocessão)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Limitação: **geral**; servidão: **específica** e direito real.",
+      "Requisição: **perigo iminente**, indenização **depois**.",
+      "Tombamento **não** desapropria.",
+      "Regra: **prévia, justa e em dinheiro**.",
+      "Reforma agrária: **União**, TDA **20 anos**.",
+      "Urbana: **Município**, títulos **10 anos**.",
+      "Psicotrópicos e trabalho escravo: **sem** indenização.",
+      "Caducidade: **5** e **2** anos."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INTERVENÇÃO NA PROPRIEDADE",
+  "rootSub": "restritiva e supressiva",
+  "left": [
+   {
+    "label": "Limitação",
+    "items": [
+     "Geral e abstrata",
+     "Sem indenização",
+     "Recuo, gabarito"
+    ]
+   },
+   {
+    "label": "Servidão",
+    "items": [
+     "Imóvel específico",
+     "Direito real",
+     "Indeniza se houver dano"
+    ]
+   },
+   {
+    "label": "Requisição",
+    "items": [
+     "Iminente perigo público",
+     "Indenização ulterior",
+     "Autoexecutória"
+    ]
+   },
+   {
+    "label": "Tombamento",
+    "items": [
+     "Patrimônio cultural",
+     "Provisório ou definitivo",
+     "Qualquer ente"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Desapropriação comum",
+    "items": [
+     "Utilidade pública",
+     "Interesse social",
+     "Prévia, justa, em dinheiro"
+    ]
+   },
+   {
+    "label": "Sancionatórias",
+    "items": [
+     "Urbana: Município, 10 anos",
+     "Rural: União, 20 anos",
+     "Confisco: sem indenização"
+    ]
+   },
+   {
+    "label": "Procedimento",
+    "items": [
+     "Caducidade: 5 e 2 anos",
+     "Imissão: urgência e depósito",
+     "Contestação: preço"
+    ]
+   },
+   {
+    "label": "Especiais",
+    "items": [
+     "Desapropriação indireta",
+     "Tredestinação",
+     "Retrocessão"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A requisição administrativa pressupõe iminente perigo público e gera indenização ulterior, se houver dano.",
+    "comment": "**Certo.** Art. 5º, XXV."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A limitação administrativa incide sobre imóvel determinado e constitui direito real.",
+    "comment": "**Errado.** Essa é a servidão."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O tombamento não transfere a propriedade do bem.",
+    "comment": "**Certo.** Impõe restrições."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A desapropriação para reforma agrária é de competência dos municípios.",
+    "comment": "**Errado.** É da União (art. 184)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A expropriação de terras com culturas ilegais de psicotrópicos ocorre sem indenização.",
+    "comment": "**Certo.** Art. 243."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A declaração de utilidade pública caduca em dois anos.",
+    "comment": "**Errado.** Em cinco anos; dois anos é o prazo do interesse social."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na ação de desapropriação, a contestação limita-se a vício do processo e ao preço.",
+    "comment": "**Certo.** DL 3.365/1941, art. 20."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Os estados podem desapropriar bens da União mediante autorização legislativa.",
+    "comment": "**Errado.** Só o ente maior desapropria bens do menor."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Compete privativamente à União legislar sobre desapropriação.",
+    "comment": "**Certo.** Art. 22, II."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A desapropriação urbanística sancionatória é indenizada em dinheiro e de forma prévia.",
+    "comment": "**Errado.** Em títulos da dívida pública, resgatáveis em até dez anos."
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal, arts. 5º, 22, 182, 184, 185 e 243; Decreto-Lei 3.365/1941; Lei 4.132/1962; Decreto-Lei 25/1937.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

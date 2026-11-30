@@ -1,0 +1,303 @@
+{
+ "id": "da-licitacoes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-13"
+ ],
+ "kind": "resumo",
+ "title": "Licitações e contratos (Lei 14.133/2021)",
+ "subtitle": "Direito Administrativo · Licitações e contratos",
+ "minutes": 40,
+ "pdf": "administrativo_licitacoes.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Modalidades**, **ordem das fases**, **inexigibilidade × dispensa**, **25%** e **sanções**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Modalidades"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Modalidade",
+      "Para quê",
+      "Critério"
+     ],
+     "widths": [
+      0.22,
+      0.5,
+      0.28
+     ],
+     "rows": [
+      [
+       "Pregão",
+       "Bens e serviços **comuns** (inclui serviço comum de engenharia)",
+       "Menor preço / maior desconto"
+      ],
+      [
+       "Concorrência",
+       "Bens e serviços **especiais**, **obras** e engenharia",
+       "Vários"
+      ],
+      [
+       "Concurso",
+       "Trabalho técnico, científico ou artístico",
+       "Melhor técnica ou conteúdo artístico"
+      ],
+      [
+       "Leilão",
+       "Alienação de imóveis e móveis inservíveis ou apreendidos",
+       "Maior lance"
+      ],
+      [
+       "Diálogo competitivo",
+       "Soluções inovadoras com licitantes pré-selecionados",
+       "Propostas finais"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Tomada de preços e convite **extintos**; proibido criar ou combinar modalidades."
+    },
+    {
+     "t": "h2",
+     "text": "2. Fases (art. 17)"
+    },
+    {
+     "t": "p",
+     "text": "**Preparatória → edital → propostas e lances → julgamento → habilitação → recursal → homologação.** Inversão (habilitação antes) só **motivada** e **prevista no edital**. Forma **eletrônica** preferencial. Recurso: **3 dias úteis**."
+    },
+    {
+     "t": "h2",
+     "text": "3. Contratação direta"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Inexigibilidade",
+      "Dispensa"
+     ],
+     "widths": [
+      0.18,
+      0.41,
+      0.41
+     ],
+     "rows": [
+      [
+       "Ideia",
+       "Competição **inviável**",
+       "Competição possível; lei **permite** não licitar"
+      ],
+      [
+       "Rol",
+       "Exemplificativo",
+       "Taxativo"
+      ],
+      [
+       "Exemplos",
+       "Fornecedor exclusivo; artista consagrado; notória especialização (não publicidade); credenciamento; imóvel singular",
+       "Pequeno valor (R$ 100 mil engenharia; R$ 50 mil demais, atualizados); deserta/fracassada; **emergência** (até 1 ano, sem prorrogação)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Contratos e sanções"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Alteração unilateral: **25%**; reforma: acréscimos até **50%**.",
+      "Contínuos: **5 anos**, prorrogáveis até **10**.",
+      "Garantia: **5%** (até **10%**); grande vulto: seguro de até **30%**.",
+      "Atraso da Administração **> 2 meses**: contratado pode suspender.",
+      "Sanções: advertência; multa (**0,5% a 30%**); impedimento (**ente**, até **3 anos**); inidoneidade (**todos**, **3 a 6 anos**).",
+      "Crimes: Código Penal, **arts. 337-E a 337-P**. Estatais: **Lei 13.303/2016**."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**5** modalidades; sem tomada de preços e convite.",
+      "Pregão: bens e serviços **comuns**.",
+      "Julgamento **antes** da habilitação.",
+      "Inexigível = **inviável**; dispensa = **permitida**.",
+      "Emergência: até **1 ano**, sem prorrogar.",
+      "Alteração: **25%** (50% acréscimo em reforma).",
+      "Impedimento: **ente, 3 anos**; inidoneidade: **todos, 3 a 6**.",
+      "Recurso: **3 dias úteis**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI 14.133/2021",
+  "rootSub": "licitações e contratos",
+  "left": [
+   {
+    "label": "Modalidades",
+    "items": [
+     "Pregão e concorrência",
+     "Concurso e leilão",
+     "Diálogo competitivo"
+    ]
+   },
+   {
+    "label": "Extintas",
+    "items": [
+     "Tomada de preços",
+     "Convite",
+     "Vedado combinar"
+    ]
+   },
+   {
+    "label": "Fases",
+    "items": [
+     "Julgamento antes",
+     "Habilitação depois",
+     "Forma eletrônica"
+    ]
+   },
+   {
+    "label": "Inexigibilidade",
+    "items": [
+     "Competição inviável",
+     "Fornecedor exclusivo",
+     "Notória especialização"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Dispensa",
+    "items": [
+     "Rol taxativo",
+     "Pequeno valor",
+     "Emergência: um ano"
+    ]
+   },
+   {
+    "label": "Contratos",
+    "items": [
+     "Alteração de 25%",
+     "Reforma: 50% acréscimo",
+     "Contínuos: 5 a 10 anos"
+    ]
+   },
+   {
+    "label": "Sanções",
+    "items": [
+     "Advertência e multa",
+     "Impedimento: 3 anos",
+     "Inidoneidade: 3 a 6"
+    ]
+   },
+   {
+    "label": "Outros",
+    "items": [
+     "Recurso: 3 dias úteis",
+     "Crimes no Código Penal",
+     "Estatais: Lei 13.303"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O diálogo competitivo é modalidade de licitação prevista na Lei 14.133/2021.",
+    "comment": "**Certo.** Art. 28, V."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O convite é modalidade de licitação para contratações de pequeno valor na Lei 14.133/2021.",
+    "comment": "**Errado.** O convite foi extinto."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Em regra, a fase de julgamento antecede a de habilitação.",
+    "comment": "**Certo.** Art. 17."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A dispensa de licitação decorre da inviabilidade de competição.",
+    "comment": "**Errado.** Inviabilidade de competição é inexigibilidade."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A contratação de fornecedor exclusivo é hipótese de inexigibilidade.",
+    "comment": "**Certo.** Art. 74, I."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O contrato emergencial pode ser prorrogado sucessivamente enquanto durar a situação.",
+    "comment": "**Errado.** Prazo máximo de um ano, vedada a prorrogação."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O contratado é obrigado a aceitar acréscimos ou supressões de até 25% do valor inicial atualizado.",
+    "comment": "**Certo.** Art. 125."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O impedimento de licitar e contratar abrange todos os entes federativos.",
+    "comment": "**Errado.** Vale no âmbito do ente que aplicou; a inidoneidade é que alcança todos."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O prazo de recurso contra o julgamento das propostas é de três dias úteis.",
+    "comment": "**Certo.** Art. 165."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O leilão é a modalidade adequada para a aquisição de bens comuns.",
+    "comment": "**Errado.** Para bens comuns, o pregão; o leilão serve à alienação."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Lei 14.133/2021; Código Penal, arts. 337-E a 337-P.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

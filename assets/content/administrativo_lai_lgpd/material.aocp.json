@@ -1,0 +1,318 @@
+{
+ "id": "da-lai-lgpd-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "PMPE26_TEN:lei-de-acesso-a-informacao-e-lgpd"
+ ],
+ "kind": "resumo",
+ "title": "Lei de Acesso à Informação e LGPD",
+ "subtitle": "Direito Administrativo · Informação e dados pessoais",
+ "minutes": 30,
+ "pdf": "administrativo_lai_lgpd.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Prazos** da LAI, **graus de sigilo**, **conceitos** da LGPD e a **exceção da segurança pública**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. LAI (Lei 12.527/2011)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.34,
+      0.66
+     ],
+     "rows": [
+      [
+       "Princípio",
+       "Publicidade **regra**, sigilo **exceção**"
+      ],
+      [
+       "Pedido",
+       "Qualquer interessado; **sem motivos**"
+      ],
+      [
+       "Resposta",
+       "Imediata ou até **20 + 10** dias"
+      ],
+      [
+       "Recurso",
+       "**10 dias** à autoridade superior; decide em **5**"
+      ],
+      [
+       "Custo",
+       "**Gratuito** (salvo reprodução)"
+      ],
+      [
+       "Sigilo",
+       "Ultrassecreta **25**; secreta **15**; reservada **5** anos"
+      ],
+      [
+       "Dados pessoais",
+       "Restritos por até **100 anos**"
+      ],
+      [
+       "Militar que nega informação",
+       "Transgressão **média ou grave**"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Violação de direitos humanos por agentes públicos **não** pode ser mantida em sigilo."
+    },
+    {
+     "t": "h2",
+     "text": "2. LGPD (Lei 13.709/2018)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Direito fundamental (**EC 115/2022**); competência privativa da **União**.",
+      "**Controlador** decide; **operador** executa; **encarregado** faz a ponte com titulares e **ANPD** (autarquia especial).",
+      "**Sensíveis**: raça, religião, opinião política, sindicato, saúde, vida sexual, **genético e biométrico**.",
+      "Bases legais: consentimento, obrigação legal, **políticas públicas**, contrato, proteção da vida, legítimo interesse e outras.",
+      "Princípios: finalidade, adequação, **necessidade** (mínimo), segurança, prevenção, não discriminação.",
+      "**Não se aplica**: segurança pública, defesa, segurança do Estado, **investigação e repressão penal** (lei específica); fins particulares; jornalísticos, artísticos e acadêmicos.",
+      "Multas da ANPD: até **2% do faturamento**, limite **R$ 50 milhões**; **não** se aplicam a órgãos públicos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "LAI: pedido **sem motivo**.",
+      "Resposta: **20 + 10** dias.",
+      "Recurso: **10** dias; decisão em **5**.",
+      "Sigilo: **25 / 15 / 5** anos.",
+      "Informação pessoal: **100 anos**.",
+      "Controlador **decide**; operador **executa**.",
+      "Biometria = dado **sensível**.",
+      "Investigação penal: **fora** da LGPD."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INFORMAÇÃO E DADOS",
+  "rootSub": "LAI · LGPD",
+  "left": [
+   {
+    "label": "LAI: regra",
+    "items": [
+     "Publicidade é regra",
+     "Transparência ativa",
+     "Transparência passiva"
+    ]
+   },
+   {
+    "label": "Pedido",
+    "items": [
+     "Sem exigir motivos",
+     "Vinte mais dez dias",
+     "Recurso em dez dias"
+    ]
+   },
+   {
+    "label": "Sigilo",
+    "items": [
+     "Ultrassecreta: 25 anos",
+     "Secreta: 15 anos",
+     "Reservada: 5 anos"
+    ]
+   },
+   {
+    "label": "Limites",
+    "items": [
+     "Dados pessoais: 100 anos",
+     "Direitos humanos: sem sigilo",
+     "Militar: transgressão"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "LGPD: agentes",
+    "items": [
+     "Controlador decide",
+     "Operador executa",
+     "Encarregado e ANPD"
+    ]
+   },
+   {
+    "label": "Dados",
+    "items": [
+     "Pessoal e sensível",
+     "Biometria é sensível",
+     "Anonimizado fica fora"
+    ]
+   },
+   {
+    "label": "Bases legais",
+    "items": [
+     "Consentimento",
+     "Obrigação legal",
+     "Políticas públicas"
+    ]
+   },
+   {
+    "label": "Fora da LGPD",
+    "items": [
+     "Segurança pública",
+     "Investigação penal",
+     "Fins jornalísticos"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Pela LAI, é vedado exigir do requerente os motivos do pedido de acesso à informação.",
+    "comment": "**Certo.** Art. 10, § 3º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O prazo para resposta a pedido de acesso à informação é de trinta dias, improrrogável.",
+    "comment": "**Errado.** Até 20 dias, prorrogáveis por mais 10.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A informação classificada como reservada tem prazo máximo de restrição de cinco anos.",
+    "comment": "**Certo.** Art. 24.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As informações pessoais têm acesso restrito por até cinquenta anos.",
+    "comment": "**Errado.** Até cem anos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O controlador é quem toma as decisões sobre o tratamento de dados pessoais.",
+    "comment": "**Certo.** Art. 5º, VI.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "Negado o acesso à informação, o interessado poderá interpor recurso no prazo de",
+    "options": [
+     "5 dias.",
+     "15 dias.",
+     "30 dias.",
+     "10 dias, à autoridade hierarquicamente superior.",
+     "60 dias."
+    ],
+    "comment": "**Gabarito: D.** A autoridade deve se manifestar em 5 dias (art. 15).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Na LGPD, o operador é",
+    "options": [
+     "quem realiza o tratamento de dados em nome do controlador.",
+     "quem toma as decisões sobre o tratamento.",
+     "o titular dos dados.",
+     "a ANPD.",
+     "o encarregado."
+    ],
+    "comment": "**Gabarito: A.** Art. 5º, VII.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "Segundo a LAI, a informação sobre conduta que implique violação dos direitos humanos praticada por agentes públicos",
+    "options": [
+     "pode ser classificada como ultrassecreta.",
+     "tem sigilo de 100 anos.",
+     "não poderá ser objeto de restrição de acesso.",
+     "só é acessível por ordem judicial.",
+     "é reservada."
+    ],
+    "comment": "**Gabarito: C.** Art. 21, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "A Autoridade Nacional de Proteção de Dados tem natureza jurídica de",
+    "options": [
+     "órgão da Presidência sem personalidade.",
+     "empresa pública.",
+     "fundação privada.",
+     "sociedade de economia mista.",
+     "autarquia de natureza especial."
+    ],
+    "comment": "**Gabarito: E.** Lei 14.460/2022.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "O serviço de busca e fornecimento de informação, segundo a LAI, é",
+    "options": [
+     "sempre pago.",
+     "gratuito, salvo o custo de reprodução de documentos.",
+     "pago apenas por pessoas jurídicas.",
+     "gratuito só para servidores.",
+     "vedado a estrangeiros."
+    ],
+    "comment": "**Gabarito: B.** Art. 12.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 12.527/2011; Lei 13.709/2018; Constituição Federal, art. 5º, LXXIX.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

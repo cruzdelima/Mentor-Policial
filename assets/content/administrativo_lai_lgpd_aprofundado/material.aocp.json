@@ -1,0 +1,437 @@
+{
+ "id": "da-lai-lgpd-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "PMPE26_TEN:lei-de-acesso-a-informacao-e-lgpd"
+ ],
+ "kind": "aprofundado",
+ "title": "Lei de Acesso à Informação e LGPD",
+ "subtitle": "Direito Administrativo · Informação e dados pessoais",
+ "minutes": 120,
+ "pdf": "administrativo_lai_lgpd_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "As duas leis convivem: a **LAI** faz da **publicidade a regra**; a **LGPD** protege os **dados pessoais**. A banca cobra **prazos** (20 + 10 dias; recurso em 10 dias), os **graus de sigilo** (25, 15 e 5 anos), os **100 anos** das informações pessoais e, na LGPD, os **conceitos** (controlador, operador, encarregado) e a **exceção da segurança pública** (art. 4º)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Lei de Acesso à Informação (Lei 12.527/2011)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Regulamenta o art. 5º, XXXIII, o art. 37, § 3º, II, e o art. 216, § 2º, da CF.",
+      "Abrange os órgãos da **administração direta** dos três Poderes (inclusive Tribunais de Contas e MP), as **autarquias, fundações, empresas públicas, sociedades de economia mista** e entidades controladas, de todos os entes; e, no que se refere aos recursos públicos recebidos, as **entidades privadas sem fins lucrativos** que recebam recursos públicos.",
+      "Diretrizes: **publicidade como preceito geral e sigilo como exceção**; divulgação **independentemente de solicitação**; uso da tecnologia; cultura de transparência; controle social."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Transparência",
+      "O que é"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Ativa**",
+       "O órgão divulga **por iniciativa própria**, em sítio oficial, informações de interesse coletivo: estrutura, repasses, despesas, licitações e contratos, programas, perguntas frequentes. Municípios com até **10 mil habitantes** são dispensados da divulgação obrigatória na internet"
+      ],
+      [
+       "**Passiva**",
+       "O órgão responde a **pedidos** de qualquer interessado"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Pedido de acesso e recurso",
+     "text": "**Qualquer interessado** pode pedir, por qualquer meio legítimo, com sua **identificação** e a especificação da informação; são **vedadas exigências quanto aos motivos** do pedido. A resposta deve ser **imediata**; não sendo possível, em até **20 dias**, prorrogáveis por **10 dias** mediante justificativa. Negado o acesso, cabe **recurso** em **10 dias** à autoridade **hierarquicamente superior**, que se manifesta em **5 dias**. O serviço é **gratuito**, salvo o custo de reprodução (isento quem declara não ter condições)."
+    },
+    {
+     "t": "h3",
+     "text": "Sigilo e informações pessoais"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Grau de sigilo",
+      "Prazo máximo de restrição"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "**Ultrassecreta**",
+       "**25 anos** (prorrogável **uma vez**)"
+      ],
+      [
+       "**Secreta**",
+       "**15 anos**"
+      ],
+      [
+       "**Reservada**",
+       "**5 anos**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Só pode ser classificada a informação **imprescindível à segurança da sociedade ou do Estado** (ex.: pôr em risco a defesa e a soberania, a vida ou a segurança da população, planos e operações estratégicos das Forças Armadas, atividades de **inteligência** e de **investigação** em andamento).",
+      "**Informações pessoais** (relativas à intimidade, vida privada, honra e imagem) têm acesso restrito, **independentemente de classificação**, pelo prazo máximo de **100 anos**, salvo consentimento ou previsão legal.",
+      "Não pode ser negado acesso a informação necessária à **tutela de direitos fundamentais**, nem a que trate de condutas que impliquem **violação de direitos humanos** praticada por agentes públicos.",
+      "**Responsabilidade**: recusar, retardar deliberadamente ou fornecer informação incorreta é conduta ilícita; para **militares**, é transgressão militar **média ou grave**; para servidores civis, infração administrativa punida, no mínimo, com **suspensão** (art. 32)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Lei Geral de Proteção de Dados (Lei 13.709/2018)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A proteção dos dados pessoais, inclusive nos meios digitais, é **direito fundamental** (art. 5º, LXXIX, incluído pela **EC 115/2022**), e compete **privativamente à União** legislar sobre o tema (art. 22, XXX).",
+      "A LGPD aplica-se a pessoas naturais e jurídicas, de direito **público ou privado**, que tratem dados pessoais, **inclusive nos meios digitais**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Conceito",
+      "Definição"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Dado pessoal**",
+       "Informação relacionada a pessoa natural **identificada ou identificável**"
+      ],
+      [
+       "**Dado sensível**",
+       "Origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou organização religiosa, filosófica ou política, saúde, vida sexual, **dado genético ou biométrico**"
+      ],
+      [
+       "**Dado anonimizado**",
+       "Não permite identificar o titular; em regra, **não** é dado pessoal para a LGPD"
+      ],
+      [
+       "**Titular**",
+       "Pessoa natural a quem os dados se referem"
+      ],
+      [
+       "**Controlador**",
+       "Quem toma as **decisões** sobre o tratamento"
+      ],
+      [
+       "**Operador**",
+       "Quem realiza o tratamento **em nome do controlador**"
+      ],
+      [
+       "**Encarregado** (DPO)",
+       "Canal de comunicação entre controlador, titulares e a **ANPD**"
+      ],
+      [
+       "**ANPD**",
+       "Autoridade Nacional de Proteção de Dados: **autarquia de natureza especial** (Lei 14.460/2022)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Princípios** (art. 6º): boa-fé, **finalidade**, **adequação**, **necessidade** (mínimo necessário), livre acesso, qualidade dos dados, transparência, **segurança**, **prevenção**, **não discriminação**, responsabilização e prestação de contas.",
+      "**Bases legais** (art. 7º): consentimento; cumprimento de **obrigação legal**; **execução de políticas públicas** pela Administração; estudos por órgão de pesquisa; execução de contrato; exercício regular de direitos em processo; **proteção da vida**; tutela da saúde; **legítimo interesse**; proteção do crédito. O **consentimento não é a única** base legal.",
+      "**Direitos do titular** (art. 18): confirmação, acesso, correção, anonimização ou eliminação de dados desnecessários, portabilidade, informação sobre compartilhamento, revogação do consentimento."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Exceção da segurança pública (art. 4º, III)",
+     "text": "A LGPD **não se aplica** ao tratamento de dados realizado para fins **exclusivos** de **segurança pública**, **defesa nacional**, **segurança do Estado** ou atividades de **investigação e repressão de infrações penais**, que serão regidos por **legislação específica**, com medidas proporcionais e estritamente necessárias ao interesse público. Também não se aplica a tratamento por pessoa natural para fins **particulares e não econômicos** nem para fins exclusivamente **jornalísticos, artísticos ou acadêmicos**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Poder público** (art. 23): trata dados para atender à sua **finalidade pública**, na persecução do **interesse público**, para executar competências legais, informando as hipóteses em que trata dados e indicando um **encarregado**.",
+      "**Sanções da ANPD** (art. 52): advertência; **multa simples** de até **2% do faturamento**, limitada a **R$ 50 milhões por infração**; multa diária; publicização; bloqueio e eliminação dos dados; suspensão do banco de dados ou da atividade. Aos **órgãos públicos** **não** se aplicam as **multas**, mas as demais sanções sim.",
+      "**Incidente de segurança** relevante deve ser comunicado à ANPD e ao titular."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As alternativas erradas trocam **um conceito por outro vizinho**: descentralização × desconcentração, autorização × permissão, anulação × revogação, poder hierárquico × disciplinar. Defina o conceito pedido antes de ler as opções.",
+      "Na letra da lei, a troca costuma estar em **prazos** (5 anos, 120 dias), **quem decide** (autoridade × chefe imediato) e expressões como “sempre”, “em qualquer caso” ou “exclusivamente”.",
+      "No comando “assinale a alternativa **incorreta**”, julgue cada alternativa com C ou E: a resposta é a única E.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**LAI**: publicidade é regra; pedido sem motivação; 20 + 10 dias; recurso em 10 dias, decisão em 5; gratuidade.",
+      "**Sigilo**: 25, 15 e 5 anos; informações pessoais, 100 anos; direitos humanos não podem ser ocultados.",
+      "**LGPD**: controlador decide, operador executa, encarregado comunica; dado sensível inclui biometria.",
+      "**Bases legais**: consentimento é só uma delas; Administração usa políticas públicas e obrigação legal.",
+      "**Segurança pública e investigação penal**: fora da LGPD (lei específica).",
+      "**Proteção de dados**: direito fundamental (EC 115/2022)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A Lei de Acesso à Informação tem como diretriz a observância da publicidade como preceito geral e do sigilo como exceção.",
+    "comment": "**Certo.** Art. 3º, I.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O pedido de acesso à informação deve conter a exposição dos motivos que levaram o interessado a solicitá-la.",
+    "comment": "**Errado.** São vedadas quaisquer exigências relativas aos motivos determinantes da solicitação (art. 10, § 3º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Não sendo possível conceder o acesso imediato, o órgão deverá fazê-lo em prazo não superior a vinte dias, prorrogável por mais dez dias mediante justificativa.",
+    "comment": "**Certo.** Art. 11, §§ 1º e 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O prazo máximo de restrição de acesso à informação classificada como secreta é de vinte e cinco anos.",
+    "comment": "**Errado.** Secreta: 15 anos. Ultrassecreta: 25 anos. Reservada: 5 anos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "As informações pessoais relativas à intimidade, à vida privada, à honra e à imagem terão acesso restrito, independentemente de classificação de sigilo, pelo prazo máximo de cem anos.",
+    "comment": "**Certo.** Art. 31, § 1º, I.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "As informações sobre condutas que impliquem violação de direitos humanos praticadas por agentes públicos podem ser classificadas como ultrassecretas.",
+    "comment": "**Errado.** Não podem ser objeto de restrição de acesso (art. 21, parágrafo único).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Para os militares, recusar-se a fornecer informação requerida nos termos da LAI configura transgressão militar média ou grave.",
+    "comment": "**Certo.** Art. 32, § 1º, I.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Negado o acesso à informação, o interessado poderá interpor recurso no prazo de trinta dias, dirigido ao próprio servidor que negou o pedido.",
+    "comment": "**Errado.** O recurso é interposto em 10 dias, à autoridade hierarquicamente superior (art. 15).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A Lei de Acesso à Informação aplica-se também às entidades privadas sem fins lucrativos que recebam recursos públicos, quanto à parcela desses recursos.",
+    "comment": "**Certo.** Art. 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O serviço de busca e fornecimento da informação é sempre remunerado pelo requerente, conforme tabela de cada órgão.",
+    "comment": "**Errado.** É gratuito, salvo o custo de reprodução; isento quem não puder arcar (art. 12).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "Segundo a Lei 12.527/2011, o pedido de acesso à informação",
+    "options": [
+     "deve conter a justificativa do interesse do requerente.",
+     "só pode ser feito por meio eletrônico.",
+     "não pode ser condicionado à exposição dos motivos determinantes da solicitação.",
+     "é sempre remunerado.",
+     "é restrito aos cidadãos eleitores."
+    ],
+    "comment": "**Gabarito: C.** Art. 10, § 3º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "Não sendo possível conceder o acesso imediato à informação, o órgão deverá fazê-lo em prazo não superior a",
+    "options": [
+     "20 dias, prorrogável por mais 10 dias, mediante justificativa expressa.",
+     "10 dias, improrrogável.",
+     "30 dias, prorrogável por igual período.",
+     "5 dias úteis.",
+     "60 dias."
+    ],
+    "comment": "**Gabarito: A.** Art. 11, §§ 1º e 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "Segundo a LAI, os prazos máximos de restrição de acesso à informação classificada como ultrassecreta, secreta e reservada são, respectivamente,",
+    "options": [
+     "50, 25 e 10 anos.",
+     "20, 10 e 5 anos.",
+     "100, 50 e 25 anos.",
+     "15, 10 e 5 anos.",
+     "25, 15 e 5 anos."
+    ],
+    "comment": "**Gabarito: E.** Art. 24, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "D",
+    "text": "As informações pessoais relativas à intimidade, à vida privada, à honra e à imagem terão acesso restrito, independentemente de classificação de sigilo, pelo prazo máximo de",
+    "options": [
+     "5 anos.",
+     "25 anos.",
+     "50 anos.",
+     "100 anos.",
+     "prazo indeterminado."
+    ],
+    "comment": "**Gabarito: D.** Art. 31, § 1º, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "B",
+    "text": "Para os militares, a recusa em fornecer informação requerida nos termos da LAI configura",
+    "options": [
+     "crime militar.",
+     "transgressão militar média ou grave.",
+     "infração leve, punida com advertência.",
+     "ato de improbidade, obrigatoriamente.",
+     "conduta lícita."
+    ],
+    "comment": "**Gabarito: B.** Art. 32, § 1º, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "C",
+    "text": "Segundo a LGPD, controlador é",
+    "options": [
+     "a pessoa que realiza o tratamento em nome de outrem.",
+     "o titular dos dados.",
+     "a pessoa natural ou jurídica a quem competem as decisões referentes ao tratamento de dados pessoais.",
+     "o canal de comunicação com a ANPD.",
+     "o órgão que fiscaliza a lei."
+    ],
+    "comment": "**Gabarito: C.** Operador executa; encarregado comunica; ANPD fiscaliza.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "É considerado dado pessoal sensível pela LGPD o dado",
+    "options": [
+     "biométrico, quando vinculado a uma pessoa natural.",
+     "de endereço residencial.",
+     "de número de telefone.",
+     "anonimizado.",
+     "de placa de veículo."
+    ],
+    "comment": "**Gabarito: A.** Art. 5º, II.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "A LGPD NÃO se aplica ao tratamento de dados pessoais realizado para fins exclusivos de",
+    "options": [
+     "execução de contratos.",
+     "políticas públicas de saúde.",
+     "relações de consumo.",
+     "prestação de serviço público de transporte.",
+     "segurança pública e atividades de investigação e repressão de infrações penais."
+    ],
+    "comment": "**Gabarito: E.** Art. 4º, III: esses tratamentos são regidos por legislação específica.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "D",
+    "text": "A proteção dos dados pessoais, inclusive nos meios digitais, foi elevada a direito fundamental pela",
+    "options": [
+     "EC 19/1998.",
+     "EC 45/2004.",
+     "EC 95/2016.",
+     "EC 115/2022.",
+     "Lei 13.709/2018, sem alteração constitucional."
+    ],
+    "comment": "**Gabarito: D.** Art. 5º, LXXIX.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "B",
+    "text": "Sobre as sanções administrativas previstas na LGPD, é correto afirmar que",
+    "options": [
+     "as multas aplicam-se a todos, inclusive aos órgãos públicos.",
+     "a multa simples é de até 2% do faturamento, limitada a R$ 50 milhões por infração, e não se aplica aos órgãos públicos.",
+     "só a advertência é prevista.",
+     "são aplicadas pelo Poder Judiciário.",
+     "a multa é de até 10% do faturamento, sem limite."
+    ],
+    "comment": "**Gabarito: B.** Art. 52 e § 3º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal de 1988, arts. 5º, XXXIII e LXXIX, 22, XXX, 37, § 3º, II, e 216, § 2º.",
+  "Lei 12.527/2011 (LAI), arts. 1º a 3º, 8º, 10 a 15, 21, 24, 31 e 32; Decreto 7.724/2012.",
+  "Lei 13.709/2018 (LGPD), arts. 4º a 7º, 11, 12, 18, 23 e 52; Lei 14.460/2022.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

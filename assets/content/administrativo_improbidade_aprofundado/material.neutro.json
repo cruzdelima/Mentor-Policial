@@ -1,0 +1,372 @@
+{
+ "id": "da-improbidade-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-11"
+ ],
+ "kind": "aprofundado",
+ "title": "Improbidade administrativa (Lei 8.429/1992)",
+ "subtitle": "Direito Administrativo · Improbidade",
+ "minutes": 140,
+ "pdf": "administrativo_improbidade_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A Lei 14.230/2021 reescreveu a Lei de Improbidade. A banca cobra as **novidades**: **só existe improbidade dolosa**, o rol do art. 11 virou **taxativo**, a **prescrição** é de **oito anos** e a tabela de **sanções** mudou. Estude a tabela do art. 12 até saber de cor."
+    },
+    {
+     "t": "h2",
+     "text": "1. Base constitucional e conceito"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 37, § 4º, da Constituição",
+     "text": "Os atos de improbidade administrativa importarão a **suspensão dos direitos políticos**, a **perda da função pública**, a **indisponibilidade dos bens** e o **ressarcimento ao erário**, na forma e gradação previstas em lei, **sem prejuízo da ação penal** cabível."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A improbidade é ilícito de natureza **civil e político-administrativa**, não penal. As esferas são **independentes**.",
+      "**Só há improbidade dolosa** (art. 1º, § 1º): consideram-se atos de improbidade as **condutas dolosas** tipificadas nos arts. 9º, 10 e 11.",
+      "**Dolo** é a vontade livre e consciente de alcançar o **resultado ilícito**, não bastando a voluntariedade do agente (§ 2º). O mero exercício da função, sem prova de ato doloso com fim ilícito, afasta a responsabilidade (§ 3º).",
+      "Não configura improbidade a ação ou omissão decorrente de **divergência interpretativa** da lei, baseada em jurisprudência, ainda que não pacificada (§ 8º).",
+      "Aplicam-se ao sistema da improbidade os **princípios do direito administrativo sancionador** (§ 4º).",
+      "O STF (Tema 1.199) decidiu que a revogação da modalidade **culposa** retroage aos processos **sem trânsito em julgado**, mas os novos prazos de prescrição **não retroagem**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Sujeitos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Sujeito",
+      "Quem é"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "**Ativo: agente público**",
+       "O agente político, o servidor público e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades protegidas (art. 2º)"
+      ],
+      [
+       "**Ativo: terceiro**",
+       "Quem, mesmo não sendo agente público, **induza ou concorra dolosamente** para a prática do ato (art. 3º). O terceiro **não** responde sozinho: precisa haver um agente público envolvido"
+      ],
+      [
+       "**Passivo**",
+       "Administração **direta e indireta** de todos os Poderes e entes, e entidades **privadas** que recebam subvenção, benefício ou incentivo de órgão público, ou para cuja criação ou custeio o erário haja concorrido (art. 1º, §§ 5º a 7º)"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "O **sucessor** ou herdeiro de quem causou dano ao erário ou enriqueceu ilicitamente responde até o **limite do valor da herança** (art. 8º)."
+    },
+    {
+     "t": "h2",
+     "text": "3. As três espécies de atos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Núcleo",
+      "Exemplos"
+     ],
+     "widths": [
+      0.22,
+      0.3,
+      0.48
+     ],
+     "rows": [
+      [
+       "**Art. 9º — Enriquecimento ilícito**",
+       "Auferir **vantagem patrimonial indevida** em razão do cargo",
+       "Receber propina; usar em obra particular veículos ou servidores públicos; adquirir bens desproporcionais à renda; receber vantagem para omitir ato de ofício"
+      ],
+      [
+       "**Art. 10 — Prejuízo ao erário**",
+       "Ação ou omissão dolosa que cause **perda patrimonial**, desvio, apropriação ou dilapidação de bens",
+       "Facilitar a incorporação de bem público ao patrimônio particular; **frustrar a licitude** de licitação com perda patrimonial efetiva; conceder benefício fiscal sem as formalidades legais"
+      ],
+      [
+       "**Art. 11 — Violação dos princípios**",
+       "Ação ou omissão dolosa que viole a honestidade, a imparcialidade e a legalidade, caracterizada por uma das condutas **listadas** (rol **taxativo**)",
+       "Revelar fato sigiloso; negar publicidade a atos oficiais; frustrar o caráter **concorrencial de concurso público**; deixar de prestar contas quando obrigado (com dolo de ocultar irregularidades); **nepotismo**; publicidade com promoção pessoal"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: rol do art. 11",
+     "text": "Antes de 2021, o art. 11 tinha rol **exemplificativo** (“notadamente”). Hoje o caput diz “caracterizada por **uma das seguintes condutas**”: o rol é **taxativo**. E a conduta do art. 11 exige **dolo específico** e lesividade relevante ao bem jurídico."
+    },
+    {
+     "t": "h2",
+     "text": "4. Sanções (art. 12)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Art. 9º (enriquecimento)",
+      "Art. 10 (dano ao erário)",
+      "Art. 11 (princípios)"
+     ],
+     "widths": [
+      0.22,
+      0.26,
+      0.26,
+      0.26
+     ],
+     "rows": [
+      [
+       "Perda de bens acrescidos",
+       "Sim",
+       "Sim (se concorrer)",
+       "—"
+      ],
+      [
+       "Perda da função pública",
+       "**Sim**",
+       "**Sim**",
+       "**Não**"
+      ],
+      [
+       "Suspensão dos direitos políticos",
+       "**Até 14 anos**",
+       "**Até 12 anos**",
+       "**Não**"
+      ],
+      [
+       "Multa civil",
+       "Até o **valor do acréscimo** patrimonial",
+       "Até o **valor do dano**",
+       "Até **24 vezes** a remuneração"
+      ],
+      [
+       "Proibição de contratar / receber benefícios",
+       "**Até 14 anos**",
+       "**Até 12 anos**",
+       "**Até 4 anos**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As sanções podem ser aplicadas **isolada ou cumulativamente**, de acordo com a gravidade do fato (art. 12, caput).",
+      "O **ressarcimento** integral do dano, quando houver, **não é sanção**: é consequência obrigatória.",
+      "A **perda da função** e a **suspensão dos direitos políticos** só se efetivam com o **trânsito em julgado** da sentença (art. 20).",
+      "A autoridade judicial pode determinar o **afastamento** do agente do cargo, sem prejuízo da remuneração, quando necessário à instrução ou para evitar a iminente prática de novos ilícitos, por até **90 dias**, prorrogáveis uma vez (art. 20, §§ 1º e 2º)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Processo"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Representação**: qualquer pessoa pode representar à autoridade administrativa competente para que seja instaurada investigação (art. 14). Representar sabendo que o acusado é **inocente** é **crime** (art. 19).",
+      "**Ação de improbidade**: proposta pelo **Ministério Público**. O STF (ADIs 7.042 e 7.043) restabeleceu a legitimidade concorrente da **pessoa jurídica lesada**. Segue o procedimento comum do CPC.",
+      "**Indisponibilidade de bens** (art. 16): exige demonstração de **perigo de dano irreparável** ou de risco ao resultado útil do processo; recai sobre bens que assegurem o **integral ressarcimento** do dano, **sem incluir a multa civil**.",
+      "**Acordo de não persecução civil** (art. 17-B): o MP pode celebrá-lo, desde que haja, no mínimo, o **integral ressarcimento** do dano e a reversão da vantagem indevida; depende de **homologação judicial**.",
+      "**Posse e exercício** de agente público ficam condicionados à apresentação de **declaração de imposto de renda** (art. 13)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Prescrição (art. 23)",
+     "text": "A ação prescreve em **8 anos**, contados da **ocorrência do fato** ou, nas infrações **permanentes**, do dia em que **cessou a permanência**. Interrompida a prescrição (por exemplo, pelo ajuizamento da ação), o prazo recomeça pela **metade** (**4 anos**) — é a prescrição **intercorrente**. São **imprescritíveis** as ações de **ressarcimento** ao erário fundadas em ato **doloso** de improbidade (STF, Tema 897)."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Somente dolo**; dolo = vontade de alcançar o resultado ilícito; divergência interpretativa não é improbidade.",
+      "**Terceiro** responde se induzir ou concorrer **dolosamente**, nunca sozinho.",
+      "**Art. 11** com rol **taxativo**; sem perda da função nem suspensão de direitos políticos.",
+      "**Sanções**: 14 / 12 anos (arts. 9º e 10); multa de até 24 vezes a remuneração (art. 11).",
+      "**Prescrição**: 8 anos; intercorrente de 4 anos; ressarcimento por ato doloso imprescritível.",
+      "**Indisponibilidade** sem incluir multa; **ANPC** com ressarcimento integral."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Os atos de improbidade administrativa importarão a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, sem prejuízo da ação penal cabível.",
+    "comment": "**Certo.** Art. 37, § 4º, da Constituição.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Após a Lei 14.230/2021, admite-se a improbidade administrativa culposa nos casos de dano ao erário.",
+    "comment": "**Errado.** Só há improbidade dolosa (art. 1º, § 1º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Considera-se dolo, para fins da Lei de Improbidade, a vontade livre e consciente de alcançar o resultado ilícito, não bastando a voluntariedade do agente.",
+    "comment": "**Certo.** Art. 1º, § 2º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O particular que concorre dolosamente para o ato de improbidade pode ser processado isoladamente, sem a presença de agente público no polo passivo.",
+    "comment": "**Errado.** O terceiro responde quando induz ou concorre com agente público; não há improbidade praticada só por particular.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Não configura improbidade a ação ou omissão decorrente de divergência interpretativa da lei, baseada em jurisprudência, ainda que não pacificada.",
+    "comment": "**Certo.** Art. 1º, § 8º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O rol de condutas que violam os princípios da Administração, previsto no art. 11 da Lei 8.429/1992, é exemplificativo.",
+    "comment": "**Errado.** Após a Lei 14.230/2021, o rol é taxativo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na hipótese de enriquecimento ilícito, o agente pode sofrer a suspensão dos direitos políticos por até catorze anos.",
+    "comment": "**Certo.** Art. 12, I.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Os atos que atentam contra os princípios da Administração sujeitam o agente à perda da função pública e à suspensão dos direitos políticos por até cinco anos.",
+    "comment": "**Errado.** Para o art. 11, as sanções são multa civil de até 24 vezes a remuneração e proibição de contratar por até 4 anos.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A perda da função pública e a suspensão dos direitos políticos só se efetivam com o trânsito em julgado da sentença condenatória.",
+    "comment": "**Certo.** Art. 20.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A ação de improbidade prescreve em cinco anos, contados do término do mandato ou do exercício do cargo em comissão.",
+    "comment": "**Errado.** O prazo é de oito anos, contados da ocorrência do fato ou da cessação da permanência (art. 23).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Interrompida a prescrição, o prazo da ação de improbidade recomeça a correr pela metade do prazo previsto no caput do art. 23.",
+    "comment": "**Certo.** Prescrição intercorrente de quatro anos.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A indisponibilidade de bens decretada na ação de improbidade pode recair sobre valores destinados ao pagamento da multa civil.",
+    "comment": "**Errado.** Recai sobre bens que assegurem o integral ressarcimento, sem incidir sobre a multa civil (art. 16, § 10).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "O acordo de não persecução civil exige, no mínimo, o integral ressarcimento do dano e a reversão à pessoa jurídica lesada da vantagem indevida obtida.",
+    "comment": "**Certo.** Art. 17-B.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Segundo o STF, a revogação da modalidade culposa de improbidade não alcança os processos em curso, sem trânsito em julgado.",
+    "comment": "**Errado.** Tema 1.199: a revogação retroage aos processos sem trânsito em julgado; os novos prazos prescricionais não retroagem.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Recebimento de vantagem econômica para omitir ato de ofício constitui ato de improbidade que importa enriquecimento ilícito.",
+    "comment": "**Certo.** Art. 9º, X.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "As entidades privadas que recebem subvenção de órgão público não podem ser sujeitos passivos de ato de improbidade.",
+    "comment": "**Errado.** Estão protegidas pela lei (art. 1º, §§ 6º e 7º).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Constitui crime a representação por ato de improbidade contra agente público quando o autor da denúncia o sabe inocente.",
+    "comment": "**Certo.** Art. 19.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "O sucessor de quem causou dano ao erário responde pela integralidade do dano, ainda que supere o valor da herança.",
+    "comment": "**Errado.** Responde até o limite do valor da herança (art. 8º).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "São imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato doloso tipificado na Lei de Improbidade.",
+    "comment": "**Certo.** STF, Tema 897.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "A ação de improbidade administrativa tem natureza penal, de modo que a absolvição criminal sempre impede a condenação por improbidade.",
+    "comment": "**Errado.** A improbidade tem natureza civil; as instâncias são independentes.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Constituição Federal de 1988, art. 37, § 4º.",
+  "Lei 8.429/1992, arts. 1º a 3º, 8º a 14, 16, 17, 17-B, 19, 20 e 23, com a redação da Lei 14.230/2021.",
+  "Supremo Tribunal Federal: Temas 897 e 1.199; ADIs 7.042 e 7.043.",
+  "Doutrina: Di Pietro, Direito administrativo; Carvalho Filho, Manual de direito administrativo.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

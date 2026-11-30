@@ -86,6 +86,11 @@ MODULES = [
     'da_servicos_aprof', 'da_servicos_resumo',
     'da_controle_aprof', 'da_controle_resumo',
     'da_responsabilidade_aprof', 'da_responsabilidade_resumo',
+    'da_improbidade_aprof', 'da_improbidade_resumo',
+    'da_licitacoes_aprof', 'da_licitacoes_resumo',
+    # Assuntos exclusivos do edital do CFO PMPE 2026.
+    'da_intervencao_aprof', 'da_intervencao_resumo',
+    'da_lai_lgpd_aprof', 'da_lai_lgpd_resumo',
     'rlm_proposicoes_aprof', 'rlm_proposicoes_resumo',
     'rlm_tabela_aprof', 'rlm_tabela_resumo',
     'rlm_equivalencias_aprof', 'rlm_equivalencias_resumo',
