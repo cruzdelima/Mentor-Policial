@@ -1,0 +1,496 @@
+{
+ "id": "dc-eficacia-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DC",
+ "topicIds": [
+  "CBMPE26_TEN:eficacia-e-aplicabilidade-das-normas-constitucio"
+ ],
+ "kind": "aprofundado",
+ "title": "Eficácia e aplicabilidade das normas constitucionais",
+ "subtitle": "Direito Constitucional · Aplicabilidade das normas",
+ "minutes": 120,
+ "pdf": "constitucional_eficacia_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca dá um **artigo da Constituição** e pergunta a eficácia, ou descreve a característica (“depende de lei para produzir efeitos”, “pode ser restringida por lei”) e pede o tipo. Domine os **três tipos de José Afonso da Silva**, os **exemplos clássicos** de cada um e a ideia de que **toda** norma constitucional tem alguma eficácia."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Constitucional, o AOCP cobra sobretudo a **letra da Constituição**: as alternativas reproduzem artigos com **uma palavra trocada** (prazo, quórum, competência, “salvo”/“inclusive”). É frequente o comando “**de acordo com a Constituição Federal**, assinale a alternativa correta” e também “assinale a alternativa **incorreta**”. Jurisprudência aparece menos que no Cebraspe, mas súmulas vinculantes conhecidas caem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceitos de base"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Conceito",
+      "Significado"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "Vigência",
+       "A norma existe e está em vigor (foi promulgada e publicada)."
+      ],
+      [
+       "Validade",
+       "A norma está de acordo com a norma superior."
+      ],
+      [
+       "Eficácia jurídica",
+       "**Aptidão** para produzir efeitos jurídicos. É dela que trata a classificação."
+      ],
+      [
+       "Eficácia social (efetividade)",
+       "A norma é **cumprida de fato** na sociedade."
+      ],
+      [
+       "Aplicabilidade",
+       "Possibilidade de a norma ser aplicada aos casos concretos. Para José Afonso da Silva, eficácia e aplicabilidade são as duas faces da mesma moeda."
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Ideia central",
+     "text": "**Não existe norma constitucional sem eficácia.** Todas têm, no mínimo, **eficácia jurídica**: revogam as normas anteriores incompatíveis, impedem a edição de normas contrárias (eficácia **negativa**), servem de parâmetro de controle de constitucionalidade e orientam a interpretação."
+    },
+    {
+     "t": "note",
+     "text": "A teoria clássica norte-americana dividia as normas em **autoexecutáveis** (self-executing) e **não autoexecutáveis** (not self-executing). Rui Barbosa trouxe essa divisão ao Brasil. José Afonso da Silva a superou com a classificação tríplice, hoje a mais cobrada."
+    },
+    {
+     "t": "h2",
+     "text": "2. A classificação de José Afonso da Silva"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Aplicabilidade",
+      "Lei",
+      "Exemplos"
+     ],
+     "widths": [
+      0.18,
+      0.28,
+      0.24,
+      0.3
+     ],
+     "rows": [
+      [
+       "**Eficácia plena**",
+       "**Direta, imediata e integral**",
+       "Não precisa de lei e **não pode ser restringida** por lei",
+       "Arts. 1º, 2º, 14, § 2º, 17, § 4º, 21, 22, 44, 46, § 1º, 69, 76"
+      ],
+      [
+       "**Eficácia contida** (restringível, redutível, prospectiva)",
+       "**Direta, imediata**, mas **possivelmente não integral**",
+       "Produz todos os efeitos desde já, mas **lei pode restringir** (contê-la)",
+       "Art. 5º, **XIII** (liberdade de profissão), XV, LVIII; art. 95, parágrafo único, IV"
+      ],
+      [
+       "**Eficácia limitada**",
+       "**Indireta, mediata e reduzida** (diferida)",
+       "**Depende de lei** (ou de outra providência) para produzir todos os efeitos",
+       "Arts. 7º, XI e XXVII; 37, VII; 88; 196; 205; 215"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Normas de eficácia plena"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Produzem **todos os seus efeitos** desde a entrada em vigor da Constituição, sem precisar de lei.",
+      "A lei não pode restringir o seu alcance.",
+      "Em geral, são normas que **proíbem**, **conferem isenções** ou **prerrogativas**, ou estruturam órgãos e competências.",
+      "Exemplos: “São Poderes da União, independentes e harmônicos entre si...” (art. 2º); “Os estrangeiros não podem alistar-se como eleitores...” (art. 14, § 2º); “É vedada a utilização pelos partidos políticos de organização paramilitar” (art. 17, § 4º); as competências da União (art. 21); o Senado compõe-se de três senadores por Estado (art. 46, § 1º)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Normas de eficácia contida"
+    },
+    {
+     "t": "p",
+     "text": "Têm aplicabilidade **imediata**: o direito pode ser exercido desde já. Mas a própria Constituição autoriza que o legislador (ou outra circunstância) **restrinja** o seu alcance. Enquanto não vier a lei restritiva, o direito é exercido **plenamente**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Exemplo clássico: art. 5º, XIII",
+     "text": "“É livre o exercício de qualquer trabalho, ofício ou profissão, **atendidas as qualificações profissionais que a lei estabelecer**.” Qualquer pessoa pode exercer a profissão até que a lei exija qualificação. Ex.: o Estatuto da OAB exige aprovação no Exame de Ordem para advogar (STF, RE 603.583)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A restrição pode vir de **lei** (art. 5º, XIII), de **conceitos ético-jurídicos** consagrados (ordem pública, bons costumes, segurança nacional) ou de **outras normas constitucionais** (ex.: as restrições a direitos no estado de defesa e de sítio).",
+      "Outros exemplos: art. 5º, **XV** (livre locomoção em tempo de paz, “nos termos da lei”); art. 5º, **LVIII** (o civilmente identificado não será submetido a identificação criminal, “salvo nas hipóteses previstas em lei”); art. 5º, XXIV (desapropriação).",
+      "Expressões que indicam eficácia contida: “**salvo** nas hipóteses previstas em lei”, “**nos termos da lei**” quando o direito já existe, “**atendidas as qualificações** que a lei estabelecer”."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: contida × limitada",
+     "text": "Nas duas aparece a lei. A diferença está no **momento**: na **contida**, o direito vale **desde já** e a lei vem **restringir**; na **limitada**, o direito **só se completa depois** da lei, que vem **ampliar** (dar efeitos). Pergunte: sem a lei, eu já posso exercer o direito? Se sim, contida; se não, limitada."
+    },
+    {
+     "t": "h2",
+     "text": "5. Normas de eficácia limitada"
+    },
+    {
+     "t": "p",
+     "text": "Não produzem, com a simples entrada em vigor, todos os efeitos que pretendem, porque o legislador constituinte deixou para o legislador ordinário (ou outro órgão) a tarefa de completá-las. Dividem-se em **dois grupos**:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Grupo",
+      "Conceito",
+      "Exemplos"
+     ],
+     "widths": [
+      0.26,
+      0.42,
+      0.32
+     ],
+     "rows": [
+      [
+       "**Princípio institutivo (organizativo)**",
+       "Traçam a estrutura de órgãos, entidades ou institutos, para que a lei os organize. Podem ser **impositivas** (o legislador é obrigado a editar a lei) ou **facultativas** (permissivas).",
+       "Art. 33 (a lei disporá sobre os Territórios); art. 88 (criação de Ministérios); art. 18, § 3º; art. 125, § 3º (Justiça Militar estadual)"
+      ],
+      [
+       "**Princípio programático**",
+       "Estabelecem **programas, metas e fins** a serem cumpridos pelo Estado. Típicas das constituições **dirigentes**.",
+       "Art. 196 (saúde, direito de todos e dever do Estado); art. 205 (educação); art. 215 (cultura); art. 217 (desporto); art. 3º (objetivos)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Mesmo as limitadas têm **eficácia jurídica mínima**: revogam leis anteriores incompatíveis, impedem leis contrárias e são parâmetro de controle.",
+      "As programáticas **vinculam** o legislador e o administrador: o STF entende que não são “promessas constitucionais inconsequentes” (RE 271.286, sobre o direito à saúde).",
+      "A omissão do legislador em regulamentar norma de eficácia limitada pode ser combatida por **mandado de injunção** (art. 5º, LXXI) e por **ação direta de inconstitucionalidade por omissão** (art. 103, § 2º)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Exemplo que cai muito: greve do servidor (art. 37, VII)",
+     "text": "“O direito de greve será exercido nos termos e nos limites definidos em **lei específica**.” É norma de eficácia **limitada**. Diante da omissão do Congresso, o STF, nos MI 670, 708 e 712, mandou aplicar aos servidores, no que couber, a **Lei 7.783/1989** (lei de greve da iniciativa privada). Atenção: os **policiais** e os demais servidores que atuam diretamente na segurança pública **não podem fazer greve** (STF, ARE 654.432), e aos **militares** a greve é proibida pela própria Constituição (art. 142, § 3º, IV)."
+    },
+    {
+     "t": "h2",
+     "text": "6. O art. 5º, § 1º"
+    },
+    {
+     "t": "p",
+     "text": "“As normas definidoras dos direitos e garantias fundamentais têm **aplicação imediata**.” A regra impõe que os direitos fundamentais sejam aplicados na **maior medida possível**, mesmo sem lei. Não significa que todos sejam de eficácia plena: há direitos fundamentais de eficácia limitada (ex.: art. 7º, XI, participação nos lucros), mas cabe ao Judiciário extrair deles o máximo de efeito."
+    },
+    {
+     "t": "h2",
+     "text": "7. Outras classificações"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Autor",
+      "Classificação"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Maria Helena Diniz**",
+       "Eficácia **absoluta** (supereficazes: não podem ser alteradas nem por emenda, como as cláusulas pétreas); **plena**; **relativa restringível** (= contida); **relativa complementável** ou dependente de complementação (= limitada)."
+      ],
+      [
+       "**Michel Temer**",
+       "Eficácia **redutível** ou restringível (= contida)."
+      ],
+      [
+       "**Celso Ribeiro Bastos e Carlos Ayres Britto**",
+       "Normas de **aplicação** (irregulamentáveis ou regulamentáveis) e normas de **integração** (completáveis ou restringíveis)."
+      ],
+      [
+       "**Uadi Lammêgo Bulos**",
+       "Normas de eficácia **exaurida** (esvaída): já cumpriram o seu papel, como muitas do ADCT (ex.: art. 3º, revisão)."
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "8. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As alternativas copiam o texto da Constituição com **uma palavra trocada**: prazo (dia × noite, 2 × 3 anos), quórum (maioria absoluta × 2/3), competência (Câmara × Senado) ou expressão de exceção (“salvo” × “inclusive”).",
+      "No comando “assinale a alternativa **incorreta**”, marque C ou E em cada alternativa: a resposta é a única errada.",
+      "Quando duas alternativas parecem certas, uma delas extrapola o texto (“sempre”, “em qualquer hipótese”). Fique com a mais fiel à letra da lei.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Identificar o tipo** a partir do artigo: art. 5º, XIII = contida; art. 37, VII = limitada; art. 196 = limitada programática; art. 2º = plena.",
+      "**Características**: plena (direta, imediata, integral); contida (direta, imediata, possivelmente não integral); limitada (indireta, mediata, reduzida).",
+      "**Eficácia mínima**: “norma de eficácia limitada não produz nenhum efeito” é **errado**.",
+      "**Enquanto não editada a lei**: contida produz efeitos plenos; limitada não produz todos os efeitos.",
+      "**Remédios contra omissão**: mandado de injunção e ADO."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Segundo José Afonso da Silva, as normas constitucionais de eficácia plena têm aplicabilidade direta, imediata e integral.",
+    "comment": "**Certo.** Produzem todos os efeitos desde a entrada em vigor e não podem ser restringidas por lei.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As normas de eficácia contida dependem da edição de lei para que possam produzir efeitos.",
+    "comment": "**Errado.** As normas de eficácia contida produzem efeitos imediatamente; a lei, se vier, restringe o seu alcance. Quem depende de lei é a limitada.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A norma segundo a qual é livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer, é exemplo de norma de eficácia contida.",
+    "comment": "**Certo.** Art. 5º, XIII: o direito vale desde já, e a lei pode restringi-lo ao exigir qualificações.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O direito de greve dos servidores públicos civis, previsto no art. 37, VII, da Constituição, é norma de eficácia plena.",
+    "comment": "**Errado.** É norma de eficácia limitada, pois depende de lei específica. O STF supriu a omissão no julgamento de mandados de injunção.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "As normas programáticas são espécie de normas de eficácia limitada e estabelecem programas a serem cumpridos pelo Estado.",
+    "comment": "**Certo.** Ex.: arts. 196 (saúde), 205 (educação) e 215 (cultura).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "As normas de eficácia limitada, enquanto não regulamentadas, não produzem nenhum efeito jurídico.",
+    "comment": "**Errado.** Toda norma constitucional tem eficácia jurídica mínima: revoga normas incompatíveis, impede normas contrárias e serve de parâmetro de controle.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "As normas de princípio institutivo traçam esquemas gerais de estruturação de órgãos, entidades ou institutos, cuja organização definitiva cabe à lei.",
+    "comment": "**Certo.** São normas de eficácia limitada, como a que prevê a lei sobre a organização dos Territórios (art. 33).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "As normas de eficácia contida têm aplicabilidade indireta e mediata.",
+    "comment": "**Errado.** A contida tem aplicabilidade direta e imediata, mas possivelmente não integral. Indireta e mediata é a limitada.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A omissão legislativa em regulamentar norma constitucional de eficácia limitada pode ser combatida por meio do mandado de injunção e da ação direta de inconstitucionalidade por omissão.",
+    "comment": "**Certo.** Art. 5º, LXXI, e art. 103, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Por força do art. 5º, § 1º, da Constituição, todas as normas definidoras de direitos fundamentais são de eficácia plena.",
+    "comment": "**Errado.** O § 1º determina aplicação imediata, mas há direitos fundamentais de eficácia limitada. A regra impõe que se extraia deles o máximo de efeito.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "Segundo a classificação de José Afonso da Silva, as normas constitucionais de eficácia contida possuem aplicabilidade",
+    "options": [
+     "indireta, mediata e reduzida.",
+     "direta, imediata, mas possivelmente não integral.",
+     "direta, imediata e integral, sem possibilidade de restrição.",
+     "indireta e diferida, dependendo sempre de lei complementar.",
+     "nula enquanto não editada a lei regulamentadora."
+    ],
+    "comment": "**Gabarito: B.** A contida produz efeitos desde já, mas o seu alcance pode ser restringido por lei. Indireta, mediata e reduzida é a limitada; direta, imediata e integral é a plena.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "A norma constitucional segundo a qual “é livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer” é classificada como de eficácia",
+    "options": [
+     "plena.",
+     "limitada de princípio programático.",
+     "limitada de princípio institutivo.",
+     "exaurida.",
+     "contida."
+    ],
+    "comment": "**Gabarito: E.** Art. 5º, XIII: o direito pode ser exercido imediatamente, e a lei pode restringi-lo ao exigir qualificações (ex.: Exame de Ordem).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "O direito de greve dos servidores públicos civis, previsto no art. 37, VII, da Constituição Federal, é norma de eficácia",
+    "options": [
+     "limitada, e o STF determinou a aplicação, no que couber, da lei de greve da iniciativa privada até a edição da lei específica.",
+     "plena, podendo ser exercido sem qualquer restrição.",
+     "contida, podendo ser exercido plenamente até a edição de lei restritiva.",
+     "exaurida, pois a lei específica já foi editada.",
+     "absoluta, por se tratar de cláusula pétrea."
+    ],
+    "comment": "**Gabarito: A.** A norma depende de lei específica (eficácia limitada). Nos MI 670, 708 e 712, o STF mandou aplicar a Lei 7.783/1989.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "C",
+    "text": "Assinale a alternativa que apresenta exemplo de norma de eficácia limitada de princípio programático.",
+    "options": [
+     "“São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário.”",
+     "“É vedada a utilização pelos partidos políticos de organização paramilitar.”",
+     "“A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas (...).”",
+     "“O civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei.”",
+     "“O Senado Federal compõe-se de representantes dos Estados e do Distrito Federal, eleitos segundo o princípio majoritário.”"
+    ],
+    "comment": "**Gabarito: C.** O art. 196 traça um programa para o Estado. Os arts. 2º, 17, § 4º, e 46 são de eficácia plena; o art. 5º, LVIII, é de eficácia contida.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "Sobre as normas constitucionais de eficácia limitada, é correto afirmar que",
+    "options": [
+     "não produzem nenhum efeito jurídico enquanto não regulamentadas.",
+     "podem ter seu alcance restringido por lei, embora produzam efeitos imediatos.",
+     "não servem de parâmetro para o controle de constitucionalidade.",
+     "possuem eficácia jurídica mínima, revogando a legislação anterior incompatível e impedindo a edição de normas contrárias.",
+     "são exclusivamente aquelas que estabelecem programas para o Estado."
+    ],
+    "comment": "**Gabarito: D.** Toda norma constitucional tem eficácia jurídica. As limitadas incluem as institutivas e as programáticas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "A falta de norma regulamentadora que torne inviável o exercício de direitos e liberdades constitucionais autoriza a impetração de",
+    "options": [
+     "habeas data.",
+     "mandado de injunção.",
+     "ação popular.",
+     "mandado de segurança coletivo.",
+     "habeas corpus."
+    ],
+    "comment": "**Gabarito: B.** Art. 5º, LXXI. Contra a omissão também cabe a ADO, no controle concentrado (art. 103, § 2º).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "E",
+    "text": "Segundo o Supremo Tribunal Federal, o exercício do direito de greve",
+    "options": [
+     "é assegurado a todos os servidores públicos, inclusive os policiais, nos termos da Lei 7.783/1989.",
+     "é permitido aos militares estaduais, desde que mantido o serviço mínimo.",
+     "é vedado a todos os servidores públicos civis.",
+     "depende de autorização do Chefe do Poder Executivo.",
+     "é vedado aos policiais e aos demais servidores públicos que atuam diretamente na área de segurança pública."
+    ],
+    "comment": "**Gabarito: E.** ARE 654.432 (Tema 541). Aos militares, a greve é vedada pela própria Constituição (art. 142, § 3º, IV).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "C",
+    "text": "As normas constitucionais que traçam esquemas gerais de estruturação de órgãos, entidades ou institutos, deixando ao legislador a tarefa de organizá-los definitivamente, são denominadas normas de eficácia limitada de princípio",
+    "options": [
+     "programático.",
+     "restringível.",
+     "institutivo ou organizativo.",
+     "absoluto.",
+     "exaurido."
+    ],
+    "comment": "**Gabarito: C.** Ex.: art. 33 (“a lei disporá sobre a organização administrativa e judiciária dos Territórios”) e art. 88 (Ministérios).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "A",
+    "text": "Na classificação de Maria Helena Diniz, as normas constitucionais que não podem ser alteradas nem mesmo por emenda são as de eficácia",
+    "options": [
+     "absoluta.",
+     "plena.",
+     "relativa restringível.",
+     "relativa complementável.",
+     "contida."
+    ],
+    "comment": "**Gabarito: A.** São as supereficazes, como as cláusulas pétreas. A relativa restringível corresponde à contida; a complementável, à limitada.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "O art. 5º, § 1º, da Constituição Federal estabelece que as normas definidoras dos direitos e garantias fundamentais",
+    "options": [
+     "dependem sempre de lei complementar.",
+     "têm eficácia limitada.",
+     "podem ser restringidas por medida provisória.",
+     "têm aplicação imediata.",
+     "só produzem efeitos após regulamentação pelo Congresso Nacional."
+    ],
+    "comment": "**Gabarito: D.** A regra impõe a máxima efetividade dos direitos fundamentais, ainda que alguns dependam de complementação.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal de 1988, arts. 2º, 5º (XIII, XV, LVIII, LXXI e § 1º), 33, 37, VII, 46, 103, § 2º, 142, § 3º, IV, 196, 205 e 215.",
+  "Supremo Tribunal Federal: MI 670, 708 e 712 (greve de servidores); ARE 654.432 (greve de policiais); RE 603.583 (Exame de Ordem); RE 271.286 (direito à saúde).",
+  "Doutrina: José Afonso da Silva, Aplicabilidade das normas constitucionais; Maria Helena Diniz, Norma constitucional e seus efeitos; Pedro Lenza, Direito constitucional.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

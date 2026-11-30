@@ -1,0 +1,344 @@
+{
+ "id": "dc-eficacia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DC",
+ "topicIds": [
+  "CBMPE26_TEN:eficacia-e-aplicabilidade-das-normas-constitucio"
+ ],
+ "kind": "resumo",
+ "title": "Eficácia e aplicabilidade das normas constitucionais",
+ "subtitle": "Direito Constitucional · Aplicabilidade das normas",
+ "minutes": 35,
+ "pdf": "constitucional_eficacia.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Dado o artigo, qual a eficácia? Dada a característica, qual o tipo? E a ideia de que **toda norma constitucional tem eficácia**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Constitucional, o AOCP cobra sobretudo a **letra da Constituição**: as alternativas reproduzem artigos com **uma palavra trocada** (prazo, quórum, competência, “salvo”/“inclusive”). É frequente o comando “**de acordo com a Constituição Federal**, assinale a alternativa correta” e também “assinale a alternativa **incorreta**”. Jurisprudência aparece menos que no Cebraspe, mas súmulas vinculantes conhecidas caem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Os três tipos (José Afonso da Silva)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Aplicabilidade",
+      "Papel da lei",
+      "Exemplos"
+     ],
+     "widths": [
+      0.16,
+      0.28,
+      0.26,
+      0.3
+     ],
+     "rows": [
+      [
+       "Plena",
+       "Direta, imediata, **integral**",
+       "Dispensável; não restringe",
+       "Arts. 2º, 14, § 2º, 17, § 4º, 46, § 1º"
+      ],
+      [
+       "Contida",
+       "Direta, imediata, **possivelmente não integral**",
+       "**Restringe** um direito que já vale",
+       "Art. 5º, XIII, XV, LVIII"
+      ],
+      [
+       "Limitada",
+       "**Indireta, mediata, reduzida**",
+       "**Completa**: sem ela, efeitos incompletos",
+       "Arts. 37, VII; 88; 196; 205"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Teste rápido",
+     "text": "Sem a lei, o direito já pode ser exercido? **Sim** → contida (ou plena, se nem lei restritiva é admitida). **Não** → limitada."
+    },
+    {
+     "t": "h2",
+     "text": "2. Limitadas: dois grupos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Princípio institutivo (organizativo)**: estruturam órgãos e institutos para a lei organizar (art. 33, art. 88). Podem ser impositivas ou facultativas.",
+      "**Princípio programático**: programas e metas do Estado (art. 196 saúde, 205 educação, 215 cultura). Vinculam os Poderes."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Omissão do legislador: **mandado de injunção** (art. 5º, LXXI) e **ADO** (art. 103, § 2º).",
+      "Greve do servidor (art. 37, VII): **limitada**; STF mandou aplicar a Lei 7.783/1989 (MI 670, 708, 712).",
+      "Policiais e servidores da segurança pública: **greve vedada** (STF, ARE 654.432). Militares: vedada pela CF (art. 142, § 3º, IV)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Outros pontos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Toda** norma constitucional tem eficácia jurídica mínima (negativa): revoga, impede e serve de parâmetro.",
+      "**Art. 5º, § 1º**: direitos fundamentais têm **aplicação imediata** — o que não os torna todos de eficácia plena.",
+      "**Maria Helena Diniz**: absoluta (cláusulas pétreas), plena, relativa restringível (= contida), relativa complementável (= limitada).",
+      "**Exaurida** (Bulos): já cumpriu o papel (normas do ADCT)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Plena = **direta, imediata, integral**.",
+      "Contida = **direta, imediata, possivelmente não integral**; lei **restringe**.",
+      "Limitada = **indireta, mediata, reduzida**; lei **completa**.",
+      "Art. 5º, XIII (profissão) = **contida**.",
+      "Art. 37, VII (greve do servidor) = **limitada**.",
+      "Arts. 196, 205, 215 = **limitadas programáticas**.",
+      "Contida sem lei restritiva = efeitos **plenos**.",
+      "Limitada sem lei = efeitos **mínimos**, nunca zero.",
+      "Omissão: **MI** e **ADO**.",
+      "Policial **não** faz greve."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "EFICÁCIA DAS NORMAS",
+  "rootSub": "José Afonso da Silva",
+  "left": [
+   {
+    "label": "Plena",
+    "items": [
+     "Direta, imediata, integral",
+     "Lei não restringe",
+     "Arts. 2º, 14 e 46"
+    ]
+   },
+   {
+    "label": "Contida",
+    "items": [
+     "Direta e imediata",
+     "Lei pode restringir",
+     "Art. 5º, XIII, XV e LVIII"
+    ]
+   },
+   {
+    "label": "Limitada",
+    "items": [
+     "Indireta, mediata, reduzida",
+     "Depende de lei",
+     "Art. 37, VII: greve"
+    ]
+   },
+   {
+    "label": "Institutivas",
+    "items": [
+     "Estruturam órgãos",
+     "Impositivas ou facultativas",
+     "Arts. 33 e 88"
+    ]
+   },
+   {
+    "label": "Programáticas",
+    "items": [
+     "Metas do Estado",
+     "Saúde, educação, cultura",
+     "Vinculam os Poderes"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Eficácia mínima",
+    "items": [
+     "Revoga normas incompatíveis",
+     "Impede normas contrárias",
+     "Parâmetro de controle"
+    ]
+   },
+   {
+    "label": "Omissão",
+    "items": [
+     "Mandado de injunção",
+     "ADO",
+     "Greve: Lei 7.783"
+    ]
+   },
+   {
+    "label": "Art. 5º, § 1º",
+    "items": [
+     "Aplicação imediata",
+     "Máxima efetividade",
+     "Nem todas são plenas"
+    ]
+   },
+   {
+    "label": "Maria Helena Diniz",
+    "items": [
+     "Absoluta: pétreas",
+     "Restringível = contida",
+     "Complementável = limitada"
+    ]
+   },
+   {
+    "label": "Segurança pública",
+    "items": [
+     "Policial não faz greve",
+     "Militar: vedação na CF",
+     "ARE 654.432"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "As normas de eficácia limitada têm aplicabilidade indireta, mediata e reduzida.",
+    "comment": "**Certo.** Dependem de lei para produzir todos os seus efeitos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A norma que assegura a liberdade de exercício profissional, atendidas as qualificações que a lei estabelecer, é de eficácia limitada.",
+    "comment": "**Errado.** É de eficácia contida: o direito vale desde já e a lei pode restringi-lo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O art. 196 da Constituição, segundo o qual a saúde é direito de todos e dever do Estado, é norma programática.",
+    "comment": "**Certo.** Norma de eficácia limitada de princípio programático.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As normas de eficácia contida, enquanto não editada a lei restritiva, não produzem efeitos.",
+    "comment": "**Errado.** Produzem efeitos plenos até que a lei restrinja o seu alcance.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Mesmo as normas de eficácia limitada servem de parâmetro para o controle de constitucionalidade.",
+    "comment": "**Certo.** Toda norma constitucional tem eficácia jurídica mínima.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "A norma constitucional de eficácia plena tem aplicabilidade",
+    "options": [
+     "indireta e mediata.",
+     "direta, imediata e possivelmente não integral.",
+     "direta, imediata e integral.",
+     "dependente de lei complementar.",
+     "diferida para momento posterior."
+    ],
+    "comment": "**Gabarito: C.** A plena produz todos os efeitos desde a entrada em vigor e não pode ser restringida por lei.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Enquanto não editada a lei restritiva, a norma constitucional de eficácia contida",
+    "options": [
+     "produz todos os seus efeitos, e o direito pode ser exercido plenamente.",
+     "não produz nenhum efeito.",
+     "produz apenas eficácia negativa.",
+     "depende de regulamentação para ser aplicada.",
+     "só pode ser aplicada pelo Poder Judiciário."
+    ],
+    "comment": "**Gabarito: A.** Na contida, a lei vem restringir; até lá, a eficácia é plena.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "É exemplo de norma de eficácia limitada:",
+    "options": [
+     "art. 2º (separação dos Poderes).",
+     "art. 5º, XIII (liberdade de profissão).",
+     "art. 14, § 2º (estrangeiros não podem alistar-se como eleitores).",
+     "art. 46, § 1º (três senadores por Estado).",
+     "art. 37, VII (direito de greve dos servidores, nos termos de lei específica)."
+    ],
+    "comment": "**Gabarito: E.** A greve do servidor depende de lei específica. Os demais exemplos são de eficácia plena, salvo o art. 5º, XIII, que é contida.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Normas programáticas são normas de eficácia",
+    "options": [
+     "plena, que dispensam regulamentação.",
+     "limitada, que estabelecem programas e metas a serem cumpridos pelo Estado.",
+     "contida, que podem ser restringidas por lei.",
+     "exaurida, que já cumpriram sua função.",
+     "absoluta, insuscetíveis de emenda."
+    ],
+    "comment": "**Gabarito: B.** Ex.: arts. 196 (saúde), 205 (educação) e 215 (cultura).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Constitui instrumento de controle concentrado destinado a combater a omissão do legislador em regulamentar norma constitucional:",
+    "options": [
+     "a ação popular.",
+     "o habeas data.",
+     "a ação declaratória de constitucionalidade.",
+     "a ação direta de inconstitucionalidade por omissão.",
+     "a arguição de descumprimento de preceito fundamental."
+    ],
+    "comment": "**Gabarito: D.** A ADO (art. 103, § 2º) é a via concentrada; o mandado de injunção é a via concreta.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal de 1988; STF, MI 670, 708 e 712 e ARE 654.432; José Afonso da Silva, Aplicabilidade das normas constitucionais.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

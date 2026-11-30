@@ -69,6 +69,14 @@ MODULES = [
     'dc_judiciario_aprof', 'dc_judiciario_resumo',
     'dc_defesa_aprof', 'dc_defesa_resumo',
     'dc_seguranca_aprof', 'dc_seguranca_resumo',
+    # Assuntos exclusivos do edital do CFO (CBMPE e PMPE 2026).
+    'dc_teoria_aprof', 'dc_teoria_resumo',
+    'dc_constituinte_aprof', 'dc_constituinte_resumo',
+    'dc_eficacia_aprof', 'dc_eficacia_resumo',
+    'dc_controle_aprof', 'dc_controle_resumo',
+    'dc_ordem_social_aprof', 'dc_ordem_social_resumo',
+    'dc_ce_pe_aprof', 'dc_ce_pe_resumo',
+    'dc_eca_mulher_aprof', 'dc_eca_mulher_resumo',
     'rlm_proposicoes_aprof', 'rlm_proposicoes_resumo',
     'rlm_tabela_aprof', 'rlm_tabela_resumo',
     'rlm_equivalencias_aprof', 'rlm_equivalencias_resumo',
@@ -625,7 +633,7 @@ def check(C):
 
 
 if __name__ == '__main__':
-    index = {'version': '2026.11.4', 'materials': []}
+    index = {'version': '2026.11.5', 'materials': []}
     for name in MODULES:
         C = importlib.import_module(name)
         m = C.MATERIAL

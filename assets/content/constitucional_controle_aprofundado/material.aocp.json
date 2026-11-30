@@ -1,0 +1,653 @@
+{
+ "id": "dc-controle-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DC",
+ "topicIds": [
+  "CBMPE26_TEN:controle-de-constitucionalidade"
+ ],
+ "kind": "aprofundado",
+ "title": "Controle de constitucionalidade",
+ "subtitle": "Direito Constitucional · Controle de constitucionalidade",
+ "minutes": 180,
+ "pdf": "constitucional_controle_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É o maior assunto exclusivo do edital (tamanho G). A banca cobra **quem pode propor** (art. 103), **o que cabe em cada ação**, a **reserva de plenário** (art. 97) e os **efeitos** das decisões. Faça a tabela das quatro ações de cabeça antes de ir às questões."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Constitucional, o AOCP cobra sobretudo a **letra da Constituição**: as alternativas reproduzem artigos com **uma palavra trocada** (prazo, quórum, competência, “salvo”/“inclusive”). É frequente o comando “**de acordo com a Constituição Federal**, assinale a alternativa correta” e também “assinale a alternativa **incorreta**”. Jurisprudência aparece menos que no Cebraspe, mas súmulas vinculantes conhecidas caem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceito e pressupostos"
+    },
+    {
+     "t": "p",
+     "text": "Controle de constitucionalidade é a **verificação da compatibilidade** de leis e atos normativos com a Constituição, para retirar do ordenamento (ou deixar de aplicar) o que a contraria. Tem três pressupostos:"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Supremacia** da Constituição: ela está no topo do ordenamento.",
+      "**Rigidez** constitucional: a Constituição só muda por processo mais difícil que o das leis; sem rigidez, a lei nova simplesmente alteraria a Constituição.",
+      "**Órgão** com competência para fazer o controle."
+     ]
+    },
+    {
+     "t": "note",
+     "text": "**Parâmetro** (norma de referência) é a norma constitucional violada: o texto da Constituição, o ADCT e os tratados de direitos humanos aprovados pelo rito do art. 5º, § 3º (bloco de constitucionalidade). O **preâmbulo não** é parâmetro. **Objeto** é a lei ou o ato questionado."
+    },
+    {
+     "t": "h2",
+     "text": "2. Espécies de inconstitucionalidade"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Conceito",
+      "Exemplo"
+     ],
+     "widths": [
+      0.22,
+      0.46,
+      0.32
+     ],
+     "rows": [
+      [
+       "**Por ação**",
+       "O Poder Público edita norma contrária à Constituição",
+       "Lei que institui pena de morte em tempo de paz"
+      ],
+      [
+       "**Por omissão**",
+       "O Poder Público deixa de editar a norma exigida pela Constituição (total ou parcial)",
+       "Falta de lei de greve do servidor"
+      ],
+      [
+       "**Formal orgânica**",
+       "Norma editada por **ente incompetente**",
+       "Lei estadual sobre direito penal (competência privativa da União)"
+      ],
+      [
+       "**Formal propriamente dita**",
+       "Vício no **processo legislativo**: subjetivo (**iniciativa**) ou objetivo (quórum, turnos, sanção)",
+       "Lei de iniciativa parlamentar sobre matéria reservada ao Chefe do Executivo; lei complementar aprovada por maioria simples"
+      ],
+      [
+       "**Material**",
+       "O **conteúdo** da norma contraria a Constituição",
+       "Lei que proíbe um culto religioso"
+      ],
+      [
+       "**Total ou parcial**",
+       "Atinge a norma inteira ou parte dela (artigo, palavra)",
+       "—"
+      ],
+      [
+       "**Direta ou indireta (reflexa)**",
+       "Direta: a norma ofende a Constituição. Indireta: ofende a lei e só por consequência a Constituição",
+       "Decreto que extrapola a lei: crise de **legalidade**, não cabe ADI"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: sanção não convalida vício de iniciativa",
+     "text": "A sanção do Chefe do Executivo **não supre** o vício de iniciativa de lei que era da competência dele (STF). A lei continua formalmente inconstitucional."
+    },
+    {
+     "t": "note",
+     "text": "Não existe, no Brasil, **inconstitucionalidade superveniente**: lei anterior incompatível com a Constituição nova é **não recepcionada** (revogada). Por isso não cabe ADI contra norma pré-constitucional; cabe **ADPF**."
+    },
+    {
+     "t": "h2",
+     "text": "3. Momentos do controle"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Momento",
+      "Quando",
+      "Quem faz e como"
+     ],
+     "widths": [
+      0.18,
+      0.24,
+      0.58
+     ],
+     "rows": [
+      [
+       "**Preventivo**",
+       "Antes de a lei existir (sobre o **projeto**)",
+       "**Legislativo**: Comissões de Constituição e Justiça (CCJ) e o Plenário. **Executivo**: **veto jurídico** (por inconstitucionalidade). **Judiciário**: **mandado de segurança impetrado por parlamentar** no STF para garantir o devido processo legislativo (PEC que viole cláusula pétrea ou projeto com vício de procedimento)."
+      ],
+      [
+       "**Repressivo**",
+       "Depois da lei pronta",
+       "Em regra, o **Judiciário** (difuso e concentrado). Exceções: o **Congresso** pode **sustar** atos normativos do Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa (art. 49, V); o Congresso pode **rejeitar medida provisória** inconstitucional (art. 62, § 5º)."
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: o MS do parlamentar",
+     "text": "Só o **parlamentar** da Casa onde tramita o projeto tem legitimidade para esse mandado de segurança. O controle é **concreto e incidental**, e a perda do mandato extingue a ação. O STF não admite esse MS para discutir o **conteúdo** de projeto de lei comum, só o de **PEC** que afronte cláusula pétrea, ou vício no processo legislativo."
+    },
+    {
+     "t": "h2",
+     "text": "4. Sistemas e modelos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Quanto ao órgão**: **político** (feito por órgão não judicial, como na França), **jurisdicional** (pelo Judiciário) ou **misto**.",
+      "O Brasil adota o sistema **jurisdicional** e um modelo **misto ou combinado**: **difuso** (origem norte-americana, caso **Marbury v. Madison**, 1803) e **concentrado** (origem austríaca, **Kelsen**, Constituição de 1920).",
+      "Histórico: o difuso existe desde **1891**; o concentrado nasceu com a **EC 16/1965** à Constituição de 1946 (representação de inconstitucionalidade pelo PGR); a CF/88 ampliou muito os legitimados."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Controle difuso (concreto, incidental)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "Quem faz",
+       "**Qualquer juiz ou tribunal**, em qualquer processo"
+      ],
+      [
+       "Como",
+       "**Incidentalmente** (incidenter tantum): a inconstitucionalidade é **questão prejudicial**, não o pedido principal"
+      ],
+      [
+       "Quem provoca",
+       "Qualquer das **partes**, o **MP**, ou o juiz **de ofício**"
+      ],
+      [
+       "Efeitos da decisão",
+       "Em regra, **inter partes** (só para as partes) e **ex tunc** (retroativos)"
+      ],
+      [
+       "Chegada ao STF",
+       "Por **recurso extraordinário** (art. 102, III), que exige **repercussão geral**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Cláusula de reserva de plenário (art. 97)",
+     "text": "“Somente pelo voto da **maioria absoluta** de seus membros ou dos membros do respectivo **órgão especial** poderão os **tribunais** declarar a inconstitucionalidade de lei ou ato normativo do Poder Público.” A **Súmula Vinculante 10** diz que viola essa cláusula a decisão de órgão fracionário (turma, câmara) que, embora não declare expressamente a inconstitucionalidade, **afasta a incidência** da lei."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A reserva de plenário vale para **tribunais**, não para o **juiz singular**, nem para as **turmas recursais** dos juizados.",
+      "**Exceção**: o órgão fracionário não precisa submeter a questão ao plenário quando já houver **pronunciamento do plenário do próprio tribunal ou do STF** sobre a questão (CPC, art. 949, parágrafo único).",
+      "Também não se aplica para declarar a **constitucionalidade** nem para reconhecer a **não recepção** de norma anterior.",
+      "**Senado (art. 52, X)**: compete-lhe **suspender a execução**, no todo ou em parte, de lei declarada inconstitucional por **decisão definitiva do STF** no controle difuso, ampliando os efeitos para **todos** (erga omnes, ex nunc). É ato **discricionário**. O STF tem sinalizado que suas decisões em controle difuso podem ter efeitos gerais por si mesmas (ADI 3.406 e 3.470), e a **súmula vinculante** e a **repercussão geral** também ampliam o alcance."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Controle concentrado (abstrato)"
+    },
+    {
+     "t": "p",
+     "text": "Feito por **um só órgão** (o **STF**, quando o parâmetro é a Constituição Federal; o **Tribunal de Justiça**, quando é a Constituição estadual). O pedido principal é a própria declaração de (in)constitucionalidade, em **processo objetivo**: não há partes nem lide."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ação",
+      "Objeto",
+      "Fundamento"
+     ],
+     "widths": [
+      0.22,
+      0.5,
+      0.28
+     ],
+     "rows": [
+      [
+       "**ADI** (ação direta de inconstitucionalidade)",
+       "Lei ou ato normativo **federal ou estadual** (e distrital no exercício de competência estadual) **posterior** a 1988, em face da CF",
+       "Art. 102, I, a; Lei 9.868/1999"
+      ],
+      [
+       "**ADC** (ação declaratória de constitucionalidade)",
+       "Lei ou ato normativo **federal**. Exige **controvérsia judicial relevante** sobre a validade da norma",
+       "Art. 102, I, a; Lei 9.868/1999"
+      ],
+      [
+       "**ADO** (ação direta de inconstitucionalidade por omissão)",
+       "**Omissão** em tornar efetiva norma constitucional",
+       "Art. 103, § 2º; Lei 9.868/1999"
+      ],
+      [
+       "**ADPF** (arguição de descumprimento de preceito fundamental)",
+       "Ato do Poder Público, inclusive **municipal** e **anterior a 1988**, que lese **preceito fundamental**. É **subsidiária**: só cabe se não houver outro meio eficaz",
+       "Art. 102, § 1º; Lei 9.882/1999"
+      ],
+      [
+       "**ADI interventiva** (representação interventiva)",
+       "Violação dos **princípios sensíveis** (art. 34, VII) ou recusa à execução de lei federal; proposta **só pelo PGR**",
+       "Art. 36, III"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: lei municipal",
+     "text": "**Não cabe ADI** no STF contra lei **municipal** em face da Constituição Federal. Os caminhos são: **ADPF** no STF; controle **difuso**; ou **representação de inconstitucionalidade** no **Tribunal de Justiça**, tendo como parâmetro a **Constituição estadual** (art. 125, § 2º)."
+    },
+    {
+     "t": "h2",
+     "text": "7. Legitimados (art. 103)"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Podem propor ADI e ADC (e, pela lei, ADO e ADPF)",
+     "text": "I – o **Presidente da República**; II – a **Mesa do Senado Federal**; III – a **Mesa da Câmara dos Deputados**; IV – a **Mesa de Assembleia Legislativa** ou da Câmara Legislativa do DF; V – o **Governador de Estado** ou do DF; VI – o **Procurador-Geral da República**; VII – o **Conselho Federal da OAB**; VIII – **partido político com representação no Congresso Nacional**; IX – **confederação sindical** ou **entidade de classe de âmbito nacional**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Universais (sem pertinência temática)",
+      "Especiais (precisam de pertinência temática)"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Presidente da República",
+       "Mesa de Assembleia Legislativa ou da Câmara Legislativa"
+      ],
+      [
+       "Mesas do Senado e da Câmara",
+       "Governador de Estado ou do DF"
+      ],
+      [
+       "PGR",
+       "Confederação sindical ou entidade de classe de âmbito nacional"
+      ],
+      [
+       "Conselho Federal da OAB",
+       ""
+      ],
+      [
+       "Partido político com representação no Congresso",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Pertinência temática**: o legitimado especial deve demonstrar que a norma atacada tem relação com os seus interesses (ex.: o Governador ao impugnar lei de outro Estado que prejudique o seu).",
+      "**Mesa do Congresso Nacional não** é legitimada. **Prefeito**, **Câmara Municipal**, **Defensor Público-Geral** e **Advogado-Geral da União** também **não**.",
+      "A representação do partido é aferida **no momento da propositura**: perder a bancada depois não prejudica a ação.",
+      "Confederação sindical: **não** se admitem sindicatos nem federações. Entidade de classe nacional: presença em pelo menos **nove Estados** (aplicação analógica da Lei dos Partidos)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "8. Procedimento e efeitos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ponto",
+      "Regra"
+     ],
+     "widths": [
+      0.28,
+      0.72
+     ],
+     "rows": [
+      [
+       "AGU",
+       "Cita-se o **Advogado-Geral da União**, que **defende** o ato impugnado (art. 103, § 3º). O STF admite que não o defenda quando já houver tese firmada pela Corte"
+      ],
+      [
+       "PGR",
+       "Deve ser **previamente ouvido** em todas as ações de controle e em todos os processos de competência do STF (art. 103, § 1º)"
+      ],
+      [
+       "Desistência",
+       "**Não** se admite desistência da ADI, da ADC ou da ADO"
+      ],
+      [
+       "Intervenção de terceiros",
+       "**Não** se admite; mas o relator pode admitir **amicus curiae** (“amigo da corte”)"
+      ],
+      [
+       "Recursos",
+       "Decisão de mérito **irrecorrível**, salvo **embargos de declaração**; **não cabe ação rescisória**"
+      ],
+      [
+       "Quórum",
+       "Sessão com pelo menos **8 ministros**; declaração de (in)constitucionalidade por **6 votos** (maioria absoluta)"
+      ],
+      [
+       "Cautelar em ADI",
+       "Por **maioria absoluta**; em regra, efeitos **ex nunc** e torna aplicável a legislação anterior (efeito repristinatório)"
+      ],
+      [
+       "Efeitos da decisão final",
+       "**Erga omnes**, **vinculantes** e, em regra, **ex tunc**"
+      ],
+      [
+       "Modulação (Lei 9.868, art. 27)",
+       "Por razões de **segurança jurídica** ou **excepcional interesse social**, o STF pode restringir os efeitos ou fixar outro momento, por **2/3** dos ministros (**8 votos**)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Quem fica vinculado (art. 102, § 2º)",
+     "text": "As decisões definitivas de mérito em ADI e ADC têm eficácia **contra todos** e efeito **vinculante** relativamente aos **demais órgãos do Poder Judiciário** e à **administração pública direta e indireta**, nas esferas **federal, estadual e municipal**. **Não** vinculam o **Poder Legislativo** na função de legislar (pode editar nova lei igual) nem o **próprio Plenário do STF**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A ADI e a ADC são **ações dúplices** (ambivalentes): a procedência de uma equivale à improcedência da outra.",
+      "Contra o descumprimento da decisão vinculante cabe **reclamação** ao STF.",
+      "**ADO**: declarada a omissão, dá-se ciência ao Poder competente para a adoção das providências; se for órgão **administrativo**, para fazê-lo em **30 dias** (art. 103, § 2º).",
+      "**Técnicas de decisão**: **interpretação conforme a Constituição** (fixa a única leitura compatível); **declaração parcial de nulidade sem redução de texto** (exclui uma hipótese de aplicação)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "9. Controle estadual"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Art. 125, § 2º**: cabe aos Estados instituir **representação de inconstitucionalidade** de leis ou atos normativos **estaduais ou municipais** em face da **Constituição estadual**, **vedada a atribuição da legitimação para agir a um único órgão**.",
+      "Quem julga: o **Tribunal de Justiça**.",
+      "Em Pernambuco, o art. 63 da Constituição estadual legitima, entre outros, o **Governador**, a **Mesa da Assembleia**, o **Procurador-Geral de Justiça**, os **Prefeitos**, partidos com representação e entidades estaduais.",
+      "Se o parâmetro estadual for norma de **reprodução obrigatória** da Constituição Federal, cabe **recurso extraordinário** ao STF contra a decisão do TJ."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "10. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As alternativas copiam o texto da Constituição com **uma palavra trocada**: prazo (dia × noite, 2 × 3 anos), quórum (maioria absoluta × 2/3), competência (Câmara × Senado) ou expressão de exceção (“salvo” × “inclusive”).",
+      "No comando “assinale a alternativa **incorreta**”, marque C ou E em cada alternativa: a resposta é a única errada.",
+      "Quando duas alternativas parecem certas, uma delas extrapola o texto (“sempre”, “em qualquer hipótese”). Fique com a mais fiel à letra da lei.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Legitimados**: quem está (Mesa de Assembleia, Governador, OAB federal) e quem **não** está (Mesa do Congresso, Prefeito, AGU, DPU).",
+      "**Pertinência temática** dos especiais.",
+      "**Objeto**: ADI (federal e estadual) × ADC (só federal) × ADPF (inclusive municipal e pré-constitucional, subsidiária).",
+      "**Reserva de plenário** e Súmula Vinculante 10.",
+      "**Efeitos**: difuso inter partes; concentrado erga omnes e vinculante, que não alcança o Legislativo.",
+      "**Momentos**: preventivo (CCJ, veto, MS de parlamentar) × repressivo (Judiciário; art. 49, V)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A rigidez constitucional e a supremacia da Constituição são pressupostos do controle de constitucionalidade.",
+    "comment": "**Certo.** Sem rigidez, a lei nova alteraria a Constituição; sem supremacia, não haveria parâmetro superior.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A inconstitucionalidade formal orgânica decorre de vício na iniciativa do projeto de lei.",
+    "comment": "**Errado.** Vício de iniciativa é inconstitucionalidade formal propriamente dita (subjetiva). A orgânica decorre da incompetência do ente que editou a norma.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O veto do presidente da República a projeto de lei por considerá-lo inconstitucional constitui hipótese de controle preventivo de constitucionalidade.",
+    "comment": "**Certo.** É o veto jurídico (art. 66, § 1º), anterior à existência da lei.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Qualquer cidadão pode impetrar mandado de segurança perante o STF para impedir a tramitação de proposta de emenda constitucional tendente a abolir cláusula pétrea.",
+    "comment": "**Errado.** A legitimidade é exclusiva do parlamentar da Casa em que a proposta tramita.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do poder público.",
+    "comment": "**Certo.** Cláusula de reserva de plenário (art. 97).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A cláusula de reserva de plenário impede que o juiz de primeiro grau deixe de aplicar lei que considere inconstitucional no caso concreto.",
+    "comment": "**Errado.** A reserva de plenário é dirigida aos tribunais; o juiz singular exerce livremente o controle difuso.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "No controle difuso, a decisão que reconhece a inconstitucionalidade produz, em regra, efeitos apenas entre as partes do processo.",
+    "comment": "**Certo.** Efeitos inter partes e ex tunc, salvo suspensão pelo Senado (art. 52, X) ou outros mecanismos de ampliação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A ação declaratória de constitucionalidade pode ter por objeto lei ou ato normativo federal, estadual ou municipal.",
+    "comment": "**Errado.** A ADC só tem por objeto lei ou ato normativo federal (art. 102, I, a).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Os governadores de estado e as mesas das assembleias legislativas devem demonstrar pertinência temática para propor ação direta de inconstitucionalidade.",
+    "comment": "**Certo.** São legitimados especiais, segundo a jurisprudência do STF.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A Mesa do Congresso Nacional está entre os legitimados para propor ação direta de inconstitucionalidade.",
+    "comment": "**Errado.** O art. 103 legitima as Mesas do Senado e da Câmara, mas não a do Congresso Nacional.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "D",
+    "text": "De acordo com o art. 103 da Constituição Federal, pode propor ação direta de inconstitucionalidade",
+    "options": [
+     "o Prefeito de capital de Estado.",
+     "a Mesa do Congresso Nacional.",
+     "o Advogado-Geral da União.",
+     "o Conselho Federal da Ordem dos Advogados do Brasil.",
+     "o Defensor Público-Geral Federal."
+    ],
+    "comment": "**Gabarito: D.** O art. 103 legitima o Conselho Federal da OAB. Prefeito, Mesa do Congresso, AGU e Defensor Público-Geral não estão no rol.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "Segundo a jurisprudência do STF, deve demonstrar pertinência temática para propor ação direta de inconstitucionalidade",
+    "options": [
+     "o Governador de Estado.",
+     "o Presidente da República.",
+     "o Procurador-Geral da República.",
+     "o partido político com representação no Congresso Nacional.",
+     "a Mesa da Câmara dos Deputados."
+    ],
+    "comment": "**Gabarito: A.** São legitimados especiais a Mesa de Assembleia Legislativa, o Governador e as confederações sindicais e entidades de classe nacionais.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "C",
+    "text": "A ação declaratória de constitucionalidade tem por objeto",
+    "options": [
+     "lei ou ato normativo federal, estadual ou municipal.",
+     "lei municipal em face da Constituição estadual.",
+     "lei ou ato normativo federal, exigindo-se a demonstração de controvérsia judicial relevante.",
+     "qualquer ato do Poder Público anterior à Constituição.",
+     "a omissão do legislador em regulamentar norma constitucional."
+    ],
+    "comment": "**Gabarito: C.** A ADC só alcança lei ou ato normativo federal e exige controvérsia judicial relevante (Lei 9.868/1999, art. 14, III).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "Sobre a arguição de descumprimento de preceito fundamental (ADPF), é correto afirmar que",
+    "options": [
+     "só pode ter por objeto lei federal posterior a 1988.",
+     "pode ser proposta por qualquer cidadão.",
+     "é cabível ainda que exista outro meio eficaz de sanar a lesividade.",
+     "é julgada pelo Superior Tribunal de Justiça.",
+     "pode ter por objeto ato do Poder Público municipal e norma anterior à Constituição de 1988."
+    ],
+    "comment": "**Gabarito: E.** A ADPF é subsidiária e alcança atos municipais e o direito pré-constitucional (Lei 9.882/1999).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "B",
+    "text": "Conforme o art. 97 da Constituição Federal, os tribunais somente poderão declarar a inconstitucionalidade de lei ou ato normativo do Poder Público pelo voto",
+    "options": [
+     "de dois terços de seus membros.",
+     "da maioria absoluta de seus membros ou dos membros do respectivo órgão especial.",
+     "da maioria dos presentes à sessão da turma.",
+     "unânime de seus membros.",
+     "de três quintos de seus membros, em dois turnos."
+    ],
+    "comment": "**Gabarito: B.** É a cláusula de reserva de plenário. A Súmula Vinculante 10 estende a regra à decisão de órgão fracionário que afasta a incidência da lei.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "D",
+    "text": "As decisões definitivas de mérito proferidas pelo STF em ação direta de inconstitucionalidade produzem eficácia contra todos e efeito vinculante em relação",
+    "options": [
+     "a todos os Poderes, inclusive ao Legislativo na função de legislar.",
+     "apenas às partes do processo.",
+     "somente ao Poder Judiciário federal.",
+     "apenas à administração pública federal.",
+     "aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal."
+    ],
+    "comment": "**Gabarito: D.** Art. 102, § 2º. O Legislativo, ao legislar, não fica vinculado.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "Constitui exemplo de controle preventivo de constitucionalidade",
+    "options": [
+     "o julgamento de ação direta de inconstitucionalidade pelo STF.",
+     "a suspensão, pelo Senado, de lei declarada inconstitucional pelo STF.",
+     "o veto do Presidente da República a projeto de lei por considerá-lo inconstitucional.",
+     "a declaração incidental de inconstitucionalidade por juiz de primeiro grau.",
+     "o julgamento de recurso extraordinário."
+    ],
+    "comment": "**Gabarito: C.** O veto jurídico (art. 66, § 1º) ocorre sobre projeto, antes de a lei existir. As demais alternativas são controle repressivo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "A inconstitucionalidade decorrente da edição de lei por ente federativo incompetente para legislar sobre a matéria é denominada",
+    "options": [
+     "formal orgânica.",
+     "material.",
+     "formal propriamente dita subjetiva.",
+     "por omissão parcial.",
+     "reflexa ou indireta."
+    ],
+    "comment": "**Gabarito: A.** A orgânica decorre da incompetência do ente. A formal propriamente dita refere-se ao processo legislativo (iniciativa, quórum).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "Por razões de segurança jurídica ou de excepcional interesse social, o STF poderá restringir os efeitos da declaração de inconstitucionalidade em ADI pelo voto de",
+    "options": [
+     "maioria absoluta de seus membros.",
+     "dois terços de seus membros.",
+     "três quintos de seus membros.",
+     "unanimidade de seus membros.",
+     "maioria simples dos presentes."
+    ],
+    "comment": "**Gabarito: B.** Lei 9.868/1999, art. 27: modulação por 2/3 (8 ministros).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "E",
+    "text": "No controle concentrado de constitucionalidade perante o STF,",
+    "options": [
+     "admite-se a desistência da ação a qualquer tempo.",
+     "cabe ação rescisória contra a decisão de mérito.",
+     "admite-se a intervenção de terceiros na forma do CPC.",
+     "o Advogado-Geral da União atua como fiscal da lei, sem defender a norma.",
+     "admite-se a manifestação de amicus curiae, a critério do relator."
+    ],
+    "comment": "**Gabarito: E.** Não há desistência, intervenção de terceiros nem rescisória. O AGU defende a norma; o PGR é ouvido. O relator pode admitir amicus curiae.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal de 1988, arts. 36, III, 49, V, 52, X, 62, § 5º, 66, § 1º, 97, 102, 103 e 125, § 2º; CPC, art. 949.",
+  "Lei 9.868/1999 (ADI, ADC e ADO) e Lei 9.882/1999 (ADPF).",
+  "Supremo Tribunal Federal: Súmula Vinculante 10; ADI 2 (não recepção); ADI 3.406 e 3.470 (efeitos do controle difuso).",
+  "Doutrina: Pedro Lenza, Direito constitucional; Gilmar Mendes e Paulo Branco, Curso de direito constitucional; Luís Roberto Barroso, O controle de constitucionalidade no direito brasileiro.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

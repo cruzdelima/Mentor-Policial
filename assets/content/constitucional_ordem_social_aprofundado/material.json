@@ -1,0 +1,451 @@
+{
+ "id": "dc-ordem-social-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DC",
+ "topicIds": [
+  "CBMPE26_TEN:ordem-social"
+ ],
+ "kind": "aprofundado",
+ "title": "Ordem social",
+ "subtitle": "Direito Constitucional · Título VIII da Constituição",
+ "minutes": 150,
+ "pdf": "constitucional_ordem_social_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "O Título VIII é longo, e a banca cobra **literalidade**: quem tem direito a quê, “independentemente de contribuição” ou não, percentuais e idades. Concentre-se nos pontos marcados como **pegadinha** e nas tabelas; são eles que viram alternativa."
+    },
+    {
+     "t": "h2",
+     "text": "1. Base e objetivo (art. 193)"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Texto da Constituição",
+     "text": "A ordem social tem como **base o primado do trabalho**, e como **objetivo o bem-estar e a justiça sociais**."
+    },
+    {
+     "t": "p",
+     "text": "Não confunda com a **ordem econômica** (art. 170), que é **fundada na valorização do trabalho humano e na livre iniciativa** e tem por fim assegurar a todos existência digna, conforme os ditames da justiça social."
+    },
+    {
+     "t": "h2",
+     "text": "2. Seguridade social (arts. 194 a 204)"
+    },
+    {
+     "t": "p",
+     "text": "A seguridade social é o **conjunto integrado** de ações de iniciativa dos **Poderes Públicos e da sociedade**, destinado a assegurar os direitos relativos à **saúde**, à **previdência** e à **assistência social**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Área",
+      "Quem tem direito",
+      "Contribuição"
+     ],
+     "widths": [
+      0.2,
+      0.44,
+      0.36
+     ],
+     "rows": [
+      [
+       "**Saúde**",
+       "**Todos** (direito de todos e dever do Estado)",
+       "**Independe** de contribuição"
+      ],
+      [
+       "**Previdência**",
+       "Os **segurados** e seus dependentes",
+       "**Contributiva** e de filiação **obrigatória**"
+      ],
+      [
+       "**Assistência social**",
+       "**Quem dela necessitar**",
+       "**Independe** de contribuição"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Objetivos da seguridade (art. 194, parágrafo único)",
+     "text": "I – **universalidade** da cobertura e do atendimento; II – **uniformidade e equivalência** dos benefícios e serviços às populações urbanas e rurais; III – **seletividade e distributividade** na prestação; IV – **irredutibilidade do valor** dos benefícios; V – **equidade** na forma de participação no custeio; VI – **diversidade da base de financiamento**; VII – caráter **democrático e descentralizado** da administração, com gestão **quadripartite** (trabalhadores, empregadores, aposentados e Governo)."
+    },
+    {
+     "t": "h3",
+     "text": "Saúde"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "“A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas (...) e ao acesso **universal e igualitário** às ações e serviços” (art. 196).",
+      "As ações e serviços de saúde são de **relevância pública** (art. 197).",
+      "**SUS** (art. 198): rede **regionalizada e hierarquizada**, com as diretrizes de **descentralização** (direção única em cada esfera), **atendimento integral** (prioridade para as atividades preventivas) e **participação da comunidade**.",
+      "A assistência à saúde é **livre à iniciativa privada**, que pode participar do SUS de forma **complementar**, com preferência para entidades **filantrópicas e sem fins lucrativos** (art. 199). É **vedada** a destinação de recursos públicos para auxílios ou subvenções a instituições privadas **com fins lucrativos**.",
+      "É vedada a **comercialização** de órgãos, tecidos, sangue e derivados (art. 199, § 4º)."
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "Previdência e assistência"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A previdência é organizada sob a forma de **regime geral**, de caráter **contributivo** e filiação **obrigatória**, observados critérios que preservem o **equilíbrio financeiro e atuarial** (art. 201).",
+      "Nenhum benefício que substitua o salário de contribuição ou o rendimento do trabalho terá valor mensal **inferior ao salário mínimo**.",
+      "A assistência social será prestada **a quem dela necessitar, independentemente de contribuição** (art. 203).",
+      "**Benefício de prestação continuada (BPC)**: garantia de **um salário mínimo** mensal à **pessoa com deficiência** e ao **idoso** que comprovem não possuir meios de prover à própria manutenção ou de tê-la provida por sua família (art. 203, V)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: quem contribui",
+     "text": "Só a **previdência** é contributiva. A banca escreve “a assistência social será prestada a quem dela necessitar, **mediante contribuição**” ou “a saúde é garantida aos **segurados**”. As duas estão erradas."
+    },
+    {
+     "t": "h2",
+     "text": "3. Educação (arts. 205 a 214)"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 205",
+     "text": "A educação, direito de todos e **dever do Estado e da família**, será promovida e incentivada com a **colaboração da sociedade**, visando ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "Obrigatoriedade (art. 208, I)",
+       "Educação básica **obrigatória e gratuita dos 4 aos 17 anos**, assegurada a oferta gratuita a quem não teve acesso na idade própria"
+      ],
+      [
+       "Creche e pré-escola (art. 208, IV)",
+       "Educação infantil às crianças **até 5 anos** de idade"
+      ],
+      [
+       "Direito subjetivo (art. 208, § 1º)",
+       "O acesso ao ensino obrigatório e gratuito é **direito público subjetivo**; o não oferecimento importa **responsabilidade da autoridade**"
+      ],
+      [
+       "Gratuidade (art. 206, IV)",
+       "Ensino público **gratuito** em estabelecimentos **oficiais** (SV 12: taxa de matrícula em universidade pública é inconstitucional)"
+      ],
+      [
+       "Universidades (art. 207)",
+       "**Autonomia** didático-científica, administrativa e de gestão financeira e patrimonial; indissociabilidade entre ensino, pesquisa e extensão"
+      ],
+      [
+       "Ensino religioso (art. 210, § 1º)",
+       "De **matrícula facultativa**, nos horários normais das escolas públicas de ensino fundamental (STF admitiu o modelo confessional, ADI 4.439)"
+      ],
+      [
+       "Vinculação de receita (art. 212)",
+       "A **União** aplica, no mínimo, **18%**; **Estados, DF e Municípios**, no mínimo, **25%** da receita de impostos, inclusive transferências"
+      ],
+      [
+       "Atuação prioritária (art. 211)",
+       "**Municípios**: ensino fundamental e educação infantil. **Estados e DF**: ensino fundamental e médio"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Princípios do ensino (art. 206): igualdade de condições de acesso e permanência; liberdade de aprender, ensinar, pesquisar; **pluralismo de ideias** e de concepções pedagógicas; gratuidade do ensino público; valorização dos profissionais; **gestão democrática** do ensino público; garantia de padrão de qualidade; piso salarial profissional nacional.",
+      "O ensino é **livre à iniciativa privada**, atendidas as normas gerais e mediante autorização e avaliação do Poder Público (art. 209)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Cultura, desporto, ciência e tecnologia"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Cultura** (arts. 215 e 216): o Estado garante o pleno exercício dos direitos culturais. O **patrimônio cultural** brasileiro é protegido por inventários, registros, vigilância, **tombamento** e desapropriação. Ficam **tombados** os documentos e sítios detentores de reminiscências históricas dos antigos **quilombos** (art. 216, § 5º).",
+      "**Desporto** (art. 217): dever do Estado fomentar práticas desportivas. O Judiciário **só admitirá** ações relativas à disciplina e às competições desportivas **após esgotarem-se as instâncias da Justiça Desportiva**, que tem prazo máximo de **60 dias** para a decisão final.",
+      "**Ciência, tecnologia e inovação** (arts. 218 a 219-B): o Estado promove e incentiva o desenvolvimento científico, a pesquisa e a capacitação tecnológica."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Comunicação social (arts. 220 a 224)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A manifestação do pensamento, a criação, a expressão e a informação **não sofrerão qualquer restrição**, observado o disposto na Constituição (art. 220).",
+      "**Nenhuma lei** conterá dispositivo que possa constituir **embaraço à plena liberdade de informação jornalística**. É **vedada toda e qualquer censura** de natureza política, ideológica e artística (art. 220, §§ 1º e 2º).",
+      "A publicação de veículo impresso de comunicação **independe de licença** de autoridade (art. 220, § 6º).",
+      "Os meios de comunicação social **não podem**, direta ou indiretamente, ser objeto de **monopólio ou oligopólio** (art. 220, § 5º).",
+      "A propriedade de empresa jornalística e de radiodifusão é privativa de **brasileiros natos ou naturalizados há mais de dez anos**, ou de pessoas jurídicas constituídas sob as leis brasileiras e com sede no País; pelo menos **70%** do capital total e votante deve pertencer, direta ou indiretamente, a brasileiros natos ou naturalizados há mais de dez anos (art. 222).",
+      "O STF declarou **não recepcionada** a Lei de Imprensa (ADPF 130) e afastou a exigência de **diploma** para jornalista (RE 511.961)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Meio ambiente (art. 225)"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Caput do art. 225",
+     "text": "Todos têm direito ao **meio ambiente ecologicamente equilibrado**, **bem de uso comum do povo** e essencial à sadia qualidade de vida, impondo-se ao **Poder Público e à coletividade** o dever de defendê-lo e preservá-lo para as **presentes e futuras gerações**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Exige-se, na forma da lei, **estudo prévio de impacto ambiental**, a que se dará **publicidade**, para instalação de obra ou atividade **potencialmente causadora de significativa degradação** (art. 225, § 1º, IV).",
+      "As condutas lesivas ao meio ambiente sujeitam os infratores, **pessoas físicas ou jurídicas**, a sanções **penais e administrativas**, independentemente da obrigação de **reparar os danos** (§ 3º). É a base constitucional da **responsabilidade penal da pessoa jurídica**.",
+      "São **patrimônio nacional** a **Floresta Amazônica** brasileira, a **Mata Atlântica**, a **Serra do Mar**, o **Pantanal Mato-Grossense** e a **Zona Costeira** (§ 4º). O Cerrado e a Caatinga **não** estão na lista.",
+      "As usinas que operem com **reator nuclear** devem ter sua localização definida em **lei federal** (§ 6º).",
+      "Não se consideram cruéis as práticas desportivas que utilizem animais, desde que sejam **manifestações culturais** registradas como patrimônio cultural, regulamentadas por lei que assegure o bem-estar dos animais (§ 7º, incluído pela EC 96/2017, após o STF julgar a vaquejada)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: bem de uso comum",
+     "text": "O meio ambiente é **bem de uso comum do povo**, não “bem da União” nem “bem dominical”. E o dever de preservá-lo é do **Poder Público e da coletividade**, não só do Estado."
+    },
+    {
+     "t": "h2",
+     "text": "7. Família, criança, adolescente, jovem e idoso (arts. 226 a 230)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A família, **base da sociedade**, tem **especial proteção do Estado**. O casamento é civil e **gratuita a celebração**; o casamento religioso tem efeito civil, nos termos da lei (art. 226).",
+      "É reconhecida a **união estável** entre o homem e a mulher como entidade familiar (§ 3º); o STF estendeu o reconhecimento à **união homoafetiva** (ADI 4.277 e ADPF 132).",
+      "O casamento civil **pode ser dissolvido pelo divórcio** (§ 6º, na redação da EC 66/2010, que **extinguiu** a exigência de separação prévia).",
+      "O **planejamento familiar** é **livre decisão do casal**, vedada qualquer forma coercitiva por instituições oficiais ou privadas (§ 7º).",
+      "O Estado cria mecanismos para **coibir a violência no âmbito das relações familiares** (§ 8º) — base da Lei Maria da Penha."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 227 — prioridade absoluta",
+     "text": "É dever da **família, da sociedade e do Estado** assegurar à **criança, ao adolescente e ao jovem**, com **absoluta prioridade**, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão. (O **jovem** foi incluído pela **EC 65/2010**.)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A lei punirá severamente o **abuso, a violência e a exploração sexual** da criança e do adolescente (art. 227, § 4º).",
+      "Os **filhos**, havidos ou não da relação do casamento, ou por adoção, terão os **mesmos direitos e qualificações**, proibidas designações discriminatórias (art. 227, § 6º).",
+      "Idade mínima para o trabalho: **16 anos**, salvo na condição de **aprendiz, a partir de 14** (art. 7º, XXXIII, aplicado no art. 227, § 3º).",
+      "São **penalmente inimputáveis** os **menores de dezoito anos**, sujeitos às normas da legislação especial (art. 228).",
+      "Os pais têm o dever de assistir, criar e educar os filhos menores, e os filhos maiores têm o dever de ajudar e amparar os pais na velhice, carência ou enfermidade (art. 229).",
+      "**Idosos** (art. 230): amparo pela família, sociedade e Estado; os programas de amparo serão executados **preferencialmente em seus lares**; aos **maiores de 65 anos** é garantida a **gratuidade dos transportes coletivos urbanos**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "8. Indígenas (arts. 231 e 232)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "São reconhecidos aos índios sua organização social, costumes, línguas, crenças e tradições, e os **direitos originários** sobre as terras que **tradicionalmente ocupam**, competindo à **União** demarcá-las, protegê-las e fazer respeitar todos os seus bens.",
+      "As terras tradicionalmente ocupadas pelos índios são **bens da União** (art. 20, XI), destinam-se a sua **posse permanente**, cabendo-lhes o **usufruto exclusivo** das riquezas do solo, dos rios e dos lagos nelas existentes.",
+      "São **inalienáveis e indisponíveis**, e os direitos sobre elas, **imprescritíveis** (§ 4º).",
+      "É **vedada a remoção** dos grupos indígenas de suas terras, salvo, **ad referendum do Congresso Nacional**, em caso de **catástrofe ou epidemia** que ponha em risco sua população, ou no interesse da soberania do País, **após deliberação do Congresso**, garantido o **retorno imediato** logo que cesse o risco (§ 5º).",
+      "O aproveitamento dos recursos hídricos e a lavra de riquezas minerais em terras indígenas dependem de **autorização do Congresso Nacional**, ouvidas as comunidades afetadas (§ 3º).",
+      "Os índios, suas comunidades e organizações são **partes legítimas para ingressar em juízo** em defesa de seus direitos, intervindo o **Ministério Público** em todos os atos do processo (art. 232).",
+      "Em 2023, o STF rejeitou a tese do **marco temporal** (RE 1.017.365, Tema 1.031). O assunto segue em debate com a Lei 14.701/2023."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "9. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Seguridade**: saúde e assistência **independem** de contribuição; previdência é **contributiva**.",
+      "**Objetivos** do art. 194 (universalidade, seletividade, irredutibilidade, gestão quadripartite).",
+      "**Educação**: 4 a 17 anos; 18% União, 25% demais entes; ensino religioso facultativo.",
+      "**Desporto**: esgotar a Justiça Desportiva; 60 dias.",
+      "**Comunicação**: 10 anos e 70% de capital de brasileiros; vedação de censura.",
+      "**Meio ambiente**: bem de uso comum; EIA; patrimônio nacional (lista fechada); responsabilidade penal da pessoa jurídica.",
+      "**Família e idosos**: divórcio direto; prioridade absoluta; inimputabilidade aos 18; transporte gratuito aos 65.",
+      "**Indígenas**: bens da União, posse permanente, usufruto exclusivo, remoção só excepcional."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A ordem social tem como base o primado do trabalho e como objetivo o bem-estar e a justiça sociais.",
+    "comment": "**Certo.** Art. 193 da Constituição.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A assistência social será prestada a quem dela necessitar, mediante contribuição à seguridade social.",
+    "comment": "**Errado.** A assistência social independe de contribuição (art. 203). Só a previdência é contributiva.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A saúde é direito de todos e dever do Estado, garantido mediante acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação.",
+    "comment": "**Certo.** Art. 196.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As instituições privadas com fins lucrativos podem receber recursos públicos para auxílios ou subvenções, desde que participem do SUS.",
+    "comment": "**Errado.** É vedada a destinação de recursos públicos para auxílios ou subvenções às instituições privadas com fins lucrativos (art. 199, § 2º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A Constituição garante um salário mínimo de benefício mensal à pessoa com deficiência e ao idoso que comprovem não possuir meios de prover a própria manutenção ou de tê-la provida por sua família.",
+    "comment": "**Certo.** É o benefício de prestação continuada (art. 203, V).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A educação básica é obrigatória e gratuita dos seis aos quatorze anos de idade.",
+    "comment": "**Errado.** Desde a EC 59/2009, a educação básica é obrigatória e gratuita dos 4 aos 17 anos (art. 208, I).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A União aplicará, anualmente, nunca menos de dezoito por cento, e os estados, o Distrito Federal e os municípios, vinte e cinco por cento, no mínimo, da receita resultante de impostos na manutenção e desenvolvimento do ensino.",
+    "comment": "**Certo.** Art. 212.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O Poder Judiciário pode admitir ações relativas à disciplina e às competições desportivas independentemente do esgotamento das instâncias da Justiça Desportiva.",
+    "comment": "**Errado.** O Judiciário só admite essas ações após esgotadas as instâncias da Justiça Desportiva (art. 217, § 1º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "É vedada toda e qualquer censura de natureza política, ideológica e artística.",
+    "comment": "**Certo.** Art. 220, § 2º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A Floresta Amazônica, a Mata Atlântica, o Cerrado e a Caatinga são patrimônio nacional, nos termos do art. 225, § 4º, da Constituição.",
+    "comment": "**Errado.** A lista é: Floresta Amazônica, Mata Atlântica, Serra do Mar, Pantanal Mato-Grossense e Zona Costeira. Cerrado e Caatinga não constam.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.",
+    "comment": "**Certo.** Art. 225, § 3º, base da responsabilidade penal da pessoa jurídica.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "O meio ambiente ecologicamente equilibrado é bem da União, cabendo exclusivamente ao poder público o dever de defendê-lo.",
+    "comment": "**Errado.** É bem de uso comum do povo, e o dever de defendê-lo cabe ao Poder Público e à coletividade.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Segundo a Constituição, o casamento civil pode ser dissolvido pelo divórcio, sem exigência de prévia separação judicial ou de prazo.",
+    "comment": "**Certo.** Redação dada pela EC 66/2010 ao art. 226, § 6º.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "O planejamento familiar é de livre decisão do casal, cabendo às instituições oficiais adotar medidas coercitivas quando necessário ao controle demográfico.",
+    "comment": "**Errado.** É vedada qualquer forma coercitiva por instituições oficiais ou privadas (art. 226, § 7º).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "É dever da família, da sociedade e do Estado assegurar à criança, ao adolescente e ao jovem, com absoluta prioridade, o direito à vida, à saúde e à educação, entre outros.",
+    "comment": "**Certo.** Art. 227, caput, com a inclusão do jovem pela EC 65/2010.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "São penalmente inimputáveis os menores de dezesseis anos, sujeitos às normas da legislação especial.",
+    "comment": "**Errado.** A inimputabilidade alcança os menores de dezoito anos (art. 228).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Aos maiores de sessenta e cinco anos é garantida a gratuidade dos transportes coletivos urbanos.",
+    "comment": "**Certo.** Art. 230, § 2º.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "As terras tradicionalmente ocupadas pelos índios são bens dos estados em que se localizam, cabendo-lhes a demarcação.",
+    "comment": "**Errado.** São bens da União (art. 20, XI), e compete à União demarcá-las (art. 231).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "É vedada a remoção dos grupos indígenas de suas terras, salvo, ad referendum do Congresso Nacional, em caso de catástrofe ou epidemia que ponha em risco sua população, garantido o retorno imediato logo que cesse o risco.",
+    "comment": "**Certo.** Art. 231, § 5º, que também admite a remoção no interesse da soberania do País, após deliberação do Congresso.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "A propriedade de empresa jornalística é privativa de brasileiros natos.",
+    "comment": "**Errado.** Também pode pertencer a naturalizados há mais de dez anos ou a pessoas jurídicas constituídas sob as leis brasileiras e com sede no País (art. 222).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal de 1988, arts. 7º, XXXIII, 20, XI, 170, 193 a 232; Emendas Constitucionais 59/2009, 65/2010, 66/2010 e 96/2017.",
+  "Supremo Tribunal Federal: Súmula Vinculante 12; ADI 4.439 (ensino religioso); ADPF 130 (Lei de Imprensa); RE 511.961 (diploma de jornalista); ADI 4.277 e ADPF 132 (união homoafetiva); RE 1.017.365 (marco temporal).",
+  "Doutrina: Pedro Lenza, Direito constitucional; Alexandre de Moraes, Direito constitucional.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

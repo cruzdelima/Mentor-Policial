@@ -1,0 +1,465 @@
+{
+ "id": "dc-teoria-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DC",
+ "topicIds": [
+  "CBMPE26_TEN:teoria-da-constituicao-conceito-classificacao-e"
+ ],
+ "kind": "resumo",
+ "title": "Teoria da Constituição: conceito, classificação e estrutura",
+ "subtitle": "Direito Constitucional · Teoria da Constituição",
+ "minutes": 40,
+ "pdf": "constitucional_teoria.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Autor × concepção**, a **classificação da CF/88**, os **elementos** de José Afonso da Silva e a **estrutura** (preâmbulo sem força normativa; ADCT com força normativa)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Constitucional, o AOCP cobra sobretudo a **letra da Constituição**: as alternativas reproduzem artigos com **uma palavra trocada** (prazo, quórum, competência, “salvo”/“inclusive”). É frequente o comando “**de acordo com a Constituição Federal**, assinale a alternativa correta” e também “assinale a alternativa **incorreta**”. Jurisprudência aparece menos que no Cebraspe, mas súmulas vinculantes conhecidas caem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Concepções de Constituição"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Sentido",
+      "Autor",
+      "Palavra-chave"
+     ],
+     "widths": [
+      0.22,
+      0.26,
+      0.52
+     ],
+     "rows": [
+      [
+       "Sociológico",
+       "Lassalle",
+       "Soma dos **fatores reais de poder**; texto sem eles é **folha de papel**"
+      ],
+      [
+       "Político",
+       "Carl Schmitt",
+       "**Decisão política fundamental**; Constituição × leis constitucionais"
+      ],
+      [
+       "Jurídico",
+       "Hans Kelsen",
+       "**Norma pura**; **norma hipotética fundamental** (lógico-jurídico); norma positiva suprema (jurídico-positivo)"
+      ],
+      [
+       "Culturalista",
+       "Meirelles Teixeira",
+       "**Constituição total**: produto e condicionante da cultura"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "**Konrad Hesse** (força normativa da Constituição) respondeu a Lassalle: o texto também transforma a realidade."
+    },
+    {
+     "t": "h2",
+     "text": "2. Classificações"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Critério",
+      "Tipos"
+     ],
+     "widths": [
+      0.28,
+      0.72
+     ],
+     "rows": [
+      [
+       "Origem",
+       "**Promulgada** (povo) · **outorgada** (imposta) · **cesarista** (imposta + referendo) · **pactuada** (pacto entre forças)"
+      ],
+      [
+       "Forma",
+       "**Escrita** · **não escrita** (costumeira)"
+      ],
+      [
+       "Elaboração",
+       "**Dogmática** (de uma vez) · **histórica** (lenta, pelos costumes)"
+      ],
+      [
+       "Estabilidade",
+       "**Rígida** (processo mais difícil) · **flexível** (como lei comum) · **semirrígida** (1824) · imutável · super-rígida"
+      ],
+      [
+       "Extensão",
+       "**Analítica** (longa) · **sintética** (concisa, EUA)"
+      ],
+      [
+       "Conteúdo",
+       "**Material** (assunto constitucional) · **formal** (tudo o que está no texto)"
+      ],
+      [
+       "Finalidade",
+       "**Garantia** · **balanço** · **dirigente** (programas para o Estado)"
+      ],
+      [
+       "Loewenstein",
+       "**Normativa** (roupa sob medida) · **nominal** (roupa larga) · **semântica** (disfarce)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "CF/88",
+     "text": "Promulgada, escrita, codificada, dogmática, **rígida** (super-rígida para alguns), **formal**, **analítica**, **dirigente**, **eclética**."
+    },
+    {
+     "t": "h2",
+     "text": "3. Histórico"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ano",
+      "Origem",
+      "Marca"
+     ],
+     "widths": [
+      0.14,
+      0.2,
+      0.66
+     ],
+     "rows": [
+      [
+       "1824",
+       "Outorgada",
+       "Império; Poder Moderador; semirrígida"
+      ],
+      [
+       "1891",
+       "Promulgada",
+       "1ª republicana e federativa; controle difuso"
+      ],
+      [
+       "1934",
+       "Promulgada",
+       "1ª social; voto feminino; mandado de segurança"
+      ],
+      [
+       "1937",
+       "Outorgada",
+       "Estado Novo; “Polaca”"
+      ],
+      [
+       "1946",
+       "Promulgada",
+       "Redemocratização"
+      ],
+      [
+       "1967/69",
+       "Outorgada",
+       "Regime militar; EC 1/1969"
+      ],
+      [
+       "1988",
+       "Promulgada",
+       "Constituição Cidadã"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Elementos e estrutura"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Elemento",
+      "Exemplos"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Orgânicos",
+       "Organização do Estado e dos Poderes"
+      ],
+      [
+       "Limitativos",
+       "Direitos e garantias **individuais**"
+      ],
+      [
+       "Socioideológicos",
+       "Direitos **sociais**; ordem econômica e social"
+      ],
+      [
+       "Estabilização constitucional",
+       "Controle de constitucionalidade, intervenção, estado de defesa e de sítio"
+      ],
+      [
+       "Formais de aplicabilidade",
+       "**Preâmbulo**, ADCT, art. 5º, § 1º"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Preâmbulo**: sem força normativa (ADI 2.076); vetor de interpretação.",
+      "**Parte dogmática**: arts. 1º a 250, em **nove títulos**.",
+      "**ADCT**: força normativa e mesma hierarquia; alterável por emenda.",
+      "Não há hierarquia entre normas constitucionais originárias (unidade da Constituição)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Lassalle = **fatores reais de poder** / folha de papel.",
+      "Schmitt = **decisão política fundamental**.",
+      "Kelsen = **norma pura** / norma hipotética fundamental.",
+      "Hesse = **força normativa** da Constituição.",
+      "Cesarista = elaborada pelo governante e **referendada** pelo povo.",
+      "**Rígida** não é imutável: a CF/88 admite emenda (art. 60).",
+      "**Formal**: tudo o que está no texto é constitucional.",
+      "Direitos **sociais** = elementos **socioideológicos**.",
+      "Preâmbulo **sem** força normativa; ADCT **com** força normativa.",
+      "1934: primeira **social**; 1891: primeira **republicana**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "TEORIA DA CONSTITUIÇÃO",
+  "rootSub": "conceito · classificação · estrutura",
+  "left": [
+   {
+    "label": "Concepções",
+    "items": [
+     "Lassalle: fatores reais de poder",
+     "Schmitt: decisão política",
+     "Kelsen: norma pura"
+    ]
+   },
+   {
+    "label": "Origem",
+    "items": [
+     "Promulgada · outorgada",
+     "Cesarista: com referendo",
+     "Pactuada"
+    ]
+   },
+   {
+    "label": "Estabilidade",
+    "items": [
+     "Rígida · flexível",
+     "Semirrígida: 1824",
+     "Super-rígida: cláusulas pétreas"
+    ]
+   },
+   {
+    "label": "Outros critérios",
+    "items": [
+     "Analítica · sintética",
+     "Material · formal",
+     "Dirigente · garantia"
+    ]
+   },
+   {
+    "label": "CF/88",
+    "items": [
+     "Promulgada, escrita, dogmática",
+     "Rígida, formal, analítica",
+     "Dirigente e eclética"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Histórico",
+    "items": [
+     "1824 Império · 1891 República",
+     "1934 social · 1937 Polaca",
+     "1946 · 1967 · 1988"
+    ]
+   },
+   {
+    "label": "Elementos",
+    "items": [
+     "Orgânicos · limitativos",
+     "Socioideológicos",
+     "Estabilização · aplicabilidade"
+    ]
+   },
+   {
+    "label": "Estrutura",
+    "items": [
+     "Preâmbulo sem força normativa",
+     "Parte dogmática: 9 títulos",
+     "ADCT com força normativa"
+    ]
+   },
+   {
+    "label": "Loewenstein",
+    "items": [
+     "Normativa",
+     "Nominal",
+     "Semântica"
+    ]
+   },
+   {
+    "label": "Supremacia",
+    "items": [
+     "Material e formal",
+     "Formal vem da rigidez",
+     "Bloco de constitucionalidade"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A concepção sociológica de Constituição, associada a Ferdinand Lassalle, identifica a Constituição real com os fatores reais de poder.",
+    "comment": "**Certo.** Lassalle chamava o texto que não reflete esses fatores de folha de papel.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Para Carl Schmitt, a Constituição é norma pura, situada no topo da pirâmide normativa.",
+    "comment": "**Errado.** Essa é a concepção jurídica de Kelsen. Para Schmitt, a Constituição é a decisão política fundamental.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A Constituição Federal de 1988 é promulgada, escrita, dogmática, rígida e analítica.",
+    "comment": "**Certo.** É a classificação usual da CF/88.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Constituição flexível é aquela que exige, para sua alteração, procedimento mais solene e dificultoso que o das leis ordinárias.",
+    "comment": "**Errado.** Essa é a rígida. A flexível é alterada pelo mesmo processo das leis comuns.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A Constituição de 1824 é exemplo de constituição semirrígida.",
+    "comment": "**Certo.** Só parte do seu texto exigia processo especial de reforma (art. 178).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "A expressão “norma hipotética fundamental” está associada à concepção",
+    "options": [
+     "jurídica, de Hans Kelsen.",
+     "sociológica, de Ferdinand Lassalle.",
+     "política, de Carl Schmitt.",
+     "culturalista, de Meirelles Teixeira.",
+     "normativa, de Konrad Hesse."
+    ],
+    "comment": "**Gabarito: A.** Kelsen, no sentido lógico-jurídico, trata a Constituição como norma hipotética fundamental, pressuposta.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "A Constituição de 1824 é citada pela doutrina como exemplo de constituição",
+    "options": [
+     "promulgada e rígida.",
+     "cesarista e flexível.",
+     "outorgada e imutável.",
+     "outorgada e semirrígida.",
+     "promulgada e semirrígida."
+    ],
+    "comment": "**Gabarito: D.** A Carta do Império foi outorgada por D. Pedro I e era semirrígida: só parte do texto (art. 178) exigia processo especial de reforma.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "B",
+    "text": "Na classificação ontológica de Karl Loewenstein, a constituição que apenas formaliza e legitima a situação de quem já detém o poder é a",
+    "options": [
+     "normativa.",
+     "semântica.",
+     "nominal.",
+     "dirigente.",
+     "balanço."
+    ],
+    "comment": "**Gabarito: B.** Semântica = disfarce do poder. Normativa = efetivamente regula o poder; nominal = ainda não corresponde à realidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "C",
+    "text": "São elementos formais de aplicabilidade da Constituição Federal de 1988:",
+    "options": [
+     "os direitos e garantias individuais.",
+     "as normas sobre intervenção federal e estado de sítio.",
+     "o preâmbulo e o Ato das Disposições Constitucionais Transitórias.",
+     "as normas sobre a organização dos Poderes.",
+     "as normas da ordem econômica e da ordem social."
+    ],
+    "comment": "**Gabarito: C.** Os elementos formais de aplicabilidade são as regras de aplicação da Constituição: preâmbulo, ADCT e o art. 5º, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "E",
+    "text": "A Constituição Federal de 1988 é considerada dirigente porque",
+    "options": [
+     "foi imposta pelo governante.",
+     "admite alteração por lei ordinária.",
+     "é formada por vários documentos esparsos.",
+     "reúne apenas normas de organização do Estado.",
+     "estabelece programas e metas a serem cumpridos pelo Estado."
+    ],
+    "comment": "**Gabarito: E.** Constituição dirigente é a que traça programas para o Estado, por meio de normas programáticas (ex.: arts. 3º, 196, 205).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal de 1988; STF, ADI 2.076; José Afonso da Silva, Curso de direito constitucional positivo.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

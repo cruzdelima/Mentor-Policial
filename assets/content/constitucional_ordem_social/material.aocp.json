@@ -1,0 +1,381 @@
+{
+ "id": "dc-ordem-social-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DC",
+ "topicIds": [
+  "CBMPE26_TEN:ordem-social"
+ ],
+ "kind": "resumo",
+ "title": "Ordem social",
+ "subtitle": "Direito Constitucional · Título VIII da Constituição",
+ "minutes": 40,
+ "pdf": "constitucional_ordem_social.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Literalidade: quem tem direito, se depende de contribuição, **percentuais**, **idades** e **listas fechadas**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Constitucional, o AOCP cobra sobretudo a **letra da Constituição**: as alternativas reproduzem artigos com **uma palavra trocada** (prazo, quórum, competência, “salvo”/“inclusive”). É frequente o comando “**de acordo com a Constituição Federal**, assinale a alternativa correta” e também “assinale a alternativa **incorreta**”. Jurisprudência aparece menos que no Cebraspe, mas súmulas vinculantes conhecidas caem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Seguridade social"
+    },
+    {
+     "t": "p",
+     "text": "**Base** da ordem social: primado do trabalho. **Objetivo**: bem-estar e justiça sociais (art. 193)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Área",
+      "Para quem",
+      "Contribuição"
+     ],
+     "widths": [
+      0.24,
+      0.46,
+      0.3
+     ],
+     "rows": [
+      [
+       "Saúde",
+       "**Todos**; acesso universal e igualitário",
+       "**Não**"
+      ],
+      [
+       "Previdência",
+       "Segurados (regime geral, filiação obrigatória)",
+       "**Sim**"
+      ],
+      [
+       "Assistência",
+       "**Quem dela necessitar**; BPC de 1 salário mínimo a PcD e idoso sem meios",
+       "**Não**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Objetivos (art. 194): universalidade; uniformidade urbano/rural; seletividade e distributividade; irredutibilidade; equidade no custeio; diversidade do financiamento; gestão **quadripartite**.",
+      "SUS: descentralização, atendimento integral, participação da comunidade. Iniciativa privada **complementar**; sem subvenção a quem tem fins lucrativos."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Educação, cultura e desporto"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.34,
+      0.66
+     ],
+     "rows": [
+      [
+       "Educação obrigatória",
+       "**4 a 17 anos**, gratuita; direito público subjetivo"
+      ],
+      [
+       "Mínimo em ensino",
+       "União **18%**; Estados, DF e Municípios **25%** dos impostos"
+      ],
+      [
+       "Ensino religioso",
+       "**Matrícula facultativa** no fundamental público"
+      ],
+      [
+       "Universidades",
+       "Autonomia; ensino, pesquisa e extensão indissociáveis"
+      ],
+      [
+       "Desporto",
+       "Esgotar a **Justiça Desportiva** (decisão em **60 dias**)"
+      ],
+      [
+       "Quilombos",
+       "Documentos e sítios **tombados** pela Constituição"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Comunicação e meio ambiente"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Vedada toda censura** política, ideológica e artística; impresso independe de licença; sem monopólio ou oligopólio.",
+      "Empresa jornalística: **brasileiros natos** ou **naturalizados há mais de 10 anos**; **70%** do capital com eles.",
+      "Meio ambiente: **bem de uso comum do povo**; dever do **Poder Público e da coletividade**; presentes e futuras gerações.",
+      "**EIA** prévio, com publicidade, para atividade de significativa degradação.",
+      "Pessoa **física ou jurídica**: sanções **penais e administrativas** + reparação.",
+      "Patrimônio nacional: **Amazônia, Mata Atlântica, Serra do Mar, Pantanal, Zona Costeira**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Família, criança, idoso e indígenas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Casamento civil, celebração **gratuita**; união estável; **divórcio direto** (EC 66/2010); planejamento familiar **livre**, sem coerção.",
+      "**Prioridade absoluta** à criança, ao adolescente e ao **jovem** (EC 65/2010); dever da família, sociedade e Estado.",
+      "Inimputáveis: **menores de 18**. Trabalho: **16**, aprendiz a partir de **14**.",
+      "Idoso: amparo preferencialmente **no lar**; **65+** transporte coletivo urbano gratuito.",
+      "Terras indígenas: **bens da União**, **posse permanente**, **usufruto exclusivo**, inalienáveis e imprescritíveis; remoção só em catástrofe, epidemia ou soberania, com o Congresso; índios podem ir a juízo, com o **MP** intervindo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Saúde e assistência: **sem** contribuição. Previdência: **com**.",
+      "BPC: **1 salário mínimo** a PcD e idoso sem meios.",
+      "Educação obrigatória: **4 a 17 anos**.",
+      "Ensino: União **18%**, demais **25%**.",
+      "Justiça Desportiva primeiro; **60 dias**.",
+      "Imprensa: **10 anos** e **70%**.",
+      "Meio ambiente: bem de **uso comum do povo**.",
+      "Patrimônio nacional: lista **fechada** (sem Cerrado e Caatinga).",
+      "Inimputabilidade: **menores de 18**.",
+      "Transporte gratuito: **maiores de 65**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ORDEM SOCIAL",
+  "rootSub": "CF/88 · arts. 193 a 232",
+  "left": [
+   {
+    "label": "Base e objetivo",
+    "items": [
+     "Primado do trabalho",
+     "Bem-estar e justiça sociais"
+    ]
+   },
+   {
+    "label": "Seguridade",
+    "items": [
+     "Saúde: todos, sem contribuição",
+     "Previdência: contributiva",
+     "Assistência: quem precisar"
+    ]
+   },
+   {
+    "label": "SUS",
+    "items": [
+     "Descentralização",
+     "Atendimento integral",
+     "Participação da comunidade"
+    ]
+   },
+   {
+    "label": "Educação",
+    "items": [
+     "Obrigatória dos 4 aos 17",
+     "União 18%, demais 25%",
+     "Religioso facultativo"
+    ]
+   },
+   {
+    "label": "Cultura e desporto",
+    "items": [
+     "Quilombos tombados",
+     "Justiça Desportiva primeiro",
+     "Decisão em 60 dias"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Comunicação",
+    "items": [
+     "Vedada a censura",
+     "Sem monopólio",
+     "Natos ou naturalizados há 10 anos"
+    ]
+   },
+   {
+    "label": "Meio ambiente",
+    "items": [
+     "Bem de uso comum do povo",
+     "Estudo prévio de impacto",
+     "Pessoa jurídica responde"
+    ]
+   },
+   {
+    "label": "Família",
+    "items": [
+     "Divórcio direto",
+     "Planejamento livre",
+     "Coibir violência doméstica"
+    ]
+   },
+   {
+    "label": "Criança e idoso",
+    "items": [
+     "Prioridade absoluta",
+     "Inimputável até 18",
+     "Transporte grátis aos 65"
+    ]
+   },
+   {
+    "label": "Indígenas",
+    "items": [
+     "Terras: bens da União",
+     "Posse e usufruto exclusivo",
+     "Remoção só excepcional"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A saúde e a assistência social independem de contribuição, ao passo que a previdência social tem caráter contributivo.",
+    "comment": "**Certo.** Arts. 196, 201 e 203.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A ordem social tem como base a livre iniciativa e como objetivo a existência digna.",
+    "comment": "**Errado.** Essa é a ordem econômica (art. 170). A ordem social tem base no primado do trabalho e objetivo de bem-estar e justiça sociais.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A participação de instituições privadas no Sistema Único de Saúde ocorre de forma complementar, com preferência para as entidades filantrópicas e as sem fins lucrativos.",
+    "comment": "**Certo.** Art. 199, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O ensino religioso é disciplina de matrícula obrigatória nas escolas públicas de ensino fundamental.",
+    "comment": "**Errado.** A matrícula é facultativa (art. 210, § 1º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A educação básica é obrigatória e gratuita dos quatro aos dezessete anos de idade.",
+    "comment": "**Certo.** Art. 208, I.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "A saúde, segundo a Constituição Federal, é",
+    "options": [
+     "direito dos segurados da previdência.",
+     "dever exclusivo da família.",
+     "serviço público prestado somente mediante contribuição.",
+     "direito de todos e dever do Estado, garantido mediante acesso universal e igualitário.",
+     "atividade vedada à iniciativa privada."
+    ],
+    "comment": "**Gabarito: D.** Art. 196. A iniciativa privada pode atuar na saúde e participar do SUS de forma complementar (art. 199).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "A educação básica obrigatória e gratuita abrange, segundo a Constituição, a faixa etária",
+    "options": [
+     "dos 4 aos 17 anos.",
+     "dos 6 aos 14 anos.",
+     "dos 7 aos 15 anos.",
+     "dos 0 aos 5 anos.",
+     "dos 6 aos 18 anos."
+    ],
+    "comment": "**Gabarito: A.** Art. 208, I, com redação da EC 59/2009.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "Aos maiores de sessenta e cinco anos, a Constituição Federal garante",
+    "options": [
+     "aposentadoria integral automática.",
+     "isenção de imposto de renda.",
+     "gratuidade dos transportes coletivos urbanos.",
+     "prioridade absoluta, nos mesmos termos da criança.",
+     "assistência exclusivamente em instituições de longa permanência."
+    ],
+    "comment": "**Gabarito: C.** Art. 230, § 2º. Os programas de amparo aos idosos são executados preferencialmente em seus lares.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "É vedada, segundo o art. 220 da Constituição,",
+    "options": [
+     "a publicação de veículo impresso sem licença da autoridade.",
+     "a propriedade de emissora de rádio por pessoa jurídica.",
+     "a manifestação de pensamento anônima ou identificada.",
+     "a regulação da propaganda de bebidas alcoólicas.",
+     "toda e qualquer censura de natureza política, ideológica e artística."
+    ],
+    "comment": "**Gabarito: E.** O veículo impresso independe de licença (§ 6º); a propaganda de tabaco e bebidas pode sofrer restrições legais (§ 4º).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "O planejamento familiar, segundo a Constituição Federal,",
+    "options": [
+     "depende de autorização do Poder Público.",
+     "é livre decisão do casal, vedada qualquer forma coercitiva por parte de instituições oficiais ou privadas.",
+     "é definido por lei federal, com metas demográficas.",
+     "é de competência exclusiva dos Municípios.",
+     "exige consentimento do Ministério Público."
+    ],
+    "comment": "**Gabarito: B.** Art. 226, § 7º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal de 1988, arts. 193 a 232.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

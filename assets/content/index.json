@@ -1,5 +1,5 @@
 {
- "version": "2026.11.4",
+ "version": "2026.11.5",
  "materials": [
   {
    "id": "lp-ortografia-02",
@@ -1473,6 +1473,272 @@
    ],
    "kind": "resumo",
    "minutes": 35,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dc-teoria-02",
+   "folder": "constitucional_teoria_aprofundado",
+   "title": "Teoria da Constituição: conceito, classificação e estrutura",
+   "subtitle": "Direito Constitucional · Teoria da Constituição",
+   "subjectId": "DC",
+   "topicIds": [
+    "CBMPE26_TEN:teoria-da-constituicao-conceito-classificacao-e"
+   ],
+   "kind": "aprofundado",
+   "minutes": 150,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dc-teoria-01",
+   "folder": "constitucional_teoria",
+   "title": "Teoria da Constituição: conceito, classificação e estrutura",
+   "subtitle": "Direito Constitucional · Teoria da Constituição",
+   "subjectId": "DC",
+   "topicIds": [
+    "CBMPE26_TEN:teoria-da-constituicao-conceito-classificacao-e"
+   ],
+   "kind": "resumo",
+   "minutes": 40,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dc-constituinte-02",
+   "folder": "constitucional_constituinte_aprofundado",
+   "title": "Poder constituinte e mutação constitucional",
+   "subtitle": "Direito Constitucional · Poder constituinte",
+   "subjectId": "DC",
+   "topicIds": [
+    "CBMPE26_TEN:poder-constituinte-e-mutacao-constitucional"
+   ],
+   "kind": "aprofundado",
+   "minutes": 150,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dc-constituinte-01",
+   "folder": "constitucional_constituinte",
+   "title": "Poder constituinte e mutação constitucional",
+   "subtitle": "Direito Constitucional · Poder constituinte",
+   "subjectId": "DC",
+   "topicIds": [
+    "CBMPE26_TEN:poder-constituinte-e-mutacao-constitucional"
+   ],
+   "kind": "resumo",
+   "minutes": 40,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dc-eficacia-02",
+   "folder": "constitucional_eficacia_aprofundado",
+   "title": "Eficácia e aplicabilidade das normas constitucionais",
+   "subtitle": "Direito Constitucional · Aplicabilidade das normas",
+   "subjectId": "DC",
+   "topicIds": [
+    "CBMPE26_TEN:eficacia-e-aplicabilidade-das-normas-constitucio"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dc-eficacia-01",
+   "folder": "constitucional_eficacia",
+   "title": "Eficácia e aplicabilidade das normas constitucionais",
+   "subtitle": "Direito Constitucional · Aplicabilidade das normas",
+   "subjectId": "DC",
+   "topicIds": [
+    "CBMPE26_TEN:eficacia-e-aplicabilidade-das-normas-constitucio"
+   ],
+   "kind": "resumo",
+   "minutes": 35,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dc-controle-02",
+   "folder": "constitucional_controle_aprofundado",
+   "title": "Controle de constitucionalidade",
+   "subtitle": "Direito Constitucional · Controle de constitucionalidade",
+   "subjectId": "DC",
+   "topicIds": [
+    "CBMPE26_TEN:controle-de-constitucionalidade"
+   ],
+   "kind": "aprofundado",
+   "minutes": 180,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dc-controle-01",
+   "folder": "constitucional_controle",
+   "title": "Controle de constitucionalidade",
+   "subtitle": "Direito Constitucional · Controle de constitucionalidade",
+   "subjectId": "DC",
+   "topicIds": [
+    "CBMPE26_TEN:controle-de-constitucionalidade"
+   ],
+   "kind": "resumo",
+   "minutes": 45,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dc-ordem-social-02",
+   "folder": "constitucional_ordem_social_aprofundado",
+   "title": "Ordem social",
+   "subtitle": "Direito Constitucional · Título VIII da Constituição",
+   "subjectId": "DC",
+   "topicIds": [
+    "CBMPE26_TEN:ordem-social"
+   ],
+   "kind": "aprofundado",
+   "minutes": 150,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dc-ordem-social-01",
+   "folder": "constitucional_ordem_social",
+   "title": "Ordem social",
+   "subtitle": "Direito Constitucional · Título VIII da Constituição",
+   "subjectId": "DC",
+   "topicIds": [
+    "CBMPE26_TEN:ordem-social"
+   ],
+   "kind": "resumo",
+   "minutes": 40,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dc-ce-pe-02",
+   "folder": "constitucional_ce_pe_aprofundado",
+   "title": "Constituição do Estado de Pernambuco",
+   "subtitle": "Direito Constitucional · Constituição estadual",
+   "subjectId": "DC",
+   "topicIds": [
+    "CBMPE26_TEN:constituicao-do-estado-de-pernambuco"
+   ],
+   "kind": "aprofundado",
+   "minutes": 150,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dc-ce-pe-01",
+   "folder": "constitucional_ce_pe",
+   "title": "Constituição do Estado de Pernambuco",
+   "subtitle": "Direito Constitucional · Constituição estadual",
+   "subjectId": "DC",
+   "topicIds": [
+    "CBMPE26_TEN:constituicao-do-estado-de-pernambuco"
+   ],
+   "kind": "resumo",
+   "minutes": 40,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dc-eca-mulher-02",
+   "folder": "constitucional_eca_juventude_mulher_aprofundado",
+   "title": "ECA, Estatuto da Juventude e Lei Maria da Penha",
+   "subtitle": "Direito Constitucional · Família, criança, jovem e mulher",
+   "subjectId": "DC",
+   "topicIds": [
+    "CBMPE26_TEN:eca-estatuto-da-juventude-e-lei-maria-da-penha"
+   ],
+   "kind": "aprofundado",
+   "minutes": 180,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dc-eca-mulher-01",
+   "folder": "constitucional_eca_juventude_mulher",
+   "title": "ECA, Estatuto da Juventude e Lei Maria da Penha",
+   "subtitle": "Direito Constitucional · Família, criança, jovem e mulher",
+   "subjectId": "DC",
+   "topicIds": [
+    "CBMPE26_TEN:eca-estatuto-da-juventude-e-lei-maria-da-penha"
+   ],
+   "kind": "resumo",
+   "minutes": 45,
    "questions": 10,
    "version": "0.1.0",
    "status": "Em revisão pelo autor",

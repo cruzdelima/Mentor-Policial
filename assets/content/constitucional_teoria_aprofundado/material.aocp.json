@@ -1,0 +1,691 @@
+{
+ "id": "dc-teoria-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DC",
+ "topicIds": [
+  "CBMPE26_TEN:teoria-da-constituicao-conceito-classificacao-e"
+ ],
+ "kind": "aprofundado",
+ "title": "Teoria da Constituição: conceito, classificação e estrutura",
+ "subtitle": "Direito Constitucional · Teoria da Constituição",
+ "minutes": 150,
+ "pdf": "constitucional_teoria_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É o assunto de abertura do edital e cai como **teoria pura**: a banca pede o nome de uma concepção (Lassalle, Schmitt, Kelsen), a classificação da Constituição de 1988 ou o conceito de um elemento. Decore as **palavras-chave** de cada autor e de cada classificação, resolva as 20 questões e revise pelo **resumo**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Constitucional, o AOCP cobra sobretudo a **letra da Constituição**: as alternativas reproduzem artigos com **uma palavra trocada** (prazo, quórum, competência, “salvo”/“inclusive”). É frequente o comando “**de acordo com a Constituição Federal**, assinale a alternativa correta” e também “assinale a alternativa **incorreta**”. Jurisprudência aparece menos que no Cebraspe, mas súmulas vinculantes conhecidas caem."
+    },
+    {
+     "t": "h2",
+     "text": "1. O que é Constituição"
+    },
+    {
+     "t": "p",
+     "text": "Constituição é a **lei fundamental e suprema** de um Estado. Ela organiza o poder político (quem governa, como e com que limites), define a forma de Estado e de governo, distribui competências e declara os **direitos e garantias fundamentais**. Toda a ordem jurídica retira dela o seu fundamento de validade: é a ideia de **supremacia da Constituição**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Objeto** da Constituição: estruturar o Estado, organizar e limitar o poder e proteger os direitos fundamentais.",
+      "**Constitucionalismo**: movimento que defende um governo limitado por uma Constituição. Marcos: Magna Carta (1215), constituições dos EUA (1787) e da França (1791).",
+      "**Constitucionalismo social**: as constituições passam a prever direitos sociais (México, 1917; Weimar, 1919). No Brasil, a primeira foi a de **1934**.",
+      "**Neoconstitucionalismo**: após a Segunda Guerra, a Constituição ganha **força normativa**, os princípios passam a ser normas e a **dignidade da pessoa humana** vira o centro do sistema."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. As concepções (sentidos) de Constituição"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Sentido",
+      "Autor",
+      "Ideia central",
+      "Palavra-chave"
+     ],
+     "widths": [
+      0.15,
+      0.17,
+      0.46,
+      0.22
+     ],
+     "rows": [
+      [
+       "Sociológico",
+       "**Ferdinand Lassalle**",
+       "A Constituição real é a soma dos **fatores reais de poder** que regem a sociedade. Se o texto escrito não corresponde a esses fatores, ele não passa de uma **folha de papel**.",
+       "fatores reais de poder; folha de papel"
+      ],
+      [
+       "Político",
+       "**Carl Schmitt**",
+       "A Constituição é a **decisão política fundamental** do titular do poder constituinte. Distingue a **Constituição** (as decisões fundamentais) das **leis constitucionais** (o que está no texto, mas não é essencial).",
+       "decisão política fundamental"
+      ],
+      [
+       "Jurídico",
+       "**Hans Kelsen**",
+       "A Constituição é **norma pura**, o topo do ordenamento (pirâmide). Em sentido **lógico-jurídico**, é a **norma hipotética fundamental** (pressuposta); em sentido **jurídico-positivo**, é a Constituição escrita, norma positiva suprema.",
+       "norma pura; norma hipotética fundamental"
+      ],
+      [
+       "Culturalista",
+       "Meirelles Teixeira e outros",
+       "A Constituição é produto da **cultura** e, ao mesmo tempo, condiciona a cultura. Reúne os aspectos sociológico, político e jurídico (**Constituição total**).",
+       "Constituição total"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**Konrad Hesse** respondeu a Lassalle com a obra **A força normativa da Constituição**: o texto constitucional não é mera folha de papel; ele também conforma a realidade, desde que haja **vontade de Constituição**."
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: trocar os autores",
+     "text": "“Fatores reais de poder” e “folha de papel” são de **Lassalle** (sociológico). “Decisão política fundamental” é de **Schmitt** (político). “Norma hipotética fundamental” e “pirâmide” são de **Kelsen** (jurídico). “Força normativa” é de **Hesse**. A banca costuma pôr a expressão certa ao lado do autor errado."
+    },
+    {
+     "t": "h2",
+     "text": "3. Classificações das constituições"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Critério",
+      "Tipos",
+      "Explicação"
+     ],
+     "widths": [
+      0.17,
+      0.27,
+      0.56
+     ],
+     "rows": [
+      [
+       "Origem",
+       "**Promulgada** (democrática, popular)",
+       "Elaborada por uma assembleia de representantes do povo. Ex.: 1891, 1934, 1946 e **1988**."
+      ],
+      [
+       "",
+       "**Outorgada** (imposta)",
+       "Imposta pelo governante, sem participação popular. Ex.: 1824, 1937, 1967 (para a maioria) e a EC 1/1969."
+      ],
+      [
+       "",
+       "**Cesarista** (bonapartista)",
+       "Elaborada pelo governante e depois submetida a **referendo** popular, só para dar aparência democrática."
+      ],
+      [
+       "",
+       "**Pactuada** (dualista)",
+       "Resulta de um pacto entre forças políticas rivais (ex.: rei e parlamento). Ex.: Magna Carta de 1215."
+      ],
+      [
+       "Forma",
+       "**Escrita** × **não escrita**",
+       "Escrita: sistematizada em documento. Não escrita (costumeira): baseada em costumes, jurisprudência e textos esparsos (ex.: Inglaterra)."
+      ],
+      [
+       "Sistematização",
+       "**Codificada** × **legal**",
+       "Codificada (unitária): um só documento. Legal (variada, inorgânica): vários documentos esparsos."
+      ],
+      [
+       "Modo de elaboração",
+       "**Dogmática** × **histórica**",
+       "Dogmática: feita de uma vez, por um órgão constituinte, com os dogmas do momento (sempre escrita). Histórica: formada lentamente ao longo do tempo (não escrita)."
+      ],
+      [
+       "Estabilidade",
+       "**Imutável**, **rígida**, **flexível**, **semirrígida**",
+       "Rígida: alteração por processo **mais difícil** que o das leis. Flexível: alterada como lei comum. Semirrígida: parte rígida, parte flexível (ex.: **1824**, art. 178). **Super-rígida** (Alexandre de Moraes): rígida com núcleo imutável (cláusulas pétreas)."
+      ],
+      [
+       "Extensão",
+       "**Analítica** × **sintética**",
+       "Analítica (prolixa): longa, detalhista (ex.: **1988**). Sintética (concisa): só princípios e organização do Estado (ex.: EUA, 1787)."
+      ],
+      [
+       "Conteúdo",
+       "**Material** × **formal**",
+       "Material: só o que trata de matéria essencialmente constitucional (organização do poder e direitos fundamentais), esteja onde estiver. Formal: tudo o que está no documento solene, **qualquer que seja o assunto**."
+      ],
+      [
+       "Finalidade",
+       "**Garantia**, **balanço**, **dirigente**",
+       "Garantia: limita o poder e protege liberdades (liberal). Balanço: registra o estágio de uma sociedade (socialistas). Dirigente: traça **programas e metas** para o Estado (normas programáticas)."
+      ],
+      [
+       "Ideologia",
+       "**Ortodoxa** × **eclética**",
+       "Ortodoxa: uma só ideologia. Eclética (compromissória): concilia ideologias diferentes."
+      ],
+      [
+       "Correspondência com a realidade (Loewenstein)",
+       "**Normativa**, **nominal**, **semântica**",
+       "Normativa: o processo de poder se submete a ela. Nominal: tem intenção de regular, mas ainda não corresponde à realidade. Semântica: só legitima quem já está no poder."
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Na classificação ontológica de **Karl Loewenstein**, a imagem clássica é a da roupa: a normativa é a roupa **sob medida**; a nominal, a roupa **larga** demais, ainda à espera do corpo; a semântica, um **disfarce**."
+    },
+    {
+     "t": "h2",
+     "text": "4. Como se classifica a Constituição de 1988"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "CF/88 — classificação mais cobrada",
+     "text": "**Promulgada** (democrática), **escrita**, **codificada**, **dogmática**, **rígida** (super-rígida para parte da doutrina), **formal**, **analítica**, **dirigente**, **eclética** e, quanto à realidade, **normativa** (pretensão; parte da doutrina a vê como nominal)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Rígida**: emenda exige proposta qualificada, votação em **dois turnos** em cada Casa e aprovação por **três quintos** (art. 60).",
+      "**Formal**: tudo o que está no texto tem status constitucional, mesmo que o assunto não seja tipicamente constitucional. Exemplo clássico: o **Colégio Pedro II** mantido na órbita federal (art. 242, § 2º).",
+      "**Dirigente**: está cheia de normas programáticas (ex.: arts. 3º, 196, 205, 215).",
+      "**Eclética**: combina livre iniciativa com valorização do trabalho e justiça social (art. 170)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: rígida não é imutável",
+     "text": "A CF/88 é **rígida**, mas **pode ser emendada**. O que não pode é a emenda **tendente a abolir** as cláusulas pétreas. Por isso parte da doutrina usa “super-rígida”. Constituição **imutável** é a que não admite nenhuma alteração."
+    },
+    {
+     "t": "h2",
+     "text": "5. Histórico das constituições brasileiras"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Constituição",
+      "Origem",
+      "Marcas"
+     ],
+     "widths": [
+      0.14,
+      0.18,
+      0.68
+     ],
+     "rows": [
+      [
+       "1824",
+       "Outorgada",
+       "Império; **Poder Moderador** do imperador; religião oficial católica; **semirrígida**; a mais longa da história (65 anos)."
+      ],
+      [
+       "1891",
+       "Promulgada",
+       "**República** e **federação**; presidencialismo; Estado laico; habeas corpus constitucional; controle **difuso** de constitucionalidade."
+      ],
+      [
+       "1934",
+       "Promulgada",
+       "Primeira **social** (direitos trabalhistas); **voto feminino** e secreto; Justiça Eleitoral; mandado de segurança; ação popular."
+      ],
+      [
+       "1937",
+       "Outorgada",
+       "Estado Novo de Getúlio Vargas; “**Polaca**”; concentração de poder; pena de morte para crimes políticos."
+      ],
+      [
+       "1946",
+       "Promulgada",
+       "Redemocratização; restabelece direitos e garantias; independência dos Poderes."
+      ],
+      [
+       "1967",
+       "Outorgada (para a maioria)",
+       "Regime militar; aprovada por um Congresso sem liberdade; concentração no Executivo; somada aos Atos Institucionais (AI-5, 1968)."
+      ],
+      [
+       "EC 1/1969",
+       "Outorgada",
+       "Editada pela junta militar; muitos a tratam como nova Constituição."
+      ],
+      [
+       "1988",
+       "Promulgada",
+       "“**Constituição Cidadã**” (Ulysses Guimarães); ampla declaração de direitos; remédios novos (mandado de injunção, habeas data, MS coletivo)."
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "São **sete** constituições (1824, 1891, 1934, 1937, 1946, 1967 e 1988), ou **oito** para quem conta a EC 1/1969 como Constituição autônoma."
+    },
+    {
+     "t": "h2",
+     "text": "6. Elementos da Constituição"
+    },
+    {
+     "t": "p",
+     "text": "Classificação de **José Afonso da Silva**, muito cobrada: as normas da Constituição têm naturezas diferentes e podem ser agrupadas em cinco categorias de **elementos**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Elemento",
+      "O que regula",
+      "Exemplos na CF/88"
+     ],
+     "widths": [
+      0.27,
+      0.36,
+      0.37
+     ],
+     "rows": [
+      [
+       "**Orgânicos**",
+       "A estrutura do Estado e do poder",
+       "Títulos III (Organização do Estado) e IV (Organização dos Poderes); Forças Armadas e segurança pública"
+      ],
+      [
+       "**Limitativos**",
+       "Os limites ao poder estatal: direitos e garantias individuais",
+       "Título II, **exceto** os direitos sociais"
+      ],
+      [
+       "**Socioideológicos**",
+       "O compromisso do Estado social: direitos sociais e intervenção na economia",
+       "Direitos sociais (arts. 6º a 11); Títulos VII (Ordem Econômica) e VIII (Ordem Social)"
+      ],
+      [
+       "**De estabilização constitucional**",
+       "A defesa da Constituição, do Estado e da democracia em crise",
+       "Controle de constitucionalidade; intervenção; estado de defesa e de sítio; processo de emenda (art. 60)"
+      ],
+      [
+       "**Formais de aplicabilidade**",
+       "As regras de aplicação da própria Constituição",
+       "**Preâmbulo**; ADCT; art. 5º, § 1º (aplicação imediata dos direitos fundamentais)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: direitos sociais",
+     "text": "Os direitos **individuais** são elementos **limitativos**; os direitos **sociais** são elementos **socioideológicos**. E o **preâmbulo** é elemento **formal de aplicabilidade**, não limitativo."
+    },
+    {
+     "t": "h2",
+     "text": "7. Estrutura da Constituição de 1988"
+    },
+    {
+     "t": "p",
+     "text": "A Constituição de 1988 tem três partes: **preâmbulo**, **parte dogmática** (o corpo permanente, arts. 1º a 250, distribuídos em **nove títulos**) e **Ato das Disposições Constitucionais Transitórias (ADCT)**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Parte",
+      "O que é",
+      "Natureza"
+     ],
+     "widths": [
+      0.2,
+      0.44,
+      0.36
+     ],
+     "rows": [
+      [
+       "Preâmbulo",
+       "Introdução que anuncia os valores da nova ordem (“Nós, representantes do povo brasileiro...”), com menção a Deus",
+       "**Sem força normativa** (STF, ADI 2.076): não é parâmetro de controle nem norma de reprodução obrigatória; serve de **diretriz de interpretação**"
+      ],
+      [
+       "Parte dogmática",
+       "Títulos I a IX: princípios, direitos, organização do Estado e dos Poderes, defesa do Estado, tributação, ordens econômica e social, disposições gerais",
+       "Normas constitucionais com plena hierarquia"
+      ],
+      [
+       "ADCT",
+       "Regras de transição entre a ordem antiga e a nova (e outras inseridas por emenda)",
+       "**Tem força normativa** e a **mesma hierarquia** das demais normas constitucionais; pode ser alterado por emenda; muitas normas já se **exauriram**"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Título",
+      "Assunto"
+     ],
+     "widths": [
+      0.16,
+      0.84
+     ],
+     "rows": [
+      [
+       "I",
+       "Princípios fundamentais (arts. 1º a 4º)"
+      ],
+      [
+       "II",
+       "Direitos e garantias fundamentais (arts. 5º a 17)"
+      ],
+      [
+       "III",
+       "Organização do Estado (arts. 18 a 43)"
+      ],
+      [
+       "IV",
+       "Organização dos Poderes (arts. 44 a 135)"
+      ],
+      [
+       "V",
+       "Defesa do Estado e das instituições democráticas (arts. 136 a 144-A)"
+      ],
+      [
+       "VI",
+       "Tributação e orçamento (arts. 145 a 169)"
+      ],
+      [
+       "VII",
+       "Ordem econômica e financeira (arts. 170 a 192)"
+      ],
+      [
+       "VIII",
+       "Ordem social (arts. 193 a 232)"
+      ],
+      [
+       "IX",
+       "Disposições constitucionais gerais (arts. 233 a 250)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Não há **hierarquia** entre normas constitucionais originárias (princípio da **unidade da Constituição**). O STF não admite a tese de “normas constitucionais inconstitucionais” originárias (ADI 815).",
+      "Normas incluídas por **emenda** podem ser declaradas inconstitucionais se violarem cláusula pétrea ou o processo do art. 60.",
+      "Os **tratados de direitos humanos** aprovados em cada Casa do Congresso, em **dois turnos**, por **três quintos** dos votos, equivalem a **emendas constitucionais** (art. 5º, § 3º). Os demais tratados de direitos humanos têm status **supralegal** (STF, RE 466.343)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "8. Supremacia e bloco de constitucionalidade"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Supremacia material**: decorre do conteúdo (toda Constituição tem).",
+      "**Supremacia formal**: decorre da **rigidez**; é ela que permite o **controle de constitucionalidade**.",
+      "**Bloco de constitucionalidade**: conjunto de normas com status constitucional que servem de parâmetro de controle: o texto da Constituição, as emendas, o ADCT e os tratados de direitos humanos aprovados pelo rito do art. 5º, § 3º (ex.: Convenção sobre os Direitos das Pessoas com Deficiência)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "9. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As alternativas copiam o texto da Constituição com **uma palavra trocada**: prazo (dia × noite, 2 × 3 anos), quórum (maioria absoluta × 2/3), competência (Câmara × Senado) ou expressão de exceção (“salvo” × “inclusive”).",
+      "No comando “assinale a alternativa **incorreta**”, marque C ou E em cada alternativa: a resposta é a única errada.",
+      "Quando duas alternativas parecem certas, uma delas extrapola o texto (“sempre”, “em qualquer hipótese”). Fique com a mais fiel à letra da lei.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Autor × concepção**: Lassalle (sociológica), Schmitt (política), Kelsen (jurídica), Hesse (força normativa).",
+      "**Classificação da CF/88**: promulgada, escrita, dogmática, rígida, formal, analítica, dirigente, eclética.",
+      "**Conceitos de classificação**: cesarista × outorgada; semirrígida (1824); material × formal.",
+      "**Elementos**: limitativos (direitos individuais) × socioideológicos (direitos sociais); preâmbulo como elemento formal de aplicabilidade.",
+      "**Estrutura**: preâmbulo sem força normativa; ADCT com força normativa e mesma hierarquia.",
+      "**Histórico**: primeira republicana (1891), primeira social e com voto feminino (1934), Polaca (1937)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Para Ferdinand Lassalle, a Constituição real de um país corresponde à soma dos fatores reais de poder que nele atuam, e a Constituição escrita que não os reflita não passa de uma folha de papel.",
+    "comment": "**Certo.** É a concepção sociológica de Lassalle.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A concepção política de Constituição, formulada por Hans Kelsen, entende a Constituição como a decisão política fundamental do titular do poder constituinte.",
+    "comment": "**Errado.** A concepção política é de Carl Schmitt. Kelsen formulou a concepção jurídica (norma pura).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "No sentido lógico-jurídico, Kelsen trata a Constituição como norma hipotética fundamental, pressuposta, que dá validade à Constituição positiva.",
+    "comment": "**Certo.** No sentido jurídico-positivo, a Constituição é a norma positiva suprema; no lógico-jurídico, a norma fundamental pressuposta.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A Constituição de 1988 classifica-se como outorgada, uma vez que foi elaborada por Assembleia Nacional Constituinte convocada por emenda constitucional.",
+    "comment": "**Errado.** A CF/88 é promulgada (democrática): elaborada por representantes eleitos pelo povo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Constituição cesarista é aquela elaborada pelo detentor do poder e submetida a referendo popular, que apenas ratifica a vontade do governante.",
+    "comment": "**Certo.** É a constituição bonapartista: a consulta popular serve só de fachada democrática.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Quanto à estabilidade, a Constituição de 1824 é apontada como exemplo de constituição semirrígida, pois apenas parte de seu texto exigia processo especial de alteração.",
+    "comment": "**Certo.** O art. 178 da Carta de 1824 só considerava constitucional o que tratasse dos limites dos Poderes e dos direitos políticos e individuais.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "Por ser rígida, a Constituição de 1988 não admite alteração de seu texto, salvo por meio de nova Assembleia Constituinte.",
+    "comment": "**Errado.** Rígida não é imutável: a CF/88 pode ser emendada pelo processo qualificado do art. 60, respeitadas as cláusulas pétreas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "Em sentido formal, é constitucional toda norma inserida no texto da Constituição, independentemente de seu conteúdo.",
+    "comment": "**Certo.** É o critério formal; por ele, até normas sem conteúdo tipicamente constitucional têm status constitucional.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "E",
+    "text": "Segundo a classificação de José Afonso da Silva, os direitos sociais integram os elementos limitativos da Constituição.",
+    "comment": "**Errado.** Os direitos sociais são elementos socioideológicos. Os limitativos são os direitos e garantias individuais.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "O Ato das Disposições Constitucionais Transitórias possui natureza de norma constitucional e a mesma hierarquia das normas da parte permanente da Constituição.",
+    "comment": "**Certo.** O ADCT tem força normativa e pode ser alterado por emenda, como o restante da Constituição.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "A concepção segundo a qual a Constituição de um país é a soma dos fatores reais de poder que nele atuam, de modo que o texto escrito que não os reflita não passa de uma “folha de papel”, é atribuída a",
+    "options": [
+     "Hans Kelsen, no sentido jurídico.",
+     "Ferdinand Lassalle, no sentido sociológico.",
+     "Carl Schmitt, no sentido político.",
+     "Konrad Hesse, no sentido normativo.",
+     "José Afonso da Silva, no sentido culturalista."
+    ],
+    "comment": "**Gabarito: B.** A concepção sociológica é de Lassalle. Schmitt formulou a política (decisão política fundamental); Kelsen, a jurídica (norma pura); Hesse defendeu justamente o contrário de Lassalle, a força normativa da Constituição.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "D",
+    "text": "Para Carl Schmitt, a Constituição é",
+    "options": [
+     "a norma hipotética fundamental, pressuposta pelo ordenamento.",
+     "a soma dos fatores reais de poder.",
+     "o conjunto de normas escritas em documento solene, qualquer que seja o seu conteúdo.",
+     "um produto da cultura que, ao mesmo tempo, a condiciona.",
+     "a decisão política fundamental do titular do poder constituinte."
+    ],
+    "comment": "**Gabarito: D.** Schmitt distingue a Constituição (decisão política fundamental) das leis constitucionais (normas que estão no texto, mas não são essenciais).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "Quanto à origem, a constituição elaborada pelo governante e submetida a referendo popular apenas para ratificar a sua vontade é classificada como",
+    "options": [
+     "cesarista.",
+     "promulgada.",
+     "pactuada.",
+     "outorgada.",
+     "dogmática."
+    ],
+    "comment": "**Gabarito: A.** É a cesarista ou bonapartista. A outorgada é imposta sem nenhuma consulta; a promulgada nasce de assembleia eleita; a pactuada, de um acordo entre forças políticas. “Dogmática” é critério de modo de elaboração, não de origem.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "C",
+    "text": "Assinale a alternativa que apresenta corretamente a classificação da Constituição Federal de 1988.",
+    "options": [
+     "Outorgada, escrita, histórica, flexível e sintética.",
+     "Promulgada, não escrita, dogmática, semirrígida e analítica.",
+     "Promulgada, escrita, dogmática, rígida e analítica.",
+     "Cesarista, escrita, dogmática, rígida e sintética.",
+     "Pactuada, escrita, histórica, rígida e analítica."
+    ],
+    "comment": "**Gabarito: C.** A CF/88 é promulgada (democrática), escrita, dogmática, rígida e analítica, além de formal, dirigente e eclética.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "E",
+    "text": "A respeito da estabilidade das constituições, é correto afirmar que a constituição",
+    "options": [
+     "rígida não admite nenhuma alteração do seu texto.",
+     "flexível exige, para a sua reforma, quórum de três quintos em dois turnos.",
+     "semirrígida é aquela que só pode ser alterada por nova Assembleia Constituinte.",
+     "imutável é a que pode ser alterada por lei ordinária.",
+     "rígida exige, para a sua alteração, processo mais solene e difícil que o das leis ordinárias."
+    ],
+    "comment": "**Gabarito: E.** Rígida = processo de alteração mais difícil (como o do art. 60 da CF/88). Flexível = alterada como lei comum. Semirrígida = parte rígida e parte flexível (Constituição de 1824). Imutável = não admite alteração.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "Segundo a classificação dos elementos da Constituição proposta por José Afonso da Silva, os direitos sociais integram os elementos",
+    "options": [
+     "limitativos.",
+     "socioideológicos.",
+     "orgânicos.",
+     "de estabilização constitucional.",
+     "formais de aplicabilidade."
+    ],
+    "comment": "**Gabarito: B.** Os direitos sociais revelam o compromisso do Estado social: são elementos socioideológicos. Os direitos individuais é que são limitativos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "D",
+    "text": "O preâmbulo da Constituição Federal de 1988, segundo o Supremo Tribunal Federal,",
+    "options": [
+     "tem força normativa e é de reprodução obrigatória nas constituições estaduais.",
+     "integra o bloco de constitucionalidade e serve de parâmetro para o controle concentrado.",
+     "tem hierarquia superior às demais normas constitucionais, por conter os valores da nova ordem.",
+     "não tem força normativa, mas serve como diretriz de interpretação do texto constitucional.",
+     "pode ser alterado por lei complementar, por não integrar o corpo permanente da Constituição."
+    ],
+    "comment": "**Gabarito: D.** O STF (ADI 2.076) entende que o preâmbulo não tem força normativa nem é de reprodução obrigatória; funciona como vetor interpretativo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "Sobre o Ato das Disposições Constitucionais Transitórias (ADCT), assinale a alternativa correta.",
+    "options": [
+     "Suas normas têm natureza constitucional e a mesma hierarquia das normas da parte permanente.",
+     "Suas normas têm natureza de lei complementar e podem ser alteradas por maioria absoluta.",
+     "Não pode ser alterado por emenda constitucional, por tratar de normas de transição.",
+     "Suas normas têm hierarquia inferior às da parte permanente e superior às leis.",
+     "Não tem força normativa, assim como o preâmbulo."
+    ],
+    "comment": "**Gabarito: A.** O ADCT tem força normativa e hierarquia constitucional; já foi alterado várias vezes por emendas. Muitas de suas normas já se exauriram.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "C",
+    "text": "A primeira Constituição brasileira a consagrar direitos sociais, inspirada na Constituição de Weimar, e a prever o voto feminino foi a de",
+    "options": [
+     "1824.",
+     "1891.",
+     "1934.",
+     "1937.",
+     "1946."
+    ],
+    "comment": "**Gabarito: C.** A Constituição de 1934 inaugurou o constitucionalismo social no Brasil. A de 1891 foi a primeira republicana; a de 1937, a “Polaca” do Estado Novo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "E",
+    "text": "Considerando o critério do conteúdo, é correto afirmar que a Constituição em sentido formal",
+    "options": [
+     "abrange apenas as normas que tratam da organização do poder e dos direitos fundamentais.",
+     "corresponde à soma dos fatores reais de poder.",
+     "é aquela formada lentamente, a partir dos costumes e tradições de um povo.",
+     "só existe nos países que adotam constituição não escrita.",
+     "compreende todas as normas inseridas no documento constitucional, qualquer que seja o seu conteúdo."
+    ],
+    "comment": "**Gabarito: E.** No sentido formal, é constitucional tudo o que está no texto solene. No sentido material, só o que trata de matéria tipicamente constitucional (organização do poder e direitos fundamentais), esteja onde estiver.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição da República Federativa do Brasil de 1988: preâmbulo, arts. 1º a 250 e ADCT; arts. 5º, §§ 1º a 3º, e 60.",
+  "Supremo Tribunal Federal: ADI 2.076 (preâmbulo), ADI 815 (normas constitucionais originárias), RE 466.343 (status supralegal dos tratados).",
+  "Doutrina: José Afonso da Silva, Curso de direito constitucional positivo; Alexandre de Moraes, Direito constitucional; Pedro Lenza, Direito constitucional; Lassalle, A essência da Constituição; Hesse, A força normativa da Constituição.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

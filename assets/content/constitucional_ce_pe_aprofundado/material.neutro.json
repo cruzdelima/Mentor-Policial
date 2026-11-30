@@ -1,0 +1,498 @@
+{
+ "id": "dc-ce-pe-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DC",
+ "topicIds": [
+  "CBMPE26_TEN:constituicao-do-estado-de-pernambuco"
+ ],
+ "kind": "aprofundado",
+ "title": "Constituição do Estado de Pernambuco",
+ "subtitle": "Direito Constitucional · Constituição estadual",
+ "minutes": 150,
+ "pdf": "constitucional_ce_pe_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Nas provas para as forças de Pernambuco, a Constituição estadual cai pela **letra da lei**, com foco no **sistema de segurança pública** (arts. 101 a 105) e nos **militares do Estado** (art. 100). Leia esses artigos na íntegra no site da **Alepe** (legis.alepe.pe.gov.br), porque o texto muda com frequência: só em 2026 houve três emendas."
+    },
+    {
+     "t": "h2",
+     "text": "1. O que é e de onde vem"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A Constituição do Estado de Pernambuco é fruto do **poder constituinte decorrente** (art. 25 da CF e art. 11 do ADCT). Foi promulgada em **5 de outubro de 1989**, pela Assembleia Estadual Constituinte.",
+      "Deve observar os **princípios da Constituição Federal**: os sensíveis (art. 34, VII), os estabelecidos e os extensíveis. Normas federais de **reprodução obrigatória** valem no Estado ainda que a Constituição estadual seja omissa.",
+      "Quando a Constituição estadual repete norma da CF, o **Tribunal de Justiça** controla as leis estaduais e municipais em face dela (art. 125, § 2º, da CF)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Título",
+      "Assunto",
+      "Artigos"
+     ],
+     "widths": [
+      0.12,
+      0.62,
+      0.26
+     ],
+     "rows": [
+      [
+       "I",
+       "Princípios fundamentais",
+       "1º a 4º"
+      ],
+      [
+       "II",
+       "Organização do Estado e dos seus Poderes (competência do Estado, Legislativo, Executivo, Judiciário, funções essenciais à Justiça)",
+       "5º a 74"
+      ],
+      [
+       "III",
+       "Organização municipal e regional (Municípios e Regiões)",
+       "75 a 96"
+      ],
+      [
+       "IV",
+       "Administração pública (princípios, servidores, **militares do Estado**, **segurança pública**)",
+       "97 a 105-B"
+      ],
+      [
+       "V",
+       "Tributação e orçamento",
+       "106 a 138"
+      ],
+      [
+       "VI",
+       "Ordem econômica",
+       "139 a 157"
+      ],
+      [
+       "VII",
+       "Ordem social (seguridade, educação, cultura, desporto e outros)",
+       "158 em diante"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Princípios fundamentais e símbolos (arts. 1º a 4º)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Art. 1º**: Pernambuco, parte integrante da República Federativa do Brasil, tem como valores supremos a **liberdade**, a **justiça**, o **pluralismo político**, a **dignidade da pessoa humana** e os **valores sociais do trabalho e da livre iniciativa**.",
+      "**Art. 2º**: o território do Estado é o da **antiga Província**; **Recife** é a capital.",
+      "**Art. 3º**: são símbolos estaduais a **bandeira**, o **escudo** e o **hino**. A bandeira é a idealizada pelos mártires da **Revolução Republicana de 1817**, hasteada pela primeira vez em **2 de abril de 1817**; o escudo é o instituído pela Lei nº 75, de 1895; o hino é o **guardado pela tradição**.",
+      "**Art. 4º**: enumera os **bens do Estado** (águas, ilhas, terras devolutas e outros). Imóveis desafetados do uso público só podem ser alienados, aforados ou cedidos por **lei específica**.",
+      "**Art. 5º**: o Estado exerce em seu território **todos os poderes que não lhe sejam vedados** pela Constituição da República (competência **remanescente**, como no art. 25, § 1º, da CF)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Poder Legislativo e emendas à Constituição estadual"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O Poder Legislativo é exercido pela **Assembleia Legislativa**, composta de **Deputados Estaduais** eleitos na forma da legislação federal. O número de deputados segue a regra do **art. 27 da CF** (Pernambuco tem **49**), com mandato de **quatro anos**.",
+      "A Assembleia julga as contas do Governador, autoriza e fiscaliza atos do Executivo e aprova a nomeação de autoridades (como o Administrador-Geral de Fernando de Noronha)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Emenda à Constituição de Pernambuco (art. 17)",
+     "text": "Proposta, entre outros, de **um terço, no mínimo, dos membros da Assembleia Legislativa** e do **Governador do Estado** (a Constituição estadual também admite proposta de Câmaras Municipais e de iniciativa popular). Votação em **dois turnos**, aprovação por **três quintos** dos membros da Assembleia, promulgação pela **Mesa da Assembleia Legislativa**, com número de ordem. Não pode ser emendada durante **intervenção federal, estado de defesa ou estado de sítio**, e matéria rejeitada ou prejudicada não volta na **mesma sessão legislativa**."
+    },
+    {
+     "t": "note",
+     "text": "Repare na simetria com o art. 60 da CF: dois turnos, três quintos, promulgação pela Mesa, limites circunstanciais. A diferença é que, no Estado, há uma só Casa legislativa."
+    },
+    {
+     "t": "h2",
+     "text": "4. Poder Executivo"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Exercido pelo **Governador do Estado**, auxiliado pelos **Secretários de Estado**. Mandato de **quatro anos**, permitida uma reeleição (a vedação original foi retirada pela EC 16/1999, após a EC 16/1997 à CF).",
+      "Idade mínima para Governador: **30 anos** (CF, art. 14, § 3º, VI, b). Eleição pelas regras do art. 28 da CF (maioria absoluta, dois turnos).",
+      "**Substituição e sucessão** (art. 36): o **Vice-Governador** substitui o Governador nos impedimentos e o sucede na vaga. Faltando ambos, são chamados, sucessivamente, o **Presidente da Assembleia Legislativa** e o **Presidente do Tribunal de Justiça**."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Competência do Governador ligada às corporações (art. 37, XIV)",
+     "text": "Compete privativamente ao Governador **nomear e exonerar o Chefe da Polícia Civil, o Comandante da Polícia Militar e o Comandante do Corpo de Bombeiros Militar**. Cabe-lhe também conferir as **patentes** dos oficiais (art. 100)."
+    },
+    {
+     "t": "note",
+     "text": "Pela Constituição Federal (art. 144, § 6º), as polícias militares e os corpos de bombeiros militares, **forças auxiliares e reserva do Exército**, subordinam-se, com as polícias civis e as polícias penais estaduais, aos **Governadores** dos Estados."
+    },
+    {
+     "t": "h2",
+     "text": "5. Poder Judiciário e controle de constitucionalidade estadual"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Órgãos do Judiciário estadual incluem o **Tribunal de Justiça**, os **Juízes de Direito** e o **Conselho de Justiça Militar** (art. 44), com **Juízes Auditores Militares**. Pernambuco **não tem Tribunal de Justiça Militar**: em segundo grau, a Justiça Militar estadual é o próprio **TJPE** (a CF só admite TJM em Estado com efetivo militar superior a **vinte mil** integrantes, art. 125, § 3º).",
+      "O TJPE julga **mandados de segurança e habeas data** contra atos dos **Secretários de Estado**, do **Chefe da Polícia Civil** e dos **Comandantes da Polícia Militar e do Corpo de Bombeiros Militar**, entre outras autoridades.",
+      "Entre as autoridades processadas e julgadas originariamente pelo TJPE nas infrações penais estão o Vice-Governador, os Secretários de Estado, os Prefeitos, os juízes estaduais, os membros do MP, o Procurador-Geral do Estado e os **Comandantes-Gerais da PM e do CBM** (redação da EC 68/2025), ressalvadas as competências da Justiça Eleitoral e da Justiça Federal.",
+      "**Ação direta de inconstitucionalidade estadual** (art. 63): podem propor, entre outros, o **Governador**, a **Mesa da Assembleia Legislativa**, o **Procurador-Geral de Justiça**, os **Prefeitos**, os partidos políticos com representação e entidades sindicais ou de classe de âmbito estadual. Respeita o art. 125, § 2º, da CF: **legitimação não atribuída a um único órgão**."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Justiça Militar estadual na CF (art. 125, §§ 4º e 5º)",
+     "text": "Compete à Justiça Militar estadual processar e julgar os **militares dos Estados** nos **crimes militares** definidos em lei e as **ações judiciais contra atos disciplinares militares**, ressalvada a competência do **júri** quando a vítima for civil, cabendo ao tribunal competente decidir sobre a **perda do posto e da patente dos oficiais** e da **graduação das praças**. Os **juízes de direito do juízo militar** julgam, **singularmente**, os crimes militares cometidos contra **civis** e as ações contra atos disciplinares; os **Conselhos de Justiça**, presididos pelo juiz de direito, julgam os demais crimes militares."
+    },
+    {
+     "t": "h2",
+     "text": "6. Municípios e regiões; Fernando de Noronha"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O território do Estado é dividido em **Municípios**, unidades dotadas de **autonomia política, normativa, administrativa e financeira** (art. 75).",
+      "O Estado pode organizar a sua ação em **regiões** (conjuntos geoeconômicos, sociais e culturais) para reduzir desigualdades (art. 95)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Fernando de Noronha (art. 96)",
+     "text": "O Arquipélago de Fernando de Noronha é uma **região do Estado**, organizada como **Distrito Estadual**, com estatuto próprio e **autonomia administrativa e financeira**. É dirigido por um **Administrador-Geral**, nomeado pelo Governador **com prévia aprovação da Assembleia Legislativa**. O **Conselho Distrital** tem **sete conselheiros** eleitos por voto direto e secreto, para mandato de **quatro anos**, com funções consultivas e de fiscalização. O Distrito será transformado em **Município** quando atingir os requisitos da lei complementar estadual."
+    },
+    {
+     "t": "h2",
+     "text": "7. Administração pública e militares do Estado (arts. 97 a 100)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Art. 97**: a administração pública direta e indireta de qualquer dos Poderes do Estado e dos Municípios obedece aos princípios de **legalidade, impessoalidade, moralidade, publicidade e eficiência** (os mesmos do art. 37 da CF).",
+      "**Art. 100**: são **militares do Estado** os membros da **Polícia Militar de Pernambuco** e do **Corpo de Bombeiros Militar**. As **patentes**, com as prerrogativas, direitos e deveres a elas inerentes, são asseguradas em toda a plenitude aos oficiais da ativa, da reserva ou reformados, e conferidas pelo **Governador**.",
+      "O art. 100 tem muitos parágrafos e já foi alterado por várias emendas: confira a redação atual no site da Alepe antes da prova."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra da CF aplicada aos militares estaduais",
+      "Onde está"
+     ],
+     "widths": [
+      0.72,
+      0.28
+     ],
+     "rows": [
+      [
+       "Instituições organizadas com base na **hierarquia e disciplina**",
+       "Art. 42, caput"
+      ],
+      [
+       "Ao militar são **proibidas a sindicalização e a greve**",
+       "Art. 142, § 3º, IV, c/c art. 42, § 1º"
+      ],
+      [
+       "O militar, enquanto em serviço ativo, **não pode estar filiado a partido político**",
+       "Art. 142, § 3º, V"
+      ],
+      [
+       "**Não cabe habeas corpus** em relação a punições disciplinares militares (o STF admite o HC para exame da **legalidade**: competência, previsão legal, pena)",
+       "Art. 142, § 2º"
+      ],
+      [
+       "O oficial só perde o posto e a patente se for julgado indigno do oficialato ou com ele incompatível, por decisão de **tribunal**",
+       "Art. 142, § 3º, VI e VII; art. 125, § 4º"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "8. Sistema de segurança pública (arts. 101 a 105)"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 101 — texto atual",
+     "text": "A Segurança Pública, **dever do Estado, direito e responsabilidade de todos**, é exercida para **preservação da ordem pública**, da **incolumidade das pessoas e do patrimônio** e **asseguramento da liberdade e das garantias individuais**, através dos seguintes **órgãos permanentes**: I – **Polícia Civil**; II – **Polícia Militar**; III – **Corpo de Bombeiros Militar**; IV – **Polícia Penal**, vinculada ao órgão administrador do sistema penal; V – **Guardas Municipais**; VI – os **órgãos e entidades executivos de trânsito** responsáveis pela segurança viária."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Inciso",
+      "Incluído por"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "I e II (Polícia Civil e Polícia Militar)",
+       "Texto original / EC 4/1994"
+      ],
+      [
+       "III (Corpo de Bombeiros Militar)",
+       "**EC 4/1994**"
+      ],
+      [
+       "IV (Polícia Penal)",
+       "**EC 53/2020**"
+      ],
+      [
+       "V (Guardas Municipais)",
+       "**EC 70/2026** (maio de 2026)"
+      ],
+      [
+       "VI (órgãos executivos de trânsito)",
+       "**EC 71/2026** (junho de 2026)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**§ 1º**: as atividades de Segurança Pública serão organizadas em **sistema**, na forma da lei.",
+      "**§ 2º**: cabe ao **Governador do Estado**, assessorado por um **Conselho de Defesa Social**, o estabelecimento da **Política de defesa social** e a **coordenação** das ações de Segurança Pública."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: a lista da Constituição estadual é maior que a da CF",
+     "text": "O art. 144 da CF lista polícia federal, rodoviária federal, ferroviária federal, polícias civis, polícias militares e corpos de bombeiros e polícias penais. A Constituição de Pernambuco, depois das Emendas 70 e 71 de 2026, inclui também as **Guardas Municipais** e os **órgãos executivos de trânsito**. Atenção à fonte que a questão pede: “segundo a **Constituição do Estado**”."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Artigo",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.14,
+      0.86
+     ],
+     "rows": [
+      [
+       "102",
+       "A **Polícia Civil**, a **Polícia Militar** e o **Corpo de Bombeiros Militar**, integrantes da **Secretaria de Estado responsável pela defesa social**, e a **Polícia Penal**, vinculada ao órgão administrador do sistema penal, regulam-se por **estatutos próprios** que estabelecem a organização, as garantias, os direitos e os deveres de seus integrantes, estruturando-os em **carreira**, tendo por princípio a **hierarquia e a disciplina**."
+      ],
+      [
+       "103",
+       "À **Polícia Civil**, dirigida por **Delegado de Polícia**, incumbem as funções de **polícia judiciária** e a **apuração de infrações penais, exceto as militares**."
+      ],
+      [
+       "104",
+       "À **Polícia Penal**, vinculada ao órgão administrador do sistema penal, cabe a **segurança dos estabelecimentos penais**."
+      ],
+      [
+       "105",
+       "À **Polícia Militar**, **força auxiliar e reserva do Exército**, cabe **com exclusividade** a **polícia ostensiva** e a **preservação da ordem pública**; ao **Corpo de Bombeiros Militar**, também força auxiliar e reserva do Exército, cabe a execução das atividades de **defesa civil**."
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "As leis de organização básica detalham as missões: a **Lei 15.187/2013** (Organização Básica do CBMPE) define o Corpo de Bombeiros como instituição permanente, força auxiliar e reserva do Exército, organizada com base na hierarquia e disciplina, integrante da Secretaria de Defesa Social."
+    },
+    {
+     "t": "h2",
+     "text": "9. Ordem social na Constituição estadual"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A assistência social estadual protege a **infância, a adolescência e a velhice** (art. 175, I) e prevê o **amparo à mulher vítima de quaisquer formas de violência** (art. 175, VII).",
+      "A saúde inclui o **atendimento integral à mulher e à criança** (art. 166, XII).",
+      "O Plano Diretor municipal deve prever a implantação do **sistema de alerta e de defesa civil** (art. 146, § 2º)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "10. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Art. 101**: os seis órgãos permanentes, as finalidades da segurança pública e o papel do Governador e do Conselho de Defesa Social.",
+      "**Arts. 103 a 105**: polícia judiciária (exceto militares); segurança dos estabelecimentos penais; polícia ostensiva **com exclusividade** e preservação da ordem pública; defesa civil.",
+      "**Art. 100**: quem são os militares do Estado; patentes conferidas pelo Governador.",
+      "**Art. 37, XIV**: nomeação dos Comandantes pelo Governador.",
+      "**Fernando de Noronha**: Distrito Estadual; Administrador-Geral com aprovação da Assembleia; sete conselheiros.",
+      "**Emendas**: dois turnos, três quintos, promulgação pela Mesa da Assembleia."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "De acordo com a Constituição do Estado de Pernambuco, a segurança pública é dever do Estado, direito e responsabilidade de todos.",
+    "comment": "**Certo.** Art. 101, caput.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Segundo a Constituição do Estado de Pernambuco, o Corpo de Bombeiros Militar não integra os órgãos permanentes do sistema de segurança pública estadual.",
+    "comment": "**Errado.** O Corpo de Bombeiros Militar é órgão permanente (art. 101, III, incluído pela EC 4/1994).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A Constituição do Estado de Pernambuco inclui as guardas municipais entre os órgãos permanentes por meio dos quais é exercida a segurança pública.",
+    "comment": "**Certo.** Inciso V do art. 101, incluído pela EC 70/2026.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Cabe ao secretário de Defesa Social, assessorado pelo Conselho Estadual de Segurança, o estabelecimento da Política de defesa social no estado.",
+    "comment": "**Errado.** Cabe ao Governador do Estado, assessorado por um Conselho de Defesa Social (art. 101, § 2º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Segundo a Constituição do Estado de Pernambuco, à Polícia Militar, força auxiliar e reserva do Exército, cabe com exclusividade a polícia ostensiva e a preservação da ordem pública.",
+    "comment": "**Certo.** Art. 105.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "À Polícia Civil de Pernambuco incumbem as funções de polícia judiciária e a apuração de todas as infrações penais, inclusive as militares.",
+    "comment": "**Errado.** O art. 103 ressalva as infrações penais militares.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "São militares do Estado de Pernambuco os membros da Polícia Militar e do Corpo de Bombeiros Militar.",
+    "comment": "**Certo.** Art. 100.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Compete à Assembleia Legislativa nomear e exonerar o comandante da Polícia Militar e o comandante do Corpo de Bombeiros Militar de Pernambuco.",
+    "comment": "**Errado.** É competência privativa do Governador (art. 37, XIV).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A Polícia Civil, a Polícia Militar e o Corpo de Bombeiros Militar regulam-se por estatutos próprios, que estruturam seus integrantes em carreira, tendo por princípio a hierarquia e a disciplina.",
+    "comment": "**Certo.** Art. 102.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "À Polícia Penal de Pernambuco, vinculada à Secretaria de Defesa Social, cabe a polícia ostensiva nos estabelecimentos penais e nas vias públicas.",
+    "comment": "**Errado.** À Polícia Penal, vinculada ao órgão administrador do sistema penal, cabe a segurança dos estabelecimentos penais (art. 104).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "O arquipélago de Fernando de Noronha constitui região do Estado de Pernambuco, organizada como distrito estadual, dirigido por administrador-geral nomeado pelo governador com prévia aprovação da Assembleia Legislativa.",
+    "comment": "**Certo.** Art. 96 da Constituição estadual.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A Constituição do Estado de Pernambuco pode ser emendada por proposta aprovada em turno único, por maioria absoluta dos membros da Assembleia Legislativa.",
+    "comment": "**Errado.** A emenda exige dois turnos e três quintos dos votos dos membros da Assembleia (art. 17).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "A emenda à Constituição do Estado de Pernambuco é promulgada pela Mesa da Assembleia Legislativa, com o respectivo número de ordem.",
+    "comment": "**Certo.** Art. 17, § 2º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Em caso de impedimento do governador e do vice-governador, será chamado ao exercício do cargo, em primeiro lugar, o presidente do Tribunal de Justiça.",
+    "comment": "**Errado.** Primeiro é chamado o Presidente da Assembleia Legislativa; depois, o Presidente do Tribunal de Justiça (art. 36, § 1º).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "A administração pública direta e indireta de qualquer dos Poderes do Estado e dos municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+    "comment": "**Certo.** Art. 97 da Constituição estadual, que reproduz o art. 37 da CF.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Por ter efetivo militar inferior a vinte mil integrantes, Pernambuco não possui Justiça Militar estadual.",
+    "comment": "**Errado.** Pernambuco tem Justiça Militar estadual de primeiro grau (Conselho de Justiça Militar e juízes); o que não tem é Tribunal de Justiça Militar, cabendo o segundo grau ao TJPE.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Compete à Justiça Militar estadual processar e julgar as ações judiciais contra atos disciplinares militares.",
+    "comment": "**Certo.** Art. 125, § 4º, da Constituição Federal.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "Segundo a Constituição do Estado de Pernambuco, a Polícia Penal não integra os órgãos permanentes do sistema de segurança pública.",
+    "comment": "**Errado.** A Polícia Penal foi incluída como inciso IV do art. 101 pela EC 53/2020.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Ao Corpo de Bombeiros Militar de Pernambuco, força auxiliar e reserva do Exército, cabe a execução das atividades de defesa civil.",
+    "comment": "**Certo.** Art. 105, segunda parte.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "A bandeira de Pernambuco foi idealizada pelos participantes da Confederação do Equador, em 1824.",
+    "comment": "**Errado.** A bandeira é a idealizada pelos mártires da Revolução Republicana de 1817, hasteada pela primeira vez em 2 de abril de 1817 (art. 3º, § 1º).",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Constituição do Estado de Pernambuco de 1989, arts. 1º a 5º, 17, 36, 37, 44, 61, 63, 75, 95 a 105, 146, 166 e 175, com as emendas até a EC 71/2026 (texto anotado em legis.alepe.pe.gov.br).",
+  "Constituição Federal de 1988, arts. 25, 27, 28, 42, 125, §§ 2º a 5º, 142 e 144.",
+  "Lei estadual 15.187/2013 (Organização Básica do CBMPE).",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}
