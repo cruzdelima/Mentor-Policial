@@ -1,0 +1,343 @@
+{
+ "id": "da-processo-pe-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "PMPE26_TEN:processo-administrativo-estadual-lei-11-781-2000"
+ ],
+ "kind": "resumo",
+ "title": "Processo administrativo estadual (Lei 11.781/2000)",
+ "subtitle": "Direito Administrativo · Legislação de Pernambuco",
+ "minutes": 30,
+ "pdf": "administrativo_processo_pe.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "As **diferenças** em relação à lei federal 9.784: princípios, **prazos**, **dias úteis**, recesso, avocação e decadência."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Alcance, princípios e competência"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Administração estadual **direta, indireta e fundacional**; processos específicos seguem lei própria (aplicação **subsidiária**).",
+      "Art. 2º: traz **impessoalidade**; **não** traz eficiência (o inverso da lei federal).",
+      "Advogado **facultativo**; capazes os **maiores de 18**; recusa imotivada de documentos é **vedada**.",
+      "Indelegáveis: **atos normativos**, **recursos** e competência **exclusiva**.",
+      "Avocação: excepcional, temporária e **não se repete no exercício financeiro**.",
+      "Sem competência específica: começa na autoridade de **menor** grau.",
+      "Impedido que não comunica comete **falta grave**; suspeição indeferida: recurso **sem efeito suspensivo**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Prazos e números"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ato",
+      "Prazo"
+     ],
+     "widths": [
+      0.55,
+      0.45
+     ],
+     "rows": [
+      [
+       "Prazo geral (art. 24)",
+       "**5 dias**, dilatável **até 30**"
+      ],
+      [
+       "Antecedência da intimação",
+       "**3 dias úteis**"
+      ],
+      [
+       "Parecer obrigatório",
+       "**15 dias**"
+      ],
+      [
+       "Alegações finais",
+       "**5 a 10 dias**"
+      ],
+      [
+       "Decidir após a instrução",
+       "**30 dias**"
+      ],
+      [
+       "Reconsideração",
+       "**5 dias**"
+      ],
+      [
+       "Recurso",
+       "**10 dias**"
+      ],
+      [
+       "Julgar o recurso",
+       "**30 dias**, prorrogável por igual"
+      ],
+      [
+       "Alegações de outros interessados",
+       "**5 dias úteis**"
+      ],
+      [
+       "Decadência para anular",
+       "**5 anos**, salvo má-fé"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Prazos em dias contam **só dias úteis**; suspensão de **20/12 a 20/1** (não vale para licitações)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Decisão e recurso"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Deve **anular** o ilegal; pode **revogar** o inconveniente; pode **convalidar** defeito sanável.",
+      "Parecer **vinculante** atrasado: processo **para**; não vinculante: **segue**.",
+      "Recurso: legalidade e mérito; **sem caução**; até **três instâncias**; em regra **sem efeito suspensivo**.",
+      "Órgão incompetente: não conhece, indica o competente e **devolve o prazo**.",
+      "Possível **reformatio in pejus**: recorrente é cientificado antes.",
+      "Revisão de sanção **a qualquer tempo**, com fatos novos, **sem agravamento**.",
+      "Sanção só depois de **ultrapassadas as instâncias recursais**.",
+      "**Prioridade**: 60+, deficiência, mobilidade reduzida, câncer e doença grave, doença rara, TEA, ostomizados."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Impessoalidade **sim**; eficiência **não**.",
+      "Prazo geral: **5**, até **30**.",
+      "Intimação: **3 dias úteis**.",
+      "Dias **úteis**; recesso 20/12 a 20/1.",
+      "Avocação não se repete no **exercício**.",
+      "Decadência: **5 anos**.",
+      "Recurso: **10** dias; decide em **30**.",
+      "Revisão nunca **agrava**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI 11.781/2000",
+  "rootSub": "Processo administrativo de PE",
+  "left": [
+   {
+    "label": "Princípios",
+    "items": [
+     "Impessoalidade: sim",
+     "Eficiência: não",
+     "Aplicação subsidiária"
+    ]
+   },
+   {
+    "label": "Competência",
+    "items": [
+     "Recurso é indelegável",
+     "Avocação temporária",
+     "Menor grau inicia"
+    ]
+   },
+   {
+    "label": "Prazos",
+    "items": [
+     "Geral: 5 até 30 dias",
+     "Intimação: 3 dias úteis",
+     "Alegações: 5 a 10 dias"
+    ]
+   },
+   {
+    "label": "Contagem",
+    "items": [
+     "Só dias úteis",
+     "Recesso de fim de ano",
+     "Licitação não suspende"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Decisão",
+    "items": [
+     "Decidir em 30 dias",
+     "Motivação obrigatória",
+     "Parecer vinculante para"
+    ]
+   },
+   {
+    "label": "Invalidação",
+    "items": [
+     "Anula o ilegal",
+     "Revoga o inconveniente",
+     "Decadência: 5 anos"
+    ]
+   },
+   {
+    "label": "Recurso",
+    "items": [
+     "Dez dias",
+     "Três instâncias",
+     "Sem efeito suspensivo"
+    ]
+   },
+   {
+    "label": "Sanção",
+    "items": [
+     "Após as instâncias",
+     "Revisão sem agravar",
+     "Prioridade legal"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A Lei 11.781/2000 prevê expressamente o princípio da impessoalidade em seu art. 2º.",
+    "comment": "**Certo.** Diferentemente da lei federal, que lista a eficiência.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O prazo geral de cinco dias para a prática de atos no processo pode ser dilatado, no máximo, até o dobro.",
+    "comment": "**Errado.** Na lei de PE, até trinta dias (art. 24).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na contagem de prazos fixados em dias, computam-se somente os dias úteis.",
+    "comment": "**Certo.** Art. 66, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A avocação de competência pode repetir-se livremente no mesmo exercício financeiro.",
+    "comment": "**Errado.** Não se repetirá durante o exercício financeiro do órgão (art. 15).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Suspende-se o curso dos prazos processuais entre 20 de dezembro e 20 de janeiro, inclusive, exceto nos processos de licitação.",
+    "comment": "**Certo.** Art. 67.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "E",
+    "text": "A suspensão dos prazos processuais prevista no art. 67 da Lei 11.781/2000 ocorre entre",
+    "options": [
+     "1º e 31 de janeiro.",
+     "15 de dezembro e 15 de janeiro.",
+     "1º e 31 de julho.",
+     "24 de dezembro e 6 de janeiro.",
+     "20 de dezembro e 20 de janeiro, inclusive."
+    ],
+    "comment": "**Gabarito: E.** Sem audiências nem sessões de julgamento; não alcança licitações.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "B",
+    "text": "Na lei de processo administrativo de PE, o prazo para interpor recurso administrativo, salvo disposição específica, é de",
+    "options": [
+     "cinco dias.",
+     "dez dias.",
+     "quinze dias.",
+     "vinte dias.",
+     "trinta dias."
+    ],
+    "comment": "**Gabarito: B.** Art. 59.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "Se um parecer obrigatório e vinculante deixar de ser emitido no prazo,",
+    "options": [
+     "o processo não terá seguimento até a sua apresentação.",
+     "o processo seguirá normalmente.",
+     "a autoridade decidirá sem ele.",
+     "o processo será arquivado.",
+     "o interessado deverá juntar parecer particular."
+    ],
+    "comment": "**Gabarito: A.** Art. 42, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "C",
+    "text": "Interposto o recurso perante órgão incompetente,",
+    "options": [
+     "ele será conhecido e remetido de ofício.",
+     "o recorrente perde o direito de recorrer.",
+     "o recurso não será conhecido, mas será indicada a autoridade competente e devolvido o prazo.",
+     "a decisão recorrida será anulada.",
+     "o recurso terá efeito suspensivo automático."
+    ],
+    "comment": "**Gabarito: C.** Art. 63, II e § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "O impedido que deixa de comunicar o impedimento à autoridade competente",
+    "options": [
+     "não sofre consequência alguma.",
+     "comete crime de prevaricação, por força da lei estadual.",
+     "tem o processo extinto.",
+     "comete falta grave, para efeitos disciplinares.",
+     "fica impedido de atuar por cinco anos."
+    ],
+    "comment": "**Gabarito: D.** Art. 19, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei estadual 11.781/2000 (PE), com as alterações até 2026; Lei federal 9.784/1999 (comparação).",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

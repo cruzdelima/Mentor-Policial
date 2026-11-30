@@ -1,0 +1,323 @@
+{
+ "id": "da-servidores-pe-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "PMPE26_TEN:estatuto-dos-servidores-publicos-de-pernambuco-l"
+ ],
+ "kind": "resumo",
+ "title": "Estatuto dos Servidores Públicos de Pernambuco (Lei 6.123/1968)",
+ "subtitle": "Direito Administrativo · Legislação de Pernambuco",
+ "minutes": 30,
+ "pdf": "administrativo_servidores_pe.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Formas de **provimento**, prazos de **posse e exercício**, **licenças**, **penas**, **competência** e **prescrição**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Provimento e vacância"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Instituto",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Formas de provimento",
+       "Nomeação, promoção, reintegração, aproveitamento, reversão e **transferência** (= readaptação)"
+      ],
+      [
+       "Posse",
+       "Completa a investidura; **30 dias**, até **180** por justa causa; **não há** na promoção e na reintegração"
+      ],
+      [
+       "Exercício",
+       "**30 dias** da posse, prorrogáveis por **30**; sem exercício, **perde o cargo**"
+      ],
+      [
+       "Estágio probatório",
+       "**3 anos**: idoneidade, assiduidade, disciplina, eficiência; defesa em **10 dias**"
+      ],
+      [
+       "Promoção",
+       "Alterna merecimento e antiguidade; vedada em **estágio** e em **disponibilidade**"
+      ],
+      [
+       "Reintegração",
+       "Demitido ou exonerado **ilegalmente**; ocupante sai **sem indenização**"
+      ],
+      [
+       "Aproveitamento",
+       "Obrigatório; não tomar posse **cassa** a disponibilidade"
+      ],
+      [
+       "Reversão",
+       "Aposentado volta; prioridade sobre **novas nomeações**"
+      ],
+      [
+       "Exoneração de ofício",
+       "Comissão, estágio reprovado, abandono com pretensão **prescrita**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Direitos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Férias: **30 dias**, após o 1º ano; acumulação até **2** períodos por necessidade.",
+      "Licença-prêmio: **6 meses** por **decênio**, em parcelas de no mínimo 1 mês.",
+      "Saúde: até **24 meses**; família: integral **3 meses**, metade até 1 ano, sem vencimento até 24 meses.",
+      "Maternidade **180 dias**; paternidade **15 dias**; interesse particular: efetivo fora do estágio, sem remuneração, até **4 anos**.",
+      "Petição: decide em **30**; reconsideração em **30** (não se renova); recurso em **30**; silêncio de **45 dias** = indeferimento.",
+      "Decadência para pleitear: **5 anos** (perda do cargo, vencimentos, cassação) e **120 dias** (demais)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Regime disciplinar"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Penas",
+       "Repreensão, **multa**, suspensão, **destituição de função**, demissão, cassação; e advertência verbal"
+      ],
+      [
+       "Suspensão",
+       "Até **30 dias**; conversível em **multa** de 50% por dia"
+      ],
+      [
+       "Abandono",
+       "Mais de **30 dias consecutivos**; inassiduidade: **60 faltas em 12 meses**"
+      ],
+      [
+       "A bem do serviço público",
+       "Impede novo concurso estadual"
+      ],
+      [
+       "Competência",
+       "Governador: privativa para demissão e cassação; diretor: até suspensão de **8 dias**"
+      ],
+      [
+       "Prescrição",
+       "**1** ano (repreensão), **2** (suspensão), **5** (demais)"
+      ],
+      [
+       "Suspensão preventiva",
+       "Até **30 dias**, prorrogável até **90**"
+      ],
+      [
+       "Sindicância",
+       "**2** servidores, **20 dias úteis**; até suspensão de 15 dias"
+      ],
+      [
+       "Inquérito",
+       "**3** servidores, **60 dias úteis** + igual prazo; defesa em **10 dias úteis**"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Acumulação ilegal: com **boa-fé**, o servidor opta; com **má-fé**, perde **todos** os cargos."
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Transferência = **readaptação**.",
+      "Sem posse: promoção e reintegração.",
+      "Posse **30**, exercício **30 + 30**.",
+      "Estágio: **3 anos**.",
+      "Licença-prêmio: **6 meses/decênio**.",
+      "Seis penas, com **multa**.",
+      "Demissão: só o **Governador**.",
+      "Prescrição: **1, 2 e 5** anos."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI 6.123/1968",
+  "rootSub": "Estatuto dos Servidores de PE",
+  "left": [
+   {
+    "label": "Provimento",
+    "items": [
+     "Seis formas",
+     "Transferência readapta",
+     "Concurso e classificação"
+    ]
+   },
+   {
+    "label": "Posse e exercício",
+    "items": [
+     "Posse em 30 dias",
+     "Exercício 30 mais 30",
+     "Sem exercício: perde"
+    ]
+   },
+   {
+    "label": "Estágio",
+    "items": [
+     "Três anos",
+     "Quatro requisitos",
+     "Defesa em 10 dias"
+    ]
+   },
+   {
+    "label": "Licenças",
+    "items": [
+     "Prêmio: 6 meses",
+     "Maternidade: 180 dias",
+     "Interesse particular"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Penas",
+    "items": [
+     "Repreensão e multa",
+     "Suspensão até 30 dias",
+     "Demissão e cassação"
+    ]
+   },
+   {
+    "label": "Competência",
+    "items": [
+     "Governador demite",
+     "Secretários: demais",
+     "Diretor: até 8 dias"
+    ]
+   },
+   {
+    "label": "Prescrição",
+    "items": [
+     "Repreensão: 1 ano",
+     "Suspensão: 2 anos",
+     "Demissão: 5 anos"
+    ]
+   },
+   {
+    "label": "Processo",
+    "items": [
+     "Sindicância: 2 membros",
+     "Inquérito: 3 membros",
+     "Revisão a qualquer tempo"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Pelo Estatuto de PE, não há posse nos casos de promoção e de reintegração.",
+    "comment": "**Certo.** Art. 22, parágrafo único."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O estágio probatório previsto no Estatuto é de dois anos de efetivo exercício.",
+    "comment": "**Errado.** É de três anos (art. 43)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na Lei 6.123/1968, a transferência é a forma de provimento destinada à readaptação do servidor.",
+    "comment": "**Certo.** Art. 76."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A licença-prêmio é de seis meses a cada cinco anos de serviço efetivo.",
+    "comment": "**Errado.** A cada decênio (art. 112)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A pena de suspensão pode ser convertida em multa de cinquenta por cento por dia de vencimento, permanecendo o servidor em serviço.",
+    "comment": "**Certo.** Art. 202, parágrafo único."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Os diretores de repartição podem aplicar a pena de demissão.",
+    "comment": "**Errado.** Só repreensão e suspensão até oito dias; demissão é privativa do Governador (art. 208)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "As faltas sujeitas à pena de repreensão prescrevem em um ano.",
+    "comment": "**Certo.** Art. 209, I."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Considera-se tacitamente deferido o requerimento não decidido em quarenta e cinco dias.",
+    "comment": "**Errado.** É considerado tacitamente indeferido (art. 186)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O inquérito administrativo é conduzido por comissão de três servidores designada pela autoridade competente.",
+    "comment": "**Certo.** Art. 219."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O servidor indiciado em inquérito pode ser exonerado a pedido a qualquer tempo, independentemente do resultado.",
+    "comment": "**Errado.** Só se reconhecida a sua inocência (art. 239)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Lei estadual 6.123/1968 (PE) e alterações posteriores; LC estadual 91/2007.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

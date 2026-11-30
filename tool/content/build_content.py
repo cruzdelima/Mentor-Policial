@@ -91,6 +91,8 @@ MODULES = [
     # Assuntos exclusivos do edital do CFO PMPE 2026.
     'da_intervencao_aprof', 'da_intervencao_resumo',
     'da_lai_lgpd_aprof', 'da_lai_lgpd_resumo',
+    'da_processo_pe_aprof', 'da_processo_pe_resumo', 'da_servidores_pe_aprof', 'da_servidores_pe_resumo',
+    'da_militares_pe_aprof', 'da_militares_pe_resumo',
     'rlm_proposicoes_aprof', 'rlm_proposicoes_resumo',
     'rlm_tabela_aprof', 'rlm_tabela_resumo',
     'rlm_equivalencias_aprof', 'rlm_equivalencias_resumo',
@@ -647,7 +649,7 @@ def check(C):
 
 
 if __name__ == '__main__':
-    index = {'version': '2026.11.5', 'materials': []}
+    index = {'version': '2026.11.6', 'materials': []}
     for name in MODULES:
         C = importlib.import_module(name)
         m = C.MATERIAL

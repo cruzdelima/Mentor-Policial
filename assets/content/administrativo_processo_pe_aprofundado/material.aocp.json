@@ -1,0 +1,564 @@
+{
+ "id": "da-processo-pe-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "PMPE26_TEN:processo-administrativo-estadual-lei-11-781-2000"
+ ],
+ "kind": "aprofundado",
+ "title": "Processo administrativo estadual (Lei 11.781/2000)",
+ "subtitle": "Direito Administrativo · Legislação de Pernambuco",
+ "minutes": 120,
+ "pdf": "administrativo_processo_pe_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A Lei 11.781/2000 é a **lei de processo administrativo de Pernambuco**. Ela copia boa parte da **Lei federal 9.784/1999**, e é exatamente aí que mora a pegadinha: a banca troca uma regra estadual pela federal. Guarde as **diferenças**: princípio da **impessoalidade** (e não eficiência) no art. 2º, prazo geral de **5 dias dilatável até 30**, **prazos contados em dias úteis**, **suspensão de 20 de dezembro a 20 de janeiro**, avocação que **não se repete no exercício financeiro** e sanção aplicada só **depois de esgotadas as instâncias recursais**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Alcance e princípios"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A lei estabelece normas básicas sobre o processo administrativo no âmbito da **Administração Pública estadual direta, indireta e fundacional**, visando à proteção dos direitos dos administrados e ao melhor cumprimento dos fins da Administração (art. 1º).",
+      "Processos administrativos **específicos** continuam regidos por **lei própria**; a Lei 11.781 aplica-se a eles apenas **subsidiariamente** (art. 69). Ex.: o processo disciplinar dos servidores segue o Estatuto (Lei 6.123/1968)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Princípios do art. 2º",
+      "Comparação"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica e interesse público",
+       "Iguais aos da lei federal"
+      ],
+      [
+       "**Impessoalidade**",
+       "Está na lei de **Pernambuco**; a lei federal 9.784 **não** a lista no art. 2º"
+      ],
+      [
+       "**Eficiência**",
+       "Está na lei **federal**; a lei pernambucana **não** a lista no art. 2º"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Critérios do parágrafo único do art. 2º (entre outros): atuação conforme a **lei e o Direito**; atendimento a **fins de interesse geral**, vedada a renúncia de poderes ou competências; **objetividade** no atendimento do interesse público, vedada a promoção pessoal; atuação segundo **padrões éticos** de probidade, decoro e boa-fé; **divulgação oficial** dos atos, salvo sigilo; **adequação entre meios e fins**, vedadas obrigações e sanções além do necessário; **formas simples**; **proibição de cobrança de despesas processuais**, salvo previsão legal; **impulsão de ofício**; e **interpretação** da norma que melhor garanta o fim público, **vedada a aplicação retroativa de nova interpretação**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Administrados, início do processo e competência"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Direitos do administrado (art. 3º)",
+      "Deveres do administrado (art. 4º)"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Ser tratado com **respeito**",
+       "Expor os fatos conforme a **verdade**"
+      ],
+      [
+       "Ter **ciência** da tramitação, **vista** dos autos e **cópias**",
+       "Proceder com **lealdade, urbanidade e boa-fé**"
+      ],
+      [
+       "Formular **alegações** e apresentar documentos **antes da decisão**",
+       "Não agir de modo **temerário**"
+      ],
+      [
+       "Fazer-se assistir, **facultativamente**, por **advogado**, salvo quando a lei exigir",
+       "Prestar as informações pedidas e colaborar com os fatos"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O advogado com poderes específicos pode requerer que as **intimações** sejam feitas **em seu nome**, contando-se os prazos da **ciência do advogado**; nos processos em que se pleiteiem valores, pode pedir que os **honorários contratuais** sejam pagos diretamente a ele, por dedução (arts. 3º-A e 3º-B, incluídos pela **Lei 19.184/2026**).",
+      "O processo pode iniciar-se **de ofício** ou **a pedido** do interessado (art. 5º). O requerimento é, em regra, **escrito**; é **vedada a recusa imotivada** de recebimento de documentos, e o servidor deve **orientar** o interessado a suprir falhas (art. 6º, § 1º).",
+      "São **capazes**, para fins de processo administrativo, os **maiores de 18 anos**, ressalvada previsão especial em ato normativo próprio (art. 10).",
+      "Inexistindo competência legal específica, o processo deve ser iniciado perante a **autoridade de menor grau hierárquico** para decidir (art. 17)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Delegação e avocação (arts. 11 a 15)",
+     "text": "A competência é **irrenunciável**, mas pode ser **delegada**, inclusive a órgão **não subordinado** hierarquicamente. **Não** podem ser delegados: a edição de **atos normativos**, a decisão de **recursos administrativos** e as matérias de **competência exclusiva**. O ato de delegação e sua revogação são **publicados**, e a delegação é **revogável a qualquer tempo**; a decisão tomada por delegação considera-se editada pelo **delegado**. A **avocação** é **temporária**, **excepcional**, por motivos relevantes justificados, de competência de órgão **hierarquicamente inferior**, e **não se repetirá durante o exercício financeiro do órgão** (art. 15, parágrafo único). Esta última regra **não existe** na lei federal."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Impedimento (art. 18)",
+      "Suspeição (art. 20)"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Interesse **direto ou indireto** na matéria",
+       "**Amizade íntima** ou **inimizade notória** com algum interessado"
+      ],
+      [
+       "Participou ou vai participar como **perito, testemunha ou representante**, ou o cônjuge, companheiro ou parente até o **3º grau**",
+       "Também com o cônjuge, companheiro, parentes e afins até o **3º grau** do interessado"
+      ],
+      [
+       "Litígio judicial ou administrativo com o interessado ou seu cônjuge",
+       "—"
+      ],
+      [
+       "Deve **comunicar** o fato; a **omissão** é **falta grave** disciplinar",
+       "Pode ser **arguida**; o indeferimento admite **recurso sem efeito suspensivo**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Forma, prazos e comunicação dos atos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Os atos **não dependem de forma determinada**, salvo exigência legal; são produzidos **por escrito**, em vernáculo, com data, local e assinatura. O **reconhecimento de firma** só é exigido quando houver **dúvida de autenticidade** (art. 22).",
+      "Os atos realizam-se em dias úteis, no horário de funcionamento, e preferencialmente na **sede do órgão**."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Prazo geral (art. 24)",
+     "text": "Inexistindo disposição específica, os atos do órgão e dos administrados devem ser praticados no prazo de **5 dias**, salvo força maior. Esse prazo pode ser **dilatado em até 30 dias**, mediante justificativa fundamentada. Na lei federal, a dilação é **até o dobro**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A **intimação** deve observar **antecedência mínima de 3 dias úteis** quanto à data de comparecimento (art. 26, § 2º). É feita **diretamente ao interessado**, sendo **eficaz** a que se processe pelo **chefe imediato** (art. 26, § 3º).",
+      "Interessados **indeterminados, desconhecidos** ou com domicílio indefinido são intimados por **publicação oficial**.",
+      "As intimações feitas sem observância da lei são **nulas**, mas o **comparecimento** do administrado **supre** a falta ou a irregularidade.",
+      "O desatendimento da intimação **não importa confissão** nem renúncia a direito (art. 27); no prosseguimento, assegura-se o direito de ampla defesa."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra de contagem",
+      "Lei 11.781/2000 (PE)"
+     ],
+     "widths": [
+      0.42,
+      0.58
+     ],
+     "rows": [
+      [
+       "Início",
+       "Da **cientificação oficial**, excluindo o dia do começo e incluindo o do vencimento"
+      ],
+      [
+       "Prazo em **dias**",
+       "Contam-se **somente os dias úteis** (art. 66, § 2º, Lei 15.999/2017). Na lei federal, contam-se de modo **contínuo**"
+      ],
+      [
+       "Prazo em meses ou anos",
+       "Conta-se **de data a data**"
+      ],
+      [
+       "Suspensão",
+       "Os prazos **não se suspendem**, salvo **força maior** e o **recesso**"
+      ],
+      [
+       "Recesso (art. 67)",
+       "Suspende-se o prazo de **20 de dezembro a 20 de janeiro**, inclusive; sem **audiências** nem **sessões de julgamento** (Lei 18.071/2022). A suspensão **não** se aplica aos processos de **licitação**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Instrução e decisão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A instrução se faz **de ofício**, sem prejuízo do direito do interessado de propor atuações probatórias. São **inadmissíveis as provas obtidas por meios ilícitos** (art. 30).",
+      "Em matéria de interesse geral, pode haver **consulta pública** (manifestação escrita de terceiros) e **audiência pública** (debates), por decisão motivada (arts. 31 e 32).",
+      "Cabe ao interessado provar os fatos que alegar, sem prejuízo do dever de instrução do órgão.",
+      "**Parecer obrigatório** de órgão consultivo: até **15 dias**. Se o parecer for **vinculante** e não vier, o processo **não segue**; se for **não vinculante**, o processo **pode prosseguir** e ser decidido sem ele, responsabilizando-se quem se omitiu (art. 42).",
+      "Encerrada a instrução, o interessado pode manifestar-se em prazo **não inferior a 5 nem superior a 10 dias** (art. 44). Na lei federal, o prazo é de **até 10 dias**.",
+      "Em caso de **risco iminente**, a Administração pode adotar **providências acauteladoras** sem a prévia manifestação do interessado (art. 45).",
+      "A Administração tem o **dever de decidir**; concluída a instrução, tem **30 dias** para decidir (art. 49).",
+      "Devem ser **motivados**, com indicação dos fatos e fundamentos jurídicos, os atos que neguem ou afetem direitos, imponham sanções, decidam **concurso, licitação ou seleção pública**, dispensem licitação, decidam recursos, decorram de reexame de ofício, contrariem pareceres ou jurisprudência, ou anulem, revoguem, suspendam ou convalidem atos (art. 50). A motivação pode consistir em concordância com pareceres anteriores (**motivação aliunde**).",
+      "O interessado pode **desistir** ou **renunciar** a direitos disponíveis, por escrito; a desistência **não prejudica** o prosseguimento se a Administração entender que o interesse público o exige. O órgão pode declarar **extinto** o processo quando exaurida a finalidade ou quando o objeto se tornar impossível, inútil ou prejudicado (arts. 51 e 52)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Anulação, revogação, decadência e convalidação (arts. 53 a 55)",
+     "text": "A Administração **deve anular** os atos **ilegais** e **pode revogar** os inconvenientes ou inoportunos, respeitados os direitos adquiridos. O direito de anular atos favoráveis aos destinatários **decai em 5 anos**, contados da data em que foram praticados, **salvo comprovada má-fé**. Nos efeitos patrimoniais contínuos, o prazo conta da percepção do **primeiro pagamento**. Os atos com **defeitos sanáveis** podem ser **convalidados** pela própria Administração, se não houver lesão ao interesse público nem prejuízo a terceiros."
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: o prazo de decadência já mudou",
+     "text": "O art. 54 nasceu com **5 anos**; a **Lei 12.376/2003** elevou o prazo para **10 anos**; a **Lei 18.570/2024** devolveu-o a **5 anos**. Questões antigas, com 10 anos, estão **desatualizadas**."
+    },
+    {
+     "t": "h2",
+     "text": "5. Recurso administrativo e revisão"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "Lei 11.781/2000"
+     ],
+     "widths": [
+      0.38,
+      0.62
+     ],
+     "rows": [
+      [
+       "Cabimento",
+       "Das decisões cabe recurso, por razões de **legalidade e de mérito**"
+      ],
+      [
+       "Reconsideração",
+       "O recurso é dirigido à **autoridade que decidiu**, que pode **reconsiderar em 5 dias**; se não o fizer, encaminha à superior"
+      ],
+      [
+       "Caução",
+       "Salvo exigência legal, o recurso **independe de caução**"
+      ],
+      [
+       "Instâncias",
+       "Tramita por no máximo **três instâncias** administrativas, salvo disposição legal diversa"
+      ],
+      [
+       "Legitimados",
+       "Titulares de direitos e interesses que forem parte; terceiros afetados; organizações e associações representativas (direitos coletivos); cidadãos ou associações (direitos difusos)"
+      ],
+      [
+       "Prazo para recorrer",
+       "**10 dias**, contados da ciência ou divulgação oficial da decisão"
+      ],
+      [
+       "Prazo para decidir",
+       "**30 dias** do recebimento dos autos, **prorrogável por igual período** com justificativa"
+      ],
+      [
+       "Efeito",
+       "Em regra, **sem efeito suspensivo**; a autoridade pode concedê-lo se houver **justo receio de prejuízo de difícil ou incerta reparação**"
+      ],
+      [
+       "Demais interessados",
+       "São intimados para alegações em **5 dias úteis**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O recurso **não será conhecido** quando interposto **fora do prazo**, perante **órgão incompetente**, por quem **não seja legitimado** ou **depois de exaurida** a esfera administrativa. Se interposto perante órgão incompetente, indica-se ao recorrente a autoridade competente, **devolvendo-se o prazo** para recurso.",
+      "O não conhecimento **não impede** a Administração de rever de ofício o ato ilegal, desde que não ocorrida a preclusão administrativa.",
+      "O órgão competente pode confirmar, modificar, anular ou revogar a decisão. Se puder decorrer **gravame** ao recorrente (**reformatio in pejus**), ele deve ser **cientificado** para formular alegações antes da decisão.",
+      "**Revisão**: os processos de que resultem **sanções** podem ser revistos **a qualquer tempo**, a pedido ou de ofício, quando surgirem **fatos novos** ou circunstâncias relevantes que justifiquem a inadequação da sanção. Da revisão **não pode resultar agravamento** da sanção."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Sanções, prioridade e publicidade"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As sanções observam as disposições estatutárias e a legislação civil, assegurado o **contraditório**, e só são **aplicadas depois de ultrapassadas as instâncias administrativas recursais** (art. 68, parágrafo único).",
+      "**Prioridade de tramitação** (art. 69-A): processos em que figure como parte ou interveniente pessoa com **60 anos ou mais**, pessoa com **deficiência** ou **mobilidade reduzida**, portadora de **câncer** ou de **doença grave**, de **doença rara**, pessoa com **transtorno do espectro autista** ou pessoa **ostomizada** (redação da Lei 19.022/2025). A condição é provada por **laudo médico** ou documento equivalente, e a prioridade **não cessa até o trânsito em julgado** do processo.",
+      "Os atos e decisões são **publicados** no meio oficial, ressalvadas as hipóteses de sigilo (art. 70)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "7. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As alternativas erradas trocam **um conceito por outro vizinho**: descentralização × desconcentração, autorização × permissão, anulação × revogação, poder hierárquico × disciplinar. Defina o conceito pedido antes de ler as opções.",
+      "Na letra da lei, a troca costuma estar em **prazos** (5 anos, 120 dias), **quem decide** (autoridade × chefe imediato) e expressões como “sempre”, “em qualquer caso” ou “exclusivamente”.",
+      "No comando “assinale a alternativa **incorreta**”, julgue cada alternativa com C ou E: a resposta é a única E.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Princípios**: o art. 2º estadual traz **impessoalidade** e **não** traz eficiência; item que diga o contrário está errado.",
+      "**Prazos**: geral de **5 dias**, dilatável **até 30**; intimação com **3 dias úteis**; parecer em **15**; alegações finais de **5 a 10**; decisão em **30**; recurso em **10**; reconsideração em **5**.",
+      "**Contagem**: prazos em dias contam **só dias úteis**; recesso de **20/12 a 20/1**, que não alcança licitações.",
+      "**Avocação**: temporária e **não repetida no exercício financeiro**.",
+      "**Decadência**: **5 anos**, salvo má-fé (o prazo já foi de 10).",
+      "**Sanção**: só depois de esgotadas as instâncias recursais; revisão **sem agravamento**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A Lei 11.781/2000 aplica-se à Administração Pública estadual direta, indireta e fundacional de Pernambuco.",
+    "comment": "**Certo.** Art. 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Assim como a Lei federal 9.784/1999, a Lei pernambucana 11.781/2000 enumera expressamente a eficiência entre os princípios do art. 2º.",
+    "comment": "**Errado.** A lei estadual lista a impessoalidade, e não a eficiência.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Os processos administrativos específicos continuam a reger-se por lei própria, aplicando-se a Lei 11.781/2000 apenas subsidiariamente.",
+    "comment": "**Certo.** Art. 69.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "No processo administrativo estadual, a assistência por advogado é obrigatória em qualquer caso.",
+    "comment": "**Errado.** É facultativa, salvo quando a lei exigir a representação (art. 3º, IV).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "É vedada à Administração a recusa imotivada de recebimento de documentos, devendo o servidor orientar o interessado quanto ao suprimento de falhas.",
+    "comment": "**Certo.** Art. 6º, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A decisão de recursos administrativos pode ser objeto de delegação, desde que publicado o ato delegatório.",
+    "comment": "**Errado.** Recursos administrativos não podem ser delegados (art. 13, II).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na lei pernambucana, a avocação temporária de competência não se repetirá durante o exercício financeiro do órgão.",
+    "comment": "**Certo.** Art. 15, parágrafo único; regra sem correspondente na lei federal.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Inexistindo competência legal específica, o processo deve ser iniciado perante a autoridade de maior grau hierárquico.",
+    "comment": "**Errado.** Perante a autoridade de menor grau hierárquico para decidir (art. 17).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A omissão do servidor impedido em comunicar o fato à autoridade competente constitui falta grave, para efeitos disciplinares.",
+    "comment": "**Certo.** Art. 19, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Inexistindo disposição específica, os atos do processo devem ser praticados em cinco dias, prazo que pode ser dilatado apenas até o dobro.",
+    "comment": "**Errado.** Na lei de PE, o prazo de cinco dias pode ser dilatado em até trinta dias (art. 24).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "Entre os princípios expressamente enumerados no art. 2º da Lei estadual 11.781/2000, que não constam do art. 2º da Lei federal 9.784/1999, está o da",
+    "options": [
+     "eficiência.",
+     "segurança jurídica.",
+     "impessoalidade.",
+     "motivação.",
+     "razoabilidade."
+    ],
+    "comment": "**Gabarito: C.** A lei pernambucana lista a impessoalidade e não lista a eficiência; a federal faz o inverso.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "Nos termos da Lei 11.781/2000, NÃO pode ser objeto de delegação",
+    "options": [
+     "a instrução de processos.",
+     "a expedição de certidões.",
+     "a designação de servidores para diligências.",
+     "a assinatura de ofícios.",
+     "a decisão de recursos administrativos."
+    ],
+    "comment": "**Gabarito: E.** Art. 13: atos normativos, decisão de recursos e matérias de competência exclusiva são indelegáveis.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "Sobre a avocação de competência na Lei 11.781/2000, é correto afirmar que",
+    "options": [
+     "é temporária, excepcional e não se repetirá durante o exercício financeiro do órgão.",
+     "pode recair sobre competência de órgão hierarquicamente superior.",
+     "é a regra no processo administrativo estadual.",
+     "dispensa justificativa.",
+     "é permanente, salvo revogação expressa."
+    ],
+    "comment": "**Gabarito: A.** Art. 15 e parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "Inexistindo disposição específica, os atos do processo administrativo estadual devem ser praticados no prazo de",
+    "options": [
+     "três dias, prorrogável por igual período.",
+     "cinco dias, que pode ser dilatado, com justificativa, em até trinta dias.",
+     "cinco dias, prorrogável até o dobro.",
+     "dez dias, improrrogável.",
+     "quinze dias, salvo força maior."
+    ],
+    "comment": "**Gabarito: B.** Art. 24 e parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "Quanto à contagem dos prazos na Lei 11.781/2000, é correto afirmar que",
+    "options": [
+     "os prazos em dias contam-se de modo contínuo.",
+     "os prazos se suspendem nos fins de semana apenas nos recursos.",
+     "a suspensão de fim de ano abrange também os processos de licitação.",
+     "o dia do começo é incluído na contagem.",
+     "nos prazos fixados em dias, computam-se somente os dias úteis."
+    ],
+    "comment": "**Gabarito: D.** Art. 66, § 2º (Lei 15.999/2017).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "C",
+    "text": "A intimação do interessado, no processo administrativo estadual, deve observar antecedência mínima, quanto à data de comparecimento, de",
+    "options": [
+     "vinte e quatro horas.",
+     "dois dias corridos.",
+     "três dias úteis.",
+     "cinco dias úteis.",
+     "dez dias."
+    ],
+    "comment": "**Gabarito: C.** Art. 26, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "E",
+    "text": "Encerrada a instrução, o interessado tem direito de manifestar-se no prazo",
+    "options": [
+     "de três dias.",
+     "máximo de quinze dias.",
+     "de trinta dias.",
+     "fixado livremente pela autoridade.",
+     "não inferior a cinco e máximo de dez dias."
+    ],
+    "comment": "**Gabarito: E.** Art. 44.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "Segundo a redação atual da Lei 11.781/2000, o direito da Administração de anular atos de que decorram efeitos favoráveis aos destinatários decai em",
+    "options": [
+     "cinco anos, salvo comprovada má-fé.",
+     "dez anos, em qualquer hipótese.",
+     "dois anos.",
+     "vinte anos.",
+     "um ano, contado da ciência do vício."
+    ],
+    "comment": "**Gabarito: A.** Lei 18.570/2024 devolveu o prazo a cinco anos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "Sobre o recurso administrativo na Lei 11.781/2000, assinale a alternativa correta.",
+    "options": [
+     "Tem sempre efeito suspensivo.",
+     "Deve ser interposto em dez dias e tramita por, no máximo, três instâncias, salvo disposição legal diversa.",
+     "Depende de caução, em regra.",
+     "É dirigido diretamente à autoridade superior, sem possibilidade de reconsideração.",
+     "Pode ser interposto em trinta dias."
+    ],
+    "comment": "**Gabarito: B.** Arts. 56, 57 e 59.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "De acordo com a Lei 11.781/2000, as sanções",
+    "options": [
+     "podem ser aplicadas antes de qualquer defesa.",
+     "dispensam o contraditório quando houver flagrante.",
+     "são aplicadas logo após a decisão de primeira instância.",
+     "serão aplicadas depois de ultrapassadas as instâncias administrativas recursais.",
+     "podem ser agravadas em revisão."
+    ],
+    "comment": "**Gabarito: D.** Art. 68, parágrafo único; a revisão não pode agravar a sanção (art. 65).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei estadual 11.781/2000 (PE), arts. 1º a 6º, 10 a 27, 30 a 32, 42 a 70 e 69-A.",
+  "Alterações: Leis estaduais 12.376/2003, 15.999/2017, 18.071/2022, 18.570/2024, 19.022/2025 e 19.184/2026.",
+  "Lei federal 9.784/1999, para comparação.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "version": "2026.11.5",
+ "version": "2026.11.6",
  "materials": [
   {
    "id": "lp-ortografia-02",
@@ -2244,6 +2244,122 @@
    "subjectId": "DA",
    "topicIds": [
     "PMPE26_TEN:lei-de-acesso-a-informacao-e-lgpd"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-processo-pe-02",
+   "folder": "administrativo_processo_pe_aprofundado",
+   "title": "Processo administrativo estadual (Lei 11.781/2000)",
+   "subtitle": "Direito Administrativo · Legislação de Pernambuco",
+   "subjectId": "DA",
+   "topicIds": [
+    "PMPE26_TEN:processo-administrativo-estadual-lei-11-781-2000"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-processo-pe-01",
+   "folder": "administrativo_processo_pe",
+   "title": "Processo administrativo estadual (Lei 11.781/2000)",
+   "subtitle": "Direito Administrativo · Legislação de Pernambuco",
+   "subjectId": "DA",
+   "topicIds": [
+    "PMPE26_TEN:processo-administrativo-estadual-lei-11-781-2000"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-servidores-pe-02",
+   "folder": "administrativo_servidores_pe_aprofundado",
+   "title": "Estatuto dos Servidores Públicos de Pernambuco (Lei 6.123/1968)",
+   "subtitle": "Direito Administrativo · Legislação de Pernambuco",
+   "subjectId": "DA",
+   "topicIds": [
+    "PMPE26_TEN:estatuto-dos-servidores-publicos-de-pernambuco-l"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-servidores-pe-01",
+   "folder": "administrativo_servidores_pe",
+   "title": "Estatuto dos Servidores Públicos de Pernambuco (Lei 6.123/1968)",
+   "subtitle": "Direito Administrativo · Legislação de Pernambuco",
+   "subjectId": "DA",
+   "topicIds": [
+    "PMPE26_TEN:estatuto-dos-servidores-publicos-de-pernambuco-l"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-militares-pe-02",
+   "folder": "administrativo_militares_pe_aprofundado",
+   "title": "Estatuto dos Militares de Pernambuco (Lei 6.783/1974)",
+   "subtitle": "Direito Administrativo · Legislação de Pernambuco",
+   "subjectId": "DA",
+   "topicIds": [
+    "PMPE26_TEN:estatuto-dos-policiais-militares-de-pernambuco-l",
+    "CBMPE26_TEN:estatuto-dos-militares-de-pe-lei-6-783-74"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-militares-pe-01",
+   "folder": "administrativo_militares_pe",
+   "title": "Estatuto dos Militares de Pernambuco (Lei 6.783/1974)",
+   "subtitle": "Direito Administrativo · Legislação de Pernambuco",
+   "subjectId": "DA",
+   "topicIds": [
+    "PMPE26_TEN:estatuto-dos-policiais-militares-de-pernambuco-l",
+    "CBMPE26_TEN:estatuto-dos-militares-de-pe-lei-6-783-74"
    ],
    "kind": "resumo",
    "minutes": 30,

@@ -1,0 +1,609 @@
+{
+ "id": "da-servidores-pe-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "PMPE26_TEN:estatuto-dos-servidores-publicos-de-pernambuco-l"
+ ],
+ "kind": "aprofundado",
+ "title": "Estatuto dos Servidores Públicos de Pernambuco (Lei 6.123/1968)",
+ "subtitle": "Direito Administrativo · Legislação de Pernambuco",
+ "minutes": 120,
+ "pdf": "administrativo_servidores_pe_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A Lei 6.123/1968 é antiga e foi muito alterada; vários institutos hoje convivem com as regras da **Constituição de 1988** (concurso, estabilidade em 3 anos, acumulação). A banca cobra o **texto do Estatuto**: as **formas de provimento** (atenção: aqui a **transferência** é a **readaptação**), os **prazos** de posse e exercício, as **licenças**, a lista de **penalidades** (com **multa** e **destituição de função**), a **competência** para punir e a **prescrição**. Não misture com a Lei federal 8.112/1990."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceitos e provimento"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Funcionário público** é a pessoa investida em **cargo público**; **cargo** é o conjunto de atribuições e responsabilidades, criado por **lei**, com denominação própria, número certo e pago pelos cofres do Estado (art. 2º).",
+      "Os cargos são de provimento **efetivo** ou **em comissão**; há ainda **funções gratificadas** para encargos de chefia, assessoramento, secretariado e apoio, cometidos transitoriamente a servidores ativos.",
+      "O **desvio de função** só ocorre no interesse do serviço e **não** gera aumento de estipêndio, reclassificação ou readaptação (art. 8º). É **vedada a prestação de serviço gratuito** (art. 9º)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Formas de provimento (art. 10)",
+      "O que é"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Nomeação**",
+       "Efetiva (depende de **concurso** de provas ou de provas e títulos), em comissão (**livre escolha** do Governador) ou vitalícia"
+      ],
+      [
+       "**Promoção**",
+       "Elevação à **classe imediatamente superior**, alternando **merecimento e antiguidade**"
+      ],
+      [
+       "**Reintegração**",
+       "Retorno do demitido ou exonerado **ilegalmente**, com ressarcimento das vantagens"
+      ],
+      [
+       "**Aproveitamento**",
+       "Retorno do servidor **em disponibilidade** a cargo igual ou equivalente"
+      ],
+      [
+       "**Reversão**",
+       "Reingresso do **aposentado**, quando insubsistentes os motivos da aposentadoria ou por interesse da Administração"
+      ],
+      [
+       "**Transferência**",
+       "**Readaptação** do servidor em cargo mais compatível com sua capacidade **física ou intelectual**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: transferência no Estatuto de PE",
+     "text": "Na Lei 6.123/1968, **transferência** é a forma de provimento usada para a **readaptação**. Não confunda com a remoção (mudança de órgão ou localidade, no mesmo cargo) nem com a antiga transferência entre quadros, que o STF considera inconstitucional por burlar o concurso."
+    },
+    {
+     "t": "h3",
+     "text": "Concurso, posse e exercício"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A nomeação para cargo efetivo exige **aprovação prévia em concurso** e obedece à **ordem de classificação**; é **proibida a nomeação em caráter interino** (art. 13). Não se abre concurso enquanto houver **servidor em disponibilidade** de igual categoria (art. 21).",
+      "**Posse** é o ato que **completa a investidura**. **Não há posse** nos casos de **promoção** e **reintegração** (art. 22). No termo de posse, o servidor declara seus **bens e valores** e que não exerce função de acumulação proibida.",
+      "A posse ocorre em **30 dias** da publicação do ato de provimento, prorrogáveis a requerimento, **por justa causa, até 180 dias**. Passado o prazo sem posse, entende-se **não aceito** o provimento e há **renúncia** ao direito de nomeação, salvo força maior (arts. 28 e 29). É facultada a posse por **procuração**.",
+      "O **exercício** começa em **30 dias** da **posse** (ou da publicação, na **reintegração**), prorrogáveis por mais **30 dias**. Quem não entra em exercício no prazo **perde o cargo**, salvo força maior (arts. 33 e 39).",
+      "A **remoção** (de órgão ou de localidade) pode ser **a pedido** ou **de ofício**, sempre conforme a conveniência do serviço; se fundada em motivo de **saúde**, é comprovada pela **Junta Médica Estadual**. Há também a remoção por **permuta**."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Estágio probatório (art. 43)",
+     "text": "Período inicial de **3 anos de efetivo exercício** do servidor nomeado por concurso, que serve para a **estabilidade** e para aferir a aptidão pelos requisitos de **idoneidade moral, assiduidade, disciplina e eficiência**. Apurada a inaptidão em **processo regular**, com **ampla defesa** e prazo de **10 dias** para defesa escrita e documentos, o servidor é **exonerado**. O fim do prazo sem exoneração importa declaração **automática** de estabilidade. O servidor **estável** nomeado para outro cargo fica **dispensado** de novo estágio (art. 44)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Promoção**: **não** há promoção de servidor **em disponibilidade** ou **em estágio probatório**; o interstício é de **365 dias** de efetivo exercício na classe. No merecimento, forma-se lista com o **triplo** das vagas, e o Governador escolhe livremente.",
+      "O ato que promove **indevidamente** é **nulo**, mas o promovido **não restitui** o que recebeu a mais; quem tinha direito à promoção é **indenizado**, e a autoridade culpada responde perante a Fazenda (art. 53).",
+      "Considera-se promovido por **antiguidade** o servidor que se **aposentar ou falecer** sem que tenha sido feita, no prazo legal, a promoção que lhe cabia (art. 52)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Reingresso e vacância"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Reintegração** decorre de decisão **administrativa ou judicial**; a decisão administrativa só pode ser proferida em **pedido de reconsideração, recurso ou revisão**. É feita no cargo anterior (ou no transformado, ou em equivalente); se impossível, o servidor fica em **disponibilidade**. Quem ocupava o cargo é **exonerado** ou **reconduzido** ao cargo anterior, **sem indenização**, ou posto em disponibilidade, se estável (arts. 66 a 68).",
+      "**Aproveitamento** é **obrigatório** na primeira oportunidade. Se o servidor aproveitado **não tomar posse** no prazo, o aproveitamento fica sem efeito e a **disponibilidade é cassada**, após inquérito, salvo invalidez (caso em que se aposenta).",
+      "**Reversão** é feita no mesmo cargo (ou equivalente), havendo **vaga**, e tem **prioridade sobre novas nomeações**. Na reversão por interesse da Administração, o servidor recebe **adicional de 50%** dos proventos integrais, e é **vedada** sua designação para **cargo em comissão**. Se o revertido não tomar posse, a aposentadoria é **cassada** mediante processo regular."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Vacância (art. 81)",
+      "Exoneração (art. 82)"
+     ],
+     "widths": [
+      0.45,
+      0.55
+     ],
+     "rows": [
+      [
+       "Exoneração",
+       "**A pedido**"
+      ],
+      [
+       "Demissão",
+       "**De ofício**: cargo em comissão"
+      ],
+      [
+       "Promoção e transferência",
+       "**De ofício**: estágio probatório não satisfeito"
+      ],
+      [
+       "Aposentadoria e falecimento",
+       "**De ofício**: abandono com pretensão punitiva **prescrita**, se o servidor, instado, não voltar"
+      ],
+      [
+       "Posse em outro cargo (salvo exceções)",
+       "Infração punível com demissão antes da exoneração: a exoneração é **convertida em demissão**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Férias, licenças e direito de petição"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Férias**: **30 dias consecutivos** por ano, adquiridas depois do **primeiro ano** de exercício; é vedado levar faltas à conta de férias; o fracionamento é vedado, salvo necessidade do serviço; a acumulação só por imperiosa necessidade, até **dois períodos** (arts. 103 a 105)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Licença",
+      "Regra no Estatuto"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Licença-prêmio**",
+       "**6 meses** a cada **decênio** de serviço efetivo ao Estado, com todos os direitos do cargo; pode ser gozada em parcelas de **no mínimo 1 mês**. Perde o direito no decênio quem cometeu **falta grave**, faltou **mais de 30 dias** sem justificativa ou gozou certas licenças (art. 113)"
+      ],
+      [
+       "**Tratamento de saúde**",
+       "A pedido ou de ofício, com **inspeção médica**; requerida em **10 dias** da primeira falta; vencimento **integral**; no máximo **24 meses**, salvo casos recuperáveis"
+      ],
+      [
+       "**Doença em pessoa da família**",
+       "Ascendente, descendente, colateral até o **2º grau**, cônjuge ou dependente; até **24 meses**: integral até **3 meses**, **metade** até 1 ano, **sem vencimento** do 13º ao 24º mês"
+      ],
+      [
+       "**Maternidade**",
+       "**180 dias**, com vencimento integral; também na **adoção** ou guarda para adoção de criança ou adolescente"
+      ],
+      [
+       "**Paternidade**",
+       "**15 dias** consecutivos (LC 91/2007)"
+      ],
+      [
+       "**Serviço militar**",
+       "Com vencimento integral; até **30 dias** para reassumir após a desincorporação"
+      ],
+      [
+       "**Interesse particular**",
+       "Servidor **efetivo** que **não esteja em estágio probatório**, a critério da Administração, **sem remuneração**, por até **4 anos**, prorrogável; aguarda **em exercício** a concessão e pode ser interrompida a qualquer tempo"
+      ],
+      [
+       "**Acompanhar o cônjuge**",
+       "Sem vencimento, à servidora cujo marido, servidor civil ou militar, for mandado servir de ofício em outro ponto (texto do art. 133); comprovação a cada **2 anos**. Licença idêntica cabe a qualquer dos cônjuges quando o outro assume mandato eletivo fora do Estado"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "A licença concedida dentro de **60 dias** do término da anterior é considerada **prorrogação** (art. 110)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Direito de petição (arts. 182 a 189)",
+     "text": "O servidor pode **requerer ou representar**, por intermédio da chefia imediata. A autoridade decide em **30 dias**. Da decisão cabe **pedido de reconsideração** em **30 dias**, que **não pode ser renovado**; do indeferimento cabe **recurso** em **30 dias**, julgado pela autoridade **imediatamente superior**. Considera-se **tacitamente indeferido** o pedido não decidido em **45 dias** (mais 15, se houver diligência). O direito de pleitear **decai em 5 anos** quanto a atos de que decorra perda do cargo, de vencimentos ou cassação de aposentadoria, e em **120 dias** nos demais casos. Os prazos do Estatuto contam-se em **dias corridos**, salvo menção expressa a dias úteis."
+    },
+    {
+     "t": "h2",
+     "text": "4. Regime disciplinar"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Acumulação**: vedada, salvo juiz e professor, dois de professor, professor com técnico ou científico e dois de **profissionais de saúde**, sempre com **compatibilidade de horários**. Apurada acumulação ilegal, se houver **boa-fé** o servidor **opta** por um cargo; provada a **má-fé**, **perde todos** (art. 192).",
+      "**Deveres** (art. 193): assiduidade, pontualidade, discrição, urbanidade, lealdade, **obediência às ordens superiores, salvo as manifestamente ilegais**, observância das normas, comunicar irregularidades, zelar pelo material, guardar **sigilo**.",
+      "**Proibições** (art. 194), entre outras: acumular cargos fora das exceções; referir-se de modo **depreciativo** a autoridades em despacho ou parecer (a crítica doutrinária assinada é permitida); retirar documentos sem autorização; valer-se do cargo para proveito pessoal; **gerenciar empresa** ou **exercer comércio** (permitido ser acionista, cotista ou comanditário); atuar como **procurador** junto a repartições (salvo benefícios e vantagens de parentes até o 2º grau e cônjuge); praticar **usura**; receber **propinas** ou presentes; promover ou participar de **paralisação** de serviços; violar prerrogativas de **advogado**. As vedações de gerência e comércio **não** se aplicam a quem está em licença para interesse particular.",
+      "O servidor responde **civil, penal e administrativamente**; a responsabilidade administrativa **não é afastada** pelo ressarcimento do dano. Pelo dano a terceiro, responde perante a Fazenda em **ação regressiva**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Pena (art. 199)",
+      "Quando se aplica"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Repreensão**",
+       "Por escrito, em **desobediência** ou falta de cumprimento do dever"
+      ],
+      [
+       "**Multa**",
+       "Conversão da suspensão, por conveniência do serviço: **50% por dia** de vencimento, e o servidor **continua trabalhando**"
+      ],
+      [
+       "**Suspensão**",
+       "Até **30 dias**: falta grave, **reincidência** em falta punida com repreensão e algumas proibições do art. 194"
+      ],
+      [
+       "**Destituição de função**",
+       "Falta de exação no cumprimento do dever; aplicada por quem fez a designação"
+      ],
+      [
+       "**Demissão**",
+       "Crime contra a Administração, **abandono de cargo** (mais de **30 dias consecutivos**), insubordinação grave, ofensa física em serviço, revelação de segredo, lesão aos cofres, corrupção, **60 faltas** injustificadas em **12 meses**, improbidade, entre outros"
+      ],
+      [
+       "**Cassação** de aposentadoria ou disponibilidade",
+       "Falta punível com demissão praticada ainda na ativa, entre outros casos"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Além delas, cabe **advertência verbal** por negligência (art. 199, parágrafo único).",
+      "A demissão por crime contra a Administração, aplicação irregular de dinheiros públicos, revelação de segredo, lesão aos cofres e corrupção passiva leva a nota **a bem do serviço público**, que **impede** o ex-servidor de prestar concurso ou ser nomeado na Administração estadual (art. 206)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Competência para punir (art. 208)",
+      "Prescrição (art. 209)"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "**Governador**: qualquer pena; **privativamente**, demissão e cassação",
+       "Repreensão: **1 ano**"
+      ],
+      [
+       "**Secretários de Estado**: todas, salvo demissão e cassação",
+       "Suspensão: **2 anos**"
+      ],
+      [
+       "**Diretores de repartição**: repreensão e suspensão **até 8 dias**",
+       "Destituição, demissão e cassação: **5 anos**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A prescrição corre da **data do fato** e se **interrompe** com o ato que instaura o **inquérito** ou a **sindicância punitiva**. Se a falta também for **crime**, aplicam-se os prazos da **lei penal**, salvo no **abandono de cargo**, que prescreve em 5 anos.",
+      "A **suspensão preventiva**, de **até 30 dias** e prorrogável **até 90**, é cabível quando a presença do servidor puder influir na apuração. O Estatuto ainda prevê **prisão administrativa** de responsável por dinheiro público em alcance, regra que a doutrina considera incompatível com a Constituição de 1988 (art. 5º, LXI)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Processo administrativo disciplinar"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Etapa",
+      "Regras"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Sindicância**",
+       "Quando a falta **não é evidente** ou a **autoria é incerta**; **2 servidores**; **20 dias úteis**. Resulta em arquivamento, **repreensão ou suspensão até 15 dias**, ou abertura de inquérito"
+      ],
+      [
+       "**Inquérito**",
+       "Obrigatório para **suspensão acima de 15 dias**, destituição, demissão e cassação. **Comissão de 3 servidores**, com presidente indicado pela autoridade; conclusão em **60 dias úteis**, prorrogáveis por igual prazo. Se não concluído, a comissão fica **automaticamente dissolvida**"
+      ],
+      [
+       "**Suspeição**",
+       "Parente até o **3º grau**, **amigo íntimo** ou **inimigo capital** do indiciado; o membro declara em **48 horas**; o incidente **não suspende** o processo"
+      ],
+      [
+       "**Defesa**",
+       "Citação para defesa em **10 dias úteis** (**20** se houver dois ou mais indiciados, prazo comum); por edital, **15 dias úteis**; prorrogável pelo **dobro**; suspensão de **20/12 a 20/1**. Revel recebe **defensor dativo**, servidor da mesma classe se possível"
+      ],
+      [
+       "**Decisão**",
+       "Relatório conclusivo; a autoridade decide em **30 dias**. Não decidido no prazo, o indiciado afastado **reassume** automaticamente. O indiciado só pode ser **exonerado** se reconhecida a **inocência**"
+      ],
+      [
+       "**Revisão**",
+       "**A qualquer tempo**, com fatos ou circunstâncias que justifiquem a inocência; a **simples alegação de injustiça** não basta; comissão de 3 servidores de categoria **igual ou superior**; reconhecida a inocência, restabelecem-se os direitos"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Em qualquer fase do inquérito é permitida a intervenção de **advogado** constituído pelo indiciado (art. 238)."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As alternativas erradas trocam **um conceito por outro vizinho**: descentralização × desconcentração, autorização × permissão, anulação × revogação, poder hierárquico × disciplinar. Defina o conceito pedido antes de ler as opções.",
+      "Na letra da lei, a troca costuma estar em **prazos** (5 anos, 120 dias), **quem decide** (autoridade × chefe imediato) e expressões como “sempre”, “em qualquer caso” ou “exclusivamente”.",
+      "No comando “assinale a alternativa **incorreta**”, julgue cada alternativa com C ou E: a resposta é a única E.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Provimento**: seis formas; **transferência** = readaptação; **não há posse** na promoção e na reintegração.",
+      "**Prazos**: posse em 30 dias (até 180 por justa causa); exercício em 30 + 30; estágio de **3 anos**.",
+      "**Licenças**: prêmio de 6 meses por decênio; maternidade de 180 dias; interesse particular só para efetivo fora do estágio.",
+      "**Penas**: seis, com **multa** e **destituição de função**; suspensão até **30 dias**; abandono > **30 dias consecutivos**.",
+      "**Competência**: demissão e cassação são **privativas do Governador**; diretor só até suspensão de **8 dias**.",
+      "**Prescrição**: 1, 2 e **5 anos**; interrompida pela instauração."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Pelo Estatuto dos Servidores de Pernambuco, a transferência é feita no caso de readaptação do servidor em cargo mais compatível com sua capacidade física ou intelectual.",
+    "comment": "**Certo.** Art. 76.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A reintegração e a promoção dependem de nova posse do servidor.",
+    "comment": "**Errado.** Não há posse nos casos de promoção e reintegração (art. 22, parágrafo único).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A posse deve ocorrer em trinta dias da publicação do ato de provimento, prazo que pode ser prorrogado por justa causa.",
+    "comment": "**Certo.** Art. 28; a prorrogação pode chegar a 180 dias.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O servidor que não entra em exercício no prazo legal é apenas advertido, mantendo o cargo.",
+    "comment": "**Errado.** Perde o cargo, salvo força maior (art. 39).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O estágio probatório é de três anos de efetivo exercício e avalia idoneidade moral, assiduidade, disciplina e eficiência.",
+    "comment": "**Certo.** Art. 43.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O servidor em estágio probatório pode ser promovido por merecimento, desde que tenha boa avaliação.",
+    "comment": "**Errado.** Não há promoção de servidor em estágio probatório ou em disponibilidade (art. 45, parágrafo único).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O servidor promovido indevidamente não fica obrigado a restituir o que recebeu a mais.",
+    "comment": "**Certo.** Art. 53, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Reintegrado o servidor, quem ocupava o cargo terá direito a indenização pela perda do posto.",
+    "comment": "**Errado.** É exonerado ou reconduzido sem direito a indenização (art. 68).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A exoneração de ofício é possível quando não satisfeitas as condições do estágio probatório.",
+    "comment": "**Certo.** Art. 82, II, b.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A licença-prêmio corresponde a três meses a cada cinco anos de serviço efetivo.",
+    "comment": "**Errado.** São seis meses a cada decênio (art. 112).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "Segundo a Lei 6.123/1968, a forma de provimento destinada à readaptação do servidor em cargo mais compatível com sua capacidade física ou intelectual é a",
+    "options": [
+     "reversão.",
+     "transferência.",
+     "recondução.",
+     "aproveitamento.",
+     "remoção."
+    ],
+    "comment": "**Gabarito: B.** Art. 76.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "NÃO há posse, segundo o Estatuto dos Servidores de PE, nos casos de",
+    "options": [
+     "promoção e reintegração.",
+     "nomeação e reversão.",
+     "aproveitamento e transferência.",
+     "nomeação em comissão e promoção.",
+     "reversão e reintegração."
+    ],
+    "comment": "**Gabarito: A.** Art. 22, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "D",
+    "text": "A posse deve verificar-se em trinta dias da publicação do ato de provimento, prazo que, a requerimento e por justa causa, pode ser prorrogado até",
+    "options": [
+     "quarenta e cinco dias.",
+     "sessenta dias.",
+     "noventa dias.",
+     "cento e oitenta dias.",
+     "um ano."
+    ],
+    "comment": "**Gabarito: D.** Art. 28, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "São requisitos apurados no estágio probatório, conforme o art. 43 do Estatuto,",
+    "options": [
+     "produtividade, iniciativa, liderança e pontualidade.",
+     "assiduidade, urbanidade, sigilo e lealdade.",
+     "idade, saúde, escolaridade e nacionalidade.",
+     "antiguidade, merecimento, interstício e vaga.",
+     "idoneidade moral, assiduidade, disciplina e eficiência."
+    ],
+    "comment": "**Gabarito: E.** O estágio dura três anos de efetivo exercício.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "No caso de reintegração, quem ocupava o cargo do reintegrado será",
+    "options": [
+     "indenizado e exonerado.",
+     "promovido por antiguidade.",
+     "exonerado ou reconduzido ao cargo anterior, sem direito a indenização, ou posto em disponibilidade, se estável.",
+     "mantido no cargo, criando-se outro para o reintegrado.",
+     "aposentado compulsoriamente."
+    ],
+    "comment": "**Gabarito: C.** Art. 68.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "A licença-prêmio prevista no Estatuto corresponde a",
+    "options": [
+     "três meses a cada cinco anos.",
+     "seis meses a cada decênio de serviço efetivo prestado ao Estado.",
+     "noventa dias a cada quinquênio.",
+     "um mês por ano trabalhado.",
+     "seis meses a cada quinquênio."
+    ],
+    "comment": "**Gabarito: B.** Art. 112; pode ser gozada em parcelas de, no mínimo, um mês.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "São penas disciplinares previstas na Lei 6.123/1968, entre outras,",
+    "options": [
+     "repreensão, multa, suspensão e destituição de função.",
+     "advertência escrita, censura e prisão disciplinar.",
+     "repreensão, detenção e exclusão.",
+     "advertência, suspensão e licenciamento.",
+     "multa, rebaixamento de classe e transferência."
+    ],
+    "comment": "**Gabarito: A.** Art. 199; há ainda demissão e cassação de aposentadoria ou disponibilidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "Considera-se abandono de cargo, pelo Estatuto, a ausência ao serviço sem justa causa por",
+    "options": [
+     "mais de dez dias consecutivos.",
+     "mais de quinze dias consecutivos.",
+     "sessenta dias intercalados em um ano.",
+     "mais de vinte dias úteis.",
+     "mais de trinta dias consecutivos."
+    ],
+    "comment": "**Gabarito: E.** Art. 204, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "C",
+    "text": "Compete privativamente ao Governador aplicar as penas de",
+    "options": [
+     "repreensão e multa.",
+     "suspensão até oito dias.",
+     "demissão e cassação de aposentadoria ou disponibilidade.",
+     "destituição de função.",
+     "advertência verbal."
+    ],
+    "comment": "**Gabarito: C.** Art. 208, I; diretores de repartição aplicam repreensão e suspensão até oito dias.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "Prescrevem em dois anos, nos termos do art. 209 do Estatuto, as faltas sujeitas à pena de",
+    "options": [
+     "repreensão.",
+     "demissão.",
+     "cassação de aposentadoria.",
+     "suspensão.",
+     "destituição de função."
+    ],
+    "comment": "**Gabarito: D.** Repreensão: um ano; suspensão: dois anos; demais: cinco anos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei estadual 6.123/1968 (PE), arts. 2º a 13, 21 a 53, 66 a 84, 103 a 134, 182 a 249, com as alterações posteriores.",
+  "Lei Complementar estadual 91/2007 (licença-paternidade).",
+  "Constituição Federal de 1988, arts. 5º, LXI, 37 e 41.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

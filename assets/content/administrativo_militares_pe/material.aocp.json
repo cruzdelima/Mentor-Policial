@@ -1,0 +1,345 @@
+{
+ "id": "da-militares-pe-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "PMPE26_TEN:estatuto-dos-policiais-militares-de-pernambuco-l",
+  "CBMPE26_TEN:estatuto-dos-militares-de-pe-lei-6-783-74"
+ ],
+ "kind": "resumo",
+ "title": "Estatuto dos Militares de Pernambuco (Lei 6.783/1974)",
+ "subtitle": "Direito Administrativo · Legislação de Pernambuco",
+ "minutes": 30,
+ "pdf": "administrativo_militares_pe.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Hierarquia e disciplina, **posto x graduação**, **conselhos**, **prerrogativas**, **agregação** e **exclusão**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Base da carreira"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "PM: **subordinada ao Governador**; força auxiliar e reserva do Exército; militares são **categoria especial** de servidores.",
+      "Situações: **ativa**; **reserva remunerada** (pode ser convocada); **reformado** (dispensado em definitivo).",
+      "Hierarquia: por **postos e graduações**; no mesmo grau, **antiguidade**. Disciplina vale para ativa, reserva e reformados.",
+      "**Posto** = oficial, ato do **Governador**; **graduação** = praça, ato do **Comandante-Geral**.",
+      "**Praças especiais**: Aspirante (acima de todas as praças) e Aluno-Oficial (acima do Subtenente).",
+      "Ativa: **vedado comerciar**, salvo acionista ou quotista; manifestações **coletivas** proibidas."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Deveres, conselhos e direitos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.34,
+      0.66
+     ],
+     "rows": [
+      [
+       "Ética",
+       "Violação **mais grave** quanto **maior** o grau"
+      ],
+      [
+       "Crime + transgressão",
+       "Aplica-se **só a pena do crime**"
+      ],
+      [
+       "Prisão disciplinar",
+       "Até **30 dias**"
+      ],
+      [
+       "Conselho de Justificação",
+       "**Oficial**; julga o **TJPE**"
+      ],
+      [
+       "Conselho de Disciplina",
+       "**Aspirante e praça estável**; julga o **Comandante-Geral**"
+      ],
+      [
+       "Recurso administrativo",
+       "**15 dias** (quota e Quadro de Acesso) ou **120 dias**; nunca coletivo"
+      ],
+      [
+       "Estabilidade da praça",
+       "**10 anos** de efetivo serviço"
+      ],
+      [
+       "Promoção",
+       "Antiguidade e merecimento; **bravura** sem vaga; post mortem; preterição"
+      ],
+      [
+       "Núpcias / luto",
+       "**8 dias**; instalação até **10**; trânsito até **30**"
+      ],
+      [
+       "Licença especial",
+       "**6 meses** por **decênio**"
+      ],
+      [
+       "Interesse particular",
+       "Mais de **10 anos**; sem remuneração e sem contar tempo"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Prerrogativa: preso por autoridade policial **só em flagrante**, com entrega **imediata** à autoridade militar; dispensa de **júri**."
+    },
+    {
+     "t": "h2",
+     "text": "3. Situações especiais e exclusão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Agregação**: sem número; **não abre vaga**; adido com a sigla **Ag**; só concorre por **antiguidade**.",
+      "**Excedente**: transitório e automático (ex.: bravura sem vaga). **Reversão**: o agregado volta ao quadro.",
+      "**Ausente**: mais de **24 horas**; **desaparecido**: mais de **8 dias**; **extraviado**: mais de **30 dias**.",
+      "Exclusão: reserva, reforma, **demissão** (só **oficial**), perda do posto e patente (**TJPE**), **licenciamento** (só **praça**), exclusão a bem da disciplina, deserção, falecimento, extravio.",
+      "Reforma é sempre **de ofício**; incapaz para a atividade-fim pode ser **readaptado**.",
+      "Licença para interesse particular e tempo como **desertor** não contam para nada."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Hierarquia e disciplina: **base**.",
+      "Posto: **Governador**.",
+      "Graduação: **Comandante-Geral**.",
+      "Crime + transgressão: **só o crime**.",
+      "Justificação: oficial, **TJPE**.",
+      "Disciplina: praça estável.",
+      "Agregação **não abre vaga**.",
+      "Demissão: **oficial**; licenciamento: **praça**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI 6.783/1974",
+  "rootSub": "Estatuto dos Militares de PE",
+  "left": [
+   {
+    "label": "Hierarquia",
+    "items": [
+     "Postos e graduações",
+     "Antiguidade desempata",
+     "Praças especiais"
+    ]
+   },
+   {
+    "label": "Deveres",
+    "items": [
+     "Valor e ética",
+     "Sem comércio na ativa",
+     "Sem manifestação coletiva"
+    ]
+   },
+   {
+    "label": "Violação",
+    "items": [
+     "Crime ou transgressão",
+     "Só a pena do crime",
+     "Prisão até 30 dias"
+    ]
+   },
+   {
+    "label": "Conselhos",
+    "items": [
+     "Justificação: oficial",
+     "Disciplina: praça estável",
+     "TJPE e Comandante"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Direitos",
+    "items": [
+     "Estabilidade: 10 anos",
+     "Licença especial",
+     "Recurso: 15 ou 120 dias"
+    ]
+   },
+   {
+    "label": "Prerrogativas",
+    "items": [
+     "Prisão só em flagrante",
+     "Entrega imediata",
+     "Dispensa do júri"
+    ]
+   },
+   {
+    "label": "Situações",
+    "items": [
+     "Agregação sem vaga",
+     "Ausente: 24 horas",
+     "Extraviado: 30 dias"
+    ]
+   },
+   {
+    "label": "Exclusão",
+    "items": [
+     "Demissão: oficial",
+     "Licenciamento: praça",
+     "Reforma de ofício"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A graduação é o grau hierárquico da praça, conferido por ato do Comandante-Geral.",
+    "comment": "**Certo.** Art. 14, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O Aspirante a Oficial não é considerado praça especial.",
+    "comment": "**Errado.** Aspirantes e Alunos-Oficiais são praças especiais (art. 14, § 3º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "No concurso de crime militar e de transgressão disciplinar, aplica-se somente a pena relativa ao crime.",
+    "comment": "**Certo.** Art. 40, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O Conselho de Disciplina destina-se aos oficiais presumivelmente incapazes de permanecer na ativa.",
+    "comment": "**Errado.** Aos oficiais destina-se o Conselho de Justificação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A estabilidade é direito da praça com dez ou mais anos de tempo de efetivo serviço.",
+    "comment": "**Certo.** Art. 49, IV, a.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "A graduação, grau hierárquico da praça, é conferida por ato do",
+    "options": [
+     "Governador.",
+     "Secretário de Defesa Social.",
+     "Comandante-Geral.",
+     "Comandante da unidade.",
+     "Tribunal de Justiça."
+    ],
+    "comment": "**Gabarito: C.** Art. 14, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "As penas disciplinares de detenção ou prisão, segundo o Estatuto,",
+    "options": [
+     "não podem ultrapassar trinta dias.",
+     "podem chegar a sessenta dias.",
+     "não têm limite fixado em lei.",
+     "duram no máximo dez dias.",
+     "são de até noventa dias."
+    ],
+    "comment": "**Gabarito: A.** Art. 46, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "D",
+    "text": "É considerado ausente o militar que deixar de comparecer à sua organização, sem comunicar motivo, por mais de",
+    "options": [
+     "doze horas.",
+     "oito dias.",
+     "trinta dias.",
+     "vinte e quatro horas consecutivas.",
+     "quarenta e oito horas intercaladas."
+    ],
+    "comment": "**Gabarito: D.** Art. 81.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "A estabilidade é assegurada à praça que contar",
+    "options": [
+     "cinco anos de efetivo serviço.",
+     "dez anos de efetivo serviço.",
+     "três anos de efetivo serviço.",
+     "quinze anos de serviço.",
+     "trinta anos de serviço."
+    ],
+    "comment": "**Gabarito: B.** Art. 49, IV, a.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "E",
+    "text": "O direito de recorrer na esfera administrativa contra ato que não envolva quota compulsória ou Quadro de Acesso prescreve em",
+    "options": [
+     "dez dias.",
+     "quinze dias.",
+     "trinta dias.",
+     "sessenta dias.",
+     "cento e vinte dias corridos."
+    ],
+    "comment": "**Gabarito: E.** Art. 50, § 1º, b.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei estadual 6.783/1974 (PE), com as alterações até a LC 460/2021; Constituição Federal, art. 14, § 8º.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

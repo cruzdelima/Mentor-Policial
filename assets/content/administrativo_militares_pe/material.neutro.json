@@ -1,0 +1,294 @@
+{
+ "id": "da-militares-pe-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "PMPE26_TEN:estatuto-dos-policiais-militares-de-pernambuco-l",
+  "CBMPE26_TEN:estatuto-dos-militares-de-pe-lei-6-783-74"
+ ],
+ "kind": "resumo",
+ "title": "Estatuto dos Militares de Pernambuco (Lei 6.783/1974)",
+ "subtitle": "Direito Administrativo · Legislação de Pernambuco",
+ "minutes": 30,
+ "pdf": "administrativo_militares_pe.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Hierarquia e disciplina, **posto x graduação**, **conselhos**, **prerrogativas**, **agregação** e **exclusão**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Base da carreira"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "PM: **subordinada ao Governador**; força auxiliar e reserva do Exército; militares são **categoria especial** de servidores.",
+      "Situações: **ativa**; **reserva remunerada** (pode ser convocada); **reformado** (dispensado em definitivo).",
+      "Hierarquia: por **postos e graduações**; no mesmo grau, **antiguidade**. Disciplina vale para ativa, reserva e reformados.",
+      "**Posto** = oficial, ato do **Governador**; **graduação** = praça, ato do **Comandante-Geral**.",
+      "**Praças especiais**: Aspirante (acima de todas as praças) e Aluno-Oficial (acima do Subtenente).",
+      "Ativa: **vedado comerciar**, salvo acionista ou quotista; manifestações **coletivas** proibidas."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Deveres, conselhos e direitos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.34,
+      0.66
+     ],
+     "rows": [
+      [
+       "Ética",
+       "Violação **mais grave** quanto **maior** o grau"
+      ],
+      [
+       "Crime + transgressão",
+       "Aplica-se **só a pena do crime**"
+      ],
+      [
+       "Prisão disciplinar",
+       "Até **30 dias**"
+      ],
+      [
+       "Conselho de Justificação",
+       "**Oficial**; julga o **TJPE**"
+      ],
+      [
+       "Conselho de Disciplina",
+       "**Aspirante e praça estável**; julga o **Comandante-Geral**"
+      ],
+      [
+       "Recurso administrativo",
+       "**15 dias** (quota e Quadro de Acesso) ou **120 dias**; nunca coletivo"
+      ],
+      [
+       "Estabilidade da praça",
+       "**10 anos** de efetivo serviço"
+      ],
+      [
+       "Promoção",
+       "Antiguidade e merecimento; **bravura** sem vaga; post mortem; preterição"
+      ],
+      [
+       "Núpcias / luto",
+       "**8 dias**; instalação até **10**; trânsito até **30**"
+      ],
+      [
+       "Licença especial",
+       "**6 meses** por **decênio**"
+      ],
+      [
+       "Interesse particular",
+       "Mais de **10 anos**; sem remuneração e sem contar tempo"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Prerrogativa: preso por autoridade policial **só em flagrante**, com entrega **imediata** à autoridade militar; dispensa de **júri**."
+    },
+    {
+     "t": "h2",
+     "text": "3. Situações especiais e exclusão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Agregação**: sem número; **não abre vaga**; adido com a sigla **Ag**; só concorre por **antiguidade**.",
+      "**Excedente**: transitório e automático (ex.: bravura sem vaga). **Reversão**: o agregado volta ao quadro.",
+      "**Ausente**: mais de **24 horas**; **desaparecido**: mais de **8 dias**; **extraviado**: mais de **30 dias**.",
+      "Exclusão: reserva, reforma, **demissão** (só **oficial**), perda do posto e patente (**TJPE**), **licenciamento** (só **praça**), exclusão a bem da disciplina, deserção, falecimento, extravio.",
+      "Reforma é sempre **de ofício**; incapaz para a atividade-fim pode ser **readaptado**.",
+      "Licença para interesse particular e tempo como **desertor** não contam para nada."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Hierarquia e disciplina: **base**.",
+      "Posto: **Governador**.",
+      "Graduação: **Comandante-Geral**.",
+      "Crime + transgressão: **só o crime**.",
+      "Justificação: oficial, **TJPE**.",
+      "Disciplina: praça estável.",
+      "Agregação **não abre vaga**.",
+      "Demissão: **oficial**; licenciamento: **praça**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI 6.783/1974",
+  "rootSub": "Estatuto dos Militares de PE",
+  "left": [
+   {
+    "label": "Hierarquia",
+    "items": [
+     "Postos e graduações",
+     "Antiguidade desempata",
+     "Praças especiais"
+    ]
+   },
+   {
+    "label": "Deveres",
+    "items": [
+     "Valor e ética",
+     "Sem comércio na ativa",
+     "Sem manifestação coletiva"
+    ]
+   },
+   {
+    "label": "Violação",
+    "items": [
+     "Crime ou transgressão",
+     "Só a pena do crime",
+     "Prisão até 30 dias"
+    ]
+   },
+   {
+    "label": "Conselhos",
+    "items": [
+     "Justificação: oficial",
+     "Disciplina: praça estável",
+     "TJPE e Comandante"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Direitos",
+    "items": [
+     "Estabilidade: 10 anos",
+     "Licença especial",
+     "Recurso: 15 ou 120 dias"
+    ]
+   },
+   {
+    "label": "Prerrogativas",
+    "items": [
+     "Prisão só em flagrante",
+     "Entrega imediata",
+     "Dispensa do júri"
+    ]
+   },
+   {
+    "label": "Situações",
+    "items": [
+     "Agregação sem vaga",
+     "Ausente: 24 horas",
+     "Extraviado: 30 dias"
+    ]
+   },
+   {
+    "label": "Exclusão",
+    "items": [
+     "Demissão: oficial",
+     "Licenciamento: praça",
+     "Reforma de ofício"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A graduação é o grau hierárquico da praça, conferido por ato do Comandante-Geral.",
+    "comment": "**Certo.** Art. 14, § 2º."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O Aspirante a Oficial não é considerado praça especial.",
+    "comment": "**Errado.** Aspirantes e Alunos-Oficiais são praças especiais (art. 14, § 3º)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "No concurso de crime militar e de transgressão disciplinar, aplica-se somente a pena relativa ao crime.",
+    "comment": "**Certo.** Art. 40, § 2º."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O Conselho de Disciplina destina-se aos oficiais presumivelmente incapazes de permanecer na ativa.",
+    "comment": "**Errado.** Aos oficiais destina-se o Conselho de Justificação."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A estabilidade é direito da praça com dez ou mais anos de tempo de efetivo serviço.",
+    "comment": "**Certo.** Art. 49, IV, a."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O pedido de reconsideração pode ser apresentado coletivamente quando o ato atingir vários militares.",
+    "comment": "**Errado.** Não pode ser coletivo (art. 50, § 2º)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O militar agregado permanece sem número na escala hierárquica, e a agregação não abre vaga.",
+    "comment": "**Certo.** Art. 75."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O licenciamento do serviço ativo aplica-se aos oficiais e às praças.",
+    "comment": "**Errado.** Somente às praças (art. 109)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A passagem do militar à inatividade mediante reforma efetua-se de ofício.",
+    "comment": "**Certo.** Art. 93."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O militar desaparecido é considerado extraviado após oito dias.",
+    "comment": "**Errado.** Após trinta dias de desaparecimento (art. 84)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Lei estadual 6.783/1974 (PE), com as alterações até a LC 460/2021; Constituição Federal, art. 14, § 8º.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}
