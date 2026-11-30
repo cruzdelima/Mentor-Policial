@@ -1800,6 +1800,158 @@
    ]
   },
   {
+   "id": "da-principios-02",
+   "folder": "administrativo_principios_aprofundado",
+   "title": "Princípios da Administração Pública",
+   "subtitle": "Direito Administrativo · Princípios",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-02"
+   ],
+   "kind": "aprofundado",
+   "minutes": 130,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-principios-01",
+   "folder": "administrativo_principios",
+   "title": "Princípios da Administração Pública",
+   "subtitle": "Direito Administrativo · Princípios",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-02"
+   ],
+   "kind": "resumo",
+   "minutes": 35,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-organizacao-02",
+   "folder": "administrativo_organizacao_aprofundado",
+   "title": "Organização administrativa: Administração direta e indireta",
+   "subtitle": "Direito Administrativo · Organização administrativa",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-03"
+   ],
+   "kind": "aprofundado",
+   "minutes": 140,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-organizacao-01",
+   "folder": "administrativo_organizacao",
+   "title": "Organização administrativa: Administração direta e indireta",
+   "subtitle": "Direito Administrativo · Organização administrativa",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-03"
+   ],
+   "kind": "resumo",
+   "minutes": 35,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-agentes-02",
+   "folder": "administrativo_agentes_aprofundado",
+   "title": "Agentes públicos: conceito, classificação e regime",
+   "subtitle": "Direito Administrativo · Agentes públicos",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-04"
+   ],
+   "kind": "aprofundado",
+   "minutes": 150,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-agentes-01",
+   "folder": "administrativo_agentes",
+   "title": "Agentes públicos: conceito, classificação e regime",
+   "subtitle": "Direito Administrativo · Agentes públicos",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-04"
+   ],
+   "kind": "resumo",
+   "minutes": 40,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-poderes-02",
+   "folder": "administrativo_poderes_aprofundado",
+   "title": "Poderes administrativos e poder de polícia",
+   "subtitle": "Direito Administrativo · Poderes administrativos",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-06"
+   ],
+   "kind": "aprofundado",
+   "minutes": 150,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-poderes-01",
+   "folder": "administrativo_poderes",
+   "title": "Poderes administrativos e poder de polícia",
+   "subtitle": "Direito Administrativo · Poderes administrativos",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-06"
+   ],
+   "kind": "resumo",
+   "minutes": 35,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
    "id": "rlm-proposicoes-02",
    "folder": "raciocinio_proposicoes_aprofundado",
    "title": "Proposições e conectivos lógicos",

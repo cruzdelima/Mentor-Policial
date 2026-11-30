@@ -1,0 +1,444 @@
+{
+ "id": "da-organizacao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-03"
+ ],
+ "kind": "aprofundado",
+ "title": "Organização administrativa: Administração direta e indireta",
+ "subtitle": "Direito Administrativo · Organização administrativa",
+ "minutes": 140,
+ "pdf": "administrativo_organizacao_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca vive de **pares**: descentralização × desconcentração; outorga × delegação; empresa pública × sociedade de economia mista; lei **cria** × lei **autoriza** a criação. Monte as tabelas de memória e confira com as 20 questões."
+    },
+    {
+     "t": "h2",
+     "text": "1. Centralização, descentralização e desconcentração"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Técnica",
+      "O que acontece",
+      "Exemplo"
+     ],
+     "widths": [
+      0.22,
+      0.48,
+      0.3
+     ],
+     "rows": [
+      [
+       "**Centralização**",
+       "O próprio ente político (União, Estado, DF, Município) executa a atividade, por seus órgãos",
+       "Secretaria de Estado presta o serviço"
+      ],
+      [
+       "**Desconcentração**",
+       "Distribuição de competências **dentro da mesma pessoa jurídica**, criando **órgãos**. Há **hierarquia**",
+       "Criação de Batalhões e Delegacias; Ministérios"
+      ],
+      [
+       "**Descentralização**",
+       "Transferência da atividade para **outra pessoa** (física ou jurídica). **Não há hierarquia**, mas controle finalístico",
+       "Criação de autarquia; concessão de serviço"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Descentralização por...",
+      "Como",
+      "Transfere",
+      "Prazo"
+     ],
+     "widths": [
+      0.26,
+      0.26,
+      0.28,
+      0.2
+     ],
+     "rows": [
+      [
+       "**Outorga** (por serviços, funcional, técnica)",
+       "**Lei** cria ou autoriza entidade da indireta",
+       "**Titularidade e execução**",
+       "Em regra, indeterminado"
+      ],
+      [
+       "**Delegação** (por colaboração)",
+       "**Contrato** (concessão, permissão) ou **ato** (autorização)",
+       "Só a **execução**",
+       "Em regra, determinado"
+      ],
+      [
+       "**Territorial** (geográfica)",
+       "Criação de **Território** federal",
+       "Capacidade administrativa genérica",
+       "—"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: desconcentração × descentralização",
+     "text": "**Desconcentrar** cria **órgão** (sem personalidade) na **mesma** pessoa, com **hierarquia**. **Descentralizar** passa a atividade a **outra** pessoa, **sem hierarquia**. A desconcentração ocorre também **dentro** de uma autarquia (ex.: superintendências do INSS)."
+    },
+    {
+     "t": "h2",
+     "text": "2. Órgãos públicos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Órgão público é um **centro de competências** despersonalizado, instituído para o desempenho de funções estatais.",
+      "**Teoria do órgão** (ou da imputação volitiva, de Otto Gierke), adotada no Brasil: a vontade do agente é **imputada** à pessoa jurídica a que pertence o órgão. Substituiu as teorias do mandato e da representação.",
+      "Órgãos **não têm personalidade jurídica**; em regra, **não** têm capacidade processual. Exceção: órgãos **independentes e autônomos** podem ir a juízo para **defender suas prerrogativas** (ex.: Câmara Municipal, Mesa da Assembleia) — **Súmula 525 do STJ**.",
+      "Órgãos podem ter **CNPJ** (exigência da Receita), o que **não** lhes dá personalidade.",
+      "Criação e extinção de órgãos dependem de **lei** (art. 48, XI, e art. 88). A organização e o funcionamento, sem aumento de despesa, podem ser feitos por **decreto** (art. 84, VI, a)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Classificação (Hely Lopes)",
+      "Exemplos"
+     ],
+     "widths": [
+      0.36,
+      0.64
+     ],
+     "rows": [
+      [
+       "**Independentes**: previstos na Constituição, no topo de cada Poder, sem subordinação",
+       "Presidência da República, Congresso, tribunais, MP"
+      ],
+      [
+       "**Autônomos**: no ápice da Administração, logo abaixo dos independentes, com autonomia administrativa e financeira",
+       "Ministérios, Secretarias de Estado, AGU"
+      ],
+      [
+       "**Superiores**: direção e controle, sem autonomia administrativa e financeira",
+       "Gabinetes, procuradorias, departamentos"
+      ],
+      [
+       "**Subalternos**: execução, subordinados",
+       "Seções de expediente, portarias"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Quanto à estrutura, os órgãos são **simples** (unitários) ou **compostos** (reúnem outros órgãos). Quanto à atuação, **singulares** (unipessoais, decide uma pessoa) ou **colegiados** (decisão coletiva)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Administração indireta: regras comuns"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 37, XIX e XX, da Constituição",
+     "text": "XIX – somente por **lei específica** poderá ser **criada autarquia** e **autorizada a instituição** de empresa pública, de sociedade de economia mista e de fundação, cabendo à **lei complementar**, neste último caso, definir as áreas de sua atuação; XX – depende de **autorização legislativa**, em cada caso, a criação de **subsidiárias** das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Todas têm **personalidade jurídica própria**, patrimônio e receitas próprios e autonomia administrativa.",
+      "Estão **vinculadas** (não subordinadas) ao ente que as criou: **controle finalístico** (tutela ou supervisão ministerial).",
+      "Devem fazer **concurso público** e **licitar** (as estatais, pela Lei 13.303/2016), e se sujeitam ao controle do **Tribunal de Contas**.",
+      "**Princípio da especialidade**: só atuam na finalidade definida em lei.",
+      "Para subsidiárias, o STF admite **autorização genérica** na lei que criou a entidade-mãe (ADI 1.649)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Autarquias"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Pessoa jurídica de **direito público**, **criada por lei específica**, para executar **atividades típicas de Estado** de forma descentralizada (Decreto-Lei 200/1967, art. 5º, I). Ex.: INSS, Banco Central, Ibama, universidades federais, DETRAN.",
+      "Regime de **direito público**: bens **públicos** (impenhoráveis, imprescritíveis), **imunidade tributária** recíproca sobre patrimônio, renda e serviços vinculados às finalidades (art. 150, § 2º), **prerrogativas processuais** (prazo em dobro, CPC art. 183), execução por **precatórios**, **responsabilidade objetiva** (art. 37, § 6º).",
+      "Servidores: em regra, **estatutários** (regime jurídico único, art. 39).",
+      "Atos administrativos e contratos administrativos; podem exercer **poder de polícia**.",
+      "Espécies: **autarquias comuns**; **em regime especial** (mais autonomia — **agências reguladoras**, com dirigentes de mandato fixo); **corporativas** (conselhos de fiscalização profissional, como o CRM; a **OAB** é sui generis para o STF); **fundacionais** (fundações públicas de direito público); **associações públicas** (consórcios públicos de direito público, Lei 11.107/2005)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Fundações públicas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Patrimônio **personalizado** destinado a uma **finalidade de interesse social** (educação, saúde, pesquisa, cultura).",
+      "Podem ser de **direito público** (são verdadeiras **autarquias fundacionais**, criadas diretamente por lei) ou de **direito privado** (**lei autoriza** a instituição, e a personalidade surge com o registro). O STF admite as duas formas.",
+      "**Lei complementar** define as áreas de atuação das fundações (art. 37, XIX).",
+      "Ex.: Funai e IBGE (direito público)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Empresas estatais"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Empresa pública",
+      "Sociedade de economia mista"
+     ],
+     "widths": [
+      0.22,
+      0.39,
+      0.39
+     ],
+     "rows": [
+      [
+       "Personalidade",
+       "Direito **privado**",
+       "Direito **privado**"
+      ],
+      [
+       "Criação",
+       "**Lei autoriza**; nasce com o **registro**",
+       "**Lei autoriza**; nasce com o **registro**"
+      ],
+      [
+       "Capital",
+       "**100% público** (pode ter mais de um ente ou entidade pública como sócio)",
+       "**Público e privado**, com a **maioria do capital votante** do ente público"
+      ],
+      [
+       "Forma societária",
+       "**Qualquer** forma admitida em direito",
+       "Só **sociedade anônima** (S.A.)"
+      ],
+      [
+       "Foro (federais)",
+       "**Justiça Federal** (art. 109, I)",
+       "**Justiça Estadual** (Súmula 556 do STF)"
+      ],
+      [
+       "Exemplos",
+       "Caixa Econômica Federal, Correios, BNDES",
+       "Banco do Brasil, Petrobras"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Podem **explorar atividade econômica** (art. 173: só por imperativo da segurança nacional ou relevante interesse coletivo) ou **prestar serviço público**.",
+      "As que exploram atividade econômica **não podem gozar de privilégios fiscais** não extensivos ao setor privado (art. 173, § 2º).",
+      "Seus empregados são **celetistas** (empregos públicos), mas ingressam por **concurso** e se sujeitam ao **teto** se a estatal receber recursos para custeio (art. 37, § 9º).",
+      "**Não** se sujeitam à falência (Lei 11.101/2005, art. 2º, I).",
+      "Os **Correios** (ECT), por prestarem serviço postal em regime de exclusividade, têm tratamento de Fazenda Pública: bens impenhoráveis, execução por precatório e imunidade tributária (STF).",
+      "Estatuto jurídico: **Lei 13.303/2016** (governança, licitações e contratos das estatais)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: quem a lei cria",
+     "text": "A lei **cria** a **autarquia** (e a fundação de direito público). Para **empresa pública**, **sociedade de economia mista** e fundação de direito privado, a lei **autoriza** a criação, e a entidade nasce com o **registro** dos atos constitutivos."
+    },
+    {
+     "t": "h2",
+     "text": "7. Terceiro setor (não integra a Administração)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Serviços sociais autônomos** (Sistema S: Sesi, Senai, Sesc): pessoas privadas, sem fins lucrativos, que recebem contribuições parafiscais; não precisam fazer concurso (STF), mas prestam contas ao TCU.",
+      "**Organizações sociais** (Lei 9.637/1998): **contrato de gestão**. **OSCIP** (Lei 9.790/1999): **termo de parceria**. **OSC** (Lei 13.019/2014): termo de colaboração, termo de fomento e acordo de cooperação.",
+      "Nenhuma delas integra a Administração indireta."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "8. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Desconcentração** (órgãos, hierarquia) × **descentralização** (entidades, sem hierarquia).",
+      "**Outorga** (lei; titularidade + execução) × **delegação** (contrato/ato; só execução).",
+      "**Teoria do órgão**: imputação; órgão sem personalidade; capacidade processual excepcional (Súmula 525 do STJ).",
+      "**Art. 37, XIX**: lei cria autarquia; lei autoriza EP, SEM e fundação; LC define áreas das fundações.",
+      "**EP × SEM**: capital, forma societária, foro.",
+      "**Autarquia**: direito público, bens públicos, imunidade, precatório, servidores estatutários."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A desconcentração consiste na distribuição interna de competências dentro de uma mesma pessoa jurídica, com a criação de órgãos.",
+    "comment": "**Certo.** Há hierarquia entre os órgãos.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na descentralização administrativa, a entidade criada fica hierarquicamente subordinada ao ente que a instituiu.",
+    "comment": "**Errado.** Na descentralização há vinculação e controle finalístico, não hierarquia.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na descentralização por outorga, transfere-se, por lei, a titularidade e a execução do serviço público.",
+    "comment": "**Certo.** Na delegação, transfere-se só a execução, por contrato ou ato.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Os órgãos públicos são dotados de personalidade jurídica própria, distinta da do ente a que pertencem.",
+    "comment": "**Errado.** Órgãos são centros de competência despersonalizados.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Segundo a teoria do órgão, adotada no Brasil, a atuação do agente público é imputada à pessoa jurídica a que ele está vinculado.",
+    "comment": "**Certo.** Teoria da imputação volitiva.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Somente por lei específica poderá ser criada empresa pública e autorizada a instituição de autarquia.",
+    "comment": "**Errado.** Invertido: a lei específica cria autarquia e autoriza a instituição de empresa pública, sociedade de economia mista e fundação (art. 37, XIX).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "As autarquias são pessoas jurídicas de direito público, criadas por lei, para executar atividades típicas da Administração.",
+    "comment": "**Certo.** Decreto-Lei 200/1967, art. 5º, I.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "As sociedades de economia mista podem adotar qualquer forma societária admitida em direito.",
+    "comment": "**Errado.** Só podem ser sociedades anônimas. Qualquer forma é admitida para a empresa pública.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O capital da empresa pública é integralmente público, admitindo-se a participação de mais de um ente ou entidade da Administração.",
+    "comment": "**Certo.** Não há capital privado.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "As causas em que for parte sociedade de economia mista federal são processadas na Justiça Federal.",
+    "comment": "**Errado.** Súmula 556 do STF: a competência é da Justiça comum estadual. A Justiça Federal julga as empresas públicas federais.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A Câmara Municipal, embora não tenha personalidade jurídica, possui capacidade processual para defender seus direitos institucionais.",
+    "comment": "**Certo.** Súmula 525 do STJ.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A criação de órgãos públicos pode ser feita por decreto do chefe do Poder Executivo, independentemente de lei.",
+    "comment": "**Errado.** Criação e extinção de órgãos dependem de lei; o decreto só organiza o funcionamento sem aumento de despesa.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Os bens das autarquias são bens públicos, impenhoráveis e imprescritíveis.",
+    "comment": "**Certo.** Regime de direito público.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "As agências reguladoras são empresas públicas dotadas de autonomia reforçada.",
+    "comment": "**Errado.** São autarquias em regime especial.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Depende de autorização legislativa, em cada caso, a criação de subsidiárias das empresas públicas e sociedades de economia mista, admitindo o STF que a autorização seja genérica, prevista na lei que autorizou a criação da entidade-mãe.",
+    "comment": "**Certo.** Art. 37, XX, e ADI 1.649.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "As organizações sociais integram a administração indireta e se vinculam ao poder público por meio de termo de parceria.",
+    "comment": "**Errado.** OS não integram a Administração e firmam contrato de gestão. Termo de parceria é da OSCIP.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Os empregados das empresas estatais são regidos pela CLT, mas o ingresso depende de concurso público.",
+    "comment": "**Certo.** Art. 37, II.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "As sociedades de economia mista que exploram atividade econômica podem gozar de privilégios fiscais não extensivos às empresas do setor privado.",
+    "comment": "**Errado.** É vedado (art. 173, § 2º).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A criação de uma nova delegacia de polícia dentro da estrutura da Polícia Civil é exemplo de desconcentração.",
+    "comment": "**Certo.** Novo órgão na mesma pessoa jurídica (o Estado).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "A fundação pública de direito privado adquire personalidade jurídica com a publicação da lei que a cria.",
+    "comment": "**Errado.** Para a fundação de direito privado, a lei apenas autoriza; a personalidade surge com o registro.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal de 1988, arts. 37, XIX e XX, §§ 6º e 9º, 39, 48, XI, 84, VI, 88, 109, I, 150, § 2º, e 173.",
+  "Decreto-Lei 200/1967, art. 5º; Lei 13.303/2016; Lei 11.107/2005; Leis 9.637/1998, 9.790/1999 e 13.019/2014; CPC, art. 183.",
+  "Súmula 556 do STF; Súmula 525 do STJ; STF, ADI 1.649.",
+  "Doutrina: Hely Lopes Meirelles, Direito administrativo brasileiro; Di Pietro, Direito administrativo.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

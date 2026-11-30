@@ -1,0 +1,282 @@
+{
+ "id": "da-agentes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-04"
+ ],
+ "kind": "resumo",
+ "title": "Agentes públicos: conceito, classificação e regime",
+ "subtitle": "Direito Administrativo · Agentes públicos",
+ "minutes": 40,
+ "pdf": "administrativo_agentes.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Números** e **súmulas**: concurso, estabilidade, acumulação, compulsória, SV 5, SV 21, SV 43, SV 44."
+    },
+    {
+     "t": "h2",
+     "text": "1. Classificação"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Políticos** (chefes do Executivo, ministros, secretários, parlamentares); **servidores estatutários** (cargo, estatuto); **empregados** (emprego, CLT); **temporários** (art. 37, IX); **militares** (art. 42 e 142); **particulares em colaboração** (jurados, mesários, concessionários, credenciados).",
+      "Cargo é **criado por lei**; emprego é **contratual**; função não tem cargo correspondente."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Números da Constituição"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.34,
+      0.66
+     ],
+     "rows": [
+      [
+       "Validade do concurso",
+       "**Até 2 anos**, prorrogável **uma vez** por igual período"
+      ],
+      [
+       "Convocação",
+       "Aprovado do concurso anterior tem **prioridade** no prazo de validade"
+      ],
+      [
+       "Função de confiança",
+       "**Só servidores efetivos**"
+      ],
+      [
+       "Cargo em comissão",
+       "Livre nomeação; **percentual mínimo** de servidores de carreira"
+      ],
+      [
+       "Ambos",
+       "Só **direção, chefia e assessoramento**"
+      ],
+      [
+       "Estabilidade",
+       "**3 anos** + **avaliação especial** de desempenho"
+      ],
+      [
+       "Perda do cargo do estável",
+       "Sentença transitada; PAD; avaliação periódica (LC); excesso de despesa"
+      ],
+      [
+       "Cargo extinto",
+       "**Disponibilidade** com remuneração **proporcional**"
+      ],
+      [
+       "Compulsória",
+       "**75 anos**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Acumulação permitida (com compatibilidade de horários)",
+     "text": "**2 de professor**; **professor + técnico ou científico**; **2 de saúde** (profissões regulamentadas). Militar estadual: com professor ou saúde, prevalecendo a atividade militar."
+    },
+    {
+     "t": "h2",
+     "text": "3. Súmulas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**SV 43**: sem ascensão a outra carreira sem concurso. **SV 44**: psicotécnico só por **lei**.",
+      "Aprovado **dentro das vagas**: direito à nomeação (STF).",
+      "**SV 5**: PAD sem advogado é válido. **SV 21**: sem depósito prévio para recurso.",
+      "STJ: **591** (prova emprestada), **611** (denúncia anônima com sindicância), **641** (portaria sem detalhar fatos), **378** (desvio de função: só diferenças).",
+      "Absolvição penal só vincula se negar **fato** ou **autoria**."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Concurso: **2 + 2** (uma prorrogação).",
+      "Estabilidade: **3 anos** + avaliação especial.",
+      "Função de confiança: só **efetivos**.",
+      "Estabilidade é no **serviço**, não no cargo.",
+      "Cargo extinto: **disponibilidade proporcional**.",
+      "Acumulação: professor e saúde.",
+      "Compulsória: **75 anos**.",
+      "PAD sem advogado: **válido** (SV 5)."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "AGENTES PÚBLICOS",
+  "rootSub": "CF/88 · arts. 37 a 42",
+  "left": [
+   {
+    "label": "Classificação",
+    "items": [
+     "Políticos e servidores",
+     "Empregados e temporários",
+     "Militares e colaboradores"
+    ]
+   },
+   {
+    "label": "Concurso",
+    "items": [
+     "Validade de até 2 anos",
+     "Uma prorrogação",
+     "Direito à nomeação nas vagas"
+    ]
+   },
+   {
+    "label": "Confiança e comissão",
+    "items": [
+     "Função: só efetivos",
+     "Comissão: percentual mínimo",
+     "Direção, chefia, assessoramento"
+    ]
+   },
+   {
+    "label": "Súmulas do concurso",
+    "items": [
+     "SV 43: sem ascensão",
+     "SV 44: psicotécnico por lei",
+     "Idade só se justificada"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Estabilidade",
+    "items": [
+     "Três anos de exercício",
+     "Avaliação especial",
+     "Perda: art. 41, par. 1º"
+    ]
+   },
+   {
+    "label": "Institutos",
+    "items": [
+     "Reintegração",
+     "Disponibilidade",
+     "Recondução e aproveitamento"
+    ]
+   },
+   {
+    "label": "Acumulação",
+    "items": [
+     "Dois de professor",
+     "Professor e técnico",
+     "Dois de saúde"
+    ]
+   },
+   {
+    "label": "PAD",
+    "items": [
+     "SV 5: sem advogado",
+     "SV 21: sem depósito",
+     "Instâncias independentes"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O concurso público tem validade de até dois anos, prorrogável uma vez, por igual período.",
+    "comment": "**Certo.** Art. 37, III."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A estabilidade do servidor público é adquirida após dois anos de efetivo exercício.",
+    "comment": "**Errado.** São três anos, com avaliação especial de desempenho."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "As funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo.",
+    "comment": "**Certo.** Art. 37, V."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "É permitida a acumulação de dois cargos de nível técnico, havendo compatibilidade de horários.",
+    "comment": "**Errado.** Não há essa exceção no art. 37, XVI."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Extinto o cargo, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço.",
+    "comment": "**Certo.** Art. 41, § 3º."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A ausência de advogado no processo administrativo disciplinar gera nulidade, por ofensa à ampla defesa.",
+    "comment": "**Errado.** Súmula Vinculante 5."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Somente por lei se pode sujeitar a exame psicotécnico a habilitação de candidato a cargo público.",
+    "comment": "**Certo.** Súmula Vinculante 44."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A absolvição criminal por insuficiência de provas impede a aplicação de sanção disciplinar pelo mesmo fato.",
+    "comment": "**Errado.** Só vinculam a absolvição por inexistência do fato ou negativa de autoria."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O aprovado dentro do número de vagas tem direito subjetivo à nomeação.",
+    "comment": "**Certo.** STF, Tema 161."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "É exigível depósito prévio para a interposição de recurso administrativo.",
+    "comment": "**Errado.** Súmula Vinculante 21: é inconstitucional."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Constituição Federal, arts. 37 a 42; Súmulas Vinculantes 5, 21, 43 e 44; Súmulas 378, 591, 611 e 641 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "id": "da-principios-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-02"
+ ],
+ "kind": "aprofundado",
+ "title": "Princípios da Administração Pública",
+ "subtitle": "Direito Administrativo · Princípios",
+ "minutes": 130,
+ "pdf": "administrativo_principios_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É um dos assuntos mais cobrados da matéria. A banca troca o **conteúdo** de um princípio pelo de outro (impessoalidade × moralidade), cobra a **Súmula Vinculante 13** (nepotismo) e as **Súmulas 346 e 473** do STF (autotutela). Memorize o **LIMPE** e a lista do art. 2º da Lei 9.784/1999."
+    },
+    {
+     "t": "h2",
+     "text": "1. Princípios expressos (art. 37, caput)"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Texto da Constituição — LIMPE",
+     "text": "A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de **L**egalidade, **I**mpessoalidade, **M**oralidade, **P**ublicidade e **E**ficiência. (A **eficiência** foi incluída pela **EC 19/1998**.)"
+    },
+    {
+     "t": "note",
+     "text": "Os princípios valem para a Administração **direta e indireta**, de **todos os Poderes** e de **todos os entes** federativos, inclusive para as empresas estatais."
+    },
+    {
+     "t": "h2",
+     "text": "2. Legalidade"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Para o **particular**: pode fazer tudo o que a lei **não proíbe** (autonomia da vontade, art. 5º, II).",
+      "Para a **Administração**: só pode fazer o que a lei **permite ou determina** (**legalidade estrita**). Sem lei, não há atuação.",
+      "Hoje se fala em **juridicidade**: a Administração se submete não só à lei, mas ao **Direito** como um todo (Constituição, princípios).",
+      "Exceções ou restrições temporárias à legalidade: **medidas provisórias**, **estado de defesa** e **estado de sítio**.",
+      "**Decreto autônomo** (art. 84, VI): o Presidente pode, por decreto, dispor sobre organização e funcionamento da administração federal, quando **não implicar aumento de despesa nem criação ou extinção de órgãos**, e extinguir **cargos vagos**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Impessoalidade"
+    },
+    {
+     "t": "p",
+     "text": "Tem três sentidos que a banca cobra:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Sentido",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.28,
+      0.72
+     ],
+     "rows": [
+      [
+       "**Finalidade**",
+       "A Administração deve buscar sempre o **interesse público**; ato praticado para beneficiar ou prejudicar alguém é **desvio de finalidade**"
+      ],
+      [
+       "**Isonomia**",
+       "Tratamento igual aos administrados: concurso público, licitação, ordem cronológica de precatórios"
+      ],
+      [
+       "**Vedação à promoção pessoal**",
+       "Os atos são do **órgão**, não do agente. A publicidade oficial **não pode** conter nomes, símbolos ou imagens que caracterizem **promoção pessoal** de autoridades ou servidores (art. 37, § 1º)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Teoria do **órgão** e reconhecimento dos atos do **agente de fato** (investido irregularmente): os atos praticados perante terceiros de boa-fé são mantidos, porque são imputados ao órgão, e não à pessoa.",
+      "Impedimento e suspeição em processos administrativos (Lei 9.784/1999, arts. 18 a 21) também concretizam a impessoalidade."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Moralidade"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Exige atuação **ética**, com **probidade, boa-fé e lealdade**. Não basta ser legal: o ato tem de ser honesto.",
+      "A moralidade é **jurídica** (administrativa), não a moral comum: sua violação **invalida** o ato.",
+      "Instrumentos de defesa: **ação popular** (art. 5º, LXXIII), **ação de improbidade** (art. 37, § 4º), controle pelos Tribunais de Contas.",
+      "**Nepotismo** viola a moralidade e a impessoalidade, independentemente de lei que o proíba."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Súmula Vinculante 13 (nepotismo)",
+     "text": "A nomeação de **cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive**, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para o exercício de **cargo em comissão ou de confiança** ou, ainda, de **função gratificada** na administração pública direta e indireta em qualquer dos Poderes da União, dos Estados, do DF e dos Municípios, compreendido o **ajuste mediante designações recíprocas** (nepotismo cruzado), viola a Constituição Federal."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O STF entende que a SV 13 **não se aplica**, em regra, à nomeação para **cargos políticos** (Ministro, Secretário de Estado ou Municipal), salvo fraude ou falta de qualificação técnica do nomeado.",
+      "Parentes até o **terceiro grau**: pais, filhos, avós, netos, irmãos, tios, sobrinhos, bisavós e bisnetos; e os afins (sogro, genro, nora, cunhado). **Primo** é parente de **quarto** grau: **não** entra na súmula."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Publicidade"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Os atos devem ser **divulgados** para produzir efeitos externos e permitir o **controle**. A publicidade é **requisito de eficácia**, não de validade (o ato existe e é válido, mas só produz efeitos após publicado).",
+      "**Exceções** (sigilo): segurança da sociedade e do Estado (art. 5º, XXXIII) e defesa da **intimidade** ou do interesse social (art. 5º, LX).",
+      "A **Lei de Acesso à Informação** (Lei 12.527/2011) concretiza o princípio: publicidade como **regra**, sigilo como **exceção**; transparência **ativa** (divulgar independentemente de pedido) e **passiva** (responder a pedidos).",
+      "O STF considerou legítima a divulgação, em sítio oficial, do **nome e da remuneração** dos servidores (ARE 652.777, Tema 483)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Eficiência"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Incluído pela **EC 19/1998** (reforma administrativa): exige **rendimento, qualidade, economicidade e rapidez**, com menor custo.",
+      "Manifestações na Constituição: **avaliação especial de desempenho** como condição para a estabilidade (art. 41, § 4º); perda do cargo por **insuficiência de desempenho** (art. 41, § 1º, III); **contrato de desempenho** com órgãos e entidades (art. 37, § 8º); escolas de governo.",
+      "A eficiência **não** se sobrepõe à legalidade: o administrador não pode descumprir a lei a pretexto de ser eficiente."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "7. Princípios implícitos (reconhecidos)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Princípio",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.28,
+      0.72
+     ],
+     "rows": [
+      [
+       "**Supremacia do interesse público**",
+       "Prevalência do interesse coletivo; fundamenta as prerrogativas"
+      ],
+      [
+       "**Indisponibilidade do interesse público**",
+       "O administrador não é dono do interesse público; fundamenta as sujeições"
+      ],
+      [
+       "**Autotutela**",
+       "A Administração **anula** seus atos ilegais e **revoga** os inconvenientes ou inoportunos, sem precisar do Judiciário"
+      ],
+      [
+       "**Razoabilidade e proporcionalidade**",
+       "Os meios devem ser **adequados**, **necessários** e **proporcionais** ao fim; vedação de excessos"
+      ],
+      [
+       "**Motivação**",
+       "Indicação dos **fatos e fundamentos jurídicos** da decisão (Lei 9.784/1999, art. 50)"
+      ],
+      [
+       "**Continuidade do serviço público**",
+       "O serviço não pode parar; limita a greve e a exceção do contrato não cumprido"
+      ],
+      [
+       "**Segurança jurídica**",
+       "Proteção da **confiança** e da **boa-fé** do administrado; vedação de aplicação retroativa de nova interpretação"
+      ],
+      [
+       "**Especialidade**",
+       "As entidades da indireta só atuam nas **finalidades** previstas na lei que as criou ou autorizou"
+      ],
+      [
+       "**Hierarquia**",
+       "Relação de subordinação entre órgãos e agentes (não existe entre entes da direta e da indireta)"
+      ],
+      [
+       "**Tutela (controle finalístico)**",
+       "A direta supervisiona a indireta quanto ao cumprimento das finalidades, sem hierarquia"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Autotutela: Súmulas 346 e 473 do STF",
+     "text": "**Súmula 346**: a administração pública pode declarar a nulidade dos seus próprios atos. **Súmula 473**: a administração pode **anular** seus próprios atos, quando eivados de vícios que os tornem **ilegais**, porque deles não se originam direitos; ou **revogá-los**, por motivo de **conveniência ou oportunidade**, respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Prazo** para anular atos que geram efeitos favoráveis ao destinatário: **cinco anos**, contados da data em que foram praticados, salvo comprovada **má-fé** (Lei 9.784/1999, art. 54).",
+      "Quando a anulação ou revogação afetar interesses de terceiros, deve-se assegurar o **contraditório e a ampla defesa**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Lei 9.784/1999, art. 2º — princípios do processo administrativo"
+     ],
+     "widths": [
+      1.0
+     ],
+     "rows": [
+      [
+       "Legalidade, **finalidade**, **motivação**, **razoabilidade**, **proporcionalidade**, moralidade, **ampla defesa**, **contraditório**, **segurança jurídica**, **interesse público** e eficiência."
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "8. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**LIMPE** e a origem da eficiência (EC 19/1998).",
+      "**Legalidade**: particular pode o que não é proibido; Administração só o que a lei permite.",
+      "**Impessoalidade**: finalidade, isonomia, vedação de promoção pessoal.",
+      "**SV 13**: até o 3º grau; inclui nepotismo cruzado; não alcança, em regra, cargos políticos.",
+      "**Publicidade**: requisito de eficácia; exceções do art. 5º.",
+      "**Autotutela**: anula (ilegal) e revoga (mérito); 5 anos para anular atos favoráveis, salvo má-fé."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Os princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência aplicam-se à administração direta e indireta de qualquer dos Poderes da União, dos estados, do Distrito Federal e dos municípios.",
+    "comment": "**Certo.** Art. 37, caput, da Constituição.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O princípio da eficiência integra a redação original do caput do art. 37 da Constituição de 1988.",
+    "comment": "**Errado.** A eficiência foi incluída pela EC 19/1998.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Enquanto ao particular é lícito fazer tudo o que a lei não proíbe, à Administração só é permitido fazer o que a lei autoriza.",
+    "comment": "**Certo.** É a distinção clássica da legalidade.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A publicidade é requisito de validade do ato administrativo, de modo que o ato não publicado é nulo.",
+    "comment": "**Errado.** A publicidade é requisito de eficácia: o ato válido só produz efeitos externos após a publicação.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A vedação de que a publicidade dos atos e programas dos órgãos públicos contenha nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades concretiza o princípio da impessoalidade.",
+    "comment": "**Certo.** Art. 37, § 1º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A nomeação de primo do prefeito para cargo em comissão na prefeitura configura nepotismo vedado pela Súmula Vinculante 13.",
+    "comment": "**Errado.** O primo é parente de quarto grau; a súmula alcança parentes até o terceiro grau.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A Súmula Vinculante 13 alcança o chamado nepotismo cruzado, isto é, o ajuste mediante designações recíprocas.",
+    "comment": "**Certo.** Previsão expressa no texto da súmula.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A Administração somente pode anular seus próprios atos ilegais mediante autorização do Poder Judiciário.",
+    "comment": "**Errado.** Pela autotutela, a Administração anula seus atos ilegais de ofício (Súmulas 346 e 473 do STF).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A Administração pode revogar seus atos por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
+    "comment": "**Certo.** Súmula 473 do STF.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em dez anos, salvo comprovada má-fé.",
+    "comment": "**Errado.** O prazo é de cinco anos (Lei 9.784/1999, art. 54).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A moralidade administrativa pode ser defendida por qualquer cidadão por meio de ação popular.",
+    "comment": "**Certo.** Art. 5º, LXXIII, da Constituição.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A vedação ao nepotismo depende da edição de lei formal em cada ente da Federação para ser aplicada.",
+    "comment": "**Errado.** O STF entende que a vedação decorre diretamente dos princípios do art. 37 (moralidade e impessoalidade).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Segundo o STF, é legítima a publicação, em sítio eletrônico mantido pela Administração, dos nomes dos servidores e do valor dos correspondentes vencimentos.",
+    "comment": "**Certo.** ARE 652.777 (Tema 483).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Em nome do princípio da eficiência, o administrador pode deixar de cumprir exigência legal que considere burocrática.",
+    "comment": "**Errado.** A eficiência não se sobrepõe à legalidade.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "O princípio da especialidade impõe que as entidades da administração indireta atuem somente nas finalidades definidas na lei que as criou ou autorizou a sua criação.",
+    "comment": "**Certo.** Decorre da descentralização por lei.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Há relação hierárquica entre a administração direta e as entidades da administração indireta, que se submetem a ordens diretas dos ministérios.",
+    "comment": "**Errado.** Entre direta e indireta há vinculação e controle finalístico (tutela), não hierarquia.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "A razoabilidade e a proporcionalidade impõem que as medidas administrativas sejam adequadas, necessárias e proporcionais à finalidade pretendida.",
+    "comment": "**Certo.** Vedam excessos e medidas inúteis.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "A Súmula Vinculante 13 aplica-se, sem exceção, à nomeação de parentes para os cargos de secretário municipal e de ministro de Estado.",
+    "comment": "**Errado.** Para o STF, em regra, a súmula não alcança os cargos de natureza política, salvo fraude ou inaptidão técnica manifesta.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A Lei 9.784/1999 lista, entre os princípios do processo administrativo, a finalidade, a motivação, a razoabilidade, o contraditório e a segurança jurídica.",
+    "comment": "**Certo.** Art. 2º da Lei 9.784/1999.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "O princípio da continuidade do serviço público impede, em qualquer hipótese, o exercício do direito de greve pelos servidores civis.",
+    "comment": "**Errado.** Os servidores civis podem fazer greve, com limites (STF: Lei 7.783/1989). A vedação absoluta alcança policiais e militares.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal de 1988, arts. 5º, II, XXXIII, LX e LXXIII, 37, caput, §§ 1º, 4º e 8º, 41 e 84, VI.",
+  "Lei 9.784/1999, arts. 2º, 18 a 21, 50 e 54; Lei 12.527/2011.",
+  "Supremo Tribunal Federal: Súmulas 346 e 473; Súmula Vinculante 13; ARE 652.777.",
+  "Doutrina: Di Pietro, Direito administrativo; Bandeira de Mello, Curso de direito administrativo.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

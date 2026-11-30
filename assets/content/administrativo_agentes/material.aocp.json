@@ -1,0 +1,333 @@
+{
+ "id": "da-agentes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-04"
+ ],
+ "kind": "resumo",
+ "title": "Agentes públicos: conceito, classificação e regime",
+ "subtitle": "Direito Administrativo · Agentes públicos",
+ "minutes": 40,
+ "pdf": "administrativo_agentes.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Números** e **súmulas**: concurso, estabilidade, acumulação, compulsória, SV 5, SV 21, SV 43, SV 44."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Classificação"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Políticos** (chefes do Executivo, ministros, secretários, parlamentares); **servidores estatutários** (cargo, estatuto); **empregados** (emprego, CLT); **temporários** (art. 37, IX); **militares** (art. 42 e 142); **particulares em colaboração** (jurados, mesários, concessionários, credenciados).",
+      "Cargo é **criado por lei**; emprego é **contratual**; função não tem cargo correspondente."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Números da Constituição"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.34,
+      0.66
+     ],
+     "rows": [
+      [
+       "Validade do concurso",
+       "**Até 2 anos**, prorrogável **uma vez** por igual período"
+      ],
+      [
+       "Convocação",
+       "Aprovado do concurso anterior tem **prioridade** no prazo de validade"
+      ],
+      [
+       "Função de confiança",
+       "**Só servidores efetivos**"
+      ],
+      [
+       "Cargo em comissão",
+       "Livre nomeação; **percentual mínimo** de servidores de carreira"
+      ],
+      [
+       "Ambos",
+       "Só **direção, chefia e assessoramento**"
+      ],
+      [
+       "Estabilidade",
+       "**3 anos** + **avaliação especial** de desempenho"
+      ],
+      [
+       "Perda do cargo do estável",
+       "Sentença transitada; PAD; avaliação periódica (LC); excesso de despesa"
+      ],
+      [
+       "Cargo extinto",
+       "**Disponibilidade** com remuneração **proporcional**"
+      ],
+      [
+       "Compulsória",
+       "**75 anos**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Acumulação permitida (com compatibilidade de horários)",
+     "text": "**2 de professor**; **professor + técnico ou científico**; **2 de saúde** (profissões regulamentadas). Militar estadual: com professor ou saúde, prevalecendo a atividade militar."
+    },
+    {
+     "t": "h2",
+     "text": "3. Súmulas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**SV 43**: sem ascensão a outra carreira sem concurso. **SV 44**: psicotécnico só por **lei**.",
+      "Aprovado **dentro das vagas**: direito à nomeação (STF).",
+      "**SV 5**: PAD sem advogado é válido. **SV 21**: sem depósito prévio para recurso.",
+      "STJ: **591** (prova emprestada), **611** (denúncia anônima com sindicância), **641** (portaria sem detalhar fatos), **378** (desvio de função: só diferenças).",
+      "Absolvição penal só vincula se negar **fato** ou **autoria**."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Concurso: **2 + 2** (uma prorrogação).",
+      "Estabilidade: **3 anos** + avaliação especial.",
+      "Função de confiança: só **efetivos**.",
+      "Estabilidade é no **serviço**, não no cargo.",
+      "Cargo extinto: **disponibilidade proporcional**.",
+      "Acumulação: professor e saúde.",
+      "Compulsória: **75 anos**.",
+      "PAD sem advogado: **válido** (SV 5)."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "AGENTES PÚBLICOS",
+  "rootSub": "CF/88 · arts. 37 a 42",
+  "left": [
+   {
+    "label": "Classificação",
+    "items": [
+     "Políticos e servidores",
+     "Empregados e temporários",
+     "Militares e colaboradores"
+    ]
+   },
+   {
+    "label": "Concurso",
+    "items": [
+     "Validade de até 2 anos",
+     "Uma prorrogação",
+     "Direito à nomeação nas vagas"
+    ]
+   },
+   {
+    "label": "Confiança e comissão",
+    "items": [
+     "Função: só efetivos",
+     "Comissão: percentual mínimo",
+     "Direção, chefia, assessoramento"
+    ]
+   },
+   {
+    "label": "Súmulas do concurso",
+    "items": [
+     "SV 43: sem ascensão",
+     "SV 44: psicotécnico por lei",
+     "Idade só se justificada"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Estabilidade",
+    "items": [
+     "Três anos de exercício",
+     "Avaliação especial",
+     "Perda: art. 41, par. 1º"
+    ]
+   },
+   {
+    "label": "Institutos",
+    "items": [
+     "Reintegração",
+     "Disponibilidade",
+     "Recondução e aproveitamento"
+    ]
+   },
+   {
+    "label": "Acumulação",
+    "items": [
+     "Dois de professor",
+     "Professor e técnico",
+     "Dois de saúde"
+    ]
+   },
+   {
+    "label": "PAD",
+    "items": [
+     "SV 5: sem advogado",
+     "SV 21: sem depósito",
+     "Instâncias independentes"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O concurso público tem validade de até dois anos, prorrogável uma vez, por igual período.",
+    "comment": "**Certo.** Art. 37, III.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A estabilidade do servidor público é adquirida após dois anos de efetivo exercício.",
+    "comment": "**Errado.** São três anos, com avaliação especial de desempenho.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "As funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo.",
+    "comment": "**Certo.** Art. 37, V.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "É permitida a acumulação de dois cargos de nível técnico, havendo compatibilidade de horários.",
+    "comment": "**Errado.** Não há essa exceção no art. 37, XVI.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Extinto o cargo, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço.",
+    "comment": "**Certo.** Art. 41, § 3º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "A aposentadoria compulsória do servidor público ocorre aos",
+    "options": [
+     "75 anos de idade.",
+     "70 anos de idade.",
+     "65 anos de idade.",
+     "80 anos de idade.",
+     "60 anos de idade."
+    ],
+    "comment": "**Gabarito: A.** Art. 40, § 1º, II, com a LC 152/2015.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "C",
+    "text": "Os empregados públicos das empresas estatais",
+    "options": [
+     "são estatutários.",
+     "dispensam concurso.",
+     "são regidos pela CLT, mas ingressam por concurso público.",
+     "adquirem estabilidade do art. 41.",
+     "são agentes políticos."
+    ],
+    "comment": "**Gabarito: C.** Ocupam emprego público.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "São particulares em colaboração com o poder público:",
+    "options": [
+     "os ministros de Estado.",
+     "os servidores estatutários.",
+     "os empregados públicos.",
+     "os militares.",
+     "os jurados e os mesários eleitorais."
+    ],
+    "comment": "**Gabarito: E.** São agentes designados para funções públicas transitórias.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Segundo o STJ, o servidor que exerce função em desvio",
+    "options": [
+     "deve ser reenquadrado no cargo correspondente.",
+     "não tem direito ao reenquadramento, mas faz jus às diferenças salariais.",
+     "não tem direito a nada.",
+     "deve ser demitido.",
+     "adquire estabilidade no novo cargo."
+    ],
+    "comment": "**Gabarito: B.** Súmula 378 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Os cargos em comissão",
+    "options": [
+     "são exclusivos de servidores efetivos.",
+     "dependem de concurso.",
+     "geram estabilidade após três anos.",
+     "são de livre nomeação e exoneração e destinam-se apenas a direção, chefia e assessoramento.",
+     "podem ter quaisquer atribuições."
+    ],
+    "comment": "**Gabarito: D.** Art. 37, II e V.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal, arts. 37 a 42; Súmulas Vinculantes 5, 21, 43 e 44; Súmulas 378, 591, 611 e 641 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

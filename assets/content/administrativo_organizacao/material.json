@@ -1,0 +1,296 @@
+{
+ "id": "da-organizacao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-03"
+ ],
+ "kind": "resumo",
+ "title": "Organização administrativa: Administração direta e indireta",
+ "subtitle": "Direito Administrativo · Organização administrativa",
+ "minutes": 35,
+ "pdf": "administrativo_organizacao.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Os **pares**: desconcentração × descentralização, outorga × delegação, lei **cria** × lei **autoriza**, EP × SEM."
+    },
+    {
+     "t": "h2",
+     "text": "1. Técnicas"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Técnica",
+      "Resumo"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "Desconcentração",
+       "**Órgãos** na **mesma** pessoa; **hierarquia**"
+      ],
+      [
+       "Descentralização",
+       "**Outra** pessoa; **sem hierarquia**; controle **finalístico**"
+      ],
+      [
+       "Outorga",
+       "Por **lei**; titularidade + execução; entidades da indireta"
+      ],
+      [
+       "Delegação",
+       "Por **contrato** ou ato; **só execução**; concessionárias, permissionárias"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Órgãos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Centros de competência **sem personalidade**; teoria do **órgão** (imputação).",
+      "Capacidade processual só para defender **prerrogativas** (órgãos independentes e autônomos; Súmula 525 do STJ).",
+      "Criar/extinguir órgão: **lei**. Organizar sem aumentar despesa: **decreto** (art. 84, VI).",
+      "Hely: **independentes**, **autônomos**, **superiores**, **subalternos**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Entidades da indireta"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Entidade",
+      "Personalidade",
+      "Criação",
+      "Destaques"
+     ],
+     "widths": [
+      0.2,
+      0.18,
+      0.2,
+      0.42
+     ],
+     "rows": [
+      [
+       "Autarquia",
+       "Público",
+       "**Lei cria**",
+       "Bens públicos, imunidade, precatório, servidores estatutários; agências reguladoras = regime especial"
+      ],
+      [
+       "Fundação",
+       "Público ou privado",
+       "Lei cria / autoriza",
+       "**LC** define áreas de atuação"
+      ],
+      [
+       "Empresa pública",
+       "Privado",
+       "**Lei autoriza**",
+       "Capital **100% público**; **qualquer** forma; federal na **Justiça Federal**"
+      ],
+      [
+       "Sociedade de economia mista",
+       "Privado",
+       "**Lei autoriza**",
+       "Capital misto, **maioria votante pública**; só **S.A.**; federal na **Justiça Estadual** (Súmula 556)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Subsidiárias: autorização legislativa (pode ser **genérica**, STF).",
+      "Estatais: CLT + **concurso**; licitam pela **Lei 13.303/2016**; não falem.",
+      "Terceiro setor (Sistema S, OS, OSCIP) **não** integra a Administração."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Desconcentrar = **órgão**; descentralizar = **entidade**.",
+      "Outorga = **lei**; delegação = **contrato/ato**.",
+      "Órgão **não** tem personalidade.",
+      "Lei **cria** autarquia; lei **autoriza** EP, SEM e fundação privada.",
+      "SEM = **S.A.**; EP = qualquer forma.",
+      "EP federal → **Justiça Federal**; SEM federal → **Justiça Estadual**.",
+      "Agência reguladora = **autarquia especial**.",
+      "OS = contrato de **gestão**; OSCIP = termo de **parceria**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ORGANIZAÇÃO ADMINISTRATIVA",
+  "rootSub": "direta e indireta",
+  "left": [
+   {
+    "label": "Desconcentração",
+    "items": [
+     "Cria órgãos",
+     "Mesma pessoa jurídica",
+     "Com hierarquia"
+    ]
+   },
+   {
+    "label": "Descentralização",
+    "items": [
+     "Outra pessoa",
+     "Sem hierarquia",
+     "Controle finalístico"
+    ]
+   },
+   {
+    "label": "Outorga e delegação",
+    "items": [
+     "Outorga: lei, titularidade",
+     "Delegação: contrato ou ato",
+     "Delegação: só execução"
+    ]
+   },
+   {
+    "label": "Órgãos",
+    "items": [
+     "Sem personalidade",
+     "Teoria do órgão",
+     "Súmula 525 do STJ"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Autarquia",
+    "items": [
+     "Direito público",
+     "Lei cria",
+     "Bens públicos, precatório"
+    ]
+   },
+   {
+    "label": "Fundação",
+    "items": [
+     "Pública ou privada",
+     "Lei complementar: áreas",
+     "Finalidade social"
+    ]
+   },
+   {
+    "label": "Empresa pública",
+    "items": [
+     "Capital 100% público",
+     "Qualquer forma",
+     "Justiça Federal"
+    ]
+   },
+   {
+    "label": "Economia mista",
+    "items": [
+     "Capital misto",
+     "Sociedade anônima",
+     "Justiça Estadual"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na desconcentração, criam-se órgãos dentro da mesma pessoa jurídica, mantida a relação de hierarquia.",
+    "comment": "**Certo.** Distribuição interna de competências."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na descentralização por delegação, transfere-se a titularidade do serviço por meio de lei.",
+    "comment": "**Errado.** A delegação transfere só a execução, por contrato ou ato. Titularidade transfere-se por outorga, mediante lei."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Os órgãos públicos não possuem personalidade jurídica.",
+    "comment": "**Certo.** São centros de competência despersonalizados."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A empresa pública deve ser constituída sob a forma de sociedade anônima.",
+    "comment": "**Errado.** A empresa pública admite qualquer forma; a SEM é que deve ser S.A."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A autarquia é criada por lei específica.",
+    "comment": "**Certo.** Art. 37, XIX."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "As sociedades de economia mista federais têm suas causas processadas e julgadas pela Justiça Federal.",
+    "comment": "**Errado.** Súmula 556 do STF: Justiça Estadual."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "As agências reguladoras são autarquias em regime especial.",
+    "comment": "**Certo.** Têm autonomia reforçada e dirigentes com mandato fixo."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Entre o ente político e a autarquia por ele criada há subordinação hierárquica.",
+    "comment": "**Errado.** Há vinculação e controle finalístico."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Os empregados das empresas estatais ingressam por concurso público, embora regidos pela CLT.",
+    "comment": "**Certo.** Art. 37, II."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "As organizações sociais integram a administração indireta.",
+    "comment": "**Errado.** Integram o terceiro setor."
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal, art. 37, XIX e XX; Decreto-Lei 200/1967; Lei 13.303/2016; Súmula 556 do STF; Súmula 525 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

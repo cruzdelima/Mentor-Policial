@@ -1,0 +1,337 @@
+{
+ "id": "da-poderes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-06"
+ ],
+ "kind": "resumo",
+ "title": "Poderes administrativos e poder de polícia",
+ "subtitle": "Direito Administrativo · Poderes administrativos",
+ "minutes": 35,
+ "pdf": "administrativo_poderes.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Excesso × desvio**, **delegação e avocação**, **hierárquico × disciplinar** e **poder de polícia** (atributos e ciclo)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Quadro geral"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Poder",
+      "Ponto-chave"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "Vinculado",
+       "Sem margem de escolha"
+      ],
+      [
+       "Discricionário",
+       "Mérito: **conveniência e oportunidade**; Judiciário controla só a legalidade (e motivos, razoabilidade)"
+      ],
+      [
+       "Regulamentar",
+       "Decretos para **fiel execução** (indelegável); **decreto autônomo** (art. 84, VI) delegável"
+      ],
+      [
+       "Hierárquico",
+       "Ordenar, fiscalizar, rever, **delegar** e **avocar** — dentro da mesma pessoa"
+      ],
+      [
+       "Disciplinar",
+       "Punir **servidores** e **particulares com vínculo** (contratados), com processo"
+      ],
+      [
+       "Polícia",
+       "Limitar direitos e atividades em favor do interesse público (CTN, art. 78); gera **taxa**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Excesso de poder**: fora da **competência**. **Desvio**: **finalidade** diversa.",
+      "**Motivos determinantes**: motivo declarado vincula; motivo falso anula.",
+      "**Indelegáveis** (Lei 9.784, art. 13): **atos normativos**, **recursos** e competência **exclusiva**.",
+      "**Avocação**: excepcional, temporária e justificada.",
+      "Delegação revogável a qualquer tempo; decisão considerada **do delegado**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Poder de polícia"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Resumo"
+     ],
+     "widths": [
+      0.28,
+      0.72
+     ],
+     "rows": [
+      [
+       "Administrativa × judiciária",
+       "Administrativa: **bens e atividades**, preventiva (PM ostensiva). Judiciária: **pessoas**, repressiva (PC, PF)"
+      ],
+      [
+       "Atributos",
+       "**Discricionariedade**, **autoexecutoriedade** (exceto cobrança de multa), **coercibilidade**"
+      ],
+      [
+       "Ciclo",
+       "**Ordem** (indelegável) → **consentimento** → **fiscalização** → **sanção**"
+      ],
+      [
+       "Delegação (Tema 532)",
+       "Consentimento, fiscalização e sanção a estatal de direito privado, capital majoritariamente público, serviço público exclusivo, sem concorrência"
+      ],
+      [
+       "Prescrição federal",
+       "**5 anos** (Lei 9.873/1999)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Excesso = **competência**; desvio = **finalidade**.",
+      "Discricionário: Judiciário **não** entra no mérito.",
+      "Regulamento de execução **não inova**.",
+      "Não se delega: **norma, recurso, exclusiva**.",
+      "Disciplinar alcança **contratados**; particular comum = **polícia**.",
+      "Multa **não** é autoexecutória.",
+      "Ordem de polícia **indelegável**.",
+      "PM ostensiva = polícia **administrativa**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PODERES ADMINISTRATIVOS",
+  "rootSub": "poderes-deveres",
+  "left": [
+   {
+    "label": "Abuso",
+    "items": [
+     "Excesso: competência",
+     "Desvio: finalidade",
+     "Omissão"
+    ]
+   },
+   {
+    "label": "Vinculado e discricionário",
+    "items": [
+     "Mérito: conveniência",
+     "Controle de legalidade",
+     "Motivos determinantes"
+    ]
+   },
+   {
+    "label": "Regulamentar",
+    "items": [
+     "Fiel execução da lei",
+     "Indelegável",
+     "Decreto autônomo"
+    ]
+   },
+   {
+    "label": "Hierárquico",
+    "items": [
+     "Ordenar e rever",
+     "Delegar e avocar",
+     "Não delega: norma e recurso"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Disciplinar",
+    "items": [
+     "Servidores",
+     "Contratados",
+     "Com processo e defesa"
+    ]
+   },
+   {
+    "label": "Polícia",
+    "items": [
+     "CTN, art. 78",
+     "Gera taxa",
+     "Administrativa e judiciária"
+    ]
+   },
+   {
+    "label": "Atributos",
+    "items": [
+     "Discricionariedade",
+     "Autoexecutoriedade",
+     "Coercibilidade"
+    ]
+   },
+   {
+    "label": "Ciclo de polícia",
+    "items": [
+     "Ordem: indelegável",
+     "Consentimento e fiscalização",
+     "Sanção: Tema 532"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O desvio de poder ocorre quando o agente, embora competente, pratica o ato com finalidade diversa da prevista em lei.",
+    "comment": "**Certo.** Vício de finalidade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O poder regulamentar autoriza o chefe do Executivo a criar obrigações não previstas em lei.",
+    "comment": "**Errado.** O regulamento de execução não inova.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A decisão de recursos administrativos não pode ser objeto de delegação.",
+    "comment": "**Certo.** Lei 9.784/1999, art. 13, II.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A avocação de competências pode ser feita a qualquer tempo, independentemente de justificativa.",
+    "comment": "**Errado.** É excepcional, temporária e justificada.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O poder disciplinar permite aplicar sanções a empresa contratada pela Administração que descumpre o contrato.",
+    "comment": "**Certo.** Particular com vínculo especial.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "A atuação do agente público fora dos limites de sua competência configura",
+    "options": [
+     "desvio de finalidade.",
+     "função de fato.",
+     "excesso de poder.",
+     "discricionariedade.",
+     "avocação."
+    ],
+    "comment": "**Gabarito: C.** Excesso de poder: vício de competência.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "A cobrança forçada da multa aplicada no exercício do poder de polícia",
+    "options": [
+     "depende de execução judicial.",
+     "é autoexecutória.",
+     "é feita pela própria polícia, com apreensão de bens.",
+     "dispensa notificação.",
+     "é delegável a particulares."
+    ],
+    "comment": "**Gabarito: A.** A multa não tem autoexecutoriedade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "No ato discricionário, o Poder Judiciário",
+    "options": [
+     "pode substituir o mérito administrativo.",
+     "não exerce nenhum controle.",
+     "só pode controlar a forma.",
+     "pode revogar o ato.",
+     "controla a legalidade, inclusive a razoabilidade e os motivos, sem substituir o juízo de conveniência e oportunidade."
+    ],
+    "comment": "**Gabarito: E.** Revogação é privativa da Administração.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "É exemplo de polícia administrativa",
+    "options": [
+     "a instauração de inquérito policial.",
+     "o policiamento ostensivo realizado pela Polícia Militar.",
+     "o cumprimento de mandado de prisão.",
+     "a investigação de homicídio.",
+     "o indiciamento do autor de crime."
+    ],
+    "comment": "**Gabarito: B.** As demais alternativas são de polícia judiciária.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A fase do ciclo de polícia que NÃO pode ser delegada é a de",
+    "options": [
+     "consentimento.",
+     "fiscalização.",
+     "sanção.",
+     "ordem.",
+     "nenhuma: todas podem ser delegadas."
+    ],
+    "comment": "**Gabarito: D.** A ordem de polícia depende de lei.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal, arts. 84 e 145; CTN, art. 78; Lei 9.784/1999, arts. 11 a 17; STF, Tema 532.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "id": "da-organizacao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-03"
+ ],
+ "kind": "resumo",
+ "title": "Organização administrativa: Administração direta e indireta",
+ "subtitle": "Direito Administrativo · Organização administrativa",
+ "minutes": 35,
+ "pdf": "administrativo_organizacao.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Os **pares**: desconcentração × descentralização, outorga × delegação, lei **cria** × lei **autoriza**, EP × SEM."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Técnicas"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Técnica",
+      "Resumo"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "Desconcentração",
+       "**Órgãos** na **mesma** pessoa; **hierarquia**"
+      ],
+      [
+       "Descentralização",
+       "**Outra** pessoa; **sem hierarquia**; controle **finalístico**"
+      ],
+      [
+       "Outorga",
+       "Por **lei**; titularidade + execução; entidades da indireta"
+      ],
+      [
+       "Delegação",
+       "Por **contrato** ou ato; **só execução**; concessionárias, permissionárias"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Órgãos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Centros de competência **sem personalidade**; teoria do **órgão** (imputação).",
+      "Capacidade processual só para defender **prerrogativas** (órgãos independentes e autônomos; Súmula 525 do STJ).",
+      "Criar/extinguir órgão: **lei**. Organizar sem aumentar despesa: **decreto** (art. 84, VI).",
+      "Hely: **independentes**, **autônomos**, **superiores**, **subalternos**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Entidades da indireta"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Entidade",
+      "Personalidade",
+      "Criação",
+      "Destaques"
+     ],
+     "widths": [
+      0.2,
+      0.18,
+      0.2,
+      0.42
+     ],
+     "rows": [
+      [
+       "Autarquia",
+       "Público",
+       "**Lei cria**",
+       "Bens públicos, imunidade, precatório, servidores estatutários; agências reguladoras = regime especial"
+      ],
+      [
+       "Fundação",
+       "Público ou privado",
+       "Lei cria / autoriza",
+       "**LC** define áreas de atuação"
+      ],
+      [
+       "Empresa pública",
+       "Privado",
+       "**Lei autoriza**",
+       "Capital **100% público**; **qualquer** forma; federal na **Justiça Federal**"
+      ],
+      [
+       "Sociedade de economia mista",
+       "Privado",
+       "**Lei autoriza**",
+       "Capital misto, **maioria votante pública**; só **S.A.**; federal na **Justiça Estadual** (Súmula 556)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Subsidiárias: autorização legislativa (pode ser **genérica**, STF).",
+      "Estatais: CLT + **concurso**; licitam pela **Lei 13.303/2016**; não falem.",
+      "Terceiro setor (Sistema S, OS, OSCIP) **não** integra a Administração."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Desconcentrar = **órgão**; descentralizar = **entidade**.",
+      "Outorga = **lei**; delegação = **contrato/ato**.",
+      "Órgão **não** tem personalidade.",
+      "Lei **cria** autarquia; lei **autoriza** EP, SEM e fundação privada.",
+      "SEM = **S.A.**; EP = qualquer forma.",
+      "EP federal → **Justiça Federal**; SEM federal → **Justiça Estadual**.",
+      "Agência reguladora = **autarquia especial**.",
+      "OS = contrato de **gestão**; OSCIP = termo de **parceria**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ORGANIZAÇÃO ADMINISTRATIVA",
+  "rootSub": "direta e indireta",
+  "left": [
+   {
+    "label": "Desconcentração",
+    "items": [
+     "Cria órgãos",
+     "Mesma pessoa jurídica",
+     "Com hierarquia"
+    ]
+   },
+   {
+    "label": "Descentralização",
+    "items": [
+     "Outra pessoa",
+     "Sem hierarquia",
+     "Controle finalístico"
+    ]
+   },
+   {
+    "label": "Outorga e delegação",
+    "items": [
+     "Outorga: lei, titularidade",
+     "Delegação: contrato ou ato",
+     "Delegação: só execução"
+    ]
+   },
+   {
+    "label": "Órgãos",
+    "items": [
+     "Sem personalidade",
+     "Teoria do órgão",
+     "Súmula 525 do STJ"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Autarquia",
+    "items": [
+     "Direito público",
+     "Lei cria",
+     "Bens públicos, precatório"
+    ]
+   },
+   {
+    "label": "Fundação",
+    "items": [
+     "Pública ou privada",
+     "Lei complementar: áreas",
+     "Finalidade social"
+    ]
+   },
+   {
+    "label": "Empresa pública",
+    "items": [
+     "Capital 100% público",
+     "Qualquer forma",
+     "Justiça Federal"
+    ]
+   },
+   {
+    "label": "Economia mista",
+    "items": [
+     "Capital misto",
+     "Sociedade anônima",
+     "Justiça Estadual"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na desconcentração, criam-se órgãos dentro da mesma pessoa jurídica, mantida a relação de hierarquia.",
+    "comment": "**Certo.** Distribuição interna de competências.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na descentralização por delegação, transfere-se a titularidade do serviço por meio de lei.",
+    "comment": "**Errado.** A delegação transfere só a execução, por contrato ou ato. Titularidade transfere-se por outorga, mediante lei.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Os órgãos públicos não possuem personalidade jurídica.",
+    "comment": "**Certo.** São centros de competência despersonalizados.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A empresa pública deve ser constituída sob a forma de sociedade anônima.",
+    "comment": "**Errado.** A empresa pública admite qualquer forma; a SEM é que deve ser S.A.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A autarquia é criada por lei específica.",
+    "comment": "**Certo.** Art. 37, XIX.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "A criação de uma nova Delegacia de Polícia na estrutura da Polícia Civil é exemplo de",
+    "options": [
+     "descentralização por outorga.",
+     "desconcentração.",
+     "descentralização por delegação.",
+     "concessão.",
+     "privatização."
+    ],
+    "comment": "**Gabarito: B.** Cria-se órgão dentro da mesma pessoa jurídica (o Estado).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "A empresa pública",
+    "options": [
+     "tem personalidade de direito público.",
+     "deve ser sociedade anônima.",
+     "tem capital misto.",
+     "é criada diretamente por lei.",
+     "tem capital integralmente público e pode adotar qualquer forma societária."
+    ],
+    "comment": "**Gabarito: E.** Pode ter mais de um sócio público.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "As causas da sociedade de economia mista federal são julgadas, em regra, pela",
+    "options": [
+     "Justiça Estadual.",
+     "Justiça Federal.",
+     "Justiça do Trabalho, sempre.",
+     "Justiça Militar.",
+     "Justiça Eleitoral."
+    ],
+    "comment": "**Gabarito: A.** Súmula 556 do STF.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "C",
+    "text": "Na descentralização por delegação, transfere-se",
+    "options": [
+     "a titularidade e a execução, por lei.",
+     "apenas a titularidade.",
+     "apenas a execução, por contrato ou ato.",
+     "a competência legislativa.",
+     "nada: cria-se órgão."
+    ],
+    "comment": "**Gabarito: C.** Ex.: concessão e permissão de serviço público.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A autarquia",
+    "options": [
+     "é autorizada por lei e registrada em cartório.",
+     "tem personalidade de direito privado.",
+     "subordina-se hierarquicamente ao Ministério.",
+     "é criada por lei específica, com personalidade de direito público.",
+     "não pode exercer poder de polícia."
+    ],
+    "comment": "**Gabarito: D.** Art. 37, XIX; Decreto-Lei 200/1967, art. 5º, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal, art. 37, XIX e XX; Decreto-Lei 200/1967; Lei 13.303/2016; Súmula 556 do STF; Súmula 525 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

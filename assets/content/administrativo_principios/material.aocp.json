@@ -1,0 +1,308 @@
+{
+ "id": "da-principios-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-02"
+ ],
+ "kind": "resumo",
+ "title": "Princípios da Administração Pública",
+ "subtitle": "Direito Administrativo · Princípios",
+ "minutes": 35,
+ "pdf": "administrativo_principios.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**LIMPE**, o conteúdo de cada princípio, a **SV 13** e a **autotutela** (Súmulas 346 e 473; 5 anos)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. LIMPE (art. 37)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Princípio",
+      "Ponto-chave"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "Legalidade",
+       "Administração só faz o que a **lei permite**; particular, o que a lei **não proíbe**"
+      ],
+      [
+       "Impessoalidade",
+       "**Finalidade** pública; **isonomia**; **sem promoção pessoal** (art. 37, § 1º); atos do órgão, não do agente"
+      ],
+      [
+       "Moralidade",
+       "Ética, probidade, boa-fé; violação **invalida** o ato; ação popular e improbidade"
+      ],
+      [
+       "Publicidade",
+       "Requisito de **eficácia**; sigilo só para segurança do Estado ou intimidade"
+      ],
+      [
+       "Eficiência",
+       "Incluída pela **EC 19/1998**; não supera a legalidade"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "SV 13 — nepotismo",
+     "text": "Cônjuge, companheiro ou parente até o **3º grau** (inclusive afins) da autoridade nomeante ou de servidor em direção, chefia ou assessoramento: vedado em **cargo em comissão, de confiança ou função gratificada**, inclusive por **designações recíprocas**. Primo (4º grau) **não** entra; cargos **políticos**, em regra, **não**."
+    },
+    {
+     "t": "h2",
+     "text": "2. Implícitos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Autotutela**: **anula** o ilegal (de ofício) e **revoga** o inconveniente, respeitando direitos adquiridos (Súmulas 346 e 473).",
+      "Anular ato favorável: **5 anos**, salvo **má-fé** (Lei 9.784, art. 54).",
+      "**Razoabilidade/proporcionalidade**: adequação, necessidade, proporcionalidade em sentido estrito.",
+      "**Motivação**: fatos + fundamentos jurídicos.",
+      "**Continuidade**: serviço público não para.",
+      "**Segurança jurídica**: confiança e boa-fé; sem retroagir nova interpretação.",
+      "**Especialidade**: indireta só nas finalidades da lei. **Tutela**: controle finalístico, **sem hierarquia**."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "LIMPE: **E** veio com a **EC 19/1998**.",
+      "Publicidade = **eficácia**, não validade.",
+      "Promoção pessoal na propaganda oficial fere a **impessoalidade**.",
+      "Nepotismo: até o **3º grau**; inclui o **cruzado**.",
+      "Nepotismo dispensa lei: decorre do art. 37.",
+      "Autotutela: **anula** ilegal, **revoga** inconveniente.",
+      "Prazo para anular ato favorável: **5 anos**, salvo má-fé.",
+      "Direta × indireta: **tutela**, não hierarquia."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PRINCÍPIOS",
+  "rootSub": "Administração Pública",
+  "left": [
+   {
+    "label": "Legalidade",
+    "items": [
+     "Só o que a lei permite",
+     "Juridicidade",
+     "Decreto autônomo: art. 84, VI"
+    ]
+   },
+   {
+    "label": "Impessoalidade",
+    "items": [
+     "Finalidade pública",
+     "Isonomia",
+     "Sem promoção pessoal"
+    ]
+   },
+   {
+    "label": "Moralidade",
+    "items": [
+     "Ética e boa-fé",
+     "Ação popular",
+     "Nepotismo: SV 13"
+    ]
+   },
+   {
+    "label": "Publicidade e eficiência",
+    "items": [
+     "Publicidade: eficácia",
+     "Lei de Acesso à Informação",
+     "Eficiência: EC 19/1998"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Autotutela",
+    "items": [
+     "Anula o ilegal",
+     "Revoga por mérito",
+     "Súmulas 346 e 473"
+    ]
+   },
+   {
+    "label": "Prazo",
+    "items": [
+     "Cinco anos para anular",
+     "Salvo má-fé",
+     "Lei 9.784, art. 54"
+    ]
+   },
+   {
+    "label": "Razoabilidade",
+    "items": [
+     "Adequação",
+     "Necessidade",
+     "Proporcionalidade"
+    ]
+   },
+   {
+    "label": "Outros",
+    "items": [
+     "Continuidade",
+     "Segurança jurídica",
+     "Especialidade e tutela"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O princípio da eficiência foi incluído no caput do art. 37 da Constituição pela EC 19/1998.",
+    "comment": "**Certo.** Reforma administrativa.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A publicidade é requisito de validade do ato administrativo.",
+    "comment": "**Errado.** É requisito de eficácia.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O ato praticado com o propósito de beneficiar terceiro determinado viola o princípio da impessoalidade, configurando desvio de finalidade.",
+    "comment": "**Certo.** A finalidade deve ser sempre o interesse público.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A nomeação de sobrinho da autoridade nomeante para cargo em comissão não configura nepotismo, por se tratar de parente de quarto grau.",
+    "comment": "**Errado.** Sobrinho é parente de terceiro grau: a nomeação é vedada pela SV 13.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A Administração pode anular seus próprios atos quando eivados de vícios que os tornem ilegais.",
+    "comment": "**Certo.** Súmula 473 do STF.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "A ação popular pode ser proposta por qualquer cidadão para anular ato lesivo",
+    "options": [
+     "apenas ao patrimônio público federal.",
+     "ao interesse de partido político.",
+     "à moralidade administrativa, entre outros bens.",
+     "somente à defesa do consumidor.",
+     "à honra de autoridade pública."
+    ],
+    "comment": "**Gabarito: C.** Art. 5º, LXXIII: patrimônio público, moralidade administrativa, meio ambiente e patrimônio histórico e cultural.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "A anulação de ato administrativo ocorre em razão de",
+    "options": [
+     "ilegalidade.",
+     "inconveniência.",
+     "inoportunidade.",
+     "mudança de orientação política.",
+     "falta de verba."
+    ],
+    "comment": "**Gabarito: A.** A revogação é que decorre de conveniência e oportunidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "NÃO configura nepotismo vedado pela Súmula Vinculante 13 a nomeação, para cargo em comissão, de",
+    "options": [
+     "filho da autoridade nomeante.",
+     "cônjuge da autoridade nomeante.",
+     "sobrinho da autoridade nomeante.",
+     "cunhado da autoridade nomeante.",
+     "primo da autoridade nomeante."
+    ],
+    "comment": "**Gabarito: E.** O primo é parente de quarto grau.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "O princípio da eficiência",
+    "options": [
+     "consta da redação original da Constituição de 1988.",
+     "foi incluído pela EC 19/1998 e não se sobrepõe à legalidade.",
+     "autoriza o descumprimento da lei.",
+     "aplica-se apenas às empresas estatais.",
+     "é princípio implícito."
+    ],
+    "comment": "**Gabarito: B.** Reforma administrativa de 1998.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A divulgação do nome e da remuneração dos servidores em sítio oficial, segundo o STF,",
+    "options": [
+     "viola a intimidade e é proibida.",
+     "depende de autorização de cada servidor.",
+     "só é permitida para cargos em comissão.",
+     "é legítima, por concretizar a publicidade e a transparência.",
+     "depende de lei complementar."
+    ],
+    "comment": "**Gabarito: D.** ARE 652.777 (Tema 483).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal, art. 37; Lei 9.784/1999; STF, Súmulas 346 e 473 e Súmula Vinculante 13.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}
