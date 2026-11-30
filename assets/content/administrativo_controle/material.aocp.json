@@ -1,0 +1,329 @@
+{
+ "id": "da-controle-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-09"
+ ],
+ "kind": "resumo",
+ "title": "Controle da Administração Pública",
+ "subtitle": "Direito Administrativo · Controle",
+ "minutes": 35,
+ "pdf": "administrativo_controle.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Classificação**, **recurso administrativo**, **CPI**, **art. 71 (TCU)** e limites do **Judiciário**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Classificação"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Interno** (mesmo Poder) × **externo** (outro Poder) × **popular**.",
+      "**Prévio**, **concomitante**, **posterior**.",
+      "**Legalidade** (todos) × **mérito** (a própria Administração).",
+      "**Tutela**: direta sobre indireta, finalística, **sem hierarquia**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Recurso administrativo (Lei 9.784/1999)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "Número"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Prazo para recorrer",
+       "**10 dias**"
+      ],
+      [
+       "Reconsideração pela autoridade",
+       "**5 dias**"
+      ],
+      [
+       "Decisão",
+       "**30 dias**, prorrogáveis"
+      ],
+      [
+       "Instâncias",
+       "Até **3**"
+      ],
+      [
+       "Caução",
+       "**Não** (SV 21)"
+      ],
+      [
+       "Efeito suspensivo",
+       "Em regra, **não**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Legislativo e Tribunal de Contas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Congresso **susta** atos normativos do **Executivo** que exorbitem (art. 49, V).",
+      "**CPI**: 1/3, fato determinado, prazo certo; quebra sigilos; **sem** interceptação, busca domiciliar ou prisão.",
+      "**TCU**: **aprecia** contas do Presidente (parecer em 60 dias; Congresso **julga**); **julga** contas dos administradores; **registra** admissões e aposentadorias; aplica multa; **susta atos** (contratos: Congresso, depois TCU em 90 dias).",
+      "Débito ou multa do TCU = **título executivo**.",
+      "SV 3: sem contraditório na **concessão inicial** de aposentadoria; TCU tem **5 anos** para registrar."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Judiciário"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Inafastabilidade: sem esgotar a via administrativa, em regra.",
+      "**Anula** (legalidade, motivos, proporcionalidade); **não revoga** atos de outro Poder.",
+      "MS: **120 dias**; ação popular: **cidadão**; ACP; improbidade."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Externo = **um Poder sobre outro**.",
+      "Recurso: **10 dias**, sem caução, até **3 instâncias**.",
+      "TCU **aprecia** as contas do Presidente; Congresso **julga**.",
+      "TCU **susta ato**; **contrato**, o Congresso.",
+      "CPI **não** intercepta nem prende.",
+      "Judiciário **não revoga**.",
+      "MS: **120 dias**.",
+      "Qualquer cidadão denuncia ao TCU."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CONTROLE",
+  "rootSub": "da Administração Pública",
+  "left": [
+   {
+    "label": "Classificação",
+    "items": [
+     "Interno e externo",
+     "Prévio e posterior",
+     "Legalidade e mérito"
+    ]
+   },
+   {
+    "label": "Administrativo",
+    "items": [
+     "Autotutela",
+     "Hierarquia",
+     "Tutela: sem hierarquia"
+    ]
+   },
+   {
+    "label": "Recurso",
+    "items": [
+     "Dez dias",
+     "Até três instâncias",
+     "Sem caução"
+    ]
+   },
+   {
+    "label": "Legislativo",
+    "items": [
+     "Susta atos normativos",
+     "CPI: fato determinado",
+     "CPI sem interceptação"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "TCU: contas",
+    "items": [
+     "Presidente: parecer",
+     "Congresso julga",
+     "Administradores: TCU julga"
+    ]
+   },
+   {
+    "label": "TCU: atos",
+    "items": [
+     "Registro de aposentadoria",
+     "Susta atos",
+     "Contratos: Congresso"
+    ]
+   },
+   {
+    "label": "Judiciário",
+    "items": [
+     "Anula, não revoga",
+     "Legalidade e proporcionalidade",
+     "Inafastabilidade"
+    ]
+   },
+   {
+    "label": "Ações",
+    "items": [
+     "Mandado de segurança",
+     "Ação popular",
+     "Ação civil pública"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O controle exercido pelo Tribunal de Contas sobre os atos do Executivo é controle externo.",
+    "comment": "**Certo.** Auxilia o Legislativo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O prazo para interposição de recurso administrativo, segundo a Lei 9.784/1999, é de quinze dias.",
+    "comment": "**Errado.** É de dez dias.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O recurso administrativo independe de caução.",
+    "comment": "**Certo.** Lei 9.784/1999 e SV 21.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O TCU julga as contas anuais do presidente da República.",
+    "comment": "**Errado.** Aprecia mediante parecer; o Congresso julga.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Compete ao TCU sustar a execução de ato impugnado, se não atendida sua determinação.",
+    "comment": "**Certo.** Art. 71, X.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "O prazo para interposição de recurso administrativo, salvo disposição legal específica, é de",
+    "options": [
+     "cinco dias.",
+     "quinze dias.",
+     "dez dias.",
+     "trinta dias.",
+     "sessenta dias."
+    ],
+    "comment": "**Gabarito: C.** Lei 9.784/1999, art. 59.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "As contas anuais do Presidente da República são",
+    "options": [
+     "apreciadas pelo TCU, por parecer prévio, e julgadas pelo Congresso Nacional.",
+     "julgadas pelo TCU.",
+     "julgadas pelo STF.",
+     "aprovadas pelo Senado, sem parecer.",
+     "julgadas pela Câmara dos Deputados, sem parecer do TCU."
+    ],
+    "comment": "**Gabarito: A.** Arts. 49, IX, e 71, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "O Poder Judiciário, em relação aos atos administrativos do Poder Executivo,",
+    "options": [
+     "pode revogá-los.",
+     "controla o mérito.",
+     "só atua após esgotada a via administrativa, em qualquer caso.",
+     "não controla atos discricionários.",
+     "pode anulá-los por ilegalidade."
+    ],
+    "comment": "**Gabarito: E.** Inafastabilidade da jurisdição.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "D",
+    "text": "As CPIs NÃO podem",
+    "options": [
+     "convocar testemunhas.",
+     "quebrar sigilo bancário.",
+     "quebrar sigilo fiscal.",
+     "decretar interceptação telefônica.",
+     "requisitar documentos."
+    ],
+    "comment": "**Gabarito: D.** Reserva de jurisdição.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "As decisões do Tribunal de Contas que resultem em imputação de débito ou multa",
+    "options": [
+     "dependem de homologação judicial.",
+     "têm eficácia de título executivo.",
+     "são executadas pelo próprio Tribunal.",
+     "não podem ser cobradas.",
+     "fazem coisa julgada judicial."
+    ],
+    "comment": "**Gabarito: B.** Art. 71, § 3º; a execução cabe ao ente beneficiário.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal, arts. 49, 58 e 70 a 75; Lei 9.784/1999, arts. 56 a 65; STF, SV 3 e SV 21.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

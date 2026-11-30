@@ -1,0 +1,306 @@
+{
+ "id": "da-atos-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-07"
+ ],
+ "kind": "resumo",
+ "title": "Atos administrativos",
+ "subtitle": "Direito Administrativo · Atos administrativos",
+ "minutes": 40,
+ "pdf": "administrativo_atos.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Elementos**, **atributos**, **licença × autorização**, **anulação × revogação** e **convalidação**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Elementos: COM-FI-FOR-M-OB"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Elemento",
+      "Resumo"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "Competência",
+       "Definida em lei; irrenunciável; delegável/avocável. Vício: excesso de poder"
+      ],
+      [
+       "Finalidade",
+       "Interesse público. Vício: **desvio de finalidade**"
+      ],
+      [
+       "Forma",
+       "Exteriorização (escrita) + **motivação**"
+      ],
+      [
+       "Motivo",
+       "Fato + direito. Motivos determinantes"
+      ],
+      [
+       "Objeto",
+       "Efeito jurídico imediato"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**Vinculados sempre**: competência, finalidade, forma. **Mérito**: motivo e objeto."
+    },
+    {
+     "t": "h2",
+     "text": "2. Atributos: PATI"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Presunção** de legitimidade e veracidade: todos os atos; **relativa**.",
+      "**Autoexecutoriedade**: só com previsão legal ou urgência.",
+      "**Tipicidade**: figura prevista em lei.",
+      "**Imperatividade**: impõe obrigações; **ausente** nos negociais e enunciativos."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Classificação e espécies"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Complexo**: vontades de órgãos diferentes formam **um** ato. **Composto**: ato principal + ato **acessório** (visto, homologação).",
+      "**Perfeito** (ciclo concluído), **válido** (conforme a lei), **eficaz** (apto a produzir efeitos).",
+      "Espécies: **normativos**, **ordinatórios** (portarias, circulares), **negociais** (licença, autorização, permissão), **enunciativos** (certidões, pareceres), **punitivos**.",
+      "**Licença**: vinculada, definitiva. **Autorização**: discricionária, precária, interesse do particular. **Permissão de uso**: discricionária, precária, interesse também público."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Extinção e convalidação"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Forma",
+      "Resumo"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "Anulação",
+       "**Ilegalidade**; Administração ou Judiciário; **ex tunc**; 5 anos para ato favorável, salvo má-fé"
+      ],
+      [
+       "Revogação",
+       "**Mérito**; **só a Administração**; **ex nunc**; respeita direitos adquiridos"
+      ],
+      [
+       "Cassação",
+       "Beneficiário **descumpriu** condições"
+      ],
+      [
+       "Caducidade",
+       "**Lei nova** incompatível"
+      ],
+      [
+       "Convalidação",
+       "Vício de **competência** (não exclusiva) ou **forma** (não essencial); efeitos **ex tunc**; sem prejuízo a terceiros"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Irrevogáveis: vinculados, consumados, geradores de direito adquirido, enunciativos, atos de procedimento precluso."
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Mérito = **motivo e objeto**.",
+      "Presunção de legitimidade = **relativa**, em **todos** os atos.",
+      "Licença **vinculada**; autorização **discricionária**.",
+      "Anular = **ilegal**, ex tunc; revogar = **mérito**, ex nunc.",
+      "Judiciário **não revoga** atos de outro Poder.",
+      "Convalida: **competência** e **forma**.",
+      "Finalidade, motivo e objeto: **não** convalidam.",
+      "Caducidade = **lei nova**; cassação = **descumprimento**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ATOS ADMINISTRATIVOS",
+  "rootSub": "elementos · atributos · extinção",
+  "left": [
+   {
+    "label": "Elementos",
+    "items": [
+     "Competência, finalidade, forma",
+     "Motivo e objeto",
+     "Mérito: motivo e objeto"
+    ]
+   },
+   {
+    "label": "Atributos",
+    "items": [
+     "Presunção: todos",
+     "Autoexecutoriedade: lei",
+     "Imperatividade: não nos negociais"
+    ]
+   },
+   {
+    "label": "Classificação",
+    "items": [
+     "Complexo e composto",
+     "Perfeito, válido, eficaz",
+     "Vinculado e discricionário"
+    ]
+   },
+   {
+    "label": "Espécies",
+    "items": [
+     "Normativos e ordinatórios",
+     "Negociais e enunciativos",
+     "Punitivos"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Licença e autorização",
+    "items": [
+     "Licença: vinculada",
+     "Autorização: precária",
+     "Permissão de uso"
+    ]
+   },
+   {
+    "label": "Anulação",
+    "items": [
+     "Ilegalidade",
+     "Administração ou Judiciário",
+     "Efeitos retroativos"
+    ]
+   },
+   {
+    "label": "Revogação",
+    "items": [
+     "Conveniência e oportunidade",
+     "Só a Administração",
+     "Sem retroagir"
+    ]
+   },
+   {
+    "label": "Convalidação",
+    "items": [
+     "Competência não exclusiva",
+     "Forma não essencial",
+     "Sem prejuízo a terceiros"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Competência, finalidade e forma são elementos vinculados do ato administrativo.",
+    "comment": "**Certo.** O mérito reside no motivo e no objeto."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A presunção de legitimidade dos atos administrativos é absoluta.",
+    "comment": "**Errado.** É relativa."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A licença é ato administrativo vinculado.",
+    "comment": "**Certo.** Preenchidos os requisitos, há direito."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A autorização é ato vinculado e definitivo.",
+    "comment": "**Errado.** É discricionária e precária."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A revogação produz efeitos ex nunc.",
+    "comment": "**Certo.** Não retroage."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O Poder Judiciário pode revogar atos administrativos do Poder Executivo por inconveniência.",
+    "comment": "**Errado.** O Judiciário só anula atos ilegais de outros Poderes."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O vício de forma pode ser convalidado, desde que a forma não seja essencial à validade do ato.",
+    "comment": "**Certo.** Vício sanável."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O vício no objeto do ato é sempre sanável por convalidação.",
+    "comment": "**Errado.** Objeto ilícito não se convalida (admite-se, às vezes, conversão)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A caducidade decorre da superveniência de norma jurídica que torna inadmissível a situação antes permitida.",
+    "comment": "**Certo.** Lei nova incompatível."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A imperatividade está presente em todos os atos administrativos, inclusive nos atos enunciativos.",
+    "comment": "**Errado.** Não está nos enunciativos nem nos negociais."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Lei 4.717/1965, art. 2º; Lei 9.784/1999, arts. 50 a 55; STF, Súmula 473.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "id": "da-responsabilidade-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-10"
+ ],
+ "kind": "aprofundado",
+ "title": "Responsabilidade civil do Estado",
+ "subtitle": "Direito Administrativo · Responsabilidade civil",
+ "minutes": 130,
+ "pdf": "administrativo_responsabilidade_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Para o policial, é o assunto mais prático da matéria: dano causado em **abordagem**, **perseguição**, **bala perdida**, **morte de preso**. A banca cobra a **letra do art. 37, § 6º**, a **teoria do risco administrativo**, as **excludentes**, a **omissão** e a **dupla garantia** (a vítima não processa o agente diretamente)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Evolução das teorias"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Fase",
+      "Ideia"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Irresponsabilidade**",
+       "“O rei não erra” (the king can do no wrong). O Estado não indenizava"
+      ],
+      [
+       "**Responsabilidade com culpa civil** (civilista)",
+       "O Estado respondia como o particular, se provada a culpa do agente (distinção entre atos de império e de gestão)"
+      ],
+      [
+       "**Culpa administrativa** (faute du service, culpa anônima)",
+       "Basta provar a **falta do serviço**: o serviço **não funcionou**, **funcionou mal** ou **atrasou**. Não é preciso identificar o agente"
+      ],
+      [
+       "**Risco administrativo**",
+       "Responsabilidade **objetiva**: basta **conduta + dano + nexo causal**, sem culpa. **Admite excludentes**. É a regra do art. 37, § 6º"
+      ],
+      [
+       "**Risco integral**",
+       "Objetiva **sem excludentes**. Só em casos excepcionais: **dano nuclear** (art. 21, XXIII, d), **dano ambiental**, atos terroristas e de guerra contra aeronaves brasileiras (Lei 10.744/2003)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. O art. 37, § 6º, da Constituição"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Texto da Constituição",
+     "text": "As **pessoas jurídicas de direito público** e as **de direito privado prestadoras de serviços públicos** responderão pelos danos que seus **agentes**, **nessa qualidade**, causarem a **terceiros**, assegurado o **direito de regresso** contra o responsável nos casos de **dolo ou culpa**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ponto",
+      "Regra"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "Quem responde objetivamente",
+       "União, Estados, DF, Municípios, **autarquias** e **fundações públicas** de direito público; e as pessoas de direito **privado** que prestem **serviço público** (estatais prestadoras, **concessionárias** e **permissionárias**)"
+      ],
+      [
+       "Quem **não** entra",
+       "Empresas estatais que **exploram atividade econômica** (art. 173): respondem como empresas privadas (Código Civil)"
+      ],
+      [
+       "“Nessa qualidade”",
+       "O agente deve estar no exercício da função **ou a pretexto de exercê-la**. Policial de folga que usa a **arma da corporação** gera responsabilidade do Estado (STF)"
+      ],
+      [
+       "Terceiros",
+       "Usuários e **não usuários** do serviço (STF, RE 591.874)"
+      ],
+      [
+       "Regresso",
+       "Contra o agente, só em caso de **dolo ou culpa** (responsabilidade **subjetiva** do agente). Em regra, a ação de ressarcimento prescreve; o STF considera **imprescritíveis** apenas as ações de ressarcimento fundadas em **ato doloso de improbidade** (Tema 897)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Teoria da dupla garantia (STF, Tema 940)",
+     "text": "A vítima deve ajuizar a ação **contra o Estado** (ou a prestadora), e **não** diretamente contra o agente público. O agente só responde **regressivamente** perante a pessoa jurídica. É garantia para a vítima (Estado solvente) e para o agente (só responde ao Estado)."
+    },
+    {
+     "t": "note",
+     "text": "**Denunciação da lide** ao agente na ação da vítima contra o Estado: o STJ entende que **não é obrigatória** (pode haver ação regressiva autônoma)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Excludentes e atenuantes"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Como a teoria do risco administrativo exige **nexo causal**, a responsabilidade é **excluída** quando o dano decorre de: **culpa exclusiva da vítima**, **caso fortuito ou força maior** (evento imprevisível e inevitável, sem relação com o serviço) ou **fato exclusivo de terceiro**.",
+      "**Culpa concorrente** da vítima **atenua** (reduz) a indenização, sem excluí-la.",
+      "O ônus de provar a excludente é do **Estado**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Responsabilidade por omissão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Quando o dano decorre de **omissão genérica** do Estado (não agiu), prevalece na doutrina tradicional e no STJ a responsabilidade **subjetiva**, pela **culpa do serviço** (falta do serviço): a vítima deve provar que o Estado **devia e podia** agir para evitar o dano.",
+      "O **STF** tem decidido que o art. 37, § 6º, também alcança as omissões, exigindo a demonstração de que o Estado tinha o **dever específico** de agir (**omissão específica**) e que sua inação foi causa do dano.",
+      "**Omissão específica** — o Estado tem o **dever de guarda** (custódia) e falha: responsabilidade **objetiva**. Ex.: **morte de detento** em estabelecimento prisional (STF, Tema 592: o Estado responde, salvo se provar que não podia evitar a morte); aluno ferido em escola pública; paciente em hospital público."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: preso foragido",
+     "text": "O Estado **não** responde automaticamente pelo crime cometido por **foragido**. Para o STF (Tema 362), só há responsabilidade quando houver **nexo causal direto** entre a fuga e o crime (ex.: crime praticado logo após a fuga, durante a evasão). Crime cometido **meses depois** rompe o nexo."
+    },
+    {
+     "t": "h2",
+     "text": "5. Casos ligados à segurança pública"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situação",
+      "Entendimento"
+     ],
+     "widths": [
+      0.36,
+      0.64
+     ],
+     "rows": [
+      [
+       "Dano causado por policial em serviço (abordagem, perseguição, disparo)",
+       "Responsabilidade **objetiva** do Estado; regresso contra o policial se houver dolo ou culpa"
+      ],
+      [
+       "**Bala perdida** em operação policial",
+       "O STF (Tema 1.237, 2024) fixou que o Estado responde, pelo **risco administrativo**, por morte ou ferimento em operações de segurança pública; cabe a ele provar as **excludentes**, e a **perícia inconclusiva** sobre a origem do disparo **não basta** para afastar a responsabilidade"
+      ],
+      [
+       "Policial de folga que usa a arma da corporação",
+       "Responsabilidade do Estado (agiu a pretexto da função ou com instrumento estatal)"
+      ],
+      [
+       "Morte de preso sob custódia",
+       "Objetiva (dever de guarda), salvo prova de que a morte era inevitável (Tema 592)"
+      ],
+      [
+       "Superlotação e condições degradantes do presídio",
+       "O Estado deve indenizar o preso por danos morais (STF, Tema 365)"
+      ],
+      [
+       "Crime de foragido",
+       "Só com nexo causal direto com a fuga (Tema 362)"
+      ],
+      [
+       "Atos de multidão (saques)",
+       "Em regra, não responde, salvo se, avisado, foi omisso na proteção (falta do serviço)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Atos legislativos e judiciais; prescrição"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Atos legislativos**: em regra, não geram indenização (são gerais e abstratos). Exceções: **leis de efeitos concretos** que causem dano específico; **lei declarada inconstitucional** que causou dano.",
+      "**Atos judiciais**: em regra, não geram responsabilidade. Exceção expressa: o Estado indenizará o **condenado por erro judiciário**, assim como o que **ficar preso além do tempo fixado na sentença** (art. 5º, LXXV).",
+      "**Prescrição** da ação de indenização contra a Fazenda Pública: **cinco anos** (Decreto 20.910/1932; o STJ aplica esse prazo também às prestadoras de serviço público, por força da Lei 9.494/1997, art. 1º-C).",
+      "Danos causados por **obra pública**: o **fato da obra** (dano pela própria existência da obra) gera responsabilidade objetiva do Estado; dano por **má execução** do empreiteiro é responsabilidade dele, com responsabilidade subsidiária do Estado."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "7. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As alternativas erradas trocam **um conceito por outro vizinho**: descentralização × desconcentração, autorização × permissão, anulação × revogação, poder hierárquico × disciplinar. Defina o conceito pedido antes de ler as opções.",
+      "Na letra da lei, a troca costuma estar em **prazos** (5 anos, 120 dias), **quem decide** (autoridade × chefe imediato) e expressões como “sempre”, “em qualquer caso” ou “exclusivamente”.",
+      "No comando “assinale a alternativa **incorreta**”, julgue cada alternativa com C ou E: a resposta é a única E.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Risco administrativo** (objetiva, com excludentes) × **risco integral** (sem excludentes; nuclear e ambiental).",
+      "**Quem responde**: pessoas de direito público e privadas **prestadoras de serviço público** — não as que exploram atividade econômica.",
+      "**Terceiros** usuários e não usuários; **dupla garantia**; regresso por dolo ou culpa.",
+      "**Excludentes**: culpa exclusiva da vítima, força maior, fato de terceiro; culpa concorrente atenua.",
+      "**Omissão**: genérica (subjetiva, falta do serviço) × específica (objetiva: presos, alunos).",
+      "**Casos**: morte de preso (Tema 592), foragido (Tema 362), bala perdida (Tema 1.237), erro judiciário (art. 5º, LXXV)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros.",
+    "comment": "**Certo.** Art. 37, § 6º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A Constituição de 1988 adotou, como regra, a teoria do risco integral, que não admite excludentes de responsabilidade.",
+    "comment": "**Errado.** A regra é a teoria do risco administrativo, que admite excludentes. O risco integral é exceção (dano nuclear, ambiental).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na teoria do risco administrativo, a vítima não precisa provar a culpa do agente, bastando demonstrar a conduta, o dano e o nexo causal.",
+    "comment": "**Certo.** Responsabilidade objetiva.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As sociedades de economia mista que exploram atividade econômica respondem objetivamente com base no art. 37, § 6º, da Constituição.",
+    "comment": "**Errado.** O dispositivo alcança as prestadoras de serviço público; as exploradoras de atividade econômica respondem como empresas privadas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A culpa exclusiva da vítima exclui a responsabilidade civil do Estado, por romper o nexo causal.",
+    "comment": "**Certo.** Excludente admitida na teoria do risco administrativo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A culpa concorrente da vítima exclui integralmente a responsabilidade do Estado.",
+    "comment": "**Errado.** A culpa concorrente apenas reduz o valor da indenização.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Segundo o STF, a ação de indenização por dano causado por agente público deve ser ajuizada contra o Estado, e não diretamente contra o agente.",
+    "comment": "**Certo.** Teoria da dupla garantia (Tema 940).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O direito de regresso do Estado contra o agente público independe de dolo ou culpa deste.",
+    "comment": "**Errado.** O regresso exige dolo ou culpa do agente (responsabilidade subjetiva).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A responsabilidade objetiva das concessionárias de serviço público abrange os danos causados a não usuários do serviço.",
+    "comment": "**Certo.** STF, RE 591.874.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O Estado não responde pela morte de detento em estabelecimento prisional, por se tratar de omissão genérica.",
+    "comment": "**Errado.** Há dever específico de guarda; o Estado responde, salvo se provar que a morte era inevitável (Tema 592).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "Nos termos do art. 37, § 6º, da Constituição Federal, respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros",
+    "options": [
+     "apenas as pessoas jurídicas de direito público.",
+     "todas as empresas estatais, inclusive as que exploram atividade econômica.",
+     "as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos.",
+     "somente a União e os Estados.",
+     "apenas os agentes públicos, pessoalmente."
+    ],
+    "comment": "**Gabarito: C.** Estatais exploradoras de atividade econômica respondem como empresas privadas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "A teoria adotada como regra pela Constituição Federal para a responsabilidade civil do Estado por atos comissivos é a do",
+    "options": [
+     "risco administrativo, que admite excludentes.",
+     "risco integral, que não admite excludentes.",
+     "culpa civil comum.",
+     "irresponsabilidade do Estado.",
+     "culpa exclusiva do agente."
+    ],
+    "comment": "**Gabarito: A.** O risco integral é excepcional (dano nuclear e ambiental).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "Exclui a responsabilidade civil do Estado, por romper o nexo causal,",
+    "options": [
+     "a culpa concorrente da vítima.",
+     "a ausência de culpa do agente.",
+     "a licitude da conduta do agente.",
+     "a ausência de dolo.",
+     "a culpa exclusiva da vítima."
+    ],
+    "comment": "**Gabarito: E.** A culpa concorrente apenas atenua a indenização.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "Segundo a tese da dupla garantia, fixada pelo STF,",
+    "options": [
+     "a vítima pode escolher processar o Estado ou o agente.",
+     "a ação de indenização deve ser ajuizada contra o Estado ou a prestadora de serviço público, e não diretamente contra o agente.",
+     "o agente responde solidariamente com o Estado perante a vítima.",
+     "o Estado só responde se o agente for insolvente.",
+     "o regresso contra o agente independe de culpa."
+    ],
+    "comment": "**Gabarito: B.** Tema 940.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "O direito de regresso do Estado contra o agente causador do dano depende da comprovação de",
+    "options": [
+     "nexo causal apenas.",
+     "insolvência do Estado.",
+     "condenação criminal do agente.",
+     "dolo ou culpa do agente.",
+     "autorização judicial prévia."
+    ],
+    "comment": "**Gabarito: D.** Art. 37, § 6º, parte final.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "De acordo com o STF, a responsabilidade objetiva das prestadoras de serviço público",
+    "options": [
+     "alcança tanto os usuários quanto os não usuários do serviço.",
+     "alcança apenas os usuários.",
+     "depende de culpa em relação aos não usuários.",
+     "não se aplica às concessionárias.",
+     "é sempre subsidiária à do Estado."
+    ],
+    "comment": "**Gabarito: A.** RE 591.874.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "Em caso de morte de detento em estabelecimento prisional, segundo o STF, o Estado",
+    "options": [
+     "nunca responde.",
+     "só responde se o agente penitenciário for condenado.",
+     "responde, por inobservância do dever específico de proteção, salvo se demonstrar que a morte era inevitável.",
+     "responde apenas se houver culpa grave comprovada pela família.",
+     "responde subsidiariamente à família."
+    ],
+    "comment": "**Gabarito: C.** Tema 592.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "B",
+    "text": "Sobre a responsabilidade do Estado por crime praticado por foragido do sistema prisional, o STF entende que",
+    "options": [
+     "o Estado responde sempre, objetivamente.",
+     "o Estado responde apenas se houver nexo causal direto entre a fuga e o dano.",
+     "o Estado nunca responde.",
+     "a responsabilidade é do diretor do presídio.",
+     "o Estado responde por qualquer crime praticado em até dois anos da fuga."
+    ],
+    "comment": "**Gabarito: B.** Tema 362.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "E",
+    "text": "O Estado indenizará, segundo o art. 5º, LXXV, da Constituição,",
+    "options": [
+     "qualquer réu absolvido.",
+     "todo preso provisório.",
+     "o investigado não indiciado.",
+     "a vítima de crime em via pública.",
+     "o condenado por erro judiciário e o que ficar preso além do tempo fixado na sentença."
+    ],
+    "comment": "**Gabarito: E.** Exceção à regra da irresponsabilidade por atos jurisdicionais.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "Aplica-se a teoria do risco integral, segundo a Constituição e a jurisprudência,",
+    "options": [
+     "a todos os atos comissivos do Estado.",
+     "às omissões genéricas.",
+     "aos danos causados por concessionárias.",
+     "aos danos nucleares e ambientais.",
+     "aos atos judiciais."
+    ],
+    "comment": "**Gabarito: D.** Art. 21, XXIII, d, e jurisprudência do STJ sobre dano ambiental.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal de 1988, arts. 5º, LXXV, 21, XXIII, d, 37, § 6º, e 173; Código Civil, arts. 43 e 927.",
+  "Decreto 20.910/1932; Lei 9.494/1997, art. 1º-C; Lei 10.744/2003.",
+  "STF: RE 591.874; Temas 362, 365, 592, 897, 940 e 1.237.",
+  "Doutrina: Di Pietro, Direito administrativo; Carvalho Filho, Manual de direito administrativo; Bandeira de Mello, Curso de direito administrativo.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

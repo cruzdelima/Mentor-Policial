@@ -1,0 +1,277 @@
+{
+ "id": "da-controle-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-09"
+ ],
+ "kind": "resumo",
+ "title": "Controle da Administração Pública",
+ "subtitle": "Direito Administrativo · Controle",
+ "minutes": 35,
+ "pdf": "administrativo_controle.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Classificação**, **recurso administrativo**, **CPI**, **art. 71 (TCU)** e limites do **Judiciário**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Classificação"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Interno** (mesmo Poder) × **externo** (outro Poder) × **popular**.",
+      "**Prévio**, **concomitante**, **posterior**.",
+      "**Legalidade** (todos) × **mérito** (a própria Administração).",
+      "**Tutela**: direta sobre indireta, finalística, **sem hierarquia**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Recurso administrativo (Lei 9.784/1999)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "Número"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Prazo para recorrer",
+       "**10 dias**"
+      ],
+      [
+       "Reconsideração pela autoridade",
+       "**5 dias**"
+      ],
+      [
+       "Decisão",
+       "**30 dias**, prorrogáveis"
+      ],
+      [
+       "Instâncias",
+       "Até **3**"
+      ],
+      [
+       "Caução",
+       "**Não** (SV 21)"
+      ],
+      [
+       "Efeito suspensivo",
+       "Em regra, **não**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Legislativo e Tribunal de Contas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Congresso **susta** atos normativos do **Executivo** que exorbitem (art. 49, V).",
+      "**CPI**: 1/3, fato determinado, prazo certo; quebra sigilos; **sem** interceptação, busca domiciliar ou prisão.",
+      "**TCU**: **aprecia** contas do Presidente (parecer em 60 dias; Congresso **julga**); **julga** contas dos administradores; **registra** admissões e aposentadorias; aplica multa; **susta atos** (contratos: Congresso, depois TCU em 90 dias).",
+      "Débito ou multa do TCU = **título executivo**.",
+      "SV 3: sem contraditório na **concessão inicial** de aposentadoria; TCU tem **5 anos** para registrar."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Judiciário"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Inafastabilidade: sem esgotar a via administrativa, em regra.",
+      "**Anula** (legalidade, motivos, proporcionalidade); **não revoga** atos de outro Poder.",
+      "MS: **120 dias**; ação popular: **cidadão**; ACP; improbidade."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Externo = **um Poder sobre outro**.",
+      "Recurso: **10 dias**, sem caução, até **3 instâncias**.",
+      "TCU **aprecia** as contas do Presidente; Congresso **julga**.",
+      "TCU **susta ato**; **contrato**, o Congresso.",
+      "CPI **não** intercepta nem prende.",
+      "Judiciário **não revoga**.",
+      "MS: **120 dias**.",
+      "Qualquer cidadão denuncia ao TCU."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CONTROLE",
+  "rootSub": "da Administração Pública",
+  "left": [
+   {
+    "label": "Classificação",
+    "items": [
+     "Interno e externo",
+     "Prévio e posterior",
+     "Legalidade e mérito"
+    ]
+   },
+   {
+    "label": "Administrativo",
+    "items": [
+     "Autotutela",
+     "Hierarquia",
+     "Tutela: sem hierarquia"
+    ]
+   },
+   {
+    "label": "Recurso",
+    "items": [
+     "Dez dias",
+     "Até três instâncias",
+     "Sem caução"
+    ]
+   },
+   {
+    "label": "Legislativo",
+    "items": [
+     "Susta atos normativos",
+     "CPI: fato determinado",
+     "CPI sem interceptação"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "TCU: contas",
+    "items": [
+     "Presidente: parecer",
+     "Congresso julga",
+     "Administradores: TCU julga"
+    ]
+   },
+   {
+    "label": "TCU: atos",
+    "items": [
+     "Registro de aposentadoria",
+     "Susta atos",
+     "Contratos: Congresso"
+    ]
+   },
+   {
+    "label": "Judiciário",
+    "items": [
+     "Anula, não revoga",
+     "Legalidade e proporcionalidade",
+     "Inafastabilidade"
+    ]
+   },
+   {
+    "label": "Ações",
+    "items": [
+     "Mandado de segurança",
+     "Ação popular",
+     "Ação civil pública"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O controle exercido pelo Tribunal de Contas sobre os atos do Executivo é controle externo.",
+    "comment": "**Certo.** Auxilia o Legislativo."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O prazo para interposição de recurso administrativo, segundo a Lei 9.784/1999, é de quinze dias.",
+    "comment": "**Errado.** É de dez dias."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O recurso administrativo independe de caução.",
+    "comment": "**Certo.** Lei 9.784/1999 e SV 21."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O TCU julga as contas anuais do presidente da República.",
+    "comment": "**Errado.** Aprecia mediante parecer; o Congresso julga."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Compete ao TCU sustar a execução de ato impugnado, se não atendida sua determinação.",
+    "comment": "**Certo.** Art. 71, X."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "As CPIs podem decretar a prisão preventiva de investigados.",
+    "comment": "**Errado.** Reserva de jurisdição."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O Judiciário pode anular ato discricionário desproporcional.",
+    "comment": "**Certo.** Controle de legalidade em sentido amplo."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O controle de mérito dos atos administrativos é exercido, em regra, pelo Poder Judiciário.",
+    "comment": "**Errado.** É da própria Administração."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "As decisões do Tribunal de Contas que imputem débito têm eficácia de título executivo.",
+    "comment": "**Certo.** Art. 71, § 3º."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Entre a União e suas autarquias há controle hierárquico.",
+    "comment": "**Errado.** Há tutela, sem hierarquia."
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal, arts. 49, 58 e 70 a 75; Lei 9.784/1999, arts. 56 a 65; STF, SV 3 e SV 21.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

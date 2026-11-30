@@ -1,0 +1,322 @@
+{
+ "id": "da-responsabilidade-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-10"
+ ],
+ "kind": "resumo",
+ "title": "Responsabilidade civil do Estado",
+ "subtitle": "Direito Administrativo · Responsabilidade civil",
+ "minutes": 30,
+ "pdf": "administrativo_responsabilidade.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Art. 37, § 6º**, **risco administrativo**, **excludentes**, **omissão**, **dupla garantia** e casos policiais."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Regra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Risco administrativo**: objetiva (conduta + dano + nexo), **com excludentes**. **Risco integral** (sem excludentes): nuclear, ambiental.",
+      "Respondem: pessoas de **direito público** e **privadas prestadoras de serviço público**. Estatal que **explora atividade econômica**: não.",
+      "Alcança **usuários e não usuários**.",
+      "**Dupla garantia** (Tema 940): a vítima processa o **Estado**; o agente responde **em regresso**, por **dolo ou culpa**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Excludentes e omissão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Excluem: **culpa exclusiva da vítima**, **força maior/caso fortuito**, **fato exclusivo de terceiro**. Culpa **concorrente** só **reduz**.",
+      "**Omissão genérica**: falta do serviço (culpa anônima); **omissão específica** (dever de guarda): objetiva."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Casos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Caso",
+      "Resposta"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "Policial em serviço",
+       "Estado responde objetivamente"
+      ],
+      [
+       "Policial de folga com arma da corporação",
+       "Estado responde"
+      ],
+      [
+       "Morte de preso (Tema 592)",
+       "Responde, salvo morte inevitável"
+      ],
+      [
+       "Superlotação (Tema 365)",
+       "Dano moral ao preso"
+      ],
+      [
+       "Crime de foragido (Tema 362)",
+       "Só com nexo direto com a fuga"
+      ],
+      [
+       "Bala perdida em operação (Tema 1.237)",
+       "Responde; perícia inconclusiva não afasta"
+      ],
+      [
+       "Erro judiciário / prisão além do tempo",
+       "Indeniza (art. 5º, LXXV)"
+      ],
+      [
+       "Prescrição contra a Fazenda",
+       "**5 anos**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Regra: **risco administrativo**.",
+      "Risco **integral**: nuclear e ambiental.",
+      "Prestadora de serviço público: **objetiva**; exploradora de atividade econômica: **não**.",
+      "Não usuário também é **terceiro**.",
+      "Vítima processa o **Estado** (dupla garantia).",
+      "Regresso: **dolo ou culpa**.",
+      "Culpa concorrente **reduz**; exclusiva **exclui**.",
+      "Preso morto sob custódia: Estado **responde**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "RESPONSABILIDADE CIVIL",
+  "rootSub": "art. 37, par. 6º",
+  "left": [
+   {
+    "label": "Teorias",
+    "items": [
+     "Irresponsabilidade",
+     "Culpa administrativa",
+     "Risco administrativo"
+    ]
+   },
+   {
+    "label": "Quem responde",
+    "items": [
+     "Direito público",
+     "Prestadoras de serviço",
+     "Não: atividade econômica"
+    ]
+   },
+   {
+    "label": "Vítima",
+    "items": [
+     "Usuário e não usuário",
+     "Processa o Estado",
+     "Dupla garantia"
+    ]
+   },
+   {
+    "label": "Regresso",
+    "items": [
+     "Contra o agente",
+     "Dolo ou culpa",
+     "Responsabilidade subjetiva"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Excludentes",
+    "items": [
+     "Culpa exclusiva da vítima",
+     "Força maior",
+     "Fato de terceiro"
+    ]
+   },
+   {
+    "label": "Omissão",
+    "items": [
+     "Genérica: falta do serviço",
+     "Específica: objetiva",
+     "Dever de guarda"
+    ]
+   },
+   {
+    "label": "Segurança pública",
+    "items": [
+     "Morte de preso: responde",
+     "Foragido: nexo direto",
+     "Bala perdida: Tema 1.237"
+    ]
+   },
+   {
+    "label": "Exceções",
+    "items": [
+     "Risco integral: nuclear",
+     "Erro judiciário",
+     "Prescrição: 5 anos"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A responsabilidade civil do Estado por atos comissivos de seus agentes é, em regra, objetiva.",
+    "comment": "**Certo.** Risco administrativo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A teoria do risco administrativo não admite excludentes de responsabilidade.",
+    "comment": "**Errado.** Admite; quem não admite é o risco integral.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A culpa concorrente da vítima reduz o valor da indenização devida pelo Estado.",
+    "comment": "**Certo.** Atenuante.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A vítima de dano causado por policial em serviço deve propor a ação diretamente contra o policial.",
+    "comment": "**Errado.** Dupla garantia: contra o Estado.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "As concessionárias de serviço público respondem objetivamente perante usuários e não usuários.",
+    "comment": "**Certo.** RE 591.874.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "A culpa concorrente da vítima, na responsabilidade civil do Estado,",
+    "options": [
+     "exclui a responsabilidade.",
+     "atenua o valor da indenização.",
+     "não tem relevância.",
+     "transfere a responsabilidade ao agente.",
+     "torna a responsabilidade subjetiva."
+    ],
+    "comment": "**Gabarito: B.** Só a culpa exclusiva exclui.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "A vítima de dano causado por policial militar em serviço deve propor a ação de indenização contra",
+    "options": [
+     "o policial, pessoalmente.",
+     "o comandante do batalhão.",
+     "o policial e o Estado, obrigatoriamente em litisconsórcio.",
+     "o Estado.",
+     "a União."
+    ],
+    "comment": "**Gabarito: D.** Teoria da dupla garantia.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "O prazo prescricional para a ação de indenização contra a Fazenda Pública é, segundo o STJ, de",
+    "options": [
+     "cinco anos.",
+     "três anos.",
+     "dez anos.",
+     "dois anos.",
+     "vinte anos."
+    ],
+    "comment": "**Gabarito: A.** Decreto 20.910/1932.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "Responde objetivamente pelos danos causados a terceiros, nos termos do art. 37, § 6º,",
+    "options": [
+     "a empresa pública que explora atividade econômica.",
+     "o servidor público.",
+     "a sociedade de economia mista que atua em regime de concorrência no mercado.",
+     "o agente político.",
+     "a concessionária de serviço público."
+    ],
+    "comment": "**Gabarito: E.** Prestadora de serviço público.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "Em operação policial que fere pessoa por disparo de origem não esclarecida pela perícia, segundo o STF,",
+    "options": [
+     "o Estado não responde.",
+     "a vítima deve provar que o tiro partiu da polícia.",
+     "o Estado responde, cabendo-lhe provar as excludentes; a perícia inconclusiva não basta para afastar a responsabilidade.",
+     "só responde o policial que disparou.",
+     "aplica-se o risco integral."
+    ],
+    "comment": "**Gabarito: C.** Tema 1.237.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal, arts. 5º, LXXV, 21, XXIII, e 37, § 6º; STF, Temas 362, 365, 592, 940 e 1.237.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

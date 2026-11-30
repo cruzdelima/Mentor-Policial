@@ -1952,6 +1952,158 @@
    ]
   },
   {
+   "id": "da-atos-02",
+   "folder": "administrativo_atos_aprofundado",
+   "title": "Atos administrativos",
+   "subtitle": "Direito Administrativo · Atos administrativos",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-07"
+   ],
+   "kind": "aprofundado",
+   "minutes": 180,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-atos-01",
+   "folder": "administrativo_atos",
+   "title": "Atos administrativos",
+   "subtitle": "Direito Administrativo · Atos administrativos",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-07"
+   ],
+   "kind": "resumo",
+   "minutes": 40,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-servicos-02",
+   "folder": "administrativo_servicos_aprofundado",
+   "title": "Serviços públicos: conceito, princípios e delegação",
+   "subtitle": "Direito Administrativo · Serviços públicos",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-08"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-servicos-01",
+   "folder": "administrativo_servicos",
+   "title": "Serviços públicos: conceito, princípios e delegação",
+   "subtitle": "Direito Administrativo · Serviços públicos",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-08"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-controle-02",
+   "folder": "administrativo_controle_aprofundado",
+   "title": "Controle da Administração Pública",
+   "subtitle": "Direito Administrativo · Controle",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-09"
+   ],
+   "kind": "aprofundado",
+   "minutes": 130,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-controle-01",
+   "folder": "administrativo_controle",
+   "title": "Controle da Administração Pública",
+   "subtitle": "Direito Administrativo · Controle",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-09"
+   ],
+   "kind": "resumo",
+   "minutes": 35,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-responsabilidade-02",
+   "folder": "administrativo_responsabilidade_aprofundado",
+   "title": "Responsabilidade civil do Estado",
+   "subtitle": "Direito Administrativo · Responsabilidade civil",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-10"
+   ],
+   "kind": "aprofundado",
+   "minutes": 130,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "da-responsabilidade-01",
+   "folder": "administrativo_responsabilidade",
+   "title": "Responsabilidade civil do Estado",
+   "subtitle": "Direito Administrativo · Responsabilidade civil",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-10"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
    "id": "rlm-proposicoes-02",
    "folder": "raciocinio_proposicoes_aprofundado",
    "title": "Proposições e conectivos lógicos",

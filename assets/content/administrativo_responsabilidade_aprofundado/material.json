@@ -1,0 +1,375 @@
+{
+ "id": "da-responsabilidade-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-10"
+ ],
+ "kind": "aprofundado",
+ "title": "Responsabilidade civil do Estado",
+ "subtitle": "Direito Administrativo · Responsabilidade civil",
+ "minutes": 130,
+ "pdf": "administrativo_responsabilidade_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Para o policial, é o assunto mais prático da matéria: dano causado em **abordagem**, **perseguição**, **bala perdida**, **morte de preso**. A banca cobra a **letra do art. 37, § 6º**, a **teoria do risco administrativo**, as **excludentes**, a **omissão** e a **dupla garantia** (a vítima não processa o agente diretamente)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Evolução das teorias"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Fase",
+      "Ideia"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Irresponsabilidade**",
+       "“O rei não erra” (the king can do no wrong). O Estado não indenizava"
+      ],
+      [
+       "**Responsabilidade com culpa civil** (civilista)",
+       "O Estado respondia como o particular, se provada a culpa do agente (distinção entre atos de império e de gestão)"
+      ],
+      [
+       "**Culpa administrativa** (faute du service, culpa anônima)",
+       "Basta provar a **falta do serviço**: o serviço **não funcionou**, **funcionou mal** ou **atrasou**. Não é preciso identificar o agente"
+      ],
+      [
+       "**Risco administrativo**",
+       "Responsabilidade **objetiva**: basta **conduta + dano + nexo causal**, sem culpa. **Admite excludentes**. É a regra do art. 37, § 6º"
+      ],
+      [
+       "**Risco integral**",
+       "Objetiva **sem excludentes**. Só em casos excepcionais: **dano nuclear** (art. 21, XXIII, d), **dano ambiental**, atos terroristas e de guerra contra aeronaves brasileiras (Lei 10.744/2003)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. O art. 37, § 6º, da Constituição"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Texto da Constituição",
+     "text": "As **pessoas jurídicas de direito público** e as **de direito privado prestadoras de serviços públicos** responderão pelos danos que seus **agentes**, **nessa qualidade**, causarem a **terceiros**, assegurado o **direito de regresso** contra o responsável nos casos de **dolo ou culpa**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ponto",
+      "Regra"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "Quem responde objetivamente",
+       "União, Estados, DF, Municípios, **autarquias** e **fundações públicas** de direito público; e as pessoas de direito **privado** que prestem **serviço público** (estatais prestadoras, **concessionárias** e **permissionárias**)"
+      ],
+      [
+       "Quem **não** entra",
+       "Empresas estatais que **exploram atividade econômica** (art. 173): respondem como empresas privadas (Código Civil)"
+      ],
+      [
+       "“Nessa qualidade”",
+       "O agente deve estar no exercício da função **ou a pretexto de exercê-la**. Policial de folga que usa a **arma da corporação** gera responsabilidade do Estado (STF)"
+      ],
+      [
+       "Terceiros",
+       "Usuários e **não usuários** do serviço (STF, RE 591.874)"
+      ],
+      [
+       "Regresso",
+       "Contra o agente, só em caso de **dolo ou culpa** (responsabilidade **subjetiva** do agente). Em regra, a ação de ressarcimento prescreve; o STF considera **imprescritíveis** apenas as ações de ressarcimento fundadas em **ato doloso de improbidade** (Tema 897)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Teoria da dupla garantia (STF, Tema 940)",
+     "text": "A vítima deve ajuizar a ação **contra o Estado** (ou a prestadora), e **não** diretamente contra o agente público. O agente só responde **regressivamente** perante a pessoa jurídica. É garantia para a vítima (Estado solvente) e para o agente (só responde ao Estado)."
+    },
+    {
+     "t": "note",
+     "text": "**Denunciação da lide** ao agente na ação da vítima contra o Estado: o STJ entende que **não é obrigatória** (pode haver ação regressiva autônoma)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Excludentes e atenuantes"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Como a teoria do risco administrativo exige **nexo causal**, a responsabilidade é **excluída** quando o dano decorre de: **culpa exclusiva da vítima**, **caso fortuito ou força maior** (evento imprevisível e inevitável, sem relação com o serviço) ou **fato exclusivo de terceiro**.",
+      "**Culpa concorrente** da vítima **atenua** (reduz) a indenização, sem excluí-la.",
+      "O ônus de provar a excludente é do **Estado**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Responsabilidade por omissão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Quando o dano decorre de **omissão genérica** do Estado (não agiu), prevalece na doutrina tradicional e no STJ a responsabilidade **subjetiva**, pela **culpa do serviço** (falta do serviço): a vítima deve provar que o Estado **devia e podia** agir para evitar o dano.",
+      "O **STF** tem decidido que o art. 37, § 6º, também alcança as omissões, exigindo a demonstração de que o Estado tinha o **dever específico** de agir (**omissão específica**) e que sua inação foi causa do dano.",
+      "**Omissão específica** — o Estado tem o **dever de guarda** (custódia) e falha: responsabilidade **objetiva**. Ex.: **morte de detento** em estabelecimento prisional (STF, Tema 592: o Estado responde, salvo se provar que não podia evitar a morte); aluno ferido em escola pública; paciente em hospital público."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: preso foragido",
+     "text": "O Estado **não** responde automaticamente pelo crime cometido por **foragido**. Para o STF (Tema 362), só há responsabilidade quando houver **nexo causal direto** entre a fuga e o crime (ex.: crime praticado logo após a fuga, durante a evasão). Crime cometido **meses depois** rompe o nexo."
+    },
+    {
+     "t": "h2",
+     "text": "5. Casos ligados à segurança pública"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situação",
+      "Entendimento"
+     ],
+     "widths": [
+      0.36,
+      0.64
+     ],
+     "rows": [
+      [
+       "Dano causado por policial em serviço (abordagem, perseguição, disparo)",
+       "Responsabilidade **objetiva** do Estado; regresso contra o policial se houver dolo ou culpa"
+      ],
+      [
+       "**Bala perdida** em operação policial",
+       "O STF (Tema 1.237, 2024) fixou que o Estado responde, pelo **risco administrativo**, por morte ou ferimento em operações de segurança pública; cabe a ele provar as **excludentes**, e a **perícia inconclusiva** sobre a origem do disparo **não basta** para afastar a responsabilidade"
+      ],
+      [
+       "Policial de folga que usa a arma da corporação",
+       "Responsabilidade do Estado (agiu a pretexto da função ou com instrumento estatal)"
+      ],
+      [
+       "Morte de preso sob custódia",
+       "Objetiva (dever de guarda), salvo prova de que a morte era inevitável (Tema 592)"
+      ],
+      [
+       "Superlotação e condições degradantes do presídio",
+       "O Estado deve indenizar o preso por danos morais (STF, Tema 365)"
+      ],
+      [
+       "Crime de foragido",
+       "Só com nexo causal direto com a fuga (Tema 362)"
+      ],
+      [
+       "Atos de multidão (saques)",
+       "Em regra, não responde, salvo se, avisado, foi omisso na proteção (falta do serviço)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Atos legislativos e judiciais; prescrição"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Atos legislativos**: em regra, não geram indenização (são gerais e abstratos). Exceções: **leis de efeitos concretos** que causem dano específico; **lei declarada inconstitucional** que causou dano.",
+      "**Atos judiciais**: em regra, não geram responsabilidade. Exceção expressa: o Estado indenizará o **condenado por erro judiciário**, assim como o que **ficar preso além do tempo fixado na sentença** (art. 5º, LXXV).",
+      "**Prescrição** da ação de indenização contra a Fazenda Pública: **cinco anos** (Decreto 20.910/1932; o STJ aplica esse prazo também às prestadoras de serviço público, por força da Lei 9.494/1997, art. 1º-C).",
+      "Danos causados por **obra pública**: o **fato da obra** (dano pela própria existência da obra) gera responsabilidade objetiva do Estado; dano por **má execução** do empreiteiro é responsabilidade dele, com responsabilidade subsidiária do Estado."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "7. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Risco administrativo** (objetiva, com excludentes) × **risco integral** (sem excludentes; nuclear e ambiental).",
+      "**Quem responde**: pessoas de direito público e privadas **prestadoras de serviço público** — não as que exploram atividade econômica.",
+      "**Terceiros** usuários e não usuários; **dupla garantia**; regresso por dolo ou culpa.",
+      "**Excludentes**: culpa exclusiva da vítima, força maior, fato de terceiro; culpa concorrente atenua.",
+      "**Omissão**: genérica (subjetiva, falta do serviço) × específica (objetiva: presos, alunos).",
+      "**Casos**: morte de preso (Tema 592), foragido (Tema 362), bala perdida (Tema 1.237), erro judiciário (art. 5º, LXXV)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros.",
+    "comment": "**Certo.** Art. 37, § 6º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A Constituição de 1988 adotou, como regra, a teoria do risco integral, que não admite excludentes de responsabilidade.",
+    "comment": "**Errado.** A regra é a teoria do risco administrativo, que admite excludentes. O risco integral é exceção (dano nuclear, ambiental).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na teoria do risco administrativo, a vítima não precisa provar a culpa do agente, bastando demonstrar a conduta, o dano e o nexo causal.",
+    "comment": "**Certo.** Responsabilidade objetiva.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As sociedades de economia mista que exploram atividade econômica respondem objetivamente com base no art. 37, § 6º, da Constituição.",
+    "comment": "**Errado.** O dispositivo alcança as prestadoras de serviço público; as exploradoras de atividade econômica respondem como empresas privadas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A culpa exclusiva da vítima exclui a responsabilidade civil do Estado, por romper o nexo causal.",
+    "comment": "**Certo.** Excludente admitida na teoria do risco administrativo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A culpa concorrente da vítima exclui integralmente a responsabilidade do Estado.",
+    "comment": "**Errado.** A culpa concorrente apenas reduz o valor da indenização.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Segundo o STF, a ação de indenização por dano causado por agente público deve ser ajuizada contra o Estado, e não diretamente contra o agente.",
+    "comment": "**Certo.** Teoria da dupla garantia (Tema 940).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O direito de regresso do Estado contra o agente público independe de dolo ou culpa deste.",
+    "comment": "**Errado.** O regresso exige dolo ou culpa do agente (responsabilidade subjetiva).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A responsabilidade objetiva das concessionárias de serviço público abrange os danos causados a não usuários do serviço.",
+    "comment": "**Certo.** STF, RE 591.874.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O Estado não responde pela morte de detento em estabelecimento prisional, por se tratar de omissão genérica.",
+    "comment": "**Errado.** Há dever específico de guarda; o Estado responde, salvo se provar que a morte era inevitável (Tema 592).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "O Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença.",
+    "comment": "**Certo.** Art. 5º, LXXV.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "O Estado responde objetivamente por todo crime praticado por foragido do sistema prisional, independentemente do tempo decorrido desde a fuga.",
+    "comment": "**Errado.** Só há responsabilidade quando houver nexo causal direto entre a fuga e o crime (Tema 362).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Responde o Estado pelos danos causados por policial militar que, embora de folga, utiliza arma da corporação para praticar o ato danoso.",
+    "comment": "**Certo.** O agente atua com instrumento estatal, a pretexto da função.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Os atos legislativos nunca geram responsabilidade civil do Estado.",
+    "comment": "**Errado.** Leis de efeitos concretos e leis declaradas inconstitucionais podem gerar indenização.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Na teoria da culpa administrativa, a responsabilidade decorre da falta do serviço, isto é, do não funcionamento, do funcionamento defeituoso ou do atraso do serviço.",
+    "comment": "**Certo.** Faute du service.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "A responsabilidade por dano nuclear, segundo a Constituição, depende da comprovação de culpa.",
+    "comment": "**Errado.** A responsabilidade civil por danos nucleares independe da existência de culpa (art. 21, XXIII, d).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "O STF reconheceu que o Estado deve indenizar o preso por danos morais decorrentes de condições degradantes de encarceramento, como a superlotação.",
+    "comment": "**Certo.** Tema 365.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "O prazo prescricional da ação de indenização contra a Fazenda Pública é de três anos, conforme o Código Civil.",
+    "comment": "**Errado.** Prevalece o prazo quinquenal do Decreto 20.910/1932, segundo o STJ.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Caso fortuito e força maior, quando rompem o nexo causal, afastam a responsabilidade do Estado.",
+    "comment": "**Certo.** Excludentes clássicas.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "O agente público responde objetivamente perante o Estado na ação regressiva.",
+    "comment": "**Errado.** Responde subjetivamente: só em caso de dolo ou culpa.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal de 1988, arts. 5º, LXXV, 21, XXIII, d, 37, § 6º, e 173; Código Civil, arts. 43 e 927.",
+  "Decreto 20.910/1932; Lei 9.494/1997, art. 1º-C; Lei 10.744/2003.",
+  "STF: RE 591.874; Temas 362, 365, 592, 897, 940 e 1.237.",
+  "Doutrina: Di Pietro, Direito administrativo; Carvalho Filho, Manual de direito administrativo; Bandeira de Mello, Curso de direito administrativo.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

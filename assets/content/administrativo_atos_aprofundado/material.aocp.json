@@ -1,0 +1,612 @@
+{
+ "id": "da-atos-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-07"
+ ],
+ "kind": "aprofundado",
+ "title": "Atos administrativos",
+ "subtitle": "Direito Administrativo · Atos administrativos",
+ "minutes": 180,
+ "pdf": "administrativo_atos_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É o assunto mais cobrado de Direito Administrativo. Decore os **cinco elementos** (COM-FI-FOR-M-OB), os **atributos** (PATI), a diferença entre **anulação e revogação** e o que pode ser **convalidado** (competência e forma, em regra). Licença × autorização e permissão também caem muito."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceito e fatos administrativos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Ato administrativo** é a manifestação unilateral de vontade da Administração (ou de quem lhe faça as vezes), que, agindo nessa qualidade, tem por fim imediato **adquirir, resguardar, transferir, modificar, extinguir e declarar direitos**, ou impor obrigações, sob regime de **direito público** e sujeita a **controle judicial**.",
+      "**Fato administrativo** é a atividade **material** da Administração (ex.: pavimentar uma rua, demolir um prédio) — não é declaração de vontade.",
+      "**Atos da Administração** é expressão mais ampla: inclui atos de direito privado (ex.: locação de imóvel pela Administração) e atos políticos.",
+      "**Silêncio** administrativo não é ato: só produz efeitos quando a **lei** assim determinar."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Elementos (requisitos de validade)"
+    },
+    {
+     "t": "p",
+     "text": "Pela Lei da Ação Popular (Lei 4.717/1965, art. 2º), os elementos são **cinco**:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Elemento",
+      "Conceito",
+      "Vinculado?",
+      "Vício típico"
+     ],
+     "widths": [
+      0.15,
+      0.43,
+      0.14,
+      0.28
+     ],
+     "rows": [
+      [
+       "**Competência** (sujeito)",
+       "Poder atribuído por **lei** ao agente para praticar o ato. É **irrenunciável**, **imprescritível** e **improrrogável**; pode ser **delegada** ou **avocada**",
+       "Sim",
+       "Excesso de poder; usurpação de função; função de fato"
+      ],
+      [
+       "**Finalidade**",
+       "O **interesse público** (sentido amplo) e o resultado específico previsto na lei (sentido estrito)",
+       "Sim",
+       "Desvio de finalidade"
+      ],
+      [
+       "**Forma**",
+       "O modo de exteriorização (em regra, **escrita**) e as formalidades do procedimento",
+       "Sim (em regra)",
+       "Vício de forma; falta de motivação obrigatória"
+      ],
+      [
+       "**Motivo**",
+       "A situação de **fato e de direito** que autoriza ou exige o ato",
+       "Vinculado ou discricionário",
+       "Motivo inexistente ou falso"
+      ],
+      [
+       "**Objeto** (conteúdo)",
+       "O efeito jurídico imediato: o que o ato **determina** (ex.: a demissão, a licença)",
+       "Vinculado ou discricionário",
+       "Objeto ilícito, impossível ou indeterminado"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Mnemônico: COM-FI-FOR-M-OB",
+     "text": "**COM**petência, **FI**nalidade, **FOR**ma: sempre **vinculados**. **M**otivo e **OB**jeto: onde mora o **mérito** dos atos discricionários (conveniência e oportunidade)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Motivo × motivação**: motivo é o fato; **motivação** é a **exposição** dos motivos, que integra a **forma**.",
+      "A Lei 9.784/1999 (art. 50) exige motivação, com indicação dos fatos e fundamentos jurídicos, quando os atos: neguem, limitem ou afetem direitos; imponham deveres, encargos ou **sanções**; decidam processos de concurso ou seleção; dispensem ou declarem inexigível licitação; decidam recursos; deixem de aplicar jurisprudência firmada; importem anulação, revogação, suspensão ou convalidação.",
+      "**Motivação aliunde** (per relationem): admite-se que o ato remeta a pareceres ou decisões anteriores, que passam a integrá-lo (art. 50, § 1º).",
+      "**Agente de fato** (investidura irregular): os atos praticados perante terceiros de **boa-fé** são mantidos (teoria da aparência)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Atributos (PATI)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Atributo",
+      "Significado",
+      "Presente em"
+     ],
+     "widths": [
+      0.24,
+      0.5,
+      0.26
+     ],
+     "rows": [
+      [
+       "**Presunção de legitimidade e veracidade**",
+       "Presume-se que o ato foi praticado conforme a lei e que os fatos alegados são verdadeiros. É presunção **relativa** (juris tantum): **inverte o ônus da prova**",
+       "**Todos** os atos"
+      ],
+      [
+       "**Autoexecutoriedade**",
+       "A Administração executa o ato **sem ordem judicial**",
+       "Só quando a **lei** prevê ou em **urgência**"
+      ],
+      [
+       "**Tipicidade**",
+       "O ato deve corresponder a figuras **definidas em lei** para produzir determinado resultado (Di Pietro)",
+       "Atos unilaterais"
+      ],
+      [
+       "**Imperatividade** (poder extroverso)",
+       "O ato se **impõe** ao particular, independentemente da sua concordância, criando obrigações",
+       "Atos que impõem obrigações; **não** está nos atos **enunciativos** nem nos **negociais** (licença, autorização)"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Alguns autores separam a autoexecutoriedade em **exigibilidade** (meios indiretos de coerção, como a multa) e **executoriedade** (meios diretos, como a demolição ou a apreensão)."
+    },
+    {
+     "t": "h2",
+     "text": "4. Classificação"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Critério",
+      "Tipos"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "Destinatários",
+       "**Gerais** (abstratos, para todos: regulamentos) × **individuais** (destinatários certos: nomeação)"
+      ],
+      [
+       "Liberdade",
+       "**Vinculados** × **discricionários**"
+      ],
+      [
+       "Formação da vontade",
+       "**Simples** (um órgão) × **complexos** (dois ou mais órgãos se fundem para formar **um só ato**: ex.: nomeação de Ministro do STF, que depende do Senado e do Presidente) × **compostos** (um ato principal e outro **acessório** que o aprova ou ratifica: ex.: ato que depende de visto ou homologação)"
+      ],
+      [
+       "Efeitos",
+       "**Constitutivos** (criam, modificam ou extinguem direitos) × **declaratórios** (reconhecem situação preexistente) × **enunciativos**"
+      ],
+      [
+       "Prerrogativas",
+       "**De império** (supremacia: desapropriação) × **de gestão** (administração de bens e serviços, sem supremacia) × **de expediente**"
+      ],
+      [
+       "Exequibilidade",
+       "**Perfeito** (completou o ciclo de formação), **válido** (conforme a lei), **eficaz** (apto a produzir efeitos), **pendente** (sujeito a termo ou condição), **consumado** (já produziu todos os efeitos)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Espécies"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Exemplos"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "**Normativos**",
+       "Decretos, regulamentos, regimentos, resoluções, instruções normativas"
+      ],
+      [
+       "**Ordinatórios**",
+       "Disciplinam o funcionamento interno: instruções, circulares, avisos, **portarias**, ordens de serviço, ofícios, despachos"
+      ],
+      [
+       "**Negociais**",
+       "Coincidem a vontade da Administração e a pretensão do particular: **licença**, **autorização**, **permissão**, aprovação, visto, homologação, dispensa, renúncia"
+      ],
+      [
+       "**Enunciativos**",
+       "Certificam ou atestam fatos, ou emitem opinião: **certidões**, **atestados**, **pareceres**, apostilas"
+      ],
+      [
+       "**Punitivos**",
+       "Aplicam sanções: multa, interdição de atividade, destruição de coisas, penalidades disciplinares"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Licença",
+      "Autorização",
+      "Permissão (de uso)"
+     ],
+     "widths": [
+      0.16,
+      0.28,
+      0.28,
+      0.28
+     ],
+     "rows": [
+      [
+       "Natureza",
+       "**Vinculado**",
+       "**Discricionário**",
+       "**Discricionário**"
+      ],
+      [
+       "Precariedade",
+       "**Definitivo** (não pode ser revogado à vontade; gera direito)",
+       "**Precário**",
+       "**Precário**"
+      ],
+      [
+       "Interesse",
+       "Do particular, que preenche os requisitos legais",
+       "Predominantemente do **particular**",
+       "Interesse do particular e **também público**"
+      ],
+      [
+       "Exemplos",
+       "Licença para construir, para dirigir (CNH), para exercer profissão",
+       "Porte de arma, uso de bem público para festa privada",
+       "Banca de jornal em calçada, feira"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: licença × autorização",
+     "text": "**Licença** = **vinculada** e **definitiva**: preenchidos os requisitos, o particular **tem direito**. **Autorização** = **discricionária** e **precária**. A banca inverte. Atenção: a **permissão de serviço público** é **contrato** (Lei 8.987/1995), não ato unilateral."
+    },
+    {
+     "t": "h2",
+     "text": "6. Extinção dos atos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Forma",
+      "Motivo",
+      "Quem",
+      "Efeitos"
+     ],
+     "widths": [
+      0.16,
+      0.34,
+      0.24,
+      0.26
+     ],
+     "rows": [
+      [
+       "**Anulação** (invalidação)",
+       "**Ilegalidade**",
+       "**Administração** (de ofício ou provocada) **ou Judiciário**",
+       "**Ex tunc** (retroage), ressalvados terceiros de boa-fé"
+      ],
+      [
+       "**Revogação**",
+       "**Conveniência e oportunidade** (mérito) de ato **válido**",
+       "**Só a Administração** que praticou o ato",
+       "**Ex nunc** (não retroage); respeita direitos adquiridos"
+      ],
+      [
+       "**Cassação**",
+       "O **beneficiário descumpriu** as condições para manter o ato",
+       "Administração",
+       "Ex nunc"
+      ],
+      [
+       "**Caducidade**",
+       "**Lei nova** torna incompatível a situação antes permitida",
+       "—",
+       "Ex nunc"
+      ],
+      [
+       "**Contraposição**",
+       "Ato posterior de efeitos opostos (ex.: exoneração extingue os efeitos da nomeação)",
+       "Administração",
+       "Ex nunc"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Não podem ser revogados",
+     "text": "Atos **vinculados**; atos que já **exauriram** seus efeitos (consumados); atos que geraram **direitos adquiridos** (Súmula 473 do STF); atos **enunciativos** (certidões, atestados, pareceres); atos que integram um **procedimento** já superado (preclusão); atos **complexos** por um só dos órgãos; e quando **exaurida a competência** da autoridade."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O Judiciário **não revoga** atos de outros Poderes; só **anula**. Mas revoga os **seus próprios** atos administrativos.",
+      "Prazo para a Administração **anular** atos que geram efeitos favoráveis: **5 anos**, salvo **má-fé** (Lei 9.784/1999, art. 54)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "7. Convalidação (saneamento)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Correção, com efeitos **retroativos** (ex tunc), de ato com **vício sanável**, desde que **não acarrete lesão ao interesse público nem prejuízo a terceiros** (Lei 9.784/1999, art. 55).",
+      "Vícios **sanáveis**: de **competência** (desde que **não** seja competência **exclusiva**) e de **forma** (desde que a forma **não** seja **essencial** à validade do ato). É a **ratificação** pela autoridade competente.",
+      "Vícios **insanáveis**: **finalidade**, **motivo** e **objeto** (ilícito). Para o objeto, admite-se às vezes a **conversão** (sanatória), que transforma o ato inválido em outro, válido, de categoria diferente.",
+      "A convalidação é, para a Lei 9.784/1999, uma **faculdade** (“poderão ser convalidados”); parte da doutrina (Weida Zancaner) entende que é **dever** quando possível.",
+      "**Estabilização**: decorrido o prazo do art. 54, o ato ilegal favorável se torna inatacável pela Administração (salvo má-fé)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "8. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As alternativas erradas trocam **um conceito por outro vizinho**: descentralização × desconcentração, autorização × permissão, anulação × revogação, poder hierárquico × disciplinar. Defina o conceito pedido antes de ler as opções.",
+      "Na letra da lei, a troca costuma estar em **prazos** (5 anos, 120 dias), **quem decide** (autoridade × chefe imediato) e expressões como “sempre”, “em qualquer caso” ou “exclusivamente”.",
+      "No comando “assinale a alternativa **incorreta**”, julgue cada alternativa com C ou E: a resposta é a única E.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Elementos**: competência, finalidade e forma vinculados; motivo e objeto, mérito.",
+      "**Motivo × motivação**; teoria dos motivos determinantes; art. 50 da Lei 9.784/1999.",
+      "**Atributos**: presunção (todos, relativa); imperatividade (não nos negociais e enunciativos); autoexecutoriedade (lei ou urgência).",
+      "**Complexo × composto**; perfeito × válido × eficaz.",
+      "**Licença** (vinculada, definitiva) × **autorização** (discricionária, precária).",
+      "**Anulação** (ilegal, ex tunc, Administração ou Judiciário) × **revogação** (mérito, ex nunc, só Administração).",
+      "**Convalidação**: competência não exclusiva e forma não essencial."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "São elementos do ato administrativo a competência, a finalidade, a forma, o motivo e o objeto.",
+    "comment": "**Certo.** Lei 4.717/1965, art. 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Nos atos discricionários, a competência e a finalidade integram o mérito administrativo, podendo ser livremente escolhidas pelo administrador.",
+    "comment": "**Errado.** Competência, finalidade e forma são vinculadas; o mérito está no motivo e no objeto.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Motivo é a situação de fato e de direito que autoriza a prática do ato; motivação é a exposição desses motivos.",
+    "comment": "**Certo.** A motivação integra a forma.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A presunção de legitimidade dos atos administrativos é absoluta, não admitindo prova em contrário.",
+    "comment": "**Errado.** É relativa (juris tantum); inverte o ônus da prova.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A imperatividade não está presente nos atos negociais, como a licença e a autorização, nem nos atos enunciativos.",
+    "comment": "**Certo.** Esses atos não impõem obrigações ao particular contra a sua vontade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Todo ato administrativo é dotado de autoexecutoriedade, independentemente de previsão legal.",
+    "comment": "**Errado.** A autoexecutoriedade existe quando a lei a prevê ou em situação de urgência.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A licença é ato vinculado e definitivo, enquanto a autorização é ato discricionário e precário.",
+    "comment": "**Certo.** Preenchidos os requisitos, o particular tem direito à licença.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A revogação do ato administrativo produz efeitos retroativos e pode ser feita pelo Poder Judiciário no controle dos atos do Executivo.",
+    "comment": "**Errado.** A revogação produz efeitos ex nunc e é privativa da Administração que praticou o ato.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A anulação decorre de ilegalidade e pode ser declarada pela própria Administração ou pelo Poder Judiciário.",
+    "comment": "**Certo.** Efeitos, em regra, ex tunc.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Os atos vinculados podem ser revogados por motivo de conveniência e oportunidade.",
+    "comment": "**Errado.** Atos vinculados não podem ser revogados: não há juízo de mérito.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "São elementos (requisitos) do ato administrativo, segundo a Lei 4.717/1965,",
+    "options": [
+     "competência, publicidade, forma, motivo e objeto.",
+     "agente, conteúdo, eficácia, validade e perfeição.",
+     "competência, finalidade, forma, motivo e objeto.",
+     "imperatividade, presunção, tipicidade, autoexecutoriedade e finalidade.",
+     "sujeito, causa, vontade, objeto e eficácia."
+    ],
+    "comment": "**Gabarito: C.** A alternativa D lista atributos, não elementos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "Nos atos discricionários, o mérito administrativo reside nos elementos",
+    "options": [
+     "motivo e objeto.",
+     "competência e forma.",
+     "finalidade e competência.",
+     "forma e finalidade.",
+     "competência e motivo."
+    ],
+    "comment": "**Gabarito: A.** Competência, finalidade e forma são sempre vinculados.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "O atributo do ato administrativo que inverte o ônus da prova, cabendo ao particular demonstrar a ilegalidade do ato, é a",
+    "options": [
+     "imperatividade.",
+     "autoexecutoriedade.",
+     "tipicidade.",
+     "coercibilidade.",
+     "presunção de legitimidade e veracidade."
+    ],
+    "comment": "**Gabarito: E.** Presunção relativa, presente em todos os atos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "A imperatividade NÃO está presente",
+    "options": [
+     "nos atos punitivos.",
+     "nos atos negociais, como a licença e a autorização, e nos atos enunciativos.",
+     "nas ordens de polícia.",
+     "nos atos que impõem obrigações.",
+     "na desapropriação."
+    ],
+    "comment": "**Gabarito: B.** Esses atos não impõem obrigações contra a vontade do particular.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "Sobre licença e autorização, assinale a alternativa correta.",
+    "options": [
+     "A licença é discricionária e precária.",
+     "A autorização é vinculada e definitiva.",
+     "Ambas são atos vinculados.",
+     "A licença é ato vinculado e definitivo, e a autorização é ato discricionário e precário.",
+     "Ambas são contratos administrativos."
+    ],
+    "comment": "**Gabarito: D.** Ex.: licença para construir; autorização para porte de arma.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "C",
+    "text": "A revogação do ato administrativo",
+    "options": [
+     "decorre de ilegalidade e produz efeitos ex tunc.",
+     "pode ser feita pelo Judiciário em relação aos atos de outros Poderes.",
+     "decorre de conveniência e oportunidade, produz efeitos ex nunc e é privativa da Administração.",
+     "alcança os atos vinculados.",
+     "pode atingir direitos adquiridos."
+    ],
+    "comment": "**Gabarito: C.** Súmula 473 do STF: respeitados os direitos adquiridos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "Segundo a Lei 9.784/1999, podem ser convalidados pela própria Administração os atos que apresentarem",
+    "options": [
+     "defeitos sanáveis, desde que não acarretem lesão ao interesse público nem prejuízo a terceiros.",
+     "vício de finalidade.",
+     "objeto ilícito.",
+     "motivo inexistente.",
+     "qualquer vício, desde que haja interesse público."
+    ],
+    "comment": "**Gabarito: A.** Art. 55. Em regra, sanáveis são os vícios de competência (não exclusiva) e de forma (não essencial).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "A extinção do ato administrativo em razão do descumprimento, pelo beneficiário, das condições que deveria manter denomina-se",
+    "options": [
+     "anulação.",
+     "revogação.",
+     "caducidade.",
+     "contraposição.",
+     "cassação."
+    ],
+    "comment": "**Gabarito: E.** Caducidade decorre de lei nova; contraposição, de ato posterior de efeitos opostos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "O ato administrativo que resulta da conjugação de vontades de órgãos diferentes, que se fundem para formar um único ato, é o ato",
+    "options": [
+     "composto.",
+     "complexo.",
+     "simples.",
+     "coletivo.",
+     "geral."
+    ],
+    "comment": "**Gabarito: B.** No composto, há um ato principal e outro acessório.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "NÃO pode ser objeto de revogação",
+    "options": [
+     "a autorização de uso de bem público.",
+     "a permissão de uso.",
+     "o ato discricionário válido ainda não consumado.",
+     "o ato de nomeação para cargo em comissão ainda não efetivado, por mudança de prioridade.",
+     "o ato vinculado, como a licença."
+    ],
+    "comment": "**Gabarito: D.** Atos vinculados, consumados, enunciativos e geradores de direitos adquiridos são irrevogáveis.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 4.717/1965, art. 2º; Lei 9.784/1999, arts. 11 a 17 e 50 a 55; Lei 8.987/1995.",
+  "Supremo Tribunal Federal: Súmulas 346 e 473.",
+  "Doutrina: Di Pietro, Direito administrativo; Hely Lopes Meirelles, Direito administrativo brasileiro; Bandeira de Mello, Curso de direito administrativo; Weida Zancaner, Da convalidação e da invalidação dos atos administrativos.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

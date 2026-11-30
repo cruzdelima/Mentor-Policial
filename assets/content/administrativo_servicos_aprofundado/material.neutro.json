@@ -1,0 +1,394 @@
+{
+ "id": "da-servicos-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-08"
+ ],
+ "kind": "aprofundado",
+ "title": "Serviços públicos: conceito, princípios e delegação",
+ "subtitle": "Direito Administrativo · Serviços públicos",
+ "minutes": 120,
+ "pdf": "administrativo_servicos_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra a **Lei 8.987/1995**: os requisitos do **serviço adequado**, o que **não** caracteriza descontinuidade, as diferenças entre **concessão e permissão** e as formas de **extinção** (encampação × caducidade). Decore esses dois pares."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceito e titularidade"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Serviço público é a atividade de oferecimento de **utilidade ou comodidade material** à coletividade, de **titularidade do Estado**, prestada **diretamente** por ele ou **por delegação**, sob regime de **direito público** (total ou parcial).",
+      "**Art. 175 da CF**: incumbe ao Poder Público, na forma da lei, **diretamente ou sob regime de concessão ou permissão, sempre através de licitação**, a prestação de serviços públicos.",
+      "A **titularidade** do serviço **não se transfere** ao particular na delegação: transfere-se só a **execução**.",
+      "Usuários: a **Lei 13.460/2017** (Código de Defesa do Usuário do Serviço Público) assegura participação, proteção e defesa dos direitos dos usuários; o **CDC** também se aplica aos serviços remunerados por tarifa."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Classificação"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Critério",
+      "Tipos"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "Destinatários",
+       "**Gerais** (uti universi): para a coletividade, sem usuário determinado, custeados por **impostos** (iluminação pública, segurança pública). **Individuais** (uti singuli): usuários determinados e utilização mensurável, remunerados por **taxa ou tarifa** (água, energia, telefone)"
+      ],
+      [
+       "Essencialidade (Hely)",
+       "**Próprios** do Estado (essenciais, em regra indelegáveis: segurança, defesa) × **impróprios** (de utilidade pública, delegáveis: transporte, telefonia)"
+      ],
+      [
+       "Objeto",
+       "**Administrativos** (necessidades internas), **comerciais ou industriais** (atividades econômicas de interesse público) e **sociais** (saúde, educação, assistência)"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "**Taxa** × **tarifa**: a taxa é tributo, cobrada por serviço público específico e divisível prestado ou posto à disposição (art. 145, II); a **tarifa** (preço público) é a remuneração paga pelo usuário ao **concessionário**. A Súmula 545 do STF distingue: preços de serviços públicos e taxas não se confundem."
+    },
+    {
+     "t": "h2",
+     "text": "3. Serviço adequado (Lei 8.987/1995, art. 6º)"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Requisitos do serviço adequado",
+     "text": "Serviço adequado é o que satisfaz as condições de **regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia na sua prestação e modicidade das tarifas**. Mnemônico: **RE-CON-EF-SE-A-GE-COR-MO**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Atualidade**: modernidade das técnicas, do equipamento e das instalações, e sua conservação, bem como a melhoria e expansão do serviço.",
+      "**Generalidade** (universalidade): o serviço deve alcançar o maior número de pessoas, sem discriminação.",
+      "**Modicidade das tarifas**: preços acessíveis. Podem existir **receitas alternativas** (publicidade, por exemplo) para favorecer a modicidade."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Não caracteriza descontinuidade (art. 6º, § 3º)",
+     "text": "A **interrupção** do serviço em situação de **emergência** ou **após prévio aviso**, quando: I – motivada por razões de ordem **técnica ou de segurança** das instalações; II – por **inadimplemento do usuário**, considerado o **interesse da coletividade**. A interrupção por inadimplemento **não pode iniciar-se na sexta-feira, no sábado ou no domingo, nem em feriado ou no dia anterior a feriado** (§ 4º)."
+    },
+    {
+     "t": "note",
+     "text": "O STJ admite o corte por inadimplemento atual, com aviso prévio, mas **não** por débitos **antigos** (pretéritos), que devem ser cobrados pelas vias ordinárias, nem quando a dívida é do **antigo** morador (a obrigação é pessoal)."
+    },
+    {
+     "t": "h2",
+     "text": "4. Formas de delegação"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Concessão",
+      "Permissão",
+      "Autorização"
+     ],
+     "widths": [
+      0.16,
+      0.3,
+      0.3,
+      0.24
+     ],
+     "rows": [
+      [
+       "Natureza",
+       "**Contrato** administrativo",
+       "**Contrato de adesão** (art. 40), **precário**",
+       "**Ato** unilateral, discricionário e precário"
+      ],
+      [
+       "Delegatário",
+       "**Pessoa jurídica** ou **consórcio** de empresas",
+       "**Pessoa física ou jurídica**",
+       "Pessoa física ou jurídica"
+      ],
+      [
+       "Licitação",
+       "Sim, na modalidade **concorrência** ou **diálogo competitivo**",
+       "Sim (modalidade compatível)",
+       "Não há"
+      ],
+      [
+       "Prazo",
+       "**Determinado**",
+       "Em regra, sem prazo; revogável",
+       "Precária"
+      ],
+      [
+       "Exemplos",
+       "Rodovias, energia elétrica, saneamento",
+       "Transporte coletivo em diversos municípios",
+       "Situações emergenciais ou de pequena dimensão; telecomunicações em regime privado"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Na concessão, o concessionário presta o serviço **por sua conta e risco** e responde **objetivamente** pelos danos a usuários e **não usuários** (art. 37, § 6º; STF, RE 591.874). O poder concedente responde **subsidiariamente**.",
+      "**Concessão patrocinada** e **administrativa** são **parcerias público-privadas** (PPP, Lei 11.079/2004): contraprestação pecuniária do parceiro público; valor mínimo do contrato de **R$ 10 milhões**; prazo de **5 a 35 anos**.",
+      "**Subconcessão** é admitida se prevista no contrato e expressamente autorizada pelo poder concedente, precedida de **concorrência**.",
+      "A **transferência** da concessão ou do controle societário sem prévia anuência do poder concedente implica **caducidade**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Extinção da concessão (art. 35)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Forma",
+      "Motivo",
+      "Indenização"
+     ],
+     "widths": [
+      0.2,
+      0.52,
+      0.28
+     ],
+     "rows": [
+      [
+       "**Advento do termo**",
+       "Fim do prazo contratual",
+       "Bens reversíveis não amortizados"
+      ],
+      [
+       "**Encampação**",
+       "Retomada pelo poder concedente, durante a concessão, por **interesse público**, mediante **lei autorizativa específica** e **prévio pagamento** da indenização",
+       "**Sim, prévia**"
+      ],
+      [
+       "**Caducidade**",
+       "**Inexecução** total ou parcial do contrato pelo **concessionário**; declarada por **decreto**, após **processo administrativo** com ampla defesa",
+       "Só dos bens reversíveis não amortizados, descontadas multas e danos"
+      ],
+      [
+       "**Rescisão**",
+       "Iniciativa do **concessionário**, por descumprimento do **poder concedente**, mediante **ação judicial**; os serviços não podem ser interrompidos até o trânsito em julgado",
+       "Conforme a decisão"
+      ],
+      [
+       "**Anulação**",
+       "Ilegalidade",
+       "—"
+      ],
+      [
+       "**Falência ou extinção** da empresa concessionária",
+       "—",
+       "—"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: encampação × caducidade",
+     "text": "**Encampação** = **interesse público**, com **lei** e **indenização prévia** (o concessionário não errou). **Caducidade** = **culpa do concessionário** (inexecução), declarada por **decreto** após processo. A banca troca os dois."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Reversão**: no fim da concessão, os bens vinculados ao serviço retornam ao poder concedente.",
+      "**Intervenção** (art. 32): o poder concedente pode intervir na concessão, por **decreto**, para assegurar a adequação do serviço; o procedimento deve ser instaurado em **30 dias** e concluído em até **180 dias**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Art. 175**: diretamente ou por concessão/permissão, **sempre** por licitação; delega-se a execução, não a titularidade.",
+      "**Uti universi** (impostos) × **uti singuli** (taxa ou tarifa).",
+      "**Serviço adequado**: oito requisitos do art. 6º.",
+      "**Interrupção** em emergência ou com aviso, por razão técnica ou inadimplemento; não na sexta, fim de semana ou véspera de feriado.",
+      "**Concessão** (PJ ou consórcio, prazo, concorrência/diálogo) × **permissão** (PF ou PJ, adesão, precária).",
+      "**Encampação** × **caducidade**; responsabilidade objetiva perante não usuários."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Incumbe ao poder público, na forma da lei, diretamente ou sob regime de concessão ou permissão, sempre através de licitação, a prestação de serviços públicos.",
+    "comment": "**Certo.** Art. 175 da Constituição.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na concessão de serviço público, transfere-se ao concessionário a titularidade do serviço.",
+    "comment": "**Errado.** Transfere-se apenas a execução; a titularidade continua com o Estado.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Os serviços gerais (uti universi) são prestados à coletividade sem usuários determinados e são custeados, em regra, por impostos.",
+    "comment": "**Certo.** Ex.: iluminação e segurança pública.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A concessão de serviço público pode ser feita a pessoa física, mediante contrato por prazo indeterminado.",
+    "comment": "**Errado.** A concessão é feita a pessoa jurídica ou consórcio de empresas, por prazo determinado.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A permissão de serviço público é formalizada mediante contrato de adesão, que observará a precariedade e a revogabilidade unilateral do contrato pelo poder concedente.",
+    "comment": "**Certo.** Art. 40 da Lei 8.987/1995.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Caracteriza descontinuidade do serviço a sua interrupção, após prévio aviso, por inadimplemento do usuário.",
+    "comment": "**Errado.** Não caracteriza descontinuidade, considerado o interesse da coletividade (art. 6º, § 3º, II).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A interrupção do serviço por inadimplemento do usuário não poderá iniciar-se na sexta-feira, no sábado ou no domingo, nem em feriado ou no dia anterior a feriado.",
+    "comment": "**Certo.** Art. 6º, § 4º, da Lei 8.987/1995.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A encampação é a extinção da concessão por inexecução total ou parcial do contrato pelo concessionário.",
+    "comment": "**Errado.** Essa é a caducidade. A encampação é a retomada por interesse público, com lei autorizativa e indenização prévia.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A encampação depende de lei autorizativa específica e do prévio pagamento de indenização.",
+    "comment": "**Certo.** Art. 37 da Lei 8.987/1995.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A caducidade da concessão é declarada por lei, independentemente de processo administrativo.",
+    "comment": "**Errado.** É declarada por decreto do poder concedente, após processo administrativo com ampla defesa (art. 38).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A modicidade das tarifas, a continuidade e a atualidade integram o conceito legal de serviço adequado.",
+    "comment": "**Certo.** Art. 6º, § 1º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Segundo o STF, a responsabilidade objetiva das concessionárias de serviço público alcança apenas os danos causados aos usuários do serviço.",
+    "comment": "**Errado.** Alcança usuários e não usuários (RE 591.874).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "A rescisão da concessão por iniciativa do concessionário, em razão de descumprimento das normas contratuais pelo poder concedente, depende de ação judicial.",
+    "comment": "**Certo.** Art. 39; os serviços não podem ser interrompidos até o trânsito em julgado.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "A transferência do controle societário da concessionária pode ser feita livremente, sem anuência do poder concedente.",
+    "comment": "**Errado.** Sem prévia anuência, a transferência implica caducidade (art. 27).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "A atualidade compreende a modernidade das técnicas, do equipamento e das instalações e a sua conservação, bem como a melhoria e expansão do serviço.",
+    "comment": "**Certo.** Art. 6º, § 2º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "As parcerias público-privadas podem ter prazo de até cinquenta anos e valor de qualquer montante.",
+    "comment": "**Errado.** Prazo de 5 a 35 anos e valor mínimo de R$ 10 milhões (Lei 11.079/2004).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "A reversão consiste no retorno ao poder concedente, ao fim da concessão, dos bens vinculados ao serviço.",
+    "comment": "**Certo.** Com indenização dos bens não amortizados.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "A segurança pública é exemplo de serviço público individual (uti singuli), remunerado por tarifa.",
+    "comment": "**Errado.** É serviço geral, indivisível, custeado por impostos.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A concessão de serviço público é precedida de licitação na modalidade concorrência ou diálogo competitivo.",
+    "comment": "**Certo.** Art. 2º, II, da Lei 8.987/1995, com a redação da Lei 14.133/2021.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "O poder concedente responde solidariamente com a concessionária pelos danos causados a terceiros na prestação do serviço.",
+    "comment": "**Errado.** A responsabilidade do poder concedente é subsidiária.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Constituição Federal de 1988, arts. 37, § 6º, 145, II, e 175.",
+  "Lei 8.987/1995, arts. 2º, 6º, 27, 32 a 40; Lei 11.079/2004; Lei 13.460/2017.",
+  "STF: RE 591.874; Súmula 545.",
+  "Doutrina: Di Pietro, Direito administrativo; Carvalho Filho, Manual de direito administrativo.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}
