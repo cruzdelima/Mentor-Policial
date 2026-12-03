@@ -1,5 +1,5 @@
 {
- "version": "2026.11.6",
+ "version": "2026.12.1",
  "materials": [
   {
    "id": "lp-ortografia-02",
@@ -2363,6 +2363,122 @@
    ],
    "kind": "resumo",
    "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "inst-organizacao-cbmpe-02",
+   "folder": "institucional_organizacao_cbmpe_aprofundado",
+   "title": "Organização Básica do CBMPE (Lei 15.187/2013)",
+   "subtitle": "Legislação Institucional · CBMPE",
+   "subjectId": "INST",
+   "topicIds": [
+    "CBMPE26_TEN:organizacao-basica-do-cbmpe-lei-15-187-13"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "inst-organizacao-cbmpe-01",
+   "folder": "institucional_organizacao_cbmpe",
+   "title": "Organização Básica do CBMPE (Lei 15.187/2013)",
+   "subtitle": "Legislação Institucional · CBMPE",
+   "subjectId": "INST",
+   "topicIds": [
+    "CBMPE26_TEN:organizacao-basica-do-cbmpe-lei-15-187-13"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "inst-codigo-disciplinar-02",
+   "folder": "institucional_codigo_disciplinar_aprofundado",
+   "title": "Código Disciplinar dos Militares de PE (Lei 11.817/2000)",
+   "subtitle": "Legislação Institucional · Militares de Pernambuco",
+   "subjectId": "INST",
+   "topicIds": [
+    "CBMPE26_TEN:codigo-disciplinar-dos-militares-de-pe-lei-11-81"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "inst-codigo-disciplinar-01",
+   "folder": "institucional_codigo_disciplinar",
+   "title": "Código Disciplinar dos Militares de PE (Lei 11.817/2000)",
+   "subtitle": "Legislação Institucional · Militares de Pernambuco",
+   "subjectId": "INST",
+   "topicIds": [
+    "CBMPE26_TEN:codigo-disciplinar-dos-militares-de-pe-lei-11-81"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "inst-lei-organica-02",
+   "folder": "institucional_lei_organica_aprofundado",
+   "title": "Lei Orgânica Nacional das PMs e CBMs (Lei 14.751/2023)",
+   "subtitle": "Legislação Institucional · Polícias e Bombeiros Militares",
+   "subjectId": "INST",
+   "topicIds": [
+    "INST-02",
+    "PMPE26_TEN:lei-organica-nacional-das-pms-e-cbms-lei-14-751"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "inst-lei-organica-01",
+   "folder": "institucional_lei_organica",
+   "title": "Lei Orgânica Nacional das PMs e CBMs (Lei 14.751/2023)",
+   "subtitle": "Legislação Institucional · Polícias e Bombeiros Militares",
+   "subjectId": "INST",
+   "topicIds": [
+    "INST-02",
+    "PMPE26_TEN:lei-organica-nacional-das-pms-e-cbms-lei-14-751"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
    "questions": 10,
    "version": "0.1.0",
    "status": "Em revisão pelo autor",

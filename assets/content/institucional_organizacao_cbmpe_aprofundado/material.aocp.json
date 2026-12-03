@@ -1,0 +1,648 @@
+{
+ "id": "inst-organizacao-cbmpe-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INST",
+ "topicIds": [
+  "CBMPE26_TEN:organizacao-basica-do-cbmpe-lei-15-187-13"
+ ],
+ "kind": "aprofundado",
+ "title": "Organização Básica do CBMPE (Lei 15.187/2013)",
+ "subtitle": "Legislação Institucional · CBMPE",
+ "minutes": 90,
+ "pdf": "institucional_organizacao_cbmpe_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É uma lei de **estrutura**: quase tudo é lista de órgãos. A banca cobra **qual órgão faz o quê** (DIM, DIEsp, Dinter, CAT, CCO, CRD), **a quem cada órgão se subordina** (Comando Geral x Subcomando Geral), a **composição do CPE**, as regras do **Comandante Geral** e do **Subcomandante** e a ordem das **substituições**. Monte um esquema em árvore enquanto lê."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Legislação Institucional, o AOCP cobra a **letra da lei**: prazos, quem é competente, a quem cada órgão se subordina, listas de penas, requisitos e garantias. As alternativas erradas trocam **um número** (dias, anos), **uma autoridade** ou **um órgão** por outro vizinho. São comuns os comandos “de acordo com a Lei nº…, assinale a alternativa correta” e “assinale a alternativa **incorreta**”."
+    },
+    {
+     "t": "h2",
+     "text": "1. Generalidades"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O **CBMPE** é instituição **permanente**, **força auxiliar e reserva do Exército**, organizada com base na **hierarquia e disciplina**; destina-se a realizar serviços específicos de bombeiro militar e atividades de **defesa civil** no Estado, por meio de suas **Organizações Militares Estaduais (OME)** (art. 1º).",
+      "O CBMPE é corporação **integrante da Secretaria de Defesa Social** (art. 3º).",
+      "Estrutura geral (art. 4º): **órgãos de direção**, **órgãos de apoio** e **órgãos de execução**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Competências do CBMPE (art. 2º)",
+      "Em resumo"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Incêndio",
+       "Prevenção e extinção de incêndios, inclusive em **florestas e matas**, para proteção do meio ambiente"
+      ],
+      [
+       "Salvamento",
+       "Serviços de **resgate, busca e salvamento**"
+      ],
+      [
+       "Segurança contra incêndio",
+       "**Analisar, exigir e fiscalizar** serviços, projetos e instalações de segurança contra incêndio e pânico; **coordenar** no Estado a elaboração das normas sobre o tema"
+      ],
+      [
+       "Atendimento pré-hospitalar",
+       "Socorro e atendimento emergencial pré-hospitalar em acidentes com vítimas ou pessoas em iminente perigo"
+      ],
+      [
+       "Defesa civil",
+       "Atuar no **Sistema Estadual de Defesa Civil** e na mobilização prevista na legislação federal"
+      ],
+      [
+       "Poder de polícia",
+       "**Isolar, interditar ou embargar** obras, serviços, habitações e locais sem condições de segurança; **aplicar penalidades pecuniárias**"
+      ],
+      [
+       "Cargas perigosas",
+       "Monitorar, **mediante convênio** com a autoridade de trânsito, o transporte de produtos especiais e perigosos"
+      ],
+      [
+       "Esportes náuticos",
+       "Fiscalizar, controlar, prevenir e restringir a prática em **áreas de risco**"
+      ],
+      [
+       "Mobilização federal",
+       "Atender à convocação do Governo Federal (guerra externa ou grave perturbação da ordem), **subordinando-se à Força Terrestre**"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Grupo de órgãos",
+      "O que realiza"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**Direção** (art. 5º)",
+       "**Comando e administração**: planejamento geral, gestão de pessoal, material, orçamento e finanças; acionam, por diretrizes e ordens, os órgãos de apoio e de execução"
+      ],
+      [
+       "**Apoio** (art. 6º)",
+       "Precipuamente as **atividades-meio**: comando geral, gestão de pessoal, de logística e financeira"
+      ],
+      [
+       "**Execução** (art. 7º)",
+       "Precipuamente as **atividades-fim**: ações e procedimentos operacionais"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Órgãos de direção"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Compreendem os órgãos de **direção geral**, de **direção setorial** e de **direção executiva** (art. 8º).",
+      "**Comando Geral** (direção geral): **Comandante Geral**, **Subcomandante Geral** e **Conselho de Políticas e Estratégias (CPE)** (art. 9º)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Comandante Geral e Subcomandante Geral (arts. 10 e 11)",
+     "text": "O **Comandante Geral** é **nomeado pelo Governador** e responde pelo **comando, administração e emprego** da Corporação. Deve ser **oficial do Quadro de Combatentes (QOC) da ativa e do último posto**, ressalvada a legislação. Se a nomeação **não recair no mais antigo**, o coronel nomeado tem **precedência funcional e hierárquica** sobre os demais coronéis. O **Subcomandante Geral** é o **substituto imediato** do Comandante Geral; é **nomeado pelo Governador, por indicação do Comandante Geral**, entre os oficiais combatentes da ativa do último posto, e também tem precedência sobre os demais."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Conselho de Políticas e Estratégias (arts. 12 e 13)",
+      "Regra"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "Função",
+       "Formular a **doutrina geral de emprego** da Corporação, viabilizando as políticas, estratégias, diretrizes e ordens do Comandante Geral"
+      ],
+      [
+       "Natureza",
+       "Órgão **colegiado**, **presidido pelo Comandante Geral**"
+      ],
+      [
+       "Membros",
+       "**Subcomandante Geral**, **diretores setoriais** e **diretores executivos**"
+      ],
+      [
+       "Secretaria",
+       "Desempenhada pelo **Gabinete do Comandante Geral (GCG)**"
+      ],
+      [
+       "Convocados",
+       "O presidente pode convocar qualquer integrante para assuntos técnicos; os convocados **não participam dos julgamentos e decisões**"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Diretoria setorial (art. 14)",
+      "Atribuição principal"
+     ],
+     "widths": [
+      0.34,
+      0.66
+     ],
+     "rows": [
+      [
+       "**DGP** — Gestão de Pessoal",
+       "Gestão de pessoal; **formação, especialização e aperfeiçoamento**; **assistência social**. Apoio subordinado: CEMET II, CPPA, CEFD e CAS"
+      ],
+      [
+       "**DLog** — Logística",
+       "Aquisições e contratações; **frota de viaturas e embarcações**; patrimônio e **material bélico**; manutenção; engenharia e obras. Apoio subordinado: CMan, CInt e CEAO"
+      ],
+      [
+       "**DF** — Finanças",
+       "Planejamento, normatização, **execução e controle financeiro**"
+      ],
+      [
+       "**DPlaG** — Planejamento e Gestão",
+       "Planejamento institucional, orçamento e plano estratégico, **projetos e convênios**, gestão da **arrecadação dos tributos** destinados ao CBMPE"
+      ],
+      [
+       "**DIM** — Integrada Metropolitana",
+       "**Recife e Região Metropolitana**: incêndio, APH, salvamento, **controle dos atendimentos emergenciais** e **resposta a desastres**. Subordinados diretos: **COM, CCO e CRD**"
+      ],
+      [
+       "**DIEsp** — Integrada Especializada",
+       "**Todo o Estado**: **atividades técnicas** (vistorias, análise de projetos, cadastramento e credenciamento de empresas). Subordinado direto: **COEsp**"
+      ],
+      [
+       "**Dinter/1**",
+       "**Zona da Mata e Agreste**. Subordinado direto: COInter/1"
+      ],
+      [
+       "**Dinter/2**",
+       "**Sertão**. Subordinado direto: COInter/2"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Os órgãos de direção setorial são organizados **sob a forma de sistema** e também assessoram o Comando Geral, fazem estudos de situação, elaboram planos e ordens para aprovação do Comandante Geral, coordenam os órgãos subordinados e produzem informações.",
+      "Os órgãos de **direção executiva** são os **comandos operacionais de território** (art. 31): realizam comando, controle, orientação, fiscalização e avaliação dos órgãos de execução subordinados."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Comando operacional (art. 32)",
+      "Área e órgãos de execução subordinados"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**COM** — Metropolitano",
+       "Recife e RMR: **GBI** (incêndio), **GBAPH** (pré-hospitalar), **GBMar** (marítimo) e **GBS** (salvamento)"
+      ],
+      [
+       "**COEsp** — Especializado",
+       "Atividades técnicas em todo o Estado: os **cinco CAT** (RMR, Zona da Mata, Agreste, Sertão I e Sertão II)"
+      ],
+      [
+       "**COInter/1**",
+       "Zona da Mata e Agreste: **1º, 2º, 6º e 7º GB**"
+      ],
+      [
+       "**COInter/2**",
+       "Sertão: **3º, 4º e 5º GB**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Órgãos de apoio"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Apoio a",
+      "Órgãos e funções"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Comando Geral** (art. 42)",
+       "**GCG** (assessoramento direto e articulação com órgãos legislativos); **AJ** (assessoria jurídica); **CCS** (comunicação social, imprensa, cerimonial); **CTIC** (tecnologia da informação); **CPO** (promoção de **oficiais**, méritos e condecorações); **CI** (inteligência, integrante do CIIDS da SDS)"
+      ],
+      [
+       "**Subcomando Geral** (art. 55)",
+       "**GSG**; **Ajudância Geral** (instalações do quartel do Comando Geral, **publicações e arquivo geral**); **CJD** (processos disciplinares, sindicâncias e **IPM**); **CPP** (promoção de **praças**); **CCI** (controladoria, auditoria dos atos de gestão)"
+      ],
+      [
+       "**Gestão de pessoal** (art. 66)",
+       "**CEMet II** (formação e aperfeiçoamento de **praças** e especialização de oficiais e praças, na **ACIDES**); **CPPA** (folha de pagamento); **CEFD** (educação física e desportos); **CAS** (assistência social, psicológica, jurídica e religiosa)"
+      ],
+      [
+       "**Logística** (art. 75)",
+       "**CMan** (manutenção de materiais, viaturas e embarcações); **CInt** (suprimento de materiais e serviços); **CEAO** (engenharia, arquitetura e obras)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: CPO x CPP",
+     "text": "A **Comissão de Promoção de Oficiais (CPO)** apoia o **Comando Geral**; a **Comissão de Promoção de Praças (CPP)** apoia o **Subcomando Geral**. O **Centro de Justiça e Disciplina** também está no **Subcomando**, e o **Centro de Inteligência**, no **Comando Geral**."
+    },
+    {
+     "t": "h2",
+     "text": "4. Órgãos de execução"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "São órgãos de execução (art. 82): **Unidades Operacionais (UOp)**, **Centros de Atividades Técnicas (CAT)**, **Centro de Controle Operacional (CCO)** e **Centro de Resposta a Desastres (CRD)**.",
+      "As UOp são os **Grupamentos de Bombeiros (GB)**; suas subunidades são as **Seções de Bombeiros (SB)**, que podem funcionar na sede ou em outra localidade e podem ser desdobradas em **Destacamentos de Bombeiros (DBM)**, para descentralizar as guarnições.",
+      "Na RMR há grupamentos **especializados**: GBI (incêndio e proteção ambiental), GBAPH (atendimento pré-hospitalar), GBMar (busca e resgate marítimo e prevenção aquática) e GBS (busca e resgate fluvial, terrestre e aéreo e **operações insulares**). No interior, os **1º a 7º GB** fazem todas as missões.",
+      "**CCO**: recebe e encaminha as **solicitações de socorro** e controla o atendimento emergencial.",
+      "**CRD**: articulação com a **defesa civil**, informações estratégicas para as emergências e **monitoramento de ameaças de desastres**.",
+      "**CAT**: executam as normas de **segurança contra incêndio e pânico** (vistorias, análise de projetos, cadastramento e credenciamento de empresas) em sua área: RMR, Zona da Mata, Agreste, Sertão I (Pajeú, Moxotó, Itaparica) e Sertão II (Central, Araripe e São Francisco)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Atribuições, pessoal e substituições"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Subcomandante Geral (art. 93)",
+     "text": "Responde pelo **expediente** do Comando Geral nos impedimentos eventuais do Comandante Geral e exerce **interinamente** o cargo de Comandante Geral em: **impedimento temporário por mais de 30 dias**; **afastamento do território nacional**; e **impedimento definitivo**, até a nomeação do novo Comandante. Também zela pela conduta do pessoal, secunda o Comandante na fiscalização e supervisiona os trabalhos do Comando Geral."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Todas as OME devem manter atualizadas suas **Normas Gerais de Ação (NGA)** (art. 91). As OME com **autonomia administrativa** planejam suas necessidades financeiras e gerem os recursos postos à sua disposição (art. 92).",
+      "Os **diretores setoriais e executivos** respondem diretamente ao **Comandante Geral** pelo funcionamento dos sistemas; devem encaminhar, **anualmente**, ao **Subcomandante Geral**, relatório das atividades (art. 95, IX).",
+      "Os comandantes dos órgãos de **execução** encaminham **mensalmente** ao escalão superior relatório das atividades (art. 97, XIII) e **comandam diretamente** as ações que, pela gravidade, vulto ou complexidade, o exigirem.",
+      "Diretores, chefes de apoio e comandantes de execução **publicam no Boletim Interno (BI)** as ordens e fatos de interesse da unidade."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Pessoal (arts. 98 a 100)",
+      "Regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "Da ativa",
+       "**Oficiais**, **Praças Especiais** e **Praças**"
+      ],
+      [
+       "Inativo",
+       "**Reserva Remunerada** e **Reformados**"
+      ],
+      [
+       "Civil",
+       "**Quadro Permanente de Pessoal Civil**, regulado por legislação própria"
+      ],
+      [
+       "Quadros",
+       "Oficiais em quadros e praças por qualificações em quadros aprovados por **decreto** do Executivo"
+      ],
+      [
+       "Efetivo",
+       "Fixado na **Lei de Fixação do Efetivo**, proposta pelo Governador à Assembleia **após prévia aprovação do Estado-Maior do Exército**"
+      ],
+      [
+       "QOD",
+       "Os **Quadros de Organização e Distribuição** são propostos pelo Comando Geral, submetidos ao Estado-Maior do Exército e aprovados por **decreto**"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Substituição temporária (art. 102)",
+      "Quem substitui"
+     ],
+     "widths": [
+      0.38,
+      0.62
+     ],
+     "rows": [
+      [
+       "Comandante Geral",
+       "**Subcomandante Geral**"
+      ],
+      [
+       "Subcomandante Geral",
+       "Oficial de **maior grau hierárquico**, observada a antiguidade"
+      ],
+      [
+       "Diretores e comandantes de território",
+       "Oficial de maior grau na diretoria ou nas unidades subordinadas"
+      ],
+      [
+       "Chefes",
+       "Oficial de maior grau entre os existentes na OME"
+      ],
+      [
+       "Comandantes de unidades operacionais e de ensino",
+       "**Subcomandante da OME**"
+      ],
+      [
+       "Chefes de divisão, seção e subunidade",
+       "Oficiais com a hierarquia e a qualificação para a função"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Com mais de um oficial do mesmo grau, prevalece o **mais antigo**; em princípio, o substituto é do **mesmo quadro** do substituído. A lei produz efeitos desde **1º de janeiro de 2014** e revogou as Leis 12.153/2001 e 12.614/2004."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As alternativas erradas trocam **um número** (2 x 5 dias úteis, 30 x 60 dias, 3 x 10 anos) ou **uma autoridade** (Comandante x Subcomandante, Governador x Secretário). Confira o detalhe numérico antes de marcar.",
+      "Em listas (penas, princípios, requisitos, órgãos), procure o **intruso**: um item de outra lei ou de outro órgão.",
+      "No comando “assinale a alternativa **incorreta**”, marque C ou E em cada alternativa: a resposta é a única E.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Natureza**: permanente, força auxiliar e reserva do Exército, integrante da **SDS**.",
+      "**Comandante Geral**: nomeado pelo Governador; **QOC**, ativa, último posto; **Subcomandante** indicado pelo Comandante.",
+      "**CPE**: presidido pelo Comandante; secretaria pelo **GCG**; convocados não votam.",
+      "**Territórios**: DIM e COM na RMR; Dinter/1 na Mata e Agreste; Dinter/2 no Sertão; DIEsp e COEsp em todo o Estado (atividades técnicas).",
+      "**Apoio**: CPO e CI no Comando Geral; CPP, CJD, AjG e CCI no Subcomando.",
+      "**Interinidade**: impedimento **acima de 30 dias**, afastamento do país ou impedimento definitivo."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O CBMPE é instituição permanente, força auxiliar e reserva do Exército Brasileiro, organizado com base na hierarquia e na disciplina.",
+    "comment": "**Certo.** Art. 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O CBMPE é órgão diretamente subordinado ao Gabinete do Governador, sem vínculo com a Secretaria de Defesa Social.",
+    "comment": "**Errado.** O CBMPE é corporação integrante da Secretaria de Defesa Social (art. 3º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Compete ao CBMPE monitorar o transporte de cargas de produtos especiais e perigosos, mediante convênio com a autoridade de trânsito com jurisdição sobre a via.",
+    "comment": "**Certo.** Art. 2º, IX.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Os órgãos de apoio realizam precipuamente as atividades-fim da Corporação.",
+    "comment": "**Errado.** Os órgãos de apoio realizam as atividades-meio; as atividades-fim cabem aos órgãos de execução (arts. 6º e 7º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O Comando Geral é constituído pelo Comandante Geral, pelo Subcomandante Geral e pelo Conselho de Políticas e Estratégias.",
+    "comment": "**Certo.** Art. 9º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O Comandante Geral do CBMPE deve ser, obrigatoriamente, o coronel combatente mais antigo da ativa.",
+    "comment": "**Errado.** Se a nomeação não recair no mais antigo, o coronel nomeado passa a ter precedência sobre os demais (art. 10, § 2º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O Subcomandante Geral é nomeado pelo Governador, por indicação do Comandante Geral.",
+    "comment": "**Certo.** Art. 11, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Os integrantes convocados pelo presidente do CPE para tratar de assuntos técnicos participam das decisões do conselho.",
+    "comment": "**Errado.** Não participam dos julgamentos e decisões (art. 13, § 3º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A secretaria do Conselho de Políticas e Estratégias é desempenhada pelo Gabinete do Comandante Geral.",
+    "comment": "**Certo.** Art. 13, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A Diretoria de Finanças incumbe-se da gestão da arrecadação dos tributos específicos destinados ao CBMPE.",
+    "comment": "**Errado.** Essa atribuição é da Diretoria de Planejamento e Gestão (art. 21, V).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "D",
+    "text": "De acordo com a Lei 15.187/2013, o CBMPE é corporação integrante",
+    "options": [
+     "do Gabinete Militar do Governador.",
+     "da Secretaria de Administração.",
+     "do Comando Militar do Nordeste.",
+     "da Secretaria de Defesa Social.",
+     "da Secretaria de Planejamento e Gestão."
+    ],
+    "comment": "**Gabarito: D.** Art. 3º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "O Comando Geral do CBMPE, órgão de direção geral, é constituído pelo",
+    "options": [
+     "Comandante Geral, pelo Subcomandante Geral e pelo Conselho de Políticas e Estratégias.",
+     "Comandante Geral e pelas diretorias setoriais.",
+     "Comandante Geral, pelo Chefe do Estado-Maior e pela Ajudância Geral.",
+     "Governador, pelo Secretário de Defesa Social e pelo Comandante Geral.",
+     "Comandante Geral e pelos comandos operacionais."
+    ],
+    "comment": "**Gabarito: A.** Art. 9º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "C",
+    "text": "O Comandante Geral do CBMPE deve ser",
+    "options": [
+     "o coronel mais antigo da Corporação, obrigatoriamente.",
+     "oficial de qualquer quadro, da ativa ou da reserva.",
+     "oficial do Quadro de Combatentes, da ativa e do último posto, ressalvado o que prescreve a legislação.",
+     "escolhido em lista tríplice elaborada pelos coronéis.",
+     "oficial do Exército indicado pelo Estado-Maior."
+    ],
+    "comment": "**Gabarito: C.** Art. 10, § 1º; se não for o mais antigo, terá precedência sobre os demais coronéis.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "Sobre o Conselho de Políticas e Estratégias (CPE), é correto afirmar que",
+    "options": [
+     "é presidido pelo Subcomandante Geral.",
+     "sua secretaria é exercida pela Ajudância Geral.",
+     "dele não participam os diretores executivos.",
+     "os integrantes convocados para assuntos técnicos votam nas decisões.",
+     "é órgão colegiado presidido pelo Comandante Geral e secretariado pelo Gabinete do Comandante Geral."
+    ],
+    "comment": "**Gabarito: E.** Arts. 12 e 13.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "B",
+    "text": "A gestão das atividades que envolvem o sistema de arrecadação dos tributos específicos destinados ao CBMPE incumbe à",
+    "options": [
+     "Diretoria de Finanças.",
+     "Diretoria de Planejamento e Gestão.",
+     "Diretoria de Logística.",
+     "Assessoria Jurídica.",
+     "Ajudância Geral."
+    ],
+    "comment": "**Gabarito: B.** Art. 21, V.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "São órgãos subordinados diretamente à Diretoria Integrada Metropolitana (DIM)",
+    "options": [
+     "o Comando Operacional Metropolitano, o Centro de Controle Operacional e o Centro de Resposta a Desastres.",
+     "os Centros de Atividades Técnicas.",
+     "o 1º, o 2º e o 6º Grupamentos de Bombeiros.",
+     "a Comissão de Promoção de Praças e o CJD.",
+     "o Centro de Manutenção e o Centro de Intendência."
+    ],
+    "comment": "**Gabarito: A.** Art. 24, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "D",
+    "text": "É órgão de apoio ao Subcomando Geral do CBMPE",
+    "options": [
+     "o Centro de Inteligência.",
+     "a Comissão de Promoção de Oficiais.",
+     "a Assessoria Jurídica.",
+     "o Centro de Justiça e Disciplina.",
+     "o Centro de Comunicação Social."
+    ],
+    "comment": "**Gabarito: D.** Art. 55; os demais apoiam o Comando Geral (art. 42).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "C",
+    "text": "O órgão de execução incumbido do recebimento e do encaminhamento das solicitações de socorro é o",
+    "options": [
+     "Centro de Resposta a Desastres.",
+     "Comando Operacional Especializado.",
+     "Centro de Controle Operacional.",
+     "Centro de Atividades Técnicas/RMR.",
+     "Grupamento de Bombeiros de Salvamento."
+    ],
+    "comment": "**Gabarito: C.** Art. 85.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "O Subcomandante Geral exerce interinamente o cargo de Comandante Geral, entre outros casos, no",
+    "options": [
+     "impedimento temporário de qualquer duração.",
+     "impedimento temporário por mais de 30 dias.",
+     "afastamento por férias de até 10 dias.",
+     "período eleitoral.",
+     "impedimento por mais de 90 dias, apenas."
+    ],
+    "comment": "**Gabarito: B.** Art. 93, II, a; também no afastamento do território nacional e no impedimento definitivo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "E",
+    "text": "Nas substituições temporárias previstas na Lei 15.187/2013, os Comandantes de Unidades Operacionais e de Ensino são substituídos",
+    "options": [
+     "pelo Subcomandante Geral.",
+     "pelo oficial mais moderno da OME.",
+     "pelo Diretor da área.",
+     "por oficial indicado pelo Governador.",
+     "pelo Subcomandante da OME."
+    ],
+    "comment": "**Gabarito: E.** Art. 102, V.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei estadual 15.187/2013 (PE), Organização Básica do Corpo de Bombeiros Militar de Pernambuco, arts. 1º a 104.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

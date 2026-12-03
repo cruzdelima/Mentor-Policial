@@ -120,9 +120,31 @@ AOCP_INTRO = {
            "Administrativo, o AOCP cobra **conceitos da doutrina** (atributos do ato, espécies de descentralização, poderes) e a **letra da "
            "lei** (Lei 14.133/2021, Lei de Improbidade, Lei de Processo Administrativo), com comandos como “assinale a alternativa correta "
            "acerca de...” e “assinale a alternativa **incorreta**”. Súmulas do STF e do STJ conhecidas também aparecem."),
+    'INST': ("Sua banca: Instituto AOCP",
+             "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Legislação "
+             "Institucional, o AOCP cobra a **letra da lei**: prazos, quem é competente, a quem cada órgão se subordina, listas de penas, "
+             "requisitos e garantias. As alternativas erradas trocam **um número** (dias, anos), **uma autoridade** ou **um órgão** por outro "
+             "vizinho. São comuns os comandos “de acordo com a Lei nº…, assinale a alternativa correta” e “assinale a alternativa **incorreta**”."),
+    'DH': ("Sua banca: Instituto AOCP",
+           "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direitos Humanos, "
+           "o AOCP cobra sobretudo o **texto dos tratados e das leis** (DUDH, Pacto de San José, convenções, Estatutos) e as **características** "
+           "dos direitos humanos. Atenção a **números** (idades, prazos, quóruns), a **quem cabe** cada competência (Comissão x Corte) e a "
+           "termos trocados por vizinhos (“derrogável” x “inderrogável”, “progressivo” x “imediato”)."),
 }
 
 AOCP_HOW = {
+    'INST': ["As alternativas erradas trocam **um número** (2 x 5 dias úteis, 30 x 60 dias, 3 x 10 anos) ou **uma autoridade** (Comandante x "
+             "Subcomandante, Governador x Secretário). Confira o detalhe numérico antes de marcar.",
+             "Em listas (penas, princípios, requisitos, órgãos), procure o **intruso**: um item de outra lei ou de outro órgão.",
+             "No comando “assinale a alternativa **incorreta**”, marque C ou E em cada alternativa: a resposta é a única E.",
+             "Sem desconto por erro: elimine o que souber e marque a mais provável."],
+    'DH': ["Nos tratados, a troca costuma estar em **quem faz o quê**: a **Comissão** recebe petições; a **Corte** julga; só **Estados e a "
+           "Comissão** levam casos à Corte Interamericana.",
+           "Desconfie de alternativas que tornam **absolutos** direitos que admitem restrição, ou que dizem que um direito inderrogável pode ser "
+           "suspenso no estado de emergência.",
+           "Nos Estatutos (Pessoa Idosa, Pessoa com Deficiência, ECA), decore as **idades** e os **números** (60 e 80 anos, 12 e 18 anos, "
+           "prioridades e percentuais).",
+           "Sem desconto por erro: elimine o que souber e marque a mais provável."],
     'LP': ["Cada questão tem **5 alternativas** e só uma resposta. Desconfie de alternativas com palavras absolutas (“sempre”, “nunca”, “apenas”).",
            "Nas questões de **reescrita**, teste as cinco: a correta mantém **sentido e correção**; as erradas mudam o sentido ou criam erro gramatical.",
            "No comando “assinale a alternativa **incorreta**”, marque cada alternativa com C ou E na margem: a resposta é a única E.",

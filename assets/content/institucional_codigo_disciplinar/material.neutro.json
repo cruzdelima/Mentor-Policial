@@ -1,0 +1,285 @@
+{
+ "id": "inst-codigo-disciplinar-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INST",
+ "topicIds": [
+  "CBMPE26_TEN:codigo-disciplinar-dos-militares-de-pe-lei-11-81"
+ ],
+ "kind": "resumo",
+ "title": "Código Disciplinar dos Militares de PE (Lei 11.817/2000)",
+ "subtitle": "Legislação Institucional · Militares de Pernambuco",
+ "minutes": 30,
+ "pdf": "institucional_codigo_disciplinar.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Sujeição, competência, **penas**, **comportamento**, **recursos** e o **Decreto 50.014**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Regras gerais e transgressão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Sujeitos: ativa, **reserva remunerada** e **reformados**; competência ligada ao **cargo ou função**.",
+      "Transgressão: viola ética, valores ou deveres e **não é crime nem contravenção**; momento da **ação ou omissão**.",
+      "Tentativa: pena mínima ou alternativa; impossível (meio ineficaz ou objeto impróprio) não se pune.",
+      "Justificação (sem pena): ação meritória, excludentes, caso fortuito ou força maior, ordem sem esclarecimento ou sem meios.",
+      "Classificação: **leve, média, grave**.",
+      "Prazos da apuração: ratificar comunicação verbal em **2 dias úteis**; notificar e defender em **5 + 5 dias úteis**; decidir em **5**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Penas e comportamento"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "Penas",
+       "Repreensão, detenção, prisão, licenciamento e exclusão **a bem da disciplina**"
+      ],
+      [
+       "Limite",
+       "Detenção e prisão: até **30 dias**"
+      ],
+      [
+       "Medidas administrativas",
+       "Matrícula, afastamento, movimentação, folga, dias faltados"
+      ],
+      [
+       "Substituir (leve)",
+       "Sem reincidência específica e comportamento ao menos **bom**"
+      ],
+      [
+       "Somar (média ou grave)",
+       "Reincidente específico e comportamento ao menos **insuficiente**"
+      ],
+      [
+       "Anulação",
+       "A qualquer tempo (autoridades maiores) ou em **60 dias**"
+      ],
+      [
+       "Ingresso da praça",
+       "Comportamento **bom**"
+      ],
+      [
+       "Excepcional / ótimo",
+       "**6 anos** sem pena / **4 anos** com até uma detenção"
+      ],
+      [
+       "Bom / insuficiente / mau",
+       "2 anos / 2 anos / 1 ano, conforme o número de penas"
+      ],
+      [
+       "Conversão",
+       "**Duas detenções = uma prisão**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Recursos e Decreto 50.014/2020"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Reconsideração**: à própria autoridade, **2 dias úteis**. **Queixa**: ao superior dela, **5 dias úteis**, depois da reconsideração.",
+      "**Representação**: autoridade em favor de subordinado. **Revisão**: à Comissão Recursal, **5 dias úteis**.",
+      "Todos com **efeito suspensivo**; tramitação em até **15 dias**.",
+      "Cancelamento: **6 anos** (prisão) ou **4 anos** (detenção). Dispensa total: até **8 dias** por vez e **16** por ano.",
+      "Decreto 50.014: detenção e prisão **sem privação de liberdade**, mas com **todos os efeitos secundários** (comportamento, registro, prazo recursal); rol **exemplificativo**; sanção cumprida com a **publicação** após os recursos.",
+      "Em 2022, o STF julgou inconstitucional a Lei 13.967/2019 (ADI 6.595); na prova, vale o texto do Decreto."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Ativa, reserva e reformados.",
+      "Competência: **cargo**, não grau.",
+      "Cinco penas; máximo de **30 dias**.",
+      "Praça entra no **bom**.",
+      "Excepcional: **6 anos** sem pena.",
+      "Duas detenções = **uma prisão**.",
+      "Reconsideração **2**; queixa **5**.",
+      "Decreto: sem privar a liberdade."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI 11.817/2000",
+  "rootSub": "Código Disciplinar dos Militares de PE",
+  "left": [
+   {
+    "label": "Sujeição",
+    "items": [
+     "Ativa e reserva",
+     "Reformados",
+     "Juiz militar: lei própria"
+    ]
+   },
+   {
+    "label": "Competência",
+    "items": [
+     "Cargo ou função",
+     "Governador e SDS",
+     "Comandantes de OME"
+    ]
+   },
+   {
+    "label": "Transgressão",
+    "items": [
+     "Não é crime",
+     "Leve, média, grave",
+     "Justificação sem pena"
+    ]
+   },
+   {
+    "label": "Penas",
+    "items": [
+     "Repreensão a exclusão",
+     "Máximo de 30 dias",
+     "Medidas administrativas"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Comportamento",
+    "items": [
+     "Ingresso no bom",
+     "Excepcional: 6 anos",
+     "Duas detenções, uma prisão"
+    ]
+   },
+   {
+    "label": "Recursos",
+    "items": [
+     "Reconsideração: 2 dias",
+     "Queixa: 5 dias",
+     "Efeito suspensivo"
+    ]
+   },
+   {
+    "label": "Cancelamento",
+    "items": [
+     "Prisão: 6 anos",
+     "Detenção: 4 anos",
+     "Excepcional pelo Comandante"
+    ]
+   },
+   {
+    "label": "Decreto 50.014",
+    "items": [
+     "Sem privar a liberdade",
+     "Efeitos secundários",
+     "Rol exemplificativo"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Os militares da reserva remunerada e os reformados também estão sujeitos ao Código Disciplinar.",
+    "comment": "**Certo.** Art. 8º."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A transgressão disciplinar pode coincidir com a tipificação de crime militar.",
+    "comment": "**Errado.** Transgressão é conduta que não constitua crime ou contravenção (art. 13)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O exercício regular de direito é causa de justificação da transgressão.",
+    "comment": "**Certo.** Art. 23, II."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A repreensão não figura entre as penas disciplinares do Código.",
+    "comment": "**Errado.** É a primeira pena do art. 28."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Duas detenções equivalem a uma prisão para efeito de classificação do comportamento.",
+    "comment": "**Certo.** Art. 49."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A praça incluída na corporação ingressa no comportamento insuficiente.",
+    "comment": "**Errado.** Ingressa no bom (art. 45, § 2º)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O pedido de reconsideração de ato deve ser interposto em dois dias úteis.",
+    "comment": "**Certo.** Art. 52."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Os recursos disciplinares não têm efeito suspensivo.",
+    "comment": "**Errado.** Suspendem o início do cumprimento até a decisão final (art. 51)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Pelo Decreto 50.014/2020, as penas de detenção e prisão produzem efeitos secundários, como o registro nos assentamentos, mas não privam a liberdade.",
+    "comment": "**Certo.** Arts. 2º e 3º."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Pelo Decreto 50.014/2020, a sanção aplicada impede o militar de cumprir atos de serviço.",
+    "comment": "**Errado.** Não impede (art. 8º)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Lei estadual 11.817/2000 (PE) e Decreto estadual 50.014/2020 (PE); STF, ADI 6.595.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

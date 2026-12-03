@@ -1,0 +1,569 @@
+{
+ "id": "inst-lei-organica-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INST",
+ "topicIds": [
+  "INST-02",
+  "PMPE26_TEN:lei-organica-nacional-das-pms-e-cbms-lei-14-751"
+ ],
+ "kind": "aprofundado",
+ "title": "Lei Orgânica Nacional das PMs e CBMs (Lei 14.751/2023)",
+ "subtitle": "Legislação Institucional · Polícias e Bombeiros Militares",
+ "minutes": 100,
+ "pdf": "institucional_lei_organica_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A Lei 14.751/2023 é a **Lei Orgânica Nacional** das polícias militares e dos corpos de bombeiros militares, editada pela União com base no art. 22, XXI, da Constituição (**normas gerais**). Ela substituiu a maior parte do **Decreto-Lei 667/1969**. Foi sancionada com **vetos**, e parte deles foi **derrubada** pelo Congresso (promulgação em 13/6/2024). A banca cobra a **letra da lei**: natureza, **princípios**, **competências**, requisitos de **ingresso**, **quadros**, **garantias** e as regras do **Comandante-Geral**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Legislação Institucional, o AOCP cobra a **letra da lei**: prazos, quem é competente, a quem cada órgão se subordina, listas de penas, requisitos e garantias. As alternativas erradas trocam **um número** (dias, anos), **uma autoridade** ou **um órgão** por outro vizinho. São comuns os comandos “de acordo com a Lei nº…, assinale a alternativa correta” e “assinale a alternativa **incorreta**”."
+    },
+    {
+     "t": "h2",
+     "text": "1. Natureza, subordinação e princípios"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As PMs e os CBMs dos Estados, do DF e dos Territórios são instituições **militares, permanentes, exclusivas e típicas de Estado**, essenciais à **Justiça Militar**, **forças auxiliares e reserva do Exército**, organizadas com base na **hierarquia e na disciplina** (art. 2º).",
+      "Às **PMs** cabe, para proteção dos direitos fundamentais, a **preservação da ordem pública**, a **polícia ostensiva** e a **polícia judiciária militar**. Aos **CBMs** cabem a **defesa civil**, a prevenção e o combate a incêndio, as ações de **busca, salvamento e resgate**, a **perícia administrativa de incêndio e explosão** e a polícia judiciária militar.",
+      "São também **indispensáveis à ordem pública**, **vinculadas ao sistema estadual de segurança pública** e integrantes do **Susp**, da **Defesa Nacional**, do **Sinpdec** e do **Sisnama**.",
+      "São **subordinadas aos Governadores** (art. 7º). A lei de organização de cada corporação é de **iniciativa privativa do Governador**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Princípios básicos (art. 3º)",
+      ""
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "I – **Hierarquia**",
+       "VII – **Moralidade**"
+      ],
+      [
+       "II – **Disciplina**",
+       "VIII – **Eficiência**"
+      ],
+      [
+       "III – **Proteção, promoção e respeito aos direitos humanos**",
+       "IX – **Efetividade**"
+      ],
+      [
+       "IV – **Legalidade**",
+       "X – **Razoabilidade e proporcionalidade**"
+      ],
+      [
+       "V – **Impessoalidade**",
+       "XI – **Universalidade** na prestação do serviço"
+      ],
+      [
+       "VI – **Publicidade**, com transparência e prestação de contas",
+       "XII – **Participação e interação comunitária**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Entre as **diretrizes** (art. 4º): atendimento **permanente** ao cidadão; planejamento estratégico e sistêmico; **integração** com a comunidade e demais órgãos; distribuição do efetivo **proporcional à população**; **uso racional da força** e uso progressivo dos meios; capacitação continuada; base de dados **unificada** por Estado; programas **baseados em evidências**; **livre convencimento técnico-jurídico** do oficial na polícia judiciária militar; e edição de **atos normativos** no âmbito de suas atribuições."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Competências"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Polícias militares (art. 5º)",
+      "Corpos de bombeiros militares (art. 6º)"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Planejar, coordenar, dirigir e executar a **preservação da ordem pública**, a **polícia ostensiva** e a **polícia judiciária militar**",
+       "Planejar e executar **prevenção e extinção de incêndio**, **perícia administrativa** de incêndio, **busca, salvamento e resgate** e atendimento de emergências"
+      ],
+      [
+       "Prevenir e reprimir **crimes militares** e cumprir mandados em investigações militares",
+       "Editar normas de **segurança contra incêndio**; **fiscalizar e licenciar** edificações e locais de eventos"
+      ],
+      [
+       "**Policiamento rodoviário e de trânsito** e fiscalização delegada de trânsito",
+       "Fiscalizar o transporte de **produtos perigosos**; pareceres sobre desastres e riscos estruturais"
+      ],
+      [
+       "**Polícia ambiental**: lavrar autos de infração, aplicar sanções e fazer educação ambiental",
+       "Atuar na **defesa civil** estadual e nacional; prevenção de **incêndios florestais**"
+      ],
+      [
+       "Inteligência, correição, **recrutamento e formação** em sistema de ensino próprio",
+       "Credenciar e fiscalizar **empresas e brigadas** de segurança contra incêndio"
+      ],
+      [
+       "**Custódia** de militares presos; **polícia comunitária**",
+       "Custódia de militares presos; educação preventiva"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Os integrantes das PMs são autoridades de polícia **administrativa, ostensiva, de preservação da ordem pública e judiciária militar**; os dos CBMs, de polícia **administrativa e judiciária militar**.",
+      "As funções constitucionais de cada corporação só podem ser exercidas por **seus militares**, salvo convênios autorizados em lei.",
+      "A **perícia administrativa** do CBM é feita depois da **liberação do local** pela perícia criminal, salvo se esta não puder comparecer.",
+      "Nos Estados em que o corpo de bombeiros integra a polícia militar, as competências do CBM são exercidas pelo **CBM orgânico** da PM."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Organização e Comandante-Geral"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Estrutura básica preferencial (art. 10)",
+      "Função"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "**Direção**",
+       "Direção-geral e direção setorial (inteligência, pessoal, saúde, ensino, pesquisa, logística, orçamento)"
+      ],
+      [
+       "**Assessoramento**",
+       "Assessoria técnica e pareceres"
+      ],
+      [
+       "**Apoio**",
+       "Funções administrativas"
+      ],
+      [
+       "**Execução**",
+       "Atividades-fim operacionais; podem existir órgãos **especializados** com atuação em todo o Estado"
+      ],
+      [
+       "**Correição**",
+       "A **corregedoria**: disciplina, infrações penais e acompanhamento de medidas judiciais contra integrantes"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Comandante-Geral",
+     "text": "As corporações são comandadas por **oficial da ativa do último posto** do **Quadro de Oficiais de Estado-Maior (QOEM)**, nomeado por **ato do Governador**, que deve ter o **Curso de Comando e Estado-Maior**. Pode permanecer, a critério do Governador, durante o mandato de quem o nomeou. Deve apresentar **plano de comando** em até **60 dias** da posse, com metas, indicadores e participação da comunidade, e publicar **relatório anual** (denúncias e sanções, ocorrências, letalidade e vitimização, orçamento). O **coronel** nomeado Comandante-Geral tem **precedência e honras de general de brigada** enquanto no cargo (dispositivo vetado e **mantido** pelo Congresso)."
+    },
+    {
+     "t": "h2",
+     "text": "4. Pessoal: hierarquia, ingresso e quadros"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Círculo (art. 12)",
+      "Postos e graduações"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "Oficiais superiores",
+       "Coronel, tenente-coronel e major"
+      ],
+      [
+       "Oficial intermediário",
+       "Capitão"
+      ],
+      [
+       "Oficiais subalternos",
+       "Primeiro-tenente e segundo-tenente"
+      ],
+      [
+       "Praças especiais",
+       "**Aspirante a oficial**, **cadete** e **aluno-oficial**"
+      ],
+      [
+       "Praças",
+       "Subtenente, 1º, 2º e 3º sargentos, **aluno-sargento**, cabo, soldado e **aluno-soldado**"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Requisitos de ingresso (art. 13)",
+      ""
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Ser **brasileiro**",
+       "Aprovação em **concurso público** de provas ou de provas e títulos"
+      ],
+      [
+       "Quitação com obrigações **militares e eleitorais**",
+       "**Idoneidade moral** e procedimento social apurados em investigação"
+      ],
+      [
+       "Gozo dos **direitos políticos**",
+       "Aptidão **física e psicológica**"
+      ],
+      [
+       "Sem antecedentes penais dolosos **incompatíveis**",
+       "Exame de **saúde** e **toxicológico** de larga janela de detecção"
+      ],
+      [
+       "**Nível superior** comprovado na admissão, incorporação ou formatura",
+       "Sem **tatuagem visível** de conteúdo discriminatório, violento, obsceno, ligado a drogas ilícitas ou a terrorismo"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A exigência de **nível superior** deve ser implantada em até **6 anos** (art. 39). Idade, altura e outros requisitos ficam para a **lei do ente federado**.",
+      "A progressão é **seletiva, gradual e sucessiva**, por **antiguidade e merecimento** (este com critérios objetivos); admitem-se promoções por **bravura**, **post mortem**, na transferência para a inatividade e em **ressarcimento de preterição** (art. 14)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quadro (art. 15)",
+      "Características"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "**QOEM**",
+       "Oficiais de Estado-Maior (comando e direção superior); exige **bacharelado em Direito** nas PMs (nos CBMs, a lei do ente pode admitir outra graduação) e **curso de formação de oficiais**; **sem limite de idade** para o concurso (veto derrubado)"
+      ],
+      [
+       "**QOE**",
+       "Oficiais especialistas, oriundos das praças; promoção **até tenente-coronel**"
+      ],
+      [
+       "**QOS**",
+       "Oficiais de **saúde**"
+      ],
+      [
+       "**QORR / QPRR**",
+       "Oficiais e praças da **reserva e reformados**"
+      ],
+      [
+       "**QP**",
+       "Praças com nível superior ou curso de formação reconhecido como superior; progressão **até subtenente**"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "O **tempo de atividade militar** e os cursos na instituição contam como **título** nos concursos e processos internos. Podem ser criados quadros **temporários** (QOT e QPT). O ensino é feito em **instituição militar** própria; CFO, CAO e **CCEM** são cursos exigidos para a promoção de oficiais."
+    },
+    {
+     "t": "h2",
+     "text": "5. Garantias, vedações e outras regras"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Garantias** (art. 18), entre outras: uso de títulos, **uniformes** e insígnias; **identidade militar com livre porte de arma** e fé pública em todo o país; prisão provisória ou cumprimento de pena em **unidade prisional militar** ou especial; **assistência jurídica** por fato ligado à função; assistência **médica, psicológica e social**; perda do posto e da patente **só por julgamento** de indignidade ou incompatibilidade; julgamento dos crimes militares pela **Justiça Militar**; permanência mínima de **1 ano** na unidade; **estabilidade após 3 anos** de efetivo serviço; **equipamentos de proteção individual**; **regime disciplinar** por código de ética, com **devido processo legal**; e **seguro** ou indenização por vitimização em serviço (veto derrubado).",
+      "O militar só é **preso** por ordem escrita de **autoridade judiciária** ou em **flagrante**, com comunicação imediata ao comando.",
+      "**Vedações** (art. 19): participar de **gerência** de sociedade comercial (permitido como cotista, acionista ou comanditário) e divulgar **imagem de custodiado** sem autorização judicial.",
+      "**Militar candidato** (art. 22): com **menos de 10 anos** de serviço, é **afastado**; com **mais de 10**, é **agregado** e, se eleito, passa à **reserva remunerada** na diplomação.",
+      "A **União** pode **convocar** ou **mobilizar** as corporações em intervenção federal, estado de defesa ou de sítio e em caso de guerra (arts. 24 e 25). A **IGPM/BM**, do Comando do Exército, controla a condição de força auxiliar (art. 28).",
+      "Atuação **ostensiva e identificada** por uniforme, armamento e viatura, ressalvadas as atividades sigilosas (art. 33).",
+      "Denominações exclusivas (“brigada militar”, “corpo de bombeiros” etc.) e **datas nacionais**: **21 de abril** (PMs) e **2 de julho** (CBMs) (art. 35).",
+      "Criam-se os **Conselhos Nacionais de Comandantes-Gerais** (CNCGPM e CNCGBM), compostos pelos comandantes-gerais (art. 37).",
+      "A lei revogou a maior parte do **Decreto-Lei 667/1969** (art. 43) e entrou em vigor na **data da publicação**."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: o que foi vetado",
+     "text": "Foram **vetados** e **não restabelecidos**, entre outros, as **ouvidorias** e a **cota feminina** nos concursos. Já a **ausência de limite de idade** no concurso do QOEM, o **seguro** por vitimização e as **honras de general** do Comandante-Geral foram vetados e **restabelecidos** pelo Congresso."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As alternativas erradas trocam **um número** (2 x 5 dias úteis, 30 x 60 dias, 3 x 10 anos) ou **uma autoridade** (Comandante x Subcomandante, Governador x Secretário). Confira o detalhe numérico antes de marcar.",
+      "Em listas (penas, princípios, requisitos, órgãos), procure o **intruso**: um item de outra lei ou de outro órgão.",
+      "No comando “assinale a alternativa **incorreta**”, marque C ou E em cada alternativa: a resposta é a única E.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Natureza**: militares, permanentes, exclusivas e típicas de Estado; forças auxiliares e reserva do Exército; **subordinadas aos Governadores**.",
+      "**Princípios**: doze, a começar por **hierarquia e disciplina** e com os **direitos humanos** expressos.",
+      "**Ingresso**: brasileiro, concurso, **nível superior** e **toxicológico**; idade e altura ficam para a lei local.",
+      "**QOEM**: bacharel em **Direito** nas PMs; Comandante-Geral do **QOEM**, último posto, com **CCEM**.",
+      "**Garantias**: porte de arma, prisão só por ordem judicial ou flagrante, **estabilidade em 3 anos**.",
+      "**Candidato**: menos de 10 anos, afastado; mais de 10, agregado."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "As polícias militares e os corpos de bombeiros militares são instituições militares permanentes, exclusivas e típicas de Estado, forças auxiliares e reserva do Exército.",
+    "comment": "**Certo.** Art. 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Segundo a Lei 14.751/2023, as polícias militares subordinam-se diretamente ao Ministério da Justiça e Segurança Pública.",
+    "comment": "**Errado.** Subordinam-se aos Governadores (art. 7º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A proteção, a promoção e o respeito aos direitos humanos constam expressamente entre os princípios básicos das PMs e dos CBMs.",
+    "comment": "**Certo.** Art. 3º, III.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A eficiência não figura entre os princípios básicos da Lei Orgânica Nacional.",
+    "comment": "**Errado.** Figura no art. 3º, ao lado de legalidade, impessoalidade, publicidade e moralidade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Às polícias militares compete a polícia judiciária militar, além da preservação da ordem pública e da polícia ostensiva.",
+    "comment": "**Certo.** Arts. 2º, § 1º, e 5º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A perícia administrativa de incêndio pelo CBM deve ser realizada antes da perícia criminal, para preservar os vestígios.",
+    "comment": "**Errado.** É realizada após a liberação do local pela perícia criminal, salvo se esta não puder comparecer (art. 6º, § 5º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A corregedoria integra a estrutura básica preferencial das corporações, como órgão de correição.",
+    "comment": "**Certo.** Art. 10, V.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O Comandante-Geral pode ser escolhido entre oficiais da reserva remunerada de qualquer quadro.",
+    "comment": "**Errado.** Deve ser oficial da ativa do último posto do QOEM (art. 2º e art. 29).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O Comandante-Geral deve apresentar plano de comando em até sessenta dias da posse.",
+    "comment": "**Certo.** Art. 29, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Cadete e aluno-oficial são graduações do círculo das praças comuns.",
+    "comment": "**Errado.** São praças especiais, ao lado do aspirante a oficial (art. 12).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "Segundo a Lei 14.751/2023, as polícias militares e os corpos de bombeiros militares subordinam-se",
+    "options": [
+     "ao Comando do Exército.",
+     "ao Ministério da Justiça e Segurança Pública.",
+     "aos Governadores dos Estados, do DF e dos Territórios.",
+     "às Secretarias de Segurança, exclusivamente.",
+     "ao Presidente da República."
+    ],
+    "comment": "**Gabarito: C.** Art. 7º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "É princípio básico expresso na Lei Orgânica Nacional das PMs e dos CBMs",
+    "options": [
+     "a proteção, a promoção e o respeito aos direitos humanos.",
+     "a vitaliciedade dos oficiais.",
+     "a irredutibilidade da jornada.",
+     "a inamovibilidade.",
+     "a autonomia financeira das corporações."
+    ],
+    "comment": "**Gabarito: A.** Art. 3º, III.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "A perícia administrativa de incêndio e explosão, a cargo dos CBMs, deve ser realizada",
+    "options": [
+     "antes da perícia criminal.",
+     "somente com autorização judicial.",
+     "pela polícia civil, com apoio do CBM.",
+     "apenas em prédios públicos.",
+     "após a liberação do local pela perícia criminal, salvo se esta não puder comparecer."
+    ],
+    "comment": "**Gabarito: E.** Art. 6º, § 5º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "O Comandante-Geral das corporações deve ser oficial",
+    "options": [
+     "da reserva, do último posto.",
+     "da ativa, do último posto, do Quadro de Oficiais de Estado-Maior, com o Curso de Comando e Estado-Maior.",
+     "de qualquer posto, escolhido em eleição interna.",
+     "do Exército, indicado pela IGPM/BM.",
+     "do Quadro de Oficiais Especialistas."
+    ],
+    "comment": "**Gabarito: B.** Arts. 2º e 29.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "São praças especiais, segundo a Lei 14.751/2023,",
+    "options": [
+     "cabo e soldado.",
+     "subtenente e sargentos.",
+     "aluno-sargento e aluno-soldado.",
+     "aspirante a oficial, cadete e aluno-oficial.",
+     "segundo-tenente e aspirante."
+    ],
+    "comment": "**Gabarito: D.** Art. 12.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "NÃO é requisito de ingresso previsto no art. 13 da Lei 14.751/2023",
+    "options": [
+     "idade máxima de 30 anos.",
+     "ser brasileiro.",
+     "aprovação em concurso público.",
+     "exame toxicológico de larga janela de detecção.",
+     "escolaridade de nível superior."
+    ],
+    "comment": "**Gabarito: A.** A lei nacional não fixa idade; isso cabe à lei do ente federado.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "O ingresso no Quadro de Oficiais de Estado-Maior (QOEM) das polícias militares exige",
+    "options": [
+     "curso técnico em segurança.",
+     "bacharelado em qualquer área.",
+     "bacharelado em Direito e curso de formação de oficiais.",
+     "dez anos como praça.",
+     "aprovação no Curso de Comando e Estado-Maior."
+    ],
+    "comment": "**Gabarito: C.** Art. 15, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "Entre as garantias do militar estadual previstas na Lei 14.751/2023, está a estabilidade após",
+    "options": [
+     "1 ano de efetivo serviço.",
+     "2 anos de efetivo serviço.",
+     "5 anos de efetivo serviço.",
+     "10 anos de efetivo serviço.",
+     "3 anos de efetivo serviço."
+    ],
+    "comment": "**Gabarito: E.** Art. 18.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "Quanto à prisão do militar estadual, a Lei Orgânica estabelece que ela somente ocorrerá",
+    "options": [
+     "por ordem do Comandante-Geral.",
+     "por ordem escrita da autoridade judiciária competente ou em flagrante delito.",
+     "após trânsito em julgado.",
+     "por decisão do Governador.",
+     "em caso de transgressão grave."
+    ],
+    "comment": "**Gabarito: B.** Art. 18, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "O militar candidato a cargo eletivo com mais de dez anos de serviço",
+    "options": [
+     "deve demitir-se.",
+     "é afastado sem remuneração.",
+     "é licenciado.",
+     "é agregado e, se eleito, passa à reserva remunerada no ato da diplomação.",
+     "continua em atividade normal."
+    ],
+    "comment": "**Gabarito: D.** Art. 22, II.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 14.751/2023, Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares, e promulgação das partes vetadas (DOU de 13/6/2024).",
+  "Constituição Federal, arts. 14, § 8º, 22, XXI, 42 e 144, §§ 5º e 6º.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

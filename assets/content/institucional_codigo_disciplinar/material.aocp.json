@@ -1,0 +1,336 @@
+{
+ "id": "inst-codigo-disciplinar-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INST",
+ "topicIds": [
+  "CBMPE26_TEN:codigo-disciplinar-dos-militares-de-pe-lei-11-81"
+ ],
+ "kind": "resumo",
+ "title": "Código Disciplinar dos Militares de PE (Lei 11.817/2000)",
+ "subtitle": "Legislação Institucional · Militares de Pernambuco",
+ "minutes": 30,
+ "pdf": "institucional_codigo_disciplinar.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Sujeição, competência, **penas**, **comportamento**, **recursos** e o **Decreto 50.014**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Legislação Institucional, o AOCP cobra a **letra da lei**: prazos, quem é competente, a quem cada órgão se subordina, listas de penas, requisitos e garantias. As alternativas erradas trocam **um número** (dias, anos), **uma autoridade** ou **um órgão** por outro vizinho. São comuns os comandos “de acordo com a Lei nº…, assinale a alternativa correta” e “assinale a alternativa **incorreta**”."
+    },
+    {
+     "t": "h2",
+     "text": "1. Regras gerais e transgressão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Sujeitos: ativa, **reserva remunerada** e **reformados**; competência ligada ao **cargo ou função**.",
+      "Transgressão: viola ética, valores ou deveres e **não é crime nem contravenção**; momento da **ação ou omissão**.",
+      "Tentativa: pena mínima ou alternativa; impossível (meio ineficaz ou objeto impróprio) não se pune.",
+      "Justificação (sem pena): ação meritória, excludentes, caso fortuito ou força maior, ordem sem esclarecimento ou sem meios.",
+      "Classificação: **leve, média, grave**.",
+      "Prazos da apuração: ratificar comunicação verbal em **2 dias úteis**; notificar e defender em **5 + 5 dias úteis**; decidir em **5**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Penas e comportamento"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "Penas",
+       "Repreensão, detenção, prisão, licenciamento e exclusão **a bem da disciplina**"
+      ],
+      [
+       "Limite",
+       "Detenção e prisão: até **30 dias**"
+      ],
+      [
+       "Medidas administrativas",
+       "Matrícula, afastamento, movimentação, folga, dias faltados"
+      ],
+      [
+       "Substituir (leve)",
+       "Sem reincidência específica e comportamento ao menos **bom**"
+      ],
+      [
+       "Somar (média ou grave)",
+       "Reincidente específico e comportamento ao menos **insuficiente**"
+      ],
+      [
+       "Anulação",
+       "A qualquer tempo (autoridades maiores) ou em **60 dias**"
+      ],
+      [
+       "Ingresso da praça",
+       "Comportamento **bom**"
+      ],
+      [
+       "Excepcional / ótimo",
+       "**6 anos** sem pena / **4 anos** com até uma detenção"
+      ],
+      [
+       "Bom / insuficiente / mau",
+       "2 anos / 2 anos / 1 ano, conforme o número de penas"
+      ],
+      [
+       "Conversão",
+       "**Duas detenções = uma prisão**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Recursos e Decreto 50.014/2020"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Reconsideração**: à própria autoridade, **2 dias úteis**. **Queixa**: ao superior dela, **5 dias úteis**, depois da reconsideração.",
+      "**Representação**: autoridade em favor de subordinado. **Revisão**: à Comissão Recursal, **5 dias úteis**.",
+      "Todos com **efeito suspensivo**; tramitação em até **15 dias**.",
+      "Cancelamento: **6 anos** (prisão) ou **4 anos** (detenção). Dispensa total: até **8 dias** por vez e **16** por ano.",
+      "Decreto 50.014: detenção e prisão **sem privação de liberdade**, mas com **todos os efeitos secundários** (comportamento, registro, prazo recursal); rol **exemplificativo**; sanção cumprida com a **publicação** após os recursos.",
+      "Em 2022, o STF julgou inconstitucional a Lei 13.967/2019 (ADI 6.595); na prova, vale o texto do Decreto."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Ativa, reserva e reformados.",
+      "Competência: **cargo**, não grau.",
+      "Cinco penas; máximo de **30 dias**.",
+      "Praça entra no **bom**.",
+      "Excepcional: **6 anos** sem pena.",
+      "Duas detenções = **uma prisão**.",
+      "Reconsideração **2**; queixa **5**.",
+      "Decreto: sem privar a liberdade."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI 11.817/2000",
+  "rootSub": "Código Disciplinar dos Militares de PE",
+  "left": [
+   {
+    "label": "Sujeição",
+    "items": [
+     "Ativa e reserva",
+     "Reformados",
+     "Juiz militar: lei própria"
+    ]
+   },
+   {
+    "label": "Competência",
+    "items": [
+     "Cargo ou função",
+     "Governador e SDS",
+     "Comandantes de OME"
+    ]
+   },
+   {
+    "label": "Transgressão",
+    "items": [
+     "Não é crime",
+     "Leve, média, grave",
+     "Justificação sem pena"
+    ]
+   },
+   {
+    "label": "Penas",
+    "items": [
+     "Repreensão a exclusão",
+     "Máximo de 30 dias",
+     "Medidas administrativas"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Comportamento",
+    "items": [
+     "Ingresso no bom",
+     "Excepcional: 6 anos",
+     "Duas detenções, uma prisão"
+    ]
+   },
+   {
+    "label": "Recursos",
+    "items": [
+     "Reconsideração: 2 dias",
+     "Queixa: 5 dias",
+     "Efeito suspensivo"
+    ]
+   },
+   {
+    "label": "Cancelamento",
+    "items": [
+     "Prisão: 6 anos",
+     "Detenção: 4 anos",
+     "Excepcional pelo Comandante"
+    ]
+   },
+   {
+    "label": "Decreto 50.014",
+    "items": [
+     "Sem privar a liberdade",
+     "Efeitos secundários",
+     "Rol exemplificativo"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Os militares da reserva remunerada e os reformados também estão sujeitos ao Código Disciplinar.",
+    "comment": "**Certo.** Art. 8º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A transgressão disciplinar pode coincidir com a tipificação de crime militar.",
+    "comment": "**Errado.** Transgressão é conduta que não constitua crime ou contravenção (art. 13).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O exercício regular de direito é causa de justificação da transgressão.",
+    "comment": "**Certo.** Art. 23, II.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A repreensão não figura entre as penas disciplinares do Código.",
+    "comment": "**Errado.** É a primeira pena do art. 28.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Duas detenções equivalem a uma prisão para efeito de classificação do comportamento.",
+    "comment": "**Certo.** Art. 49.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "Transgressão disciplinar militar, segundo a Lei 11.817/2000, é a ação ou omissão contrária aos deveres e valores militares",
+    "options": [
+     "ainda que tipificada como crime militar.",
+     "desde que praticada em serviço.",
+     "que não constitua crime ou contravenção.",
+     "somente quando praticada por praça.",
+     "desde que dela resulte dano."
+    ],
+    "comment": "**Gabarito: C.** Art. 13.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Para efeito de classificação do comportamento, duas detenções equivalem a",
+    "options": [
+     "uma prisão.",
+     "três repreensões.",
+     "uma exclusão.",
+     "quatro repreensões.",
+     "nenhuma pena."
+    ],
+    "comment": "**Gabarito: A.** Art. 49.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "O pedido de reconsideração de ato deve ser interposto no prazo de",
+    "options": [
+     "24 horas.",
+     "5 dias úteis.",
+     "10 dias.",
+     "15 dias úteis.",
+     "2 dias úteis."
+    ],
+    "comment": "**Gabarito: E.** Art. 52.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "As medidas administrativas podem substituir totalmente a pena das transgressões leves quando o transgressor",
+    "options": [
+     "for reincidente específico.",
+     "não for reincidente específico e estiver, pelo menos, no comportamento bom.",
+     "estiver no comportamento mau.",
+     "for oficial superior.",
+     "tiver mais de dez anos de serviço."
+    ],
+    "comment": "**Gabarito: B.** Decreto 50.014/2020, art. 6º, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Pelo Decreto 50.014/2020, a sanção disciplinar considera-se cumprida",
+    "options": [
+     "com o recolhimento do militar.",
+     "na data da transgressão.",
+     "após 30 dias da notificação.",
+     "a partir da publicação do ato punitivo após o exaurimento dos recursos interpostos.",
+     "somente após o cancelamento."
+    ],
+    "comment": "**Gabarito: D.** Art. 9º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei estadual 11.817/2000 (PE) e Decreto estadual 50.014/2020 (PE); STF, ADI 6.595.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

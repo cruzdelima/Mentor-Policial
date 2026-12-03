@@ -1,0 +1,270 @@
+{
+ "id": "inst-lei-organica-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INST",
+ "topicIds": [
+  "INST-02",
+  "PMPE26_TEN:lei-organica-nacional-das-pms-e-cbms-lei-14-751"
+ ],
+ "kind": "resumo",
+ "title": "Lei Orgânica Nacional das PMs e CBMs (Lei 14.751/2023)",
+ "subtitle": "Legislação Institucional · Polícias e Bombeiros Militares",
+ "minutes": 25,
+ "pdf": "institucional_lei_organica.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Natureza, **princípios**, **competências**, **ingresso**, **quadros**, **Comandante-Geral** e **garantias**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Natureza, princípios e competências"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Instituições **militares, permanentes, exclusivas e típicas de Estado**; forças auxiliares e reserva do Exército; **subordinadas aos Governadores**.",
+      "Doze princípios: hierarquia, disciplina, **direitos humanos**, legalidade, impessoalidade, publicidade, moralidade, eficiência, efetividade, razoabilidade e proporcionalidade, universalidade e participação comunitária.",
+      "PM: ordem pública, **polícia ostensiva**, polícia judiciária militar, trânsito e ambiental.",
+      "CBM: incêndio, **perícia administrativa** (depois da perícia criminal), busca e salvamento, defesa civil, segurança contra incêndio."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Comando, ingresso e quadros"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "Comandante-Geral",
+       "Ativa, último posto, **QOEM**, com **CCEM**; ato do **Governador**; plano de comando em **60 dias**"
+      ],
+      [
+       "Estrutura",
+       "Direção, assessoramento, apoio, execução e **correição** (corregedoria)"
+      ],
+      [
+       "Praças especiais",
+       "Aspirante, **cadete** e aluno-oficial"
+      ],
+      [
+       "Ingresso",
+       "Brasileiro, concurso, **nível superior** (implantação em até 6 anos), **toxicológico**, sem tatuagem ofensiva visível"
+      ],
+      [
+       "QOEM",
+       "Bacharel em **Direito** nas PMs; sem limite de idade no concurso"
+      ],
+      [
+       "QOE / QP",
+       "QOE até **tenente-coronel**; QP até **subtenente**"
+      ],
+      [
+       "Promoção",
+       "Antiguidade e merecimento; bravura, post mortem, inatividade, preterição"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Garantias e vedações"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Livre **porte de arma** com a identidade militar; prisão em unidade **militar ou especial**; **assistência jurídica**.",
+      "Preso só por **ordem judicial escrita** ou em **flagrante**; estabilidade após **3 anos**; permanência mínima de **1 ano** na unidade.",
+      "Vedado **gerenciar** empresa (pode ser cotista ou acionista) e divulgar imagem de **custodiado** sem ordem judicial.",
+      "Candidato: menos de **10 anos**, afastado; mais de 10, **agregado** e, se eleito, reserva na diplomação.",
+      "Datas: **21 de abril** (PMs) e **2 de julho** (CBMs). Revogou a maior parte do **DL 667/1969**."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Subordinação: **Governador**.",
+      "Doze princípios, com **direitos humanos**.",
+      "Ingresso: **nível superior**.",
+      "QOEM: bacharel em **Direito**.",
+      "Comandante: QOEM, com **CCEM**.",
+      "Estabilidade: **3 anos**.",
+      "Prisão: ordem judicial ou flagrante.",
+      "21/4 (PM) e 2/7 (BM)."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI 14.751/2023",
+  "rootSub": "Lei Orgânica Nacional das PMs e CBMs",
+  "left": [
+   {
+    "label": "Natureza",
+    "items": [
+     "Militares e permanentes",
+     "Típicas de Estado",
+     "Subordinadas ao Governador"
+    ]
+   },
+   {
+    "label": "Princípios",
+    "items": [
+     "Hierarquia e disciplina",
+     "Direitos humanos",
+     "Participação comunitária"
+    ]
+   },
+   {
+    "label": "Competências",
+    "items": [
+     "PM: polícia ostensiva",
+     "CBM: incêndio e resgate",
+     "Polícia judiciária militar"
+    ]
+   },
+   {
+    "label": "Comando",
+    "items": [
+     "Oficial do QOEM",
+     "Curso de Estado-Maior",
+     "Plano em 60 dias"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Ingresso",
+    "items": [
+     "Concurso público",
+     "Nível superior",
+     "Exame toxicológico"
+    ]
+   },
+   {
+    "label": "Quadros",
+    "items": [
+     "QOEM: Direito",
+     "QOE até tenente-coronel",
+     "QP até subtenente"
+    ]
+   },
+   {
+    "label": "Garantias",
+    "items": [
+     "Porte de arma",
+     "Estabilidade: 3 anos",
+     "Prisão só judicial"
+    ]
+   },
+   {
+    "label": "Outras regras",
+    "items": [
+     "Candidato: 10 anos",
+     "Vedada a gerência",
+     "Datas: 21/4 e 2/7"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "As polícias militares e os corpos de bombeiros militares subordinam-se aos Governadores dos Estados, do DF e dos Territórios.",
+    "comment": "**Certo.** Art. 7º."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A Lei 14.751/2023 não prevê a participação e a interação comunitária entre os princípios das corporações.",
+    "comment": "**Errado.** É o princípio do art. 3º, XII."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Aos corpos de bombeiros militares compete a perícia administrativa de incêndio e explosão.",
+    "comment": "**Certo.** Arts. 2º, § 2º, e 6º."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O Comandante-Geral pode ser oficial de qualquer quadro, desde que do último posto.",
+    "comment": "**Errado.** Deve ser do QOEM, com o Curso de Comando e Estado-Maior."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A escolaridade de nível superior é requisito de ingresso nas corporações.",
+    "comment": "**Certo.** Art. 13, IX, com implantação em até seis anos (art. 39)."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O Quadro de Praças permite progressão até o posto de segundo-tenente.",
+    "comment": "**Errado.** O QP permite progressão até subtenente (art. 15, V)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "É garantia do militar estadual a identidade militar com livre porte de arma, com fé pública em todo o território nacional.",
+    "comment": "**Certo.** Art. 18, IV."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O militar estadual pode ser preso por ordem escrita de seu comandante, independentemente de flagrante.",
+    "comment": "**Errado.** Só por ordem judicial escrita ou em flagrante (art. 18, parágrafo único)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O militar candidato com menos de dez anos de serviço deve afastar-se da atividade.",
+    "comment": "**Certo.** Art. 22, I."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A data nacional das polícias militares é 2 de julho.",
+    "comment": "**Errado.** É 21 de abril; 2 de julho é a dos CBMs (art. 35)."
+   }
+  ]
+ },
+ "sources": [
+  "Lei 14.751/2023 e promulgação das partes vetadas (2024).",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

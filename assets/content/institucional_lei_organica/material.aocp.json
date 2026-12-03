@@ -1,0 +1,322 @@
+{
+ "id": "inst-lei-organica-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INST",
+ "topicIds": [
+  "INST-02",
+  "PMPE26_TEN:lei-organica-nacional-das-pms-e-cbms-lei-14-751"
+ ],
+ "kind": "resumo",
+ "title": "Lei Orgânica Nacional das PMs e CBMs (Lei 14.751/2023)",
+ "subtitle": "Legislação Institucional · Polícias e Bombeiros Militares",
+ "minutes": 25,
+ "pdf": "institucional_lei_organica.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Natureza, **princípios**, **competências**, **ingresso**, **quadros**, **Comandante-Geral** e **garantias**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Legislação Institucional, o AOCP cobra a **letra da lei**: prazos, quem é competente, a quem cada órgão se subordina, listas de penas, requisitos e garantias. As alternativas erradas trocam **um número** (dias, anos), **uma autoridade** ou **um órgão** por outro vizinho. São comuns os comandos “de acordo com a Lei nº…, assinale a alternativa correta” e “assinale a alternativa **incorreta**”."
+    },
+    {
+     "t": "h2",
+     "text": "1. Natureza, princípios e competências"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Instituições **militares, permanentes, exclusivas e típicas de Estado**; forças auxiliares e reserva do Exército; **subordinadas aos Governadores**.",
+      "Doze princípios: hierarquia, disciplina, **direitos humanos**, legalidade, impessoalidade, publicidade, moralidade, eficiência, efetividade, razoabilidade e proporcionalidade, universalidade e participação comunitária.",
+      "PM: ordem pública, **polícia ostensiva**, polícia judiciária militar, trânsito e ambiental.",
+      "CBM: incêndio, **perícia administrativa** (depois da perícia criminal), busca e salvamento, defesa civil, segurança contra incêndio."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Comando, ingresso e quadros"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "Comandante-Geral",
+       "Ativa, último posto, **QOEM**, com **CCEM**; ato do **Governador**; plano de comando em **60 dias**"
+      ],
+      [
+       "Estrutura",
+       "Direção, assessoramento, apoio, execução e **correição** (corregedoria)"
+      ],
+      [
+       "Praças especiais",
+       "Aspirante, **cadete** e aluno-oficial"
+      ],
+      [
+       "Ingresso",
+       "Brasileiro, concurso, **nível superior** (implantação em até 6 anos), **toxicológico**, sem tatuagem ofensiva visível"
+      ],
+      [
+       "QOEM",
+       "Bacharel em **Direito** nas PMs; sem limite de idade no concurso"
+      ],
+      [
+       "QOE / QP",
+       "QOE até **tenente-coronel**; QP até **subtenente**"
+      ],
+      [
+       "Promoção",
+       "Antiguidade e merecimento; bravura, post mortem, inatividade, preterição"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Garantias e vedações"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Livre **porte de arma** com a identidade militar; prisão em unidade **militar ou especial**; **assistência jurídica**.",
+      "Preso só por **ordem judicial escrita** ou em **flagrante**; estabilidade após **3 anos**; permanência mínima de **1 ano** na unidade.",
+      "Vedado **gerenciar** empresa (pode ser cotista ou acionista) e divulgar imagem de **custodiado** sem ordem judicial.",
+      "Candidato: menos de **10 anos**, afastado; mais de 10, **agregado** e, se eleito, reserva na diplomação.",
+      "Datas: **21 de abril** (PMs) e **2 de julho** (CBMs). Revogou a maior parte do **DL 667/1969**."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Subordinação: **Governador**.",
+      "Doze princípios, com **direitos humanos**.",
+      "Ingresso: **nível superior**.",
+      "QOEM: bacharel em **Direito**.",
+      "Comandante: QOEM, com **CCEM**.",
+      "Estabilidade: **3 anos**.",
+      "Prisão: ordem judicial ou flagrante.",
+      "21/4 (PM) e 2/7 (BM)."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI 14.751/2023",
+  "rootSub": "Lei Orgânica Nacional das PMs e CBMs",
+  "left": [
+   {
+    "label": "Natureza",
+    "items": [
+     "Militares e permanentes",
+     "Típicas de Estado",
+     "Subordinadas ao Governador"
+    ]
+   },
+   {
+    "label": "Princípios",
+    "items": [
+     "Hierarquia e disciplina",
+     "Direitos humanos",
+     "Participação comunitária"
+    ]
+   },
+   {
+    "label": "Competências",
+    "items": [
+     "PM: polícia ostensiva",
+     "CBM: incêndio e resgate",
+     "Polícia judiciária militar"
+    ]
+   },
+   {
+    "label": "Comando",
+    "items": [
+     "Oficial do QOEM",
+     "Curso de Estado-Maior",
+     "Plano em 60 dias"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Ingresso",
+    "items": [
+     "Concurso público",
+     "Nível superior",
+     "Exame toxicológico"
+    ]
+   },
+   {
+    "label": "Quadros",
+    "items": [
+     "QOEM: Direito",
+     "QOE até tenente-coronel",
+     "QP até subtenente"
+    ]
+   },
+   {
+    "label": "Garantias",
+    "items": [
+     "Porte de arma",
+     "Estabilidade: 3 anos",
+     "Prisão só judicial"
+    ]
+   },
+   {
+    "label": "Outras regras",
+    "items": [
+     "Candidato: 10 anos",
+     "Vedada a gerência",
+     "Datas: 21/4 e 2/7"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "As polícias militares e os corpos de bombeiros militares subordinam-se aos Governadores dos Estados, do DF e dos Territórios.",
+    "comment": "**Certo.** Art. 7º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A Lei 14.751/2023 não prevê a participação e a interação comunitária entre os princípios das corporações.",
+    "comment": "**Errado.** É o princípio do art. 3º, XII.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Aos corpos de bombeiros militares compete a perícia administrativa de incêndio e explosão.",
+    "comment": "**Certo.** Arts. 2º, § 2º, e 6º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O Comandante-Geral pode ser oficial de qualquer quadro, desde que do último posto.",
+    "comment": "**Errado.** Deve ser do QOEM, com o Curso de Comando e Estado-Maior.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A escolaridade de nível superior é requisito de ingresso nas corporações.",
+    "comment": "**Certo.** Art. 13, IX, com implantação em até seis anos (art. 39).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "As datas nacionais das polícias militares e dos corpos de bombeiros militares são, respectivamente,",
+    "options": [
+     "21 de abril e 2 de julho.",
+     "2 de julho e 21 de abril.",
+     "7 de setembro e 15 de novembro.",
+     "25 de agosto e 21 de abril.",
+     "13 de maio e 2 de julho."
+    ],
+    "comment": "**Gabarito: A.** Art. 35.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "C",
+    "text": "O Quadro de Oficiais Especialistas (QOE), formado por oficiais oriundos das praças, admite promoção até",
+    "options": [
+     "capitão.",
+     "major.",
+     "tenente-coronel.",
+     "coronel.",
+     "primeiro-tenente."
+    ],
+    "comment": "**Gabarito: C.** Art. 15, II.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "É vedado ao militar estadual da ativa",
+    "options": [
+     "ser acionista de sociedade anônima.",
+     "ser cotista de sociedade limitada.",
+     "ser comanditário.",
+     "ter conta em banco.",
+     "participar da gerência de sociedade comercial."
+    ],
+    "comment": "**Gabarito: E.** Art. 19.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "A estrutura básica preferencial das corporações inclui, como órgão de correição,",
+    "options": [
+     "a ouvidoria.",
+     "a corregedoria.",
+     "o conselho comunitário.",
+     "a assessoria jurídica.",
+     "o estado-maior."
+    ],
+    "comment": "**Gabarito: B.** Art. 10, V; as ouvidorias foram vetadas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "O prazo para que o Comandante-Geral apresente o plano de comando, contado da posse, é de até",
+    "options": [
+     "15 dias.",
+     "30 dias.",
+     "45 dias.",
+     "60 dias.",
+     "90 dias."
+    ],
+    "comment": "**Gabarito: D.** Art. 29, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 14.751/2023 e promulgação das partes vetadas (2024).",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}
