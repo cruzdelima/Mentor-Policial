@@ -1,0 +1,322 @@
+{
+ "id": "dpm-penas-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-05"
+ ],
+ "kind": "resumo",
+ "title": "Penas no CPM: espécies e aplicação",
+ "subtitle": "Direito Penal Militar · Parte Geral",
+ "minutes": 25,
+ "pdf": "penal_militar_penas.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Espécies, **limites**, **concurso**, **sursis** e **penas acessórias**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal Militar, o AOCP cobra a **letra do CPM** com a redação da **Lei 14.688/2023**: hipóteses do **art. 9º**, penas e seus limites, prazos de prescrição, idades e as **diferenças em relação ao CP comum**. As alternativas erradas trocam **um número** (8 x 30 dias, 1/3 x metade) ou **a justiça competente**. Súmulas de competência do STJ também aparecem."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.28,
+      0.72
+     ],
+     "rows": [
+      [
+       "Penas principais",
+       "Morte, reclusão, detenção, **prisão** e **impedimento** (suspensão do posto e reforma **revogadas**)"
+      ],
+      [
+       "Morte",
+       "Guerra; **fuzilamento**; **7 dias** após comunicar o Presidente"
+      ],
+      [
+       "Limites",
+       "Reclusão **1 a 30 anos**; detenção **30 dias a 10 anos**"
+      ],
+      [
+       "Prisão",
+       "Conversão da pena **até 2 anos** do **militar**"
+      ],
+      [
+       "Aplicação",
+       "**Trifásica**; fração não fixada: **1/5 a 1/3**"
+      ],
+      [
+       "Reincidência",
+       "Some após **5 anos**; anistiados não contam"
+      ],
+      [
+       "Concurso formal",
+       "**1/6 até metade**; desígnios autônomos: soma"
+      ],
+      [
+       "Continuado",
+       "**1/6 a 2/3**; com violência e vítimas diversas: até o **triplo**"
+      ],
+      [
+       "Unificação",
+       "**30** (reclusão) e **15** (detenção); morte = 30 para cálculo"
+      ],
+      [
+       "Sursis",
+       "Até **2 anos**; prova de **3 a 5** (reclusão) ou **2 a 4** (detenção); não cabe em guerra nem em deserção"
+      ],
+      [
+       "Livramento",
+       "Pena **≥ 2 anos**; **1/2** (primário), **2/3** (reincidente)"
+      ],
+      [
+       "Perda do posto",
+       "Oficial, pena **> 2 anos**, julgado pelo tribunal militar"
+      ],
+      [
+       "Exclusão",
+       "Praça, pena **> 2 anos**"
+      ],
+      [
+       "Inabilitação",
+       "**2 a 20 anos**, se reclusão **> 4 anos** com abuso de poder"
+      ],
+      [
+       "Acessórias",
+       "Execução **imprescritível**; sursis não as alcança"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Morte: **fuzilamento**.",
+      "Reclusão até **30**.",
+      "Detenção até **10**.",
+      "Prisão: pena **≤ 2** do militar.",
+      "Reforma: **não** é mais pena.",
+      "Formal: **1/6 a 1/2**.",
+      "Sursis: sem deserção.",
+      "Posto: pena **> 2**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PENAS NO CPM",
+  "rootSub": "Arts. 55 a 109",
+  "left": [
+   {
+    "label": "Principais",
+    "items": [
+     "Morte e reclusão",
+     "Detenção e prisão",
+     "Impedimento"
+    ]
+   },
+   {
+    "label": "Limites",
+    "items": [
+     "Reclusão: 1 a 30",
+     "Detenção: até 10",
+     "Unificação: 30 e 15"
+    ]
+   },
+   {
+    "label": "Aplicação",
+    "items": [
+     "Sistema trifásico",
+     "Agravantes militares",
+     "Reincidência: 5 anos"
+    ]
+   },
+   {
+    "label": "Concurso",
+    "items": [
+     "Material soma",
+     "Formal: 1/6 a 1/2",
+     "Continuado: até 2/3"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Sursis",
+    "items": [
+     "Pena até 2 anos",
+     "Não em guerra",
+     "Não em deserção"
+    ]
+   },
+   {
+    "label": "Livramento",
+    "items": [
+     "Pena de 2 anos ou mais",
+     "Metade ou 2/3",
+     "Não em guerra"
+    ]
+   },
+   {
+    "label": "Acessórias",
+    "items": [
+     "Perda do posto",
+     "Exclusão da praça",
+     "Inabilitação"
+    ]
+   },
+   {
+    "label": "Efeitos",
+    "items": [
+     "Reparar o dano",
+     "Perda do produto",
+     "Direitos políticos"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "São penas principais do CPM a morte, a reclusão, a detenção, a prisão e o impedimento.",
+    "comment": "**Certo.** Art. 55, com a Lei 14.688/2023.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A suspensão do exercício do posto continua sendo pena principal no CPM.",
+    "comment": "**Errado.** Revogada pela Lei 14.688/2023.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A pena de até dois anos imposta a militar converte-se em prisão, quando não cabível o sursis.",
+    "comment": "**Certo.** Art. 59.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "No concurso formal do CPM, a pena é sempre a soma das penas.",
+    "comment": "**Errado.** Aumento de 1/6 até metade, salvo desígnios autônomos (art. 79-A).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A pena unificada de reclusão não pode ultrapassar trinta anos.",
+    "comment": "**Certo.** Art. 81.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "E",
+    "text": "A pena de morte, no CPM, é executada por",
+    "options": [
+     "enforcamento.",
+     "injeção letal.",
+     "cadeira elétrica.",
+     "decapitação.",
+     "fuzilamento."
+    ],
+    "comment": "**Gabarito: E.** Art. 56.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "O sursis do CPM cabe para pena não superior a",
+    "options": [
+     "2 anos.",
+     "4 anos.",
+     "1 ano.",
+     "3 anos.",
+     "6 meses."
+    ],
+    "comment": "**Gabarito: A.** Art. 84.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "No crime continuado doloso com violência contra vítimas diferentes, a pena pode ser aumentada até",
+    "options": [
+     "a metade.",
+     "o dobro.",
+     "o triplo.",
+     "2/3.",
+     "1/3."
+    ],
+    "comment": "**Gabarito: C.** Art. 80, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "É circunstância atenuante ser o agente",
+    "options": [
+     "reincidente.",
+     "menor de 21 ou maior de 70 anos.",
+     "oficial.",
+     "militar em serviço.",
+     "embriagado voluntariamente."
+    ],
+    "comment": "**Gabarito: B.** Art. 72, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A reforma, como pena principal do CPM,",
+    "options": [
+     "continua vigente.",
+     "foi ampliada.",
+     "aplica-se só a oficiais.",
+     "aplica-se só em guerra.",
+     "foi revogada pela Lei 14.688/2023."
+    ],
+    "comment": "**Gabarito: D.** Art. 55.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Código Penal Militar, arts. 55 a 109.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

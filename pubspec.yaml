@@ -1,7 +1,7 @@
 name: mentor_policial
 description: "Taticum — ciclo básico de estudos para carreiras policiais (Windows e macOS)."
 publish_to: 'none'
-version: 0.13.8+28
+version: 0.13.9+29
 
 environment:
   sdk: ^3.9.0
@@ -125,6 +125,32 @@ flutter:
     - assets/content/institucional_lei_organica_aprofundado/
     - assets/content/institucional_organizacao_cbmpe/
     - assets/content/institucional_organizacao_cbmpe_aprofundado/
+    - assets/content/penal_militar_acao_extincao/
+    - assets/content/penal_militar_acao_extincao_aprofundado/
+    - assets/content/penal_militar_administracao/
+    - assets/content/penal_militar_administracao_aprofundado/
+    - assets/content/penal_militar_aplicacao/
+    - assets/content/penal_militar_aplicacao_aprofundado/
+    - assets/content/penal_militar_autoridade_disciplina/
+    - assets/content/penal_militar_autoridade_disciplina_aprofundado/
+    - assets/content/penal_militar_concurso_agentes/
+    - assets/content/penal_militar_concurso_agentes_aprofundado/
+    - assets/content/penal_militar_crime_militar/
+    - assets/content/penal_militar_crime_militar_aprofundado/
+    - assets/content/penal_militar_guerra/
+    - assets/content/penal_militar_guerra_aprofundado/
+    - assets/content/penal_militar_imputabilidade/
+    - assets/content/penal_militar_imputabilidade_aprofundado/
+    - assets/content/penal_militar_jurisprudencia/
+    - assets/content/penal_militar_jurisprudencia_aprofundado/
+    - assets/content/penal_militar_medidas_seguranca/
+    - assets/content/penal_militar_medidas_seguranca_aprofundado/
+    - assets/content/penal_militar_penas/
+    - assets/content/penal_militar_penas_aprofundado/
+    - assets/content/penal_militar_pessoa_patrimonio/
+    - assets/content/penal_militar_pessoa_patrimonio_aprofundado/
+    - assets/content/penal_militar_servico_dever/
+    - assets/content/penal_militar_servico_dever_aprofundado/
     - assets/content/portugues_acentuacao/
     - assets/content/portugues_acentuacao_aprofundado/
     - assets/content/portugues_classes1/

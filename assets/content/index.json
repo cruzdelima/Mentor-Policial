@@ -1,5 +1,5 @@
 {
- "version": "2026.12.2",
+ "version": "2026.12.3",
  "materials": [
   {
    "id": "lp-ortografia-02",
@@ -2894,6 +2894,500 @@
    "subjectId": "DH",
    "topicIds": [
     "DH-08"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-aplicacao-02",
+   "folder": "penal_militar_aplicacao_aprofundado",
+   "title": "Aplicação da lei penal militar",
+   "subtitle": "Direito Penal Militar · Parte Geral",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-01"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-aplicacao-01",
+   "folder": "penal_militar_aplicacao",
+   "title": "Aplicação da lei penal militar",
+   "subtitle": "Direito Penal Militar · Parte Geral",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-01"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-crime-militar-02",
+   "folder": "penal_militar_crime_militar_aprofundado",
+   "title": "Crime militar: conceito, art. 9º do CPM e classificação",
+   "subtitle": "Direito Penal Militar · Parte Geral",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-02"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-crime-militar-01",
+   "folder": "penal_militar_crime_militar",
+   "title": "Crime militar: conceito, art. 9º do CPM e classificação",
+   "subtitle": "Direito Penal Militar · Parte Geral",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-02"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-imputabilidade-02",
+   "folder": "penal_militar_imputabilidade_aprofundado",
+   "title": "Imputabilidade penal no CPM",
+   "subtitle": "Direito Penal Militar · Parte Geral",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-03"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-imputabilidade-01",
+   "folder": "penal_militar_imputabilidade",
+   "title": "Imputabilidade penal no CPM",
+   "subtitle": "Direito Penal Militar · Parte Geral",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-03"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-concurso-02",
+   "folder": "penal_militar_concurso_agentes_aprofundado",
+   "title": "Concurso de agentes no CPM",
+   "subtitle": "Direito Penal Militar · Parte Geral",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-04"
+   ],
+   "kind": "aprofundado",
+   "minutes": 70,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-concurso-01",
+   "folder": "penal_militar_concurso_agentes",
+   "title": "Concurso de agentes no CPM",
+   "subtitle": "Direito Penal Militar · Parte Geral",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-04"
+   ],
+   "kind": "resumo",
+   "minutes": 15,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-penas-02",
+   "folder": "penal_militar_penas_aprofundado",
+   "title": "Penas no CPM: espécies e aplicação",
+   "subtitle": "Direito Penal Militar · Parte Geral",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-05"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-penas-01",
+   "folder": "penal_militar_penas",
+   "title": "Penas no CPM: espécies e aplicação",
+   "subtitle": "Direito Penal Militar · Parte Geral",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-05"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-medidas-02",
+   "folder": "penal_militar_medidas_seguranca_aprofundado",
+   "title": "Medidas de segurança no CPM",
+   "subtitle": "Direito Penal Militar · Parte Geral",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-06"
+   ],
+   "kind": "aprofundado",
+   "minutes": 60,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-medidas-01",
+   "folder": "penal_militar_medidas_seguranca",
+   "title": "Medidas de segurança no CPM",
+   "subtitle": "Direito Penal Militar · Parte Geral",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-06"
+   ],
+   "kind": "resumo",
+   "minutes": 15,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-acao-extincao-02",
+   "folder": "penal_militar_acao_extincao_aprofundado",
+   "title": "Ação penal e extinção da punibilidade no CPM",
+   "subtitle": "Direito Penal Militar · Parte Geral",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-07"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-acao-extincao-01",
+   "folder": "penal_militar_acao_extincao",
+   "title": "Ação penal e extinção da punibilidade no CPM",
+   "subtitle": "Direito Penal Militar · Parte Geral",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-07"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-autoridade-02",
+   "folder": "penal_militar_autoridade_disciplina_aprofundado",
+   "title": "Crimes contra a autoridade e a disciplina militar",
+   "subtitle": "Direito Penal Militar · Parte Especial",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-08"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-autoridade-01",
+   "folder": "penal_militar_autoridade_disciplina",
+   "title": "Crimes contra a autoridade e a disciplina militar",
+   "subtitle": "Direito Penal Militar · Parte Especial",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-08"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-servico-02",
+   "folder": "penal_militar_servico_dever_aprofundado",
+   "title": "Crimes contra o serviço e o dever militar",
+   "subtitle": "Direito Penal Militar · Parte Especial",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-09"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-servico-01",
+   "folder": "penal_militar_servico_dever",
+   "title": "Crimes contra o serviço e o dever militar",
+   "subtitle": "Direito Penal Militar · Parte Especial",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-09"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-pessoa-patrimonio-02",
+   "folder": "penal_militar_pessoa_patrimonio_aprofundado",
+   "title": "Crimes contra a pessoa e o patrimônio no CPM",
+   "subtitle": "Direito Penal Militar · Parte Especial",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-10"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-pessoa-patrimonio-01",
+   "folder": "penal_militar_pessoa_patrimonio",
+   "title": "Crimes contra a pessoa e o patrimônio no CPM",
+   "subtitle": "Direito Penal Militar · Parte Especial",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-10"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-administracao-02",
+   "folder": "penal_militar_administracao_aprofundado",
+   "title": "Crimes contra a Administração Militar",
+   "subtitle": "Direito Penal Militar · Parte Especial",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-11"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-administracao-01",
+   "folder": "penal_militar_administracao",
+   "title": "Crimes contra a Administração Militar",
+   "subtitle": "Direito Penal Militar · Parte Especial",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-11"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-guerra-02",
+   "folder": "penal_militar_guerra_aprofundado",
+   "title": "Crimes militares em tempo de guerra",
+   "subtitle": "Direito Penal Militar · Parte Especial",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-12"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-guerra-01",
+   "folder": "penal_militar_guerra",
+   "title": "Crimes militares em tempo de guerra",
+   "subtitle": "Direito Penal Militar · Parte Especial",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-12"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-jurisprudencia-02",
+   "folder": "penal_militar_jurisprudencia_aprofundado",
+   "title": "Súmulas e jurisprudência no Direito Penal Militar",
+   "subtitle": "Direito Penal Militar · Jurisprudência",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-13"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpm-jurisprudencia-01",
+   "folder": "penal_militar_jurisprudencia",
+   "title": "Súmulas e jurisprudência no Direito Penal Militar",
+   "subtitle": "Direito Penal Militar · Jurisprudência",
+   "subjectId": "DPM",
+   "topicIds": [
+    "DPM-13"
    ],
    "kind": "resumo",
    "minutes": 20,

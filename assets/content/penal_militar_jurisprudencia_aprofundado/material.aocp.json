@@ -1,0 +1,428 @@
+{
+ "id": "dpm-jurisprudencia-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-13"
+ ],
+ "kind": "aprofundado",
+ "title": "Súmulas e jurisprudência no Direito Penal Militar",
+ "subtitle": "Direito Penal Militar · Jurisprudência",
+ "minutes": 90,
+ "pdf": "penal_militar_jurisprudencia_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "As súmulas de Penal Militar cobradas em prova são quase todas de **competência**. Grave **quem julga o quê**: Justiça **Militar estadual** só julga **militares estaduais**; o **civil** vai sempre para a Justiça **comum**; e o crime doloso contra a vida de **civil** vai para o **júri**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal Militar, o AOCP cobra a **letra do CPM** com a redação da **Lei 14.688/2023**: hipóteses do **art. 9º**, penas e seus limites, prazos de prescrição, idades e as **diferenças em relação ao CP comum**. As alternativas erradas trocam **um número** (8 x 30 dias, 1/3 x metade) ou **a justiça competente**. Súmulas de competência do STJ também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Competência da Justiça Militar estadual"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "CF, art. 125, §§ 4º e 5º",
+     "text": "Compete à **Justiça Militar estadual** processar e julgar os **militares dos Estados** nos **crimes militares** definidos em lei e as **ações judiciais contra atos disciplinares** militares, **ressalvada a competência do júri** quando a vítima for **civil**. O **juiz de direito** do juízo militar julga **singularmente** os crimes militares cometidos **contra civis** e as ações contra atos disciplinares; o **Conselho de Justiça**, sob a presidência do juiz de direito, julga os **demais** crimes militares."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situação",
+      "Justiça competente"
+     ],
+     "widths": [
+      0.55,
+      0.45
+     ],
+     "rows": [
+      [
+       "PM comete crime militar contra outro PM",
+       "**Justiça Militar estadual** (Conselho de Justiça)"
+      ],
+      [
+       "PM comete crime militar contra **civil** (exceto doloso contra a vida)",
+       "**Justiça Militar estadual** (juiz de direito, **singularmente**)"
+      ],
+      [
+       "PM comete **crime doloso contra a vida** de **civil**",
+       "**Tribunal do Júri** (Justiça comum)"
+      ],
+      [
+       "**Civil** comete crime contra instituição militar **estadual**",
+       "**Justiça comum estadual**: a JME **nunca** julga civil"
+      ],
+      [
+       "**Civil** comete crime militar contra as **Forças Armadas**",
+       "**Justiça Militar da União**, que pode julgar civis (CF, art. 124)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Súmulas do STJ"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Súmula",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.18,
+      0.82
+     ],
+     "rows": [
+      [
+       "**6**",
+       "Compete à Justiça **comum estadual** julgar delito de **trânsito** com **viatura** da PM, **salvo** se **autor e vítima** forem policiais militares **em atividade**"
+      ],
+      [
+       "**53**",
+       "Compete à Justiça **comum estadual** julgar **civil** acusado de crime contra **instituições militares estaduais**"
+      ],
+      [
+       "**75**",
+       "Compete à Justiça **comum estadual** julgar o PM por **promover ou facilitar a fuga** de preso de **estabelecimento penal**"
+      ],
+      [
+       "**78**",
+       "Compete à **Justiça Militar** julgar policial de corporação estadual, **ainda que** o delito tenha sido praticado **em outra unidade federativa**"
+      ],
+      [
+       "**90**",
+       "Compete à Justiça **Militar** estadual julgar o PM pelo **crime militar**, e à **comum** pelo **crime comum simultâneo**: **não há unidade** de processo"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Súmulas superadas",
+     "text": "A **Súmula 47** do STJ (crime de militar contra civil com **arma da corporação**, mesmo de folga) foi **superada** pela Lei 9.299/1996, que revogou essa hipótese do art. 9º. A **Súmula 172** do STJ (abuso de autoridade é sempre da Justiça **comum**) perdeu aplicação depois da **Lei 13.491/2017**: o abuso de autoridade praticado por militar **em serviço** passou a ser crime militar **por extensão**."
+    },
+    {
+     "t": "h2",
+     "text": "3. Súmulas do STF"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Súmula Vinculante 36**: compete à **Justiça Federal comum** julgar **civil** denunciado por falsificação e uso de **CIR** (Caderneta de Inscrição e Registro) ou **CHA** (Carteira de Habilitação de Amador), ainda que expedidas pela **Marinha**.",
+      "**Súmula 694**: **não cabe habeas corpus** contra a imposição da pena de **exclusão** de militar ou de **perda de patente** ou de função pública.",
+      "**CF, art. 142, § 2º**: não cabe habeas corpus em relação a **punições disciplinares** militares. O STF admite o HC para examinar os **pressupostos de legalidade** (hierarquia, poder disciplinar, ato ligado à função e pena cabível), mas **não o mérito** da punição."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Lei 13.491/2017"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Ampliou o conceito de crime militar: além dos crimes do CPM, passaram a ser crimes militares os previstos na **legislação penal comum**, quando praticados nas situações do art. 9º, II (**crimes militares por extensão**).",
+      "Por ter natureza **processual** quanto à **competência**, o **STJ** entende que a lei tem **aplicação imediata** aos processos em curso por fatos anteriores, que devem ser remetidos à Justiça Militar, desde que ainda não sentenciados.",
+      "Nos crimes por extensão, aplica-se a **pena** prevista na lei comum de origem; o que muda é a **natureza militar** do crime e a **competência**.",
+      "Crime doloso contra a vida de **civil** praticado por **militar estadual** continua com o **júri**. A lei levou à Justiça Militar da **União** apenas os casos de militares das **Forças Armadas** em missões específicas."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Julgados do STF mais cobrados"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Entendimento"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Insignificância e drogas**",
+       "**Não se aplica** à posse de pequena quantidade de droga em **local militar** (Plenário, HC 103.684)"
+      ],
+      [
+       "**Lei 9.099/1995**",
+       "O art. **90-A** (a lei não se aplica no âmbito da Justiça Militar) é **constitucional**: sem transação penal nem suspensão condicional do processo"
+      ],
+      [
+       "**Desacato a militar**",
+       "O art. **299** do CPM é compatível com a **CF** e com a **Convenção Americana** (2ª Turma, HC 141.949, 2018)"
+      ],
+      [
+       "**Art. 235 do CPM**",
+       "Não foram **recepcionadas** as expressões **pederastia ou outro** e **homossexual ou não**; o tipo de **ato libidinoso** em lugar militar **subsiste** (ADPF 291, 2015)"
+      ],
+      [
+       "**Prisão disciplinar**",
+       "A Lei federal **13.967/2019**, que extinguia a prisão disciplinar nas PMs e nos CBMs, foi declarada **inconstitucional** por **vício de iniciativa** (ADI 6.595, 2022)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Compare cada número com o CPM **atual**: a Lei 14.688/2023 revogou penas (reforma, suspensão do posto) e mudou regras (menoridade, concurso formal, sistema trifásico).",
+      "Nas questões de **competência**, pergunte: o réu é **civil** ou **militar estadual**? A vítima de crime doloso contra a vida é **civil**? Isso resolve a maioria das alternativas.",
+      "Desconfie de alternativas que aplicam ao CPM institutos do CP comum que ele **não tem**: ação privada exclusiva, perdão do ofendido, Lei 9.099/1995 e insignificância para drogas.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Civil** nunca é julgado pela **Justiça Militar estadual** (Súmula 53).",
+      "**Viatura** em acidente de trânsito: Justiça **comum**, salvo **autor e vítima** PMs em atividade (Súmula 6).",
+      "**Fuga de preso** de estabelecimento penal: Justiça **comum** (Súmula 75).",
+      "**Crime em outro Estado**: Justiça Militar da **corporação** (Súmula 78).",
+      "**Crime militar + crime comum**: processos **separados** (Súmula 90).",
+      "**Sem Lei 9.099** e **sem insignificância** para drogas na Justiça Militar."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A Justiça Militar estadual não tem competência para julgar civis.",
+    "comment": "**Certo.** CF, art. 125, § 4º; Súmula 53 do STJ.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O crime doloso contra a vida de civil praticado por policial militar em serviço é julgado pela Justiça Militar estadual.",
+    "comment": "**Errado.** É do Tribunal do Júri (CF, art. 125, § 4º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O juiz de direito do juízo militar julga singularmente os crimes militares cometidos contra civis.",
+    "comment": "**Certo.** CF, art. 125, § 5º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As ações judiciais contra atos disciplinares militares são julgadas pela Justiça comum.",
+    "comment": "**Errado.** São da Justiça Militar estadual (CF, art. 125, § 4º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A Justiça Militar da União pode julgar civis que pratiquem crimes militares.",
+    "comment": "**Certo.** CF, art. 124.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Acidente de trânsito com viatura da PM é sempre julgado pela Justiça Militar estadual.",
+    "comment": "**Errado.** Em regra é da Justiça comum, salvo autor e vítima PMs em atividade (Súmula 6).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Compete à Justiça comum estadual julgar civil acusado de crime contra instituição militar estadual.",
+    "comment": "**Certo.** Súmula 53 do STJ.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O policial militar que facilita a fuga de preso de estabelecimento penal é julgado pela Justiça Militar.",
+    "comment": "**Errado.** Justiça comum estadual (Súmula 75).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O PM que comete crime militar em outra unidade da Federação é julgado pela Justiça Militar de sua corporação.",
+    "comment": "**Certo.** Súmula 78 do STJ.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Havendo crime militar e crime comum simultâneos, ambos são julgados pela Justiça Militar, pela conexão.",
+    "comment": "**Errado.** Processos separados (Súmula 90).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "Segundo a CF, a Justiça Militar estadual julga",
+    "options": [
+     "militares e civis nos crimes militares.",
+     "apenas oficiais.",
+     "os militares dos Estados nos crimes militares e as ações judiciais contra atos disciplinares militares.",
+     "todos os crimes cometidos por militares.",
+     "os crimes dolosos contra a vida de civis."
+    ],
+    "comment": "**Gabarito: C.** CF, art. 125, § 4º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "O crime doloso contra a vida de civil praticado por policial militar é julgado pelo",
+    "options": [
+     "Tribunal do Júri.",
+     "Conselho Permanente de Justiça.",
+     "juiz de direito do juízo militar.",
+     "Tribunal de Justiça Militar.",
+     "STM."
+    ],
+    "comment": "**Gabarito: A.** CF, art. 125, § 4º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "Segundo a Súmula 6 do STJ, o delito de trânsito com viatura da PM é julgado pela Justiça comum estadual,",
+    "options": [
+     "em qualquer caso.",
+     "salvo se a vítima for civil.",
+     "salvo se o autor estiver de folga.",
+     "salvo se houver morte.",
+     "salvo se autor e vítima forem policiais militares em situação de atividade."
+    ],
+    "comment": "**Gabarito: E.** Súmula 6 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "D",
+    "text": "Segundo a Súmula 75 do STJ, o policial militar que promove ou facilita a fuga de preso de estabelecimento penal é julgado",
+    "options": [
+     "pela Justiça Militar estadual.",
+     "pelo Conselho de Justiça.",
+     "pela Justiça Federal.",
+     "pelo STM.",
+     "pela Justiça comum estadual."
+    ],
+    "comment": "**Gabarito: D.** Súmula 75 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "B",
+    "text": "Segundo a Súmula 90 do STJ, praticados crime militar e crime comum simultâneos,",
+    "options": [
+     "ambos são julgados pela Justiça Militar.",
+     "a Justiça Militar julga o crime militar e a comum, o crime comum.",
+     "ambos vão à Justiça comum.",
+     "prevalece a justiça do crime mais grave.",
+     "o júri julga ambos."
+    ],
+    "comment": "**Gabarito: B.** Súmula 90 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "C",
+    "text": "Após a Lei 13.491/2017, o abuso de autoridade praticado por militar em serviço",
+    "options": [
+     "continua sempre na Justiça comum.",
+     "é atípico.",
+     "passou a ser crime militar por extensão, e a Súmula 172 do STJ perdeu aplicação.",
+     "é infração disciplinar.",
+     "só é julgado pelo STF."
+    ],
+    "comment": "**Gabarito: C.** Lei 13.491/2017.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "A Súmula Vinculante 36 atribui à Justiça Federal comum o julgamento de civil denunciado por falsificação e uso de",
+    "options": [
+     "CIR ou CHA expedidas pela Marinha.",
+     "carteira funcional de PM.",
+     "documento de identidade militar estadual.",
+     "certificado de reservista.",
+     "carteira de habilitação de trânsito."
+    ],
+    "comment": "**Gabarito: A.** SV 36.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "Segundo a Súmula 694 do STF,",
+    "options": [
+     "cabe HC contra perda de patente.",
+     "cabe HC contra punição disciplinar em qualquer caso.",
+     "a JME pode julgar civis.",
+     "o júri julga crimes militares.",
+     "não cabe habeas corpus contra a pena de exclusão de militar ou de perda de patente ou de função pública."
+    ],
+    "comment": "**Gabarito: E.** Súmula 694 do STF.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "D",
+    "text": "Quanto à Lei 9.099/1995 na Justiça Militar, o STF entende que",
+    "options": [
+     "aplica-se integralmente.",
+     "aplica-se só aos civis.",
+     "o art. 90-A é inconstitucional.",
+     "cabe transação, mas não suspensão do processo.",
+     "o art. 90-A, que afasta a lei na Justiça Militar, é constitucional."
+    ],
+    "comment": "**Gabarito: D.** Lei 9.099/1995, art. 90-A.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "B",
+    "text": "No julgamento da ADPF 291, o STF",
+    "options": [
+     "declarou não recepcionado todo o art. 235 do CPM.",
+     "declarou não recepcionadas as expressões pederastia ou outro e homossexual ou não, mantendo o tipo.",
+     "confirmou integralmente o art. 235.",
+     "transformou o crime em infração disciplinar.",
+     "aplicou interpretação conforme ao art. 290."
+    ],
+    "comment": "**Gabarito: B.** ADPF 291 (2015).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CF, arts. 124, 125 e 142; Súmulas 6, 47, 53, 75, 78, 90 e 172 do STJ; SV 36 e Súmula 694 do STF; Lei 13.491/2017; STF: HC 103.684, HC 141.949, ADPF 291 e ADI 6.595.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

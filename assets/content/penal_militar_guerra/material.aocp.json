@@ -1,0 +1,310 @@
+{
+ "id": "dpm-guerra-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-12"
+ ],
+ "kind": "resumo",
+ "title": "Crimes militares em tempo de guerra",
+ "subtitle": "Direito Penal Militar · Parte Especial",
+ "minutes": 20,
+ "pdf": "penal_militar_guerra.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "A **lógica geral** do tempo de guerra e as regras da **pena de morte**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal Militar, o AOCP cobra a **letra do CPM** com a redação da **Lei 14.688/2023**: hipóteses do **art. 9º**, penas e seus limites, prazos de prescrição, idades e as **diferenças em relação ao CP comum**. As alternativas erradas trocam **um número** (8 x 30 dias, 1/3 x metade) ou **a justiça competente**. Súmulas de competência do STJ também aparecem."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "Início (art. 15)",
+       "**Declaração ou reconhecimento** do estado de guerra, ou decreto de **mobilização** que o inclua"
+      ],
+      [
+       "Fim (art. 15)",
+       "Quando ordenada a **cessação das hostilidades**"
+      ],
+      [
+       "Penas de paz (art. 20)",
+       "Aplicadas com **aumento de 1/3**, salvo disposição especial"
+      ],
+      [
+       "Pena de morte",
+       "Só em **guerra declarada** (CF, art. 5º, XLVII, a)"
+      ],
+      [
+       "Execução (arts. 56 e 57)",
+       "**Fuzilamento**; **7 dias** após comunicar o **Presidente**; imediata em **zona de operações** se a disciplina exigir"
+      ],
+      [
+       "Benefícios",
+       "**Sem sursis** e **sem livramento condicional**"
+      ],
+      [
+       "Escala",
+       "**Morte**, grau máximo; **reclusão de 20 anos**, grau mínimo"
+      ],
+      [
+       "Traição (355)",
+       "Brasileiro que **toma armas** contra o Brasil: morte / 20"
+      ],
+      [
+       "Cobardia (363 e 364)",
+       "Simples **2 a 8 anos**; qualificada **morte / 20**"
+      ],
+      [
+       "Deserção (392)",
+       "Em **presença do inimigo**: morte / 20"
+      ],
+      [
+       "Motim (368)",
+       "Cabeças **morte / 15**; demais **10 a 30**"
+      ],
+      [
+       "Furto e roubo (404 e 405)",
+       "Em zona de operações: **dobro** da pena de paz"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Início: **declaração** de guerra.",
+      "Fim: **cessação das hostilidades**.",
+      "Penas de paz: **+ 1/3**.",
+      "Morte: **guerra declarada**.",
+      "**Fuzilamento**.",
+      "Espera de **7 dias**.",
+      "Sem **sursis** nem **livramento**.",
+      "Grau mínimo: **20 anos**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "TEMPO DE GUERRA",
+  "rootSub": "CPM, arts. 15, 20 e 355 a 408",
+  "left": [
+   {
+    "label": "Tempo",
+    "items": [
+     "Declaração",
+     "Mobilização",
+     "Fim das hostilidades"
+    ]
+   },
+   {
+    "label": "Penas",
+    "items": [
+     "Paz mais 1/3",
+     "Sem sursis",
+     "Sem livramento"
+    ]
+   },
+   {
+    "label": "Morte",
+    "items": [
+     "Guerra declarada",
+     "Fuzilamento",
+     "Espera de 7 dias"
+    ]
+   },
+   {
+    "label": "Pátria",
+    "items": [
+     "Traição",
+     "Favor ao inimigo",
+     "Espionagem"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Dever",
+    "items": [
+     "Cobardia 2 a 8",
+     "Qualificada: morte",
+     "Fuga do inimigo"
+    ]
+   },
+   {
+    "label": "Deserção",
+    "items": [
+     "Presença do inimigo",
+     "Morte, grau máximo",
+     "20, grau mínimo"
+    ]
+   },
+   {
+    "label": "Tropa",
+    "items": [
+     "Motim: cabeças",
+     "Incitamento",
+     "Presença do inimigo"
+    ]
+   },
+   {
+    "label": "Zona",
+    "items": [
+     "Furto em dobro",
+     "Roubo em dobro",
+     "Saque: morte"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O tempo de guerra termina quando ordenada a cessação das hostilidades.",
+    "comment": "**Certo.** Art. 15.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Em tempo de guerra, as penas de paz são aplicadas em dobro, como regra geral.",
+    "comment": "**Errado.** Com aumento de 1/3 (art. 20).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A pena de morte só é admitida em caso de guerra declarada.",
+    "comment": "**Certo.** CF, art. 5º, XLVII, a.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A pena de morte no CPM é executada por enforcamento.",
+    "comment": "**Errado.** Por fuzilamento (art. 56).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A sentença de morte, em regra, só é executada sete dias após a comunicação ao Presidente da República.",
+    "comment": "**Certo.** Art. 57.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "Em tempo de guerra, as penas cominadas para o tempo de paz são aplicadas, salvo disposição especial,",
+    "options": [
+     "em dobro.",
+     "sem alteração.",
+     "com aumento de um terço.",
+     "com aumento da metade.",
+     "reduzidas."
+    ],
+    "comment": "**Gabarito: C.** Art. 20.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "A pena de morte, no CPM, é executada por",
+    "options": [
+     "enforcamento.",
+     "injeção letal.",
+     "cadeira elétrica.",
+     "decapitação.",
+     "fuzilamento."
+    ],
+    "comment": "**Gabarito: E.** Art. 56.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "A deserção em presença do inimigo é punida com",
+    "options": [
+     "morte, grau máximo; reclusão de 20 anos, grau mínimo.",
+     "detenção de 6 meses a 2 anos.",
+     "reclusão de 2 a 8 anos.",
+     "impedimento.",
+     "reclusão até 4 anos."
+    ],
+    "comment": "**Gabarito: A.** Art. 392.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "D",
+    "text": "A cobardia qualificada consiste em, por temor, em presença do inimigo,",
+    "options": [
+     "dormir em serviço.",
+     "desertar.",
+     "abandonar o posto.",
+     "criticar o comandante.",
+     "provocar a debandada da tropa ou causar alarme para gerar confusão."
+    ],
+    "comment": "**Gabarito: D.** Art. 364.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "Tomar armas o brasileiro contra o Brasil configura",
+    "options": [
+     "espionagem.",
+     "traição.",
+     "motim.",
+     "cobardia.",
+     "incitamento."
+    ],
+    "comment": "**Gabarito: B.** Art. 355.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Código Penal Militar, arts. 15, 20, 56, 57 e 355 a 408; CF, art. 5º, XLVII, a.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

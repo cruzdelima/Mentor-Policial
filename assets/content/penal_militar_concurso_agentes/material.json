@@ -1,0 +1,210 @@
+{
+ "id": "dpm-concurso-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-04"
+ ],
+ "kind": "resumo",
+ "title": "Concurso de agentes no CPM",
+ "subtitle": "Direito Penal Militar · Parte Geral",
+ "minutes": 15,
+ "pdf": "penal_militar_concurso_agentes.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Monismo, **comunicabilidade**, **cabeças** e a **conspiração**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Quem concorre **de qualquer modo** incide nas penas do crime (**monista**); punibilidade **independente**, pela própria culpabilidade.",
+      "Condições pessoais **não se comunicam**, salvo **elementares** (a condição de militar, quando elementar, comunica-se).",
+      "**Agrava**: quem promove, organiza ou dirige; quem **coage**; quem instiga **subordinado** ou **não punível**; quem age por **paga**.",
+      "**Atenua**: participação de **somenos importância**.",
+      "**Cabeças** (autoria coletiva necessária): dirigem, provocam, instigam ou excitam. Com inferiores e **oficiais**, os **oficiais** são cabeças, e também os inferiores em **função de oficial**.",
+      "Motim e revolta: pena **+ 1/3** para os cabeças; em guerra, cabeças sujeitos à **pena de morte**.",
+      "**Ajuste**, instigação e auxílio: **impunes** se o crime não for ao menos **tentado** (art. 54), **salvo** disposição em contrário.",
+      "**Conspiração** (art. 152): concertar motim ou revolta já é crime (**3 a 5 anos**); quem **denuncia** antes da execução é **isento**."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Teoria **monista**.",
+      "Culpabilidade **individual**.",
+      "Elementar **comunica**.",
+      "Coagir e organizar **agravam**.",
+      "Somenos: **atenua**.",
+      "Oficiais são **cabeças**.",
+      "Ajuste sem tentativa: **impune**.",
+      "Conspiração: **exceção**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CONCURSO DE AGENTES",
+  "rootSub": "CPM, arts. 53 e 54",
+  "left": [
+   {
+    "label": "Regra",
+    "items": [
+     "Teoria monista",
+     "Qualquer modo",
+     "Culpabilidade própria"
+    ]
+   },
+   {
+    "label": "Comunicação",
+    "items": [
+     "Pessoais não",
+     "Elementares sim",
+     "Militar como elementar"
+    ]
+   },
+   {
+    "label": "Agravação",
+    "items": [
+     "Organizar e dirigir",
+     "Coagir",
+     "Paga ou promessa"
+    ]
+   },
+   {
+    "label": "Atenuação",
+    "items": [
+     "Somenos importância",
+     "Ordem não manifesta",
+     "Coação resistível"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Cabeças",
+    "items": [
+     "Dirigem e instigam",
+     "Oficiais com inferiores",
+     "Função de oficial"
+    ]
+   },
+   {
+    "label": "Coletivos",
+    "items": [
+     "Motim",
+     "Revolta",
+     "Conspiração"
+    ]
+   },
+   {
+    "label": "Ajuste",
+    "items": [
+     "Impune sem tentativa",
+     "Salvo exceção legal",
+     "Art. 54"
+    ]
+   },
+   {
+    "label": "Conspiração",
+    "items": [
+     "Três a cinco anos",
+     "Denúncia isenta",
+     "Antes da execução"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No CPM, a punibilidade de cada concorrente é determinada segundo sua própria culpabilidade.",
+    "comment": "**Certo.** Art. 53, § 1º."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As circunstâncias pessoais comunicam-se sempre a todos os concorrentes.",
+    "comment": "**Errado.** Só as elementares (art. 53, § 1º)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Tem a pena agravada quem dirige a atividade dos demais agentes.",
+    "comment": "**Certo.** Art. 53, § 2º, I."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "No crime cometido por inferiores e oficiais, os oficiais nunca são considerados cabeças.",
+    "comment": "**Errado.** São considerados cabeças (art. 53, § 5º)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O ajuste não é punível se o crime não chega a ser tentado, salvo disposição em contrário.",
+    "comment": "**Certo.** Art. 54."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A conspiração para motim só é punida se o motim chegar a ser tentado.",
+    "comment": "**Errado.** É crime autônomo (art. 152)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "É isento de pena quem denuncia a conspiração antes da execução do crime.",
+    "comment": "**Certo.** Art. 152, parágrafo único."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A participação de somenos importância é causa de aumento de pena.",
+    "comment": "**Errado.** É causa de atenuação (art. 53, § 3º)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O motim é crime de autoria coletiva necessária.",
+    "comment": "**Certo.** Art. 149."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Quem instiga subordinado a cometer crime tem a pena atenuada.",
+    "comment": "**Errado.** Tem a pena agravada (art. 53, § 2º, III)."
+   }
+  ]
+ },
+ "sources": [
+  "Código Penal Militar, arts. 53, 54 e 152.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

@@ -1,0 +1,392 @@
+{
+ "id": "dpm-crime-militar-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-02"
+ ],
+ "kind": "aprofundado",
+ "title": "Crime militar: conceito, art. 9º do CPM e classificação",
+ "subtitle": "Direito Penal Militar · Parte Geral",
+ "minutes": 110,
+ "pdf": "penal_militar_crime_militar_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É o tópico **mais cobrado** de Penal Militar. O Brasil adota o critério **ratione legis**: crime militar é o que a **lei** diz que é, pelas hipóteses do **art. 9º** (paz) e do **art. 10** (guerra). Depois da **Lei 13.491/2017**, também os crimes da **legislação penal comum** podem ser militares (**crimes militares por extensão**). A **Lei 14.688/2023** trocou “em situação de atividade” por “**da ativa**” e excluiu o assemelhado. Decore cada alínea."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceito e classificação"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Conceito",
+      "Exemplos"
+     ],
+     "widths": [
+      0.24,
+      0.46,
+      0.3
+     ],
+     "rows": [
+      [
+       "**Propriamente militar**",
+       "Só pode ser praticado por **militar**; não tem correspondente na lei penal comum e ofende diretamente o dever ou a disciplina militar",
+       "Deserção, dormir em serviço, abandono de posto, motim, recusa de obediência"
+      ],
+      [
+       "**Impropriamente militar**",
+       "Tem **igual definição** na lei comum, mas se torna militar pelas circunstâncias do **art. 9º**; pode ser praticado por qualquer pessoa",
+       "Homicídio, lesão, furto, roubo, peculato"
+      ],
+      [
+       "**Por extensão** (Lei 13.491/2017)",
+       "Previsto **apenas na legislação penal comum ou especial**, mas praticado nas hipóteses do art. 9º, II",
+       "Tortura, abuso de autoridade, crimes da Lei de Licitações, quando presentes as hipóteses do art. 9º, II"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A **insubmissão** (art. 183) é apontada como crime militar **próprio praticado por civil** (o convocado ainda não incorporado).",
+      "**Prisão sem flagrante**: ninguém será preso senão em flagrante ou por ordem escrita e fundamentada da autoridade judiciária, **salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei** (CF, art. 5º, LXI).",
+      "**Reincidência**: para o Código Penal comum, **não** se consideram os crimes **militares próprios** (CP, art. 64, II)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Art. 9º, I e II: crimes militares em tempo de paz"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 9º, I",
+     "text": "São crimes militares, em tempo de paz, os crimes de que trata o CPM, quando definidos **de modo diverso na lei penal comum**, ou **nela não previstos**, **qualquer que seja o agente**, salvo disposição especial. Aqui estão, em regra, os crimes **propriamente militares** e os que só o CPM descreve."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Art. 9º, II",
+      "Crimes do CPM **e os da legislação penal**, quando praticados:"
+     ],
+     "widths": [
+      0.12,
+      0.88
+     ],
+     "rows": [
+      [
+       "**a)**",
+       "por **militar da ativa** contra **militar na mesma situação** (redação da Lei 14.688/2023)"
+      ],
+      [
+       "**b)**",
+       "por **militar da ativa**, em **lugar sujeito à administração militar**, contra **militar da reserva, reformado ou civil**"
+      ],
+      [
+       "**c)**",
+       "por **militar em serviço** ou atuando **em razão da função**, em **comissão de natureza militar** ou em **formatura**, **ainda que fora** do lugar sujeito à administração militar, contra militar da reserva, reformado ou civil"
+      ],
+      [
+       "**d)**",
+       "por **militar**, durante o período de **manobras ou exercício**, contra militar da reserva, reformado ou civil"
+      ],
+      [
+       "**e)**",
+       "por **militar da ativa** contra o **patrimônio sob a administração militar** ou a **ordem administrativa militar**"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "A antiga alínea “f” (crime com **arma da corporação**, mesmo fora de serviço) foi **revogada pela Lei 9.299/1996**; por isso a Súmula 47 do STJ ficou superada."
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: militares de folga",
+     "text": "Pela letra da alínea “a”, basta que autor e vítima sejam **militares da ativa**. Em alguns julgados, porém, o STF e o STJ afastaram a natureza militar quando ambos estavam de **folga**, **fora** de local militar e o fato **não tinha relação** com a função. Em prova objetiva, siga a **letra da lei**, salvo se o item pedir a jurisprudência."
+    },
+    {
+     "t": "h2",
+     "text": "3. Art. 9º, III: civis e inativos"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 9º, III",
+     "text": "Os crimes praticados por **militar da reserva, reformado ou civil** contra as **instituições militares**, considerando-se como tais os dos incisos I e II, nos seguintes casos: **a)** contra o **patrimônio sob a administração militar** ou contra a **ordem administrativa militar**; **b)** em **lugar sujeito à administração militar**, contra **militar da ativa** ou contra **servidor** de instituição militar ou da Justiça Militar, no exercício de função inerente ao cargo; **c)** contra militar em **formatura**, ou durante o período de **prontidão, vigilância, observação, exploração, exercício, acampamento, acantonamento ou manobras**; **d)** **ainda que fora** do lugar sujeito à administração militar, contra militar em **função de natureza militar** ou no desempenho de serviço de **vigilância, garantia e preservação da ordem pública**, administrativa ou judiciária, quando **legalmente requisitado** para aquele fim, ou em obediência a determinação legal superior."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O civil pode, portanto, praticar crime militar **federal** (contra as Forças Armadas), julgado pela **Justiça Militar da União**.",
+      "O civil **não** é julgado pela **Justiça Militar estadual**: se atenta contra instituição militar estadual, responde perante a **Justiça comum** (Súmula 53 do STJ; CF, art. 125, § 4º)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Júri e Forças Armadas (§§ 1º e 2º)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Hipótese",
+      "Competência"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Crime **doloso contra a vida** praticado por **militar estadual** contra **civil**",
+       "**Tribunal do Júri** (art. 9º, § 1º; CF, art. 125, § 4º)"
+      ],
+      [
+       "Doloso contra a vida de civil praticado por militar das **Forças Armadas**, no contexto de atribuições fixadas pelo **Presidente** ou pelo **Ministro da Defesa**, de ação que envolva a **segurança de instituição militar** ou de **missão militar**, ou de atividade de natureza militar, **operação de paz**, **GLO** ou atribuição subsidiária",
+       "**Justiça Militar da União** (art. 9º, § 2º)"
+      ],
+      [
+       "Doloso contra a vida de **militar** praticado por militar (ambos da ativa)",
+       "**Justiça Militar** (não é crime contra civil)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O crime doloso contra a vida de civil cometido por militar estadual **continua sendo crime militar**; apenas a **competência** é do júri, por força da Constituição.",
+      "O § 2º remete a leis como o **Código Brasileiro de Aeronáutica**, a **LC 97/1999**, o **CPPM** e o **Código Eleitoral**.",
+      "O § 3º, incluído pela Lei 14.688/2023, foi **vetado**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Competência das Justiças Militares e tempo de guerra"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Justiça Militar da União (CF, art. 124)",
+      "Justiça Militar estadual (CF, art. 125, §§ 3º a 5º)"
+     ],
+     "widths": [
+      0.18,
+      0.41,
+      0.41
+     ],
+     "rows": [
+      [
+       "Quem julga",
+       "Crimes militares definidos em lei, praticados por **qualquer pessoa** (militar ou **civil**)",
+       "Somente **militares dos Estados** (PM e BM) nos crimes militares"
+      ],
+      [
+       "Civil",
+       "**Pode** ser julgado",
+       "**Não** pode ser julgado"
+      ],
+      [
+       "Atos disciplinares",
+       "Não julga ações contra punições disciplinares",
+       "Julga **ações judiciais contra atos disciplinares** militares"
+      ],
+      [
+       "Órgão",
+       "Conselhos de Justiça e juiz federal da Justiça Militar; **STM** em 2º grau",
+       "**Juiz de direito**, singularmente, nos crimes militares contra **civis** e nas ações contra atos disciplinares; **Conselho de Justiça** nos demais; 2º grau: **TJ** ou **TJM** (onde houver)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Súmula 78 do STJ**: compete à Justiça Militar processar e julgar policial de corporação estadual, **ainda que o delito tenha sido praticado em outra unidade federativa**.",
+      "**Súmula 90 do STJ**: compete à Justiça Militar estadual o **crime militar** e à Justiça **comum** o **crime comum** praticados simultaneamente (não há unidade de processo).",
+      "**Crimes militares em tempo de guerra** (art. 10): os especialmente previstos para a guerra; os crimes militares de paz; os do CPM, mesmo com igual definição na lei comum, praticados em território nacional ou estrangeiro **militarmente ocupado**, ou em qualquer lugar se comprometerem a preparação, eficiência ou operações militares; e os da lei comum **não previstos** no CPM, praticados em **zona de efetivas operações militares** ou em território estrangeiro militarmente ocupado."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Critério**: ratione legis (art. 9º e art. 10).",
+      "**Por extensão**: desde a Lei 13.491/2017, crimes da **legislação penal** comum também podem ser militares.",
+      "**Alíneas**: a) ativa x ativa; b) ativa, em **local militar**, x inativo ou civil; c) **em serviço** ou em razão da função, ainda que fora; d) **manobras**; e) **patrimônio** ou ordem administrativa militar.",
+      "**Civil**: pode cometer crime militar federal; **não** é julgado pela JME.",
+      "**Júri**: doloso contra a vida de **civil** por militar **estadual**; Forças Armadas, em missões do § 2º, ficam na **JMU**.",
+      "**Arma da corporação** fora de serviço: **não** basta (alínea “f” revogada)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O direito brasileiro adota o critério ratione legis para definir o crime militar, cujas hipóteses estão nos arts. 9º e 10 do CPM.",
+    "comment": "**Certo.** O crime é militar porque a lei assim o define.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Após a Lei 13.491/2017, só os crimes previstos no CPM podem ser considerados crimes militares.",
+    "comment": "**Errado.** O art. 9º, II, passou a abranger os crimes previstos na legislação penal.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Crime propriamente militar é aquele que só o militar pode praticar e que não tem correspondente na legislação penal comum.",
+    "comment": "**Certo.** Ex.: deserção, dormir em serviço.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O homicídio é exemplo de crime propriamente militar.",
+    "comment": "**Errado.** É impropriamente militar: tem igual definição no CP comum.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A Constituição admite prisão sem flagrante e sem ordem judicial nos casos de transgressão militar ou crime propriamente militar definidos em lei.",
+    "comment": "**Certo.** CF, art. 5º, LXI.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Para o Código Penal comum, os crimes militares próprios geram reincidência.",
+    "comment": "**Errado.** Não se consideram (CP, art. 64, II).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "É crime militar o praticado por militar da ativa contra militar na mesma situação.",
+    "comment": "**Certo.** Art. 9º, II, a, com a redação da Lei 14.688/2023.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O crime praticado por militar da ativa contra civil é sempre militar, em qualquer lugar e circunstância.",
+    "comment": "**Errado.** Depende das hipóteses das alíneas b a e do art. 9º, II.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "É crime militar o praticado por militar em serviço contra civil, ainda que fora do lugar sujeito à administração militar.",
+    "comment": "**Certo.** Art. 9º, II, c.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "É crime militar aquele praticado por militar de folga, fora de local militar, contra civil, apenas porque utilizou arma da corporação.",
+    "comment": "**Errado.** A alínea f foi revogada pela Lei 9.299/1996.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "É crime militar o praticado por militar da ativa contra o patrimônio sob a administração militar.",
+    "comment": "**Certo.** Art. 9º, II, e.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "O civil nunca pode praticar crime militar.",
+    "comment": "**Errado.** Pode, nas hipóteses do art. 9º, III, contra as instituições militares.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "O civil que comete crime contra instituição militar estadual é julgado pela Justiça comum estadual.",
+    "comment": "**Certo.** Súmula 53 do STJ; a JME só julga militares dos Estados.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "A Justiça Militar da União só julga militares das Forças Armadas, nunca civis.",
+    "comment": "**Errado.** Pode julgar civis nos crimes militares federais.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Os crimes dolosos contra a vida cometidos por militar estadual contra civil são da competência do Tribunal do Júri.",
+    "comment": "**Certo.** Art. 9º, § 1º; CF, art. 125, § 4º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "O homicídio doloso de civil praticado por militar das Forças Armadas em operação de garantia da lei e da ordem é da competência do Tribunal do Júri.",
+    "comment": "**Errado.** Nessas hipóteses, a competência é da Justiça Militar da União (art. 9º, § 2º).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Compete aos juízes de direito do juízo militar processar e julgar, singularmente, os crimes militares cometidos contra civis e as ações judiciais contra atos disciplinares militares.",
+    "comment": "**Certo.** CF, art. 125, § 5º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "O policial militar de Pernambuco que pratica crime militar na Paraíba é julgado pela Justiça Militar da Paraíba.",
+    "comment": "**Errado.** Compete à Justiça Militar de sua corporação (Súmula 78 do STJ).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Praticados simultaneamente um crime militar e um crime comum, cada justiça julga o seu crime.",
+    "comment": "**Certo.** Súmula 90 do STJ.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Em tempo de guerra, os crimes da lei penal comum não previstos no CPM nunca são crimes militares.",
+    "comment": "**Errado.** São militares se praticados em zona de efetivas operações militares ou em território estrangeiro militarmente ocupado (art. 10, IV).",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Código Penal Militar, arts. 9º e 10 (Leis 9.299/1996, 13.491/2017 e 14.688/2023).",
+  "Constituição Federal, arts. 5º, LXI, 124 e 125; CP, art. 64, II; Súmulas 47, 53, 78 e 90 do STJ.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

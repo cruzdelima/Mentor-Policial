@@ -106,6 +106,19 @@ MODULES = [
     'dh_deficiencia_aprof', 'dh_deficiencia_resumo',
     'dh_pidcp_aprof', 'dh_pidcp_resumo',
     'dh_uso_forca_aprof', 'dh_uso_forca_resumo',
+    'dpm_aplicacao_aprof', 'dpm_aplicacao_resumo',
+    'dpm_crime_militar_aprof', 'dpm_crime_militar_resumo',
+    'dpm_imputabilidade_aprof', 'dpm_imputabilidade_resumo',
+    'dpm_concurso_aprof', 'dpm_concurso_resumo',
+    'dpm_penas_aprof', 'dpm_penas_resumo',
+    'dpm_medidas_aprof', 'dpm_medidas_resumo',
+    'dpm_acao_extincao_aprof', 'dpm_acao_extincao_resumo',
+    'dpm_autoridade_aprof', 'dpm_autoridade_resumo',
+    'dpm_servico_aprof', 'dpm_servico_resumo',
+    'dpm_pessoa_patrimonio_aprof', 'dpm_pessoa_patrimonio_resumo',
+    'dpm_administracao_aprof', 'dpm_administracao_resumo',
+    'dpm_guerra_aprof', 'dpm_guerra_resumo',
+    'dpm_jurisprudencia_aprof', 'dpm_jurisprudencia_resumo',
     'rlm_proposicoes_aprof', 'rlm_proposicoes_resumo',
     'rlm_tabela_aprof', 'rlm_tabela_resumo',
     'rlm_equivalencias_aprof', 'rlm_equivalencias_resumo',
@@ -662,7 +675,7 @@ def check(C):
 
 
 if __name__ == '__main__':
-    index = {'version': '2026.12.2', 'materials': []}
+    index = {'version': '2026.12.3', 'materials': []}
     for name in MODULES:
         C = importlib.import_module(name)
         m = C.MATERIAL

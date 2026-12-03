@@ -1,0 +1,262 @@
+{
+ "id": "dpm-concurso-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-04"
+ ],
+ "kind": "resumo",
+ "title": "Concurso de agentes no CPM",
+ "subtitle": "Direito Penal Militar · Parte Geral",
+ "minutes": 15,
+ "pdf": "penal_militar_concurso_agentes.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Monismo, **comunicabilidade**, **cabeças** e a **conspiração**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal Militar, o AOCP cobra a **letra do CPM** com a redação da **Lei 14.688/2023**: hipóteses do **art. 9º**, penas e seus limites, prazos de prescrição, idades e as **diferenças em relação ao CP comum**. As alternativas erradas trocam **um número** (8 x 30 dias, 1/3 x metade) ou **a justiça competente**. Súmulas de competência do STJ também aparecem."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Quem concorre **de qualquer modo** incide nas penas do crime (**monista**); punibilidade **independente**, pela própria culpabilidade.",
+      "Condições pessoais **não se comunicam**, salvo **elementares** (a condição de militar, quando elementar, comunica-se).",
+      "**Agrava**: quem promove, organiza ou dirige; quem **coage**; quem instiga **subordinado** ou **não punível**; quem age por **paga**.",
+      "**Atenua**: participação de **somenos importância**.",
+      "**Cabeças** (autoria coletiva necessária): dirigem, provocam, instigam ou excitam. Com inferiores e **oficiais**, os **oficiais** são cabeças, e também os inferiores em **função de oficial**.",
+      "Motim e revolta: pena **+ 1/3** para os cabeças; em guerra, cabeças sujeitos à **pena de morte**.",
+      "**Ajuste**, instigação e auxílio: **impunes** se o crime não for ao menos **tentado** (art. 54), **salvo** disposição em contrário.",
+      "**Conspiração** (art. 152): concertar motim ou revolta já é crime (**3 a 5 anos**); quem **denuncia** antes da execução é **isento**."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Teoria **monista**.",
+      "Culpabilidade **individual**.",
+      "Elementar **comunica**.",
+      "Coagir e organizar **agravam**.",
+      "Somenos: **atenua**.",
+      "Oficiais são **cabeças**.",
+      "Ajuste sem tentativa: **impune**.",
+      "Conspiração: **exceção**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CONCURSO DE AGENTES",
+  "rootSub": "CPM, arts. 53 e 54",
+  "left": [
+   {
+    "label": "Regra",
+    "items": [
+     "Teoria monista",
+     "Qualquer modo",
+     "Culpabilidade própria"
+    ]
+   },
+   {
+    "label": "Comunicação",
+    "items": [
+     "Pessoais não",
+     "Elementares sim",
+     "Militar como elementar"
+    ]
+   },
+   {
+    "label": "Agravação",
+    "items": [
+     "Organizar e dirigir",
+     "Coagir",
+     "Paga ou promessa"
+    ]
+   },
+   {
+    "label": "Atenuação",
+    "items": [
+     "Somenos importância",
+     "Ordem não manifesta",
+     "Coação resistível"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Cabeças",
+    "items": [
+     "Dirigem e instigam",
+     "Oficiais com inferiores",
+     "Função de oficial"
+    ]
+   },
+   {
+    "label": "Coletivos",
+    "items": [
+     "Motim",
+     "Revolta",
+     "Conspiração"
+    ]
+   },
+   {
+    "label": "Ajuste",
+    "items": [
+     "Impune sem tentativa",
+     "Salvo exceção legal",
+     "Art. 54"
+    ]
+   },
+   {
+    "label": "Conspiração",
+    "items": [
+     "Três a cinco anos",
+     "Denúncia isenta",
+     "Antes da execução"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No CPM, a punibilidade de cada concorrente é determinada segundo sua própria culpabilidade.",
+    "comment": "**Certo.** Art. 53, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As circunstâncias pessoais comunicam-se sempre a todos os concorrentes.",
+    "comment": "**Errado.** Só as elementares (art. 53, § 1º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Tem a pena agravada quem dirige a atividade dos demais agentes.",
+    "comment": "**Certo.** Art. 53, § 2º, I.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "No crime cometido por inferiores e oficiais, os oficiais nunca são considerados cabeças.",
+    "comment": "**Errado.** São considerados cabeças (art. 53, § 5º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O ajuste não é punível se o crime não chega a ser tentado, salvo disposição em contrário.",
+    "comment": "**Certo.** Art. 54.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "A punibilidade de cada concorrente",
+    "options": [
+     "depende da dos demais.",
+     "é independente da dos outros, segundo a própria culpabilidade.",
+     "é sempre igual.",
+     "depende do cabeça.",
+     "é decidida pelo comandante."
+    ],
+    "comment": "**Gabarito: B.** Art. 53, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Tem a pena agravada quem",
+    "options": [
+     "coage outrem à execução material do crime.",
+     "participa de somenos importância.",
+     "desiste.",
+     "é instigado.",
+     "denuncia o crime."
+    ],
+    "comment": "**Gabarito: A.** Art. 53, § 2º, II.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "D",
+    "text": "Executar o crime mediante paga ou promessa de recompensa",
+    "options": [
+     "isenta de pena.",
+     "atenua a pena.",
+     "é irrelevante.",
+     "extingue a punibilidade.",
+     "agrava a pena."
+    ],
+    "comment": "**Gabarito: D.** Art. 53, § 2º, IV.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "A condição de militar, quando elementar do crime e conhecida do civil partícipe,",
+    "options": [
+     "nunca se comunica.",
+     "só se comunica em guerra.",
+     "exclui o crime.",
+     "transforma o crime em comum.",
+     "comunica-se ao civil."
+    ],
+    "comment": "**Gabarito: E.** Art. 53, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "Em tempo de guerra, os cabeças do motim podem ser punidos com",
+    "options": [
+     "detenção.",
+     "multa.",
+     "pena de morte.",
+     "impedimento.",
+     "reforma."
+    ],
+    "comment": "**Gabarito: C.** Art. 368.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Código Penal Militar, arts. 53, 54 e 152.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

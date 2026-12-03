@@ -1,0 +1,6 @@
+# -*- coding: utf-8 -*-
+"""Direito Penal Militar · Bloco B das versões Instituto AOCP (múltipla escolha, 5 alternativas)."""
+from me_aocp_dpm_p1 import ME as _p1
+from me_aocp_dpm_p2 import ME as _p2
+
+ME = {**_p1, **_p2}

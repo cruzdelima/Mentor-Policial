@@ -130,9 +130,21 @@ AOCP_INTRO = {
            "o AOCP cobra sobretudo o **texto dos tratados e das leis** (DUDH, Pacto de San José, convenções, Estatutos) e as **características** "
            "dos direitos humanos. Atenção a **números** (idades, prazos, quóruns), a **quem cabe** cada competência (Comissão x Corte) e a "
            "termos trocados por vizinhos (“derrogável” x “inderrogável”, “progressivo” x “imediato”)."),
+    'DPM': ("Sua banca: Instituto AOCP",
+            "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal "
+            "Militar, o AOCP cobra a **letra do CPM** com a redação da **Lei 14.688/2023**: hipóteses do **art. 9º**, penas e seus limites, "
+            "prazos de prescrição, idades e as **diferenças em relação ao CP comum**. As alternativas erradas trocam **um número** (8 x 30 dias, "
+            "1/3 x metade) ou **a justiça competente**. Súmulas de competência do STJ também aparecem."),
 }
 
 AOCP_HOW = {
+    'DPM': ["Compare cada número com o CPM **atual**: a Lei 14.688/2023 revogou penas (reforma, suspensão do posto) e mudou regras (menoridade, "
+            "concurso formal, sistema trifásico).",
+            "Nas questões de **competência**, pergunte: o réu é **civil** ou **militar estadual**? A vítima de crime doloso contra a vida é "
+            "**civil**? Isso resolve a maioria das alternativas.",
+            "Desconfie de alternativas que aplicam ao CPM institutos do CP comum que ele **não tem**: ação privada exclusiva, perdão do "
+            "ofendido, Lei 9.099/1995 e insignificância para drogas.",
+            "Sem desconto por erro: elimine o que souber e marque a mais provável."],
     'INST': ["As alternativas erradas trocam **um número** (2 x 5 dias úteis, 30 x 60 dias, 3 x 10 anos) ou **uma autoridade** (Comandante x "
              "Subcomandante, Governador x Secretário). Confira o detalhe numérico antes de marcar.",
              "Em listas (penas, princípios, requisitos, órgãos), procure o **intruso**: um item de outra lei ou de outro órgão.",

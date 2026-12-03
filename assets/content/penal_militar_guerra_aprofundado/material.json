@@ -1,0 +1,363 @@
+{
+ "id": "dpm-guerra-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-12"
+ ],
+ "kind": "aprofundado",
+ "title": "Crimes militares em tempo de guerra",
+ "subtitle": "Direito Penal Militar · Parte Especial",
+ "minutes": 90,
+ "pdf": "penal_militar_guerra_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Este tópico raramente cai em detalhe de tipo. A banca cobra a **lógica geral**: quando começa o **tempo de guerra**, o **aumento de 1/3** das penas de paz, as regras da **pena de morte** e a escala **morte, grau máximo; reclusão de 20 anos, grau mínimo** dos crimes mais graves."
+    },
+    {
+     "t": "h2",
+     "text": "1. Tempo de guerra"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Início e fim (art. 15)",
+     "text": "O tempo de guerra, para a aplicação da lei penal militar, **começa** com a **declaração ou o reconhecimento do estado de guerra**, ou com o **decreto de mobilização** se nele estiver compreendido aquele reconhecimento, e **termina** quando ordenada a **cessação das hostilidades**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Crimes militares em tempo de guerra** (art. 10): os crimes **especialmente previstos** para o tempo de guerra (Livro II da Parte Especial); os crimes militares previstos para o tempo de **paz**; e certos crimes da lei penal comum ou especial praticados em **território nacional ou ocupado** que atentem contra a segurança externa ou as operações militares.",
+      "**Aumento das penas** (art. 20): aos crimes praticados em tempo de guerra aplicam-se as penas do tempo de **paz** com o aumento de **1/3**, salvo disposição especial.",
+      "**Sursis** (art. 84 e seguintes) e **livramento condicional** (art. 96) **não se aplicam** aos crimes cometidos em **tempo de guerra**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Pena de morte"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Base constitucional",
+     "text": "A CF (art. 5º, XLVII, a) proíbe a pena de morte, **salvo em caso de guerra declarada**, nos termos do art. 84, XIX. A pena de morte é a primeira das **penas principais** do CPM (art. 55) e só aparece nos crimes de **tempo de guerra**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Execução** (art. 56)",
+       "Por **fuzilamento**"
+      ],
+      [
+       "**Comunicação** (art. 57)",
+       "A sentença definitiva é comunicada, logo que passe em julgado, ao **Presidente da República**, e só pode ser executada **7 dias** depois da comunicação"
+      ],
+      [
+       "**Exceção** (art. 57, parágrafo único)",
+       "Se imposta em **zona de operações de guerra**, pode ser **imediatamente executada** quando o exigir o interesse da **ordem e da disciplina** militares"
+      ],
+      [
+       "**Escala de pena**",
+       "Nos crimes mais graves: **morte, grau máximo; reclusão de 20 anos, grau mínimo**"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "O **Presidente da República** pode, ao receber a comunicação, conceder **graça** ou **comutação** da pena, pela competência do art. 84, XII, da CF."
+    },
+    {
+     "t": "h2",
+     "text": "3. Crimes contra a pátria e a soberania"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Núcleo",
+      "Pena"
+     ],
+     "widths": [
+      0.24,
+      0.5,
+      0.26
+     ],
+     "rows": [
+      [
+       "**Traição** (art. 355)",
+       "**Tomar armas** o brasileiro contra o Brasil ou Estado aliado, ou prestar serviço nas forças armadas de nação em guerra contra o Brasil",
+       "**Morte**, grau máximo; **reclusão de 20**, grau mínimo"
+      ],
+      [
+       "**Favor ao inimigo** (art. 356)",
+       "Favorecer ou tentar favorecer o inimigo, prejudicar ou tentar prejudicar as operações militares",
+       "**Morte / 20**"
+      ],
+      [
+       "**Tentativa contra a soberania** (art. 357)",
+       "Praticar, em tempo de guerra, o crime contra a **soberania** do art. 142 (tentar submeter o território nacional a país estrangeiro)",
+       "**Morte / 20**"
+      ],
+      [
+       "**Coação a comandante** (art. 358)",
+       "Obrigar o comandante, por conluio, violência, ameaça ou tumulto, a não agir, cessar a ação, **recuar ou render-se**",
+       "**Morte / 20**"
+      ],
+      [
+       "**Informação ou auxílio ao inimigo** (art. 359)",
+       "Prestar ao inimigo **informação ou auxílio** que lhe facilite a ação militar",
+       "**Morte / 20**"
+      ],
+      [
+       "**Espionagem** (art. 366)",
+       "Praticar crimes de **violação de segredo** e espionagem do tempo de paz **em favor do inimigo** ou comprometendo as operações; forma **culposa**: reclusão de **3 a 6 anos**",
+       "**Morte / 20**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Crimes contra o dever militar"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Núcleo",
+      "Pena"
+     ],
+     "widths": [
+      0.24,
+      0.5,
+      0.26
+     ],
+     "rows": [
+      [
+       "**Cobardia** (art. 363)",
+       "Subtrair-se ou tentar subtrair-se, **por temor**, em presença do inimigo, ao cumprimento do dever militar",
+       "Reclusão de **2 a 8 anos**"
+      ],
+      [
+       "**Cobardia qualificada** (art. 364)",
+       "Por temor, em presença do inimigo, provocar a **debandada** da tropa, impedir sua reunião ou causar **alarme** para gerar confusão ou desordem",
+       "**Morte / 20**"
+      ],
+      [
+       "**Fuga em presença do inimigo** (art. 365)",
+       "Fugir o militar ou incitar à fuga em presença do inimigo",
+       "**Morte / 20**"
+      ],
+      [
+       "**Deserção em presença do inimigo** (art. 392)",
+       "Desertar em presença do inimigo",
+       "**Morte / 20**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: cobardia simples x qualificada",
+     "text": "A **cobardia simples** (art. 363) tem pena de **reclusão de 2 a 8 anos**. Só a **qualificada** (art. 364), que provoca debandada, alarme ou impede a reunião da tropa, chega à **pena de morte**."
+    },
+    {
+     "t": "h2",
+     "text": "5. Outros crimes de guerra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Motim, revolta ou conspiração** (art. 368): para os **cabeças**, **morte**, grau máximo; **reclusão de 15 anos**, grau mínimo; para os demais agentes, **reclusão de 10 a 30 anos**. Em **presença do inimigo**, as penas sobem: cabeças, morte / 20; demais, morte / 15.",
+      "**Incitamento** (art. 370): incitar militares à desobediência, à indisciplina ou à prática de crime militar, **reclusão de 3 a 10 anos**; **em presença do inimigo** (art. 371), **morte**, grau máximo; reclusão de **10 anos**, grau mínimo.",
+      "**Genocídio** (art. 401) praticado em **zona militarmente ocupada**: **morte / 20**.",
+      "**Saque** (art. 406) em zona de operações militares ou em território ocupado: **morte / 20**.",
+      "**Furto** (art. 404) em **zona de operações** ou território ocupado: reclusão no **dobro** da pena do tempo de paz. **Roubo ou extorsão** (art. 405): **morte** se a pena de paz é de **30 anos** (como no latrocínio); nos demais casos, o **dobro**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Tempo de guerra**: começa com a **declaração ou reconhecimento** do estado de guerra; termina com a **cessação das hostilidades**.",
+      "**Penas de paz** em tempo de guerra: **+ 1/3**.",
+      "**Pena de morte**: só em **guerra declarada**; **fuzilamento**; **7 dias** após comunicar o **Presidente**.",
+      "**Zona de operações**: execução **imediata** se o exigir a ordem e a disciplina.",
+      "**Sem sursis** e **sem livramento condicional** em tempo de guerra.",
+      "**Cobardia simples**: 2 a 8 anos; **qualificada**: morte."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Para a lei penal militar, o tempo de guerra começa com a declaração ou o reconhecimento do estado de guerra.",
+    "comment": "**Certo.** Art. 15.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O tempo de guerra termina com a assinatura do tratado de paz.",
+    "comment": "**Errado.** Termina quando ordenada a cessação das hostilidades (art. 15).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Aos crimes de tempo de paz praticados em tempo de guerra aplica-se a pena com aumento de um terço, salvo disposição especial.",
+    "comment": "**Certo.** Art. 20.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A pena de morte pode ser aplicada em tempo de paz aos crimes militares mais graves.",
+    "comment": "**Errado.** Só em guerra declarada (CF, art. 5º, XLVII, a).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A pena de morte no CPM é executada por fuzilamento.",
+    "comment": "**Certo.** Art. 56.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A sentença de morte pode ser executada imediatamente após o trânsito em julgado, em qualquer caso.",
+    "comment": "**Errado.** Em regra, só 7 dias após a comunicação ao Presidente (art. 57).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Em zona de operações de guerra, a pena de morte pode ser executada imediatamente quando o exigir a ordem e a disciplina militares.",
+    "comment": "**Certo.** Art. 57, parágrafo único.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A suspensão condicional da pena é aplicável aos crimes cometidos em tempo de guerra.",
+    "comment": "**Errado.** Não se aplica (art. 88).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O livramento condicional não se aplica ao condenado por crime cometido em tempo de guerra.",
+    "comment": "**Certo.** Art. 96.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A traição é punida com reclusão de dois a oito anos.",
+    "comment": "**Errado.** Morte, grau máximo; reclusão de 20 anos, grau mínimo (art. 355).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Tomar armas o brasileiro contra o Brasil configura traição.",
+    "comment": "**Certo.** Art. 355.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A cobardia simples é punida com pena de morte.",
+    "comment": "**Errado.** Reclusão de 2 a 8 anos (art. 363).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "A cobardia qualificada é punida com pena de morte, em grau máximo.",
+    "comment": "**Certo.** Art. 364.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "A deserção em presença do inimigo tem a mesma pena da deserção em tempo de paz.",
+    "comment": "**Errado.** Morte, grau máximo (art. 392).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "A espionagem em tempo de guerra admite forma culposa, punida com reclusão.",
+    "comment": "**Certo.** Art. 366, parágrafo único: 3 a 6 anos.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "No motim em tempo de guerra, todos os agentes recebem a mesma pena.",
+    "comment": "**Errado.** Cabeças: morte/15 anos; demais: reclusão de 10 a 30 anos (art. 368).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "O incitamento em presença do inimigo é punido mais gravemente do que o incitamento simples.",
+    "comment": "**Certo.** Arts. 370 e 371.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "O furto praticado em zona de operações militares tem a pena reduzida.",
+    "comment": "**Errado.** Aplica-se a pena do tempo de paz em dobro (art. 404).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Nos crimes mais graves de tempo de guerra, o grau mínimo é a reclusão de vinte anos.",
+    "comment": "**Certo.** Morte, grau máximo; reclusão de 20 anos, grau mínimo.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "A CF admite a pena de morte em caso de grave comoção interna.",
+    "comment": "**Errado.** Só em caso de guerra declarada.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "Código Penal Militar, arts. 10, 15, 20, 55 a 57, 88, 96 e 355 a 408; CF, art. 5º, XLVII, a.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

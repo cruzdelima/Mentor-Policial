@@ -1,0 +1,258 @@
+{
+ "id": "dpm-acao-extincao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-07"
+ ],
+ "kind": "resumo",
+ "title": "Ação penal e extinção da punibilidade no CPM",
+ "subtitle": "Direito Penal Militar · Parte Geral",
+ "minutes": 20,
+ "pdf": "penal_militar_acao_extincao.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Ação **pública**, as causas extintivas e a **tabela** de prescrição com as regras especiais."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Ação **pública** por denúncia do **MP**; privada apenas **subsidiária**; **requisição** nos crimes dos arts. **136 a 141**.",
+      "**Lei 9.099/1995**: não se aplica na Justiça Militar (art. 90-A).",
+      "Extinção: **morte**, **anistia, graça ou indulto**, **abolitio**, **prescrição**, ressarcimento no **peculato culposo**, **perdão judicial**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Pena máxima",
+      "Prescreve em"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Morte",
+       "**30 anos**"
+      ],
+      [
+       "> 12 anos",
+       "**20 anos**"
+      ],
+      [
+       "> 8 até 12",
+       "**16 anos**"
+      ],
+      [
+       "> 4 até 8",
+       "**12 anos**"
+      ],
+      [
+       "> 2 até 4",
+       "**8 anos**"
+      ],
+      [
+       "1 a 2 anos",
+       "**4 anos**"
+      ],
+      [
+       "< 1 ano",
+       "**3 anos**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Termo inicial: consumação; tentativa, fim da atividade; **permanente**, fim da permanência; **falsidade**, quando conhecido.",
+      "Concurso e continuado: prescrição **isolada** de cada crime.",
+      "Interrompem: **instauração do processo**, sentença ou acórdão condenatório, início ou continuação da pena, **reincidência**.",
+      "Executória: pena imposta; **+ 1/3** para criminoso habitual ou por tendência.",
+      "**Metade**: menor de 21 ou maior de 70. **Acessórias**: imprescritíveis.",
+      "**Insubmissão**: corre a partir dos **30 anos**. **Deserção**: extingue só aos **45** (praça) ou **60** (oficial).",
+      "**Reabilitação**: após **5 anos**; nova tentativa em **2 anos**; cancela antecedentes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Ação **pública**.",
+      "Sem Lei 9.099.",
+      "Morte prescreve em **30**.",
+      "Menor de 1 ano: **3**.",
+      "21 ou 70: **metade**.",
+      "Insubmissão: **30 anos**.",
+      "Deserção: **45 ou 60**.",
+      "Reabilitação: **5 anos**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "AÇÃO E EXTINÇÃO",
+  "rootSub": "CPM, arts. 121 a 135",
+  "left": [
+   {
+    "label": "Ação penal",
+    "items": [
+     "Pública, pelo MP",
+     "Privada subsidiária",
+     "Requisição: 136 a 141"
+    ]
+   },
+   {
+    "label": "Extinção",
+    "items": [
+     "Morte e anistia",
+     "Abolitio e prescrição",
+     "Perdão judicial"
+    ]
+   },
+   {
+    "label": "Tabela",
+    "items": [
+     "Morte: 30 anos",
+     "Acima de 12: 20 anos",
+     "Menos de 1: 3 anos"
+    ]
+   },
+   {
+    "label": "Termo inicial",
+    "items": [
+     "Consumação",
+     "Fim da permanência",
+     "Falsidade conhecida"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Interrupção",
+    "items": [
+     "Instauração",
+     "Sentença condenatória",
+     "Reincidência"
+    ]
+   },
+   {
+    "label": "Especiais",
+    "items": [
+     "21 ou 70: metade",
+     "Insubmissão: 30 anos",
+     "Deserção: 45 ou 60"
+    ]
+   },
+   {
+    "label": "Acessórias",
+    "items": [
+     "Imprescritíveis",
+     "Executória + 1/3",
+     "Habitual ou tendência"
+    ]
+   },
+   {
+    "label": "Reabilitação",
+    "items": [
+     "Após 5 anos",
+     "Renova em 2",
+     "Cancela antecedentes"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No CPM, a ação penal é promovida por denúncia do Ministério Público.",
+    "comment": "**Certo.** Art. 121."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A suspensão condicional do processo da Lei 9.099/1995 aplica-se na Justiça Militar.",
+    "comment": "**Errado.** Art. 90-A da Lei 9.099."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Crime com pena máxima superior a doze anos prescreve em vinte anos no CPM.",
+    "comment": "**Certo.** Art. 125."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "No CPM, a pena de morte é imprescritível.",
+    "comment": "**Errado.** Prescreve em 30 anos (art. 125)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A reincidência interrompe a prescrição.",
+    "comment": "**Certo.** Art. 125, § 5º."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Os prazos de prescrição dobram para o agente maior de setenta anos.",
+    "comment": "**Errado.** São reduzidos à metade (art. 129)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na insubmissão, a prescrição começa a correr quando o insubmisso completa trinta anos.",
+    "comment": "**Certo.** Art. 131."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "No crime de deserção, a punibilidade extingue-se normalmente com o decurso do prazo prescricional, qualquer que seja a idade do desertor.",
+    "comment": "**Errado.** Só aos 45 anos (praça) ou 60 (oficial) (art. 132)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A reabilitação cancela os antecedentes criminais mediante averbação.",
+    "comment": "**Certo.** Art. 135."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A prescrição no CPM só pode ser reconhecida se alegada pela defesa.",
+    "comment": "**Errado.** Deve ser declarada de ofício (art. 133)."
+   }
+  ]
+ },
+ "sources": [
+  "Código Penal Militar, arts. 121 a 135; Lei 9.099/1995, art. 90-A.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

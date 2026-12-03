@@ -1,0 +1,310 @@
+{
+ "id": "dpm-administracao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-11"
+ ],
+ "kind": "resumo",
+ "title": "Crimes contra a Administração Militar",
+ "subtitle": "Direito Penal Militar · Parte Especial",
+ "minutes": 20,
+ "pdf": "penal_militar_administracao.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Os **núcleos** de cada tipo e as **penas** que diferem do CP comum."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal Militar, o AOCP cobra a **letra do CPM** com a redação da **Lei 14.688/2023**: hipóteses do **art. 9º**, penas e seus limites, prazos de prescrição, idades e as **diferenças em relação ao CP comum**. As alternativas erradas trocam **um número** (8 x 30 dias, 1/3 x metade) ou **a justiça competente**. Súmulas de competência do STJ também aparecem."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "Desacato a superior (298)",
+       "Reclusão **até 4**; agravado se **oficial-general** ou **comandante**"
+      ],
+      [
+       "Desacato a militar (299)",
+       "Em função ou em razão dela; **6 meses a 2 anos**"
+      ],
+      [
+       "Desacato a servidor (300)",
+       "Em **lugar sujeito à administração militar**; **6 meses a 2 anos**"
+      ],
+      [
+       "Desobediência (301)",
+       "Ordem legal de **autoridade militar**; até 6 meses"
+      ],
+      [
+       "Peculato (303)",
+       "**3 a 15**; **+ 1/3** acima de **20 salários mínimos**; peculato-furto **sem posse**"
+      ],
+      [
+       "Peculato culposo",
+       "**3 meses a 1 ano**; reparação antes da sentença irrecorrível **extingue**; depois, **metade**"
+      ],
+      [
+       "Concussão (305)",
+       "**Exigir**; **2 a 8**"
+      ],
+      [
+       "Corrupção passiva (308)",
+       "**Solicitar, receber, aceitar promessa**; **2 a 12**; a pedido de outrem **3 meses a 1 ano**"
+      ],
+      [
+       "Corrupção ativa (309)",
+       "**Dar, oferecer, prometer**; **até 8**"
+      ],
+      [
+       "Falsificação (311)",
+       "Só se atenta contra a **administração ou serviço militar**; público **2 a 6**"
+      ],
+      [
+       "Prevaricação (319)",
+       "**Interesse ou sentimento pessoal**; **6 meses a 2 anos**"
+      ],
+      [
+       "Condescendência (322)",
+       "Não responsabilizar **subordinado**; indulgência ou negligência"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Três** desacatos.",
+      "A superior: **reclusão até 4**.",
+      "Peculato: **3 a 15**.",
+      "Culposo: reparou antes, **extingue**.",
+      "Concussão: **exigir**.",
+      "Passiva: **2 a 12**.",
+      "Falsidade: ofensa à **administração militar**.",
+      "Violência arbitrária: **soma** a pena."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ADMINISTRAÇÃO MILITAR",
+  "rootSub": "CPM, arts. 298 a 339",
+  "left": [
+   {
+    "label": "Desacato",
+    "items": [
+     "A superior",
+     "A militar",
+     "A servidor"
+    ]
+   },
+   {
+    "label": "Ordem",
+    "items": [
+     "Desobediência",
+     "Autoridade militar",
+     "Ingresso clandestino"
+    ]
+   },
+   {
+    "label": "Peculato",
+    "items": [
+     "3 a 15 anos",
+     "Peculato-furto",
+     "Erro de outrem"
+    ]
+   },
+   {
+    "label": "Culposo",
+    "items": [
+     "3 meses a 1 ano",
+     "Reparou: extingue",
+     "Depois: metade"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Concussão",
+    "items": [
+     "Exigir",
+     "Em razão da função",
+     "2 a 8 anos"
+    ]
+   },
+   {
+    "label": "Corrupção",
+    "items": [
+     "Passiva 2 a 12",
+     "Ativa até 8",
+     "A pedido: branda"
+    ]
+   },
+   {
+    "label": "Falsidade",
+    "items": [
+     "Material",
+     "Ideológica",
+     "Serviço militar"
+    ]
+   },
+   {
+    "label": "Dever",
+    "items": [
+     "Prevaricação",
+     "Condescendência",
+     "Violência arbitrária"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O CPM prevê o desacato a superior, a militar e a servidor público.",
+    "comment": "**Certo.** Arts. 298 a 300.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O desacato a superior é punido com detenção até seis meses.",
+    "comment": "**Errado.** Reclusão até 4 anos (art. 298).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O desacato a servidor público só é crime militar se praticado em lugar sujeito à administração militar.",
+    "comment": "**Certo.** Art. 300.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O peculato no CPM tem a mesma pena do peculato no CP comum.",
+    "comment": "**Errado.** No CPM, reclusão de 3 a 15 anos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "No peculato culposo, a reparação do dano após a sentença irrecorrível reduz a pena à metade.",
+    "comment": "**Certo.** Art. 303, § 4º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "O desacato a militar no exercício da função é punido com",
+    "options": [
+     "reclusão até 4 anos.",
+     "detenção até 6 meses.",
+     "reclusão de 2 a 8 anos.",
+     "multa.",
+     "detenção de 6 meses a 2 anos."
+    ],
+    "comment": "**Gabarito: D.** Art. 299.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "No peculato-furto, o agente",
+    "options": [
+     "não tem a posse do bem, mas se vale da facilidade de sua condição de militar ou servidor.",
+     "tem a posse em razão do cargo.",
+     "age por erro de outrem.",
+     "age culposamente.",
+     "exige vantagem."
+    ],
+    "comment": "**Gabarito: A.** Art. 303, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "Na corrupção passiva, se o agente pratica o ato cedendo a pedido ou influência de outrem, a pena é de",
+    "options": [
+     "reclusão de 2 a 12 anos.",
+     "reclusão até 8 anos.",
+     "detenção de 3 meses a 1 ano.",
+     "reclusão de 3 a 15 anos.",
+     "multa."
+    ],
+    "comment": "**Gabarito: C.** Art. 308, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "A prevaricação caracteriza-se pelo fim de",
+    "options": [
+     "obter lucro.",
+     "exigir vantagem.",
+     "favorecer o inimigo.",
+     "fugir do serviço.",
+     "satisfazer interesse ou sentimento pessoal."
+    ],
+    "comment": "**Gabarito: E.** Art. 319.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "Deixar de responsabilizar subordinado que comete infração no exercício do cargo configura",
+    "options": [
+     "prevaricação.",
+     "condescendência criminosa.",
+     "rigor excessivo.",
+     "concussão.",
+     "omissão de eficiência."
+    ],
+    "comment": "**Gabarito: B.** Art. 322.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Código Penal Militar, arts. 298 a 339.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

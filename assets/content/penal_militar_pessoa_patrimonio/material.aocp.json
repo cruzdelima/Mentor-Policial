@@ -1,0 +1,310 @@
+{
+ "id": "dpm-pessoa-patrimonio-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-10"
+ ],
+ "kind": "resumo",
+ "title": "Crimes contra a pessoa e o patrimônio no CPM",
+ "subtitle": "Direito Penal Militar · Parte Especial",
+ "minutes": 20,
+ "pdf": "penal_militar_pessoa_patrimonio.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "As **diferenças** em relação ao CP comum e as novidades da **Lei 14.688/2023**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal Militar, o AOCP cobra a **letra do CPM** com a redação da **Lei 14.688/2023**: hipóteses do **art. 9º**, penas e seus limites, prazos de prescrição, idades e as **diferenças em relação ao CP comum**. As alternativas erradas trocam **um número** (8 x 30 dias, 1/3 x metade) ou **a justiça competente**. Súmulas de competência do STJ também aparecem."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "Homicídio (205)",
+       "Simples **6 a 20**; qualificado **12 a 30**, inclusive contra **agente de segurança** ou parente, em razão da função"
+      ],
+      [
+       "Homicídio culposo (206)",
+       "**1 a 4**; admite **perdão judicial**"
+      ],
+      [
+       "Lesão (209)",
+       "Leve **3 meses a 1 ano**; seguida de morte **4 a 12**; **levíssima** pode ser **infração disciplinar**"
+      ],
+      [
+       "Maus-tratos (213)",
+       "**+ 1/3** se vítima **menor de 14**, **maior de 60** ou com **deficiência**"
+      ],
+      [
+       "Honra (214 a 218)",
+       "Difamação: exceção da verdade só sobre **função**; **+ 1/3** contra **superior**"
+      ],
+      [
+       "Ameaça (223)",
+       "Até 6 meses; **+ 1/3** se ligada ao **serviço militar**"
+      ],
+      [
+       "Furto (240)",
+       "Até 6; primário e **até 1/10 do salário mínimo**: pode virar **disciplinar**; noturno **2 a 8**; qualificado **3 a 10**"
+      ],
+      [
+       "Furto de uso (241)",
+       "**Crime** no CPM; **+ metade** se veículo, embarcação, aeronave ou arma"
+      ],
+      [
+       "Roubo (242)",
+       "**4 a 15**; latrocínio **15 a 30**"
+      ],
+      [
+       "Estelionato (251)",
+       "**2 a 7**; agravado contra a **administração militar**"
+      ],
+      [
+       "Receptação (254)",
+       "Até 5; de **armamento militar** **3 a 10**"
+      ],
+      [
+       "Drogas (290)",
+       "**Ainda que para uso próprio**; até 5; tráfico **5 a 15**; **+ metade** em serviço; **sem insignificância**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Homicídio qualificado: **12 a 30**.",
+      "Culposo: **perdão judicial**.",
+      "Lesão levíssima: **disciplinar**.",
+      "Furto pequeno: **1/10 do mínimo**.",
+      "Furto de uso: **crime**.",
+      "Latrocínio: **15 a 30**.",
+      "Droga: **uso próprio** é crime.",
+      "Droga: **sem insignificância**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PESSOA E PATRIMÔNIO",
+  "rootSub": "CPM, arts. 205 a 267 e 290",
+  "left": [
+   {
+    "label": "Vida",
+    "items": [
+     "Simples 6 a 20",
+     "Qualificado 12 a 30",
+     "Culposo: perdão"
+    ]
+   },
+   {
+    "label": "Lesão",
+    "items": [
+     "Levíssima: disciplinar",
+     "Seguida de morte",
+     "Maus-tratos"
+    ]
+   },
+   {
+    "label": "Honra",
+    "items": [
+     "Calúnia e difamação",
+     "Injúria racial",
+     "Mais 1/3: superior"
+    ]
+   },
+   {
+    "label": "Liberdade",
+    "items": [
+     "Constrangimento",
+     "Ameaça: serviço",
+     "Sequestro"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Furto",
+    "items": [
+     "Pequeno valor",
+     "Noturno 2 a 8",
+     "Qualificado 3 a 10"
+    ]
+   },
+   {
+    "label": "Furto de uso",
+    "items": [
+     "Crime no CPM",
+     "Veículo: mais metade",
+     "Restituição imediata"
+    ]
+   },
+   {
+    "label": "Violência",
+    "items": [
+     "Roubo 4 a 15",
+     "Latrocínio 15 a 30",
+     "Extorsão"
+    ]
+   },
+   {
+    "label": "Drogas",
+    "items": [
+     "Uso próprio",
+     "Tráfico 5 a 15",
+     "Sem insignificância"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O homicídio qualificado no CPM é punido com reclusão de doze a trinta anos.",
+    "comment": "**Certo.** Art. 205, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O CPM não admite perdão judicial no homicídio culposo.",
+    "comment": "**Errado.** Admite (art. 206, com a Lei 14.688/2023).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "As lesões levíssimas podem ser consideradas infração disciplinar pelo juiz.",
+    "comment": "**Certo.** Art. 209, § 6º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O furto de uso é fato atípico no CPM.",
+    "comment": "**Errado.** É crime (art. 241).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "No furto atenuado, pequeno valor é o que não excede um décimo do salário mínimo.",
+    "comment": "**Certo.** Art. 240, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "O homicídio culposo no CPM",
+    "options": [
+     "não admite perdão judicial.",
+     "é punido com reclusão de 6 a 20 anos.",
+     "admite perdão judicial.",
+     "é infração disciplinar.",
+     "é sempre julgado pelo júri."
+    ],
+    "comment": "**Gabarito: C.** Art. 206, com a Lei 14.688/2023.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "O crime de maus-tratos no CPM tem a pena aumentada de um terço se a vítima é",
+    "options": [
+     "militar.",
+     "oficial.",
+     "civil.",
+     "servidor público.",
+     "menor de 14, maior de 60 anos ou pessoa com deficiência."
+    ],
+    "comment": "**Gabarito: E.** Art. 213, § 3º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "No CPM, o furto praticado durante a noite é punido com reclusão de",
+    "options": [
+     "2 a 8 anos.",
+     "1 a 4 anos.",
+     "3 a 10 anos.",
+     "até 6 anos.",
+     "4 a 15 anos."
+    ],
+    "comment": "**Gabarito: A.** Art. 240, § 4º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "D",
+    "text": "A receptação de arma ou munição de uso restrito militar é punida com reclusão de",
+    "options": [
+     "até 5 anos.",
+     "1 a 4 anos.",
+     "2 a 8 anos.",
+     "3 a 10 anos.",
+     "4 a 15 anos."
+    ],
+    "comment": "**Gabarito: D.** Art. 254, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "No art. 290 do CPM, tratando-se de tráfico de drogas, a pena é de reclusão de",
+    "options": [
+     "até 5 anos.",
+     "5 a 15 anos.",
+     "2 a 8 anos.",
+     "8 a 20 anos.",
+     "1 a 5 anos."
+    ],
+    "comment": "**Gabarito: B.** Art. 290, § 5º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Código Penal Militar, arts. 205 a 267 e 290.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

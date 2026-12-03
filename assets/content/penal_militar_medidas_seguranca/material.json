@@ -1,0 +1,250 @@
+{
+ "id": "dpm-medidas-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-06"
+ ],
+ "kind": "resumo",
+ "title": "Medidas de segurança no CPM",
+ "subtitle": "Direito Penal Militar · Parte Geral",
+ "minutes": 15,
+ "pdf": "penal_militar_medidas_seguranca.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "As **espécies**, quem recebe e os **prazos mínimos**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Medida",
+      "Regra"
+     ],
+     "widths": [
+      0.34,
+      0.66
+     ],
+     "rows": [
+      [
+       "Pessoais detentivas",
+       "**Internação** em custódia e tratamento ou seção especial"
+      ],
+      [
+       "Pessoais não detentivas",
+       "Tratamento ambulatorial, cassação de licença, **exílio local**, proibição de frequentar"
+      ],
+      [
+       "Patrimoniais",
+       "**Interdição** de estabelecimento e **confisco**"
+      ],
+      [
+       "Destinatários",
+       "Civis; militares com pena **> 2 anos** ou que perderam o posto; inimputáveis; excluídos"
+      ],
+      [
+       "Internação",
+       "Indeterminada; mínimo **1 a 3 anos**; perícia **anual**; desinternação **condicional**"
+      ],
+      [
+       "Semi-imputável",
+       "Substituição da pena por internação ou tratamento; vale para ébrio habitual e toxicômano"
+      ],
+      [
+       "Licença, exílio, lugares",
+       "Mínimo de **1 ano** cada"
+      ],
+      [
+       "Interdição",
+       "**15 dias a 6 meses**"
+      ],
+      [
+       "Confisco",
+       "Coisas de uso ilícito, **mesmo sem autoria** apurada"
+      ],
+      [
+       "Lei aplicável",
+       "A da **sentença**, ou a da **execução**, se diversa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Pessoais e **patrimoniais**.",
+      "Internação: **1 a 3** anos mínimo.",
+      "Perícia **anual**.",
+      "Desinternação **condicional**.",
+      "Exílio: **1 ano**.",
+      "Licença: **1 ano**.",
+      "Interdição: **15 dias a 6 meses**.",
+      "Confisco **sem condenação**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "MEDIDAS DE SEGURANÇA",
+  "rootSub": "CPM, arts. 110 a 120",
+  "left": [
+   {
+    "label": "Detentivas",
+    "items": [
+     "Internação",
+     "Seção especial",
+     "Prazo indeterminado"
+    ]
+   },
+   {
+    "label": "Não detentivas",
+    "items": [
+     "Ambulatorial",
+     "Exílio local",
+     "Proibir lugares"
+    ]
+   },
+   {
+    "label": "Patrimoniais",
+    "items": [
+     "Interdição",
+     "Confisco",
+     "Sem autoria apurada"
+    ]
+   },
+   {
+    "label": "Destinatários",
+    "items": [
+     "Civis",
+     "Pena acima de 2 anos",
+     "Excluídos"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Inimputável",
+    "items": [
+     "Mínimo de 1 a 3 anos",
+     "Perícia anual",
+     "Saída condicional"
+    ]
+   },
+   {
+    "label": "Semi-imputável",
+    "items": [
+     "Substitui a pena",
+     "Cura: volta ao presídio",
+     "Ébrio e toxicômano"
+    ]
+   },
+   {
+    "label": "Prazos",
+    "items": [
+     "Licença: 1 ano",
+     "Exílio: 1 ano",
+     "Interdição: até 6 meses"
+    ]
+   },
+   {
+    "label": "Lei",
+    "items": [
+     "Da sentença",
+     "Ou da execução",
+     "Não impede expulsão"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A interdição de estabelecimento e o confisco são medidas de segurança patrimoniais.",
+    "comment": "**Certo.** Art. 110."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O tratamento ambulatorial é medida de segurança detentiva.",
+    "comment": "**Errado.** É não detentiva."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A internação do inimputável tem prazo mínimo de um a três anos.",
+    "comment": "**Certo.** Art. 112."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A perícia médica do internado é realizada apenas uma vez, ao fim do prazo mínimo.",
+    "comment": "**Errado.** Repete-se anualmente."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O exílio local tem prazo mínimo de um ano.",
+    "comment": "**Certo.** Art. 116."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A interdição de estabelecimento pode durar até dois anos.",
+    "comment": "**Errado.** De 15 dias a 6 meses (art. 118)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O confisco pode ser ordenado mesmo sem apuração da autoria.",
+    "comment": "**Certo.** Art. 119."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Militar da ativa condenado a seis meses de detenção recebe, em regra, medida de segurança.",
+    "comment": "**Errado.** Só os condenados a mais de 2 anos, entre outros (art. 111)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A cassação da licença para dirigir aplica-se ao condenado cujo crime revele inaptidão para dirigir.",
+    "comment": "**Certo.** Art. 115."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A desinternação do inimputável é definitiva.",
+    "comment": "**Errado.** É sempre condicional."
+   }
+  ]
+ },
+ "sources": [
+  "Código Penal Militar, arts. 110 a 120.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

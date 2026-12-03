@@ -1,0 +1,323 @@
+{
+ "id": "dpm-aplicacao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-01"
+ ],
+ "kind": "aprofundado",
+ "title": "Aplicação da lei penal militar",
+ "subtitle": "Direito Penal Militar · Parte Geral",
+ "minutes": 80,
+ "pdf": "penal_militar_aplicacao_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "O CPM repete muitas regras do Código Penal comum, mas com **diferenças que a banca adora**: o **lugar do crime omissivo**, a **extraterritorialidade incondicionada** (aplica-se mesmo que o agente já tenha sido julgado no estrangeiro), a **equiparação** do militar da reserva empregado na administração militar e o **conceito de superior** reescrito pela **Lei 14.688/2023**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Legalidade e lei penal no tempo"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Legalidade** (art. 1º): **não há crime sem lei anterior** que o defina, **nem pena sem prévia cominação legal**.",
+      "**Abolitio criminis** (art. 2º): ninguém pode ser punido por fato que lei posterior deixa de considerar crime, **cessando a execução e os efeitos penais** da sentença condenatória (redação da Lei 14.688/2023).",
+      "**Retroatividade benéfica** (art. 2º, § 1º): a lei posterior que, de qualquer outro modo, favorece o agente aplica-se retroativamente, **ainda quando já tenha sobrevindo sentença condenatória irrecorrível**.",
+      "**Apuração da maior benignidade** (art. 2º, § 2º): as leis anterior e posterior devem ser consideradas **separadamente**, cada qual no **conjunto de suas normas** aplicáveis ao fato. O CPM **veda a combinação** de leis (“lex tertia”).",
+      "**Medidas de segurança** (art. 3º): regem-se pela lei vigente ao tempo da **sentença**, prevalecendo, se diversa, a lei vigente ao tempo da **execução**.",
+      "**Lei excepcional ou temporária** (art. 4º): embora decorrido o período de duração ou cessadas as circunstâncias, aplica-se ao fato praticado durante sua vigência (**ultra-atividade**)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Tempo e lugar do crime"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "CPM",
+      "Diferença em relação ao CP comum"
+     ],
+     "widths": [
+      0.2,
+      0.46,
+      0.34
+     ],
+     "rows": [
+      [
+       "**Tempo** (art. 5º)",
+       "Momento da **ação ou omissão**, ainda que outro seja o do resultado (**teoria da atividade**)",
+       "Igual ao CP"
+      ],
+      [
+       "**Lugar** (art. 6º)",
+       "Onde se desenvolveu a atividade criminosa, no todo ou em parte, ainda que sob forma de participação, **bem como** onde se produziu ou deveria produzir-se o resultado (**ubiquidade**)",
+       "Igual ao CP para os crimes comissivos"
+      ],
+      [
+       "**Lugar do crime omissivo**",
+       "O lugar em que **deveria realizar-se a ação omitida**",
+       "O CP **não** tem essa regra específica"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Territorialidade e extraterritorialidade"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 7º",
+     "text": "Aplica-se a lei penal militar, **sem prejuízo de convenções, tratados e regras de direito internacional**, ao crime cometido, **no todo ou em parte**, no território nacional **ou fora dele**, **ainda que, neste caso, o agente esteja sendo processado ou tenha sido julgado pela justiça estrangeira**. É a extraterritorialidade **incondicionada**: não há as condições do art. 7º, § 2º, do CP comum."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Consideram-se **extensão do território nacional** as **aeronaves e os navios brasileiros**, onde quer que se encontrem, **sob comando militar ou militarmente utilizados ou ocupados por ordem legal de autoridade competente**, **ainda que de propriedade privada** (art. 7º, § 1º).",
+      "Também se aplica a lei penal militar ao crime praticado a bordo de **aeronaves ou navios estrangeiros**, desde que em **lugar sujeito à administração militar**, e o crime atente contra as **instituições militares** (art. 7º, § 2º).",
+      "Para o CPM, **navio** é **toda embarcação sob comando militar** (art. 7º, § 3º).",
+      "**Pena cumprida no estrangeiro** (art. 8º): **atenua** a pena imposta no Brasil pelo mesmo crime, quando **diversas**, ou nela é **computada**, quando **idênticas**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Quem é militar para o CPM"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situação",
+      "Regra do CPM"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Militar** (art. 22)",
+       "Quem, em tempo de paz ou de guerra, é **incorporado** ou **matriculado** em instituição militar para servir em posto, graduação ou sujeição à disciplina militar (redação da Lei 14.688/2023). Vale também para os **militares dos Estados** (PM e BM)"
+      ],
+      [
+       "**Reserva ou reformado empregado na administração militar** (art. 12)",
+       "**Equipara-se ao militar da ativa**, para o efeito da aplicação da lei penal militar"
+      ],
+      [
+       "**Reserva ou reformado** em geral (art. 13)",
+       "**Conserva as responsabilidades e prerrogativas** do posto ou graduação, para efeito da lei penal militar, quando pratica ou contra ele é praticado crime militar"
+      ],
+      [
+       "**Defeito de incorporação** (art. 14)",
+       "**Não exclui** a aplicação da lei penal militar, **salvo** se alegado ou conhecido **antes** da prática do crime"
+      ],
+      [
+       "**Assemelhado** (antigo art. 21)",
+       "Figura **revogada** pela Lei 14.688/2023"
+      ],
+      [
+       "**Estrangeiros**",
+       "Os militares estrangeiros, quando em comissão ou estágio nas Forças Armadas, ficam sujeitos à lei penal militar brasileira, ressalvado o disposto em tratados (art. 11)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Superior, crimes de guerra e outras regras"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Conceito de superior (art. 24, Lei 14.688/2023)",
+     "text": "Considera-se **superior** para fins do CPM: **I** – o militar que ocupa **nível hierárquico, posto ou graduação superiores**, conforme a **antiguidade**, nos termos do Estatuto dos Militares e das **leis que regulam as carreiras dos militares dos Estados e do DF**; **II** – o militar que, em virtude da **função**, exerce **autoridade sobre outro de igual posto ou graduação**. Quem está sujeito à autoridade nessas condições é o **inferior hierárquico**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Crimes praticados em tempo de guerra** (art. 20): aos crimes praticados em tempo de guerra, **salvo disposição especial**, aplicam-se as penas cominadas para o tempo de paz, **com o aumento de um terço**.",
+      "O **tempo de guerra** começa com a **declaração ou o reconhecimento** do estado de guerra, ou com o decreto de **mobilização**, se nele estiver compreendido aquele reconhecimento, e termina quando ordenada a **cessação das hostilidades** (art. 15).",
+      "As regras gerais do CPM aplicam-se aos fatos incriminados por **lei penal militar especial**, se esta não dispuser de modo diverso (art. 17).",
+      "Para efeitos penais, o **salário mínimo** é o **maior mensal vigente no país** ao tempo da sentença (art. 17).",
+      "**Infrações disciplinares** não estão compreendidas no CPM: são reguladas nos **regulamentos disciplinares** (art. 19)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Lei no tempo**: abolitio cessa execução e efeitos penais; lei benéfica retroage **mesmo após o trânsito**; vedada a **combinação** de leis.",
+      "**Omissivo**: lugar onde **deveria** realizar-se a ação omitida.",
+      "**Extraterritorialidade**: aplica-se **mesmo que** o agente tenha sido **julgado no estrangeiro**; pena cumprida lá **atenua ou é computada**.",
+      "**Navio**: toda embarcação sob **comando militar**, ainda que de propriedade privada.",
+      "**Equiparação**: reserva ou reformado **empregado na administração militar** = militar da ativa.",
+      "**Guerra**: penas do tempo de paz **aumentadas de 1/3**, salvo disposição especial."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Segundo o CPM, a lei posterior que de qualquer modo favorece o agente aplica-se retroativamente, ainda quando já tenha sobrevindo sentença condenatória irrecorrível.",
+    "comment": "**Certo.** Art. 2º, § 1º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Para apurar a lei mais benigna, o CPM permite combinar os dispositivos mais favoráveis da lei anterior e da posterior.",
+    "comment": "**Errado.** As leis são consideradas separadamente, cada qual no conjunto de suas normas (art. 2º, § 2º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A lei excepcional ou temporária aplica-se ao fato praticado durante sua vigência, embora decorrido o período de sua duração.",
+    "comment": "**Certo.** Art. 4º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As medidas de segurança regem-se sempre pela lei vigente ao tempo do fato.",
+    "comment": "**Errado.** Pela lei da sentença, prevalecendo, se diversa, a da execução (art. 3º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O CPM adota a teoria da atividade quanto ao tempo do crime.",
+    "comment": "**Certo.** Art. 5º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Nos crimes omissivos, o CPM considera praticado o crime no lugar em que o agente se encontrava ao omitir-se.",
+    "comment": "**Errado.** Considera-se o lugar em que deveria realizar-se a ação omitida (art. 6º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A lei penal militar aplica-se ao crime cometido fora do território nacional, ainda que o agente esteja sendo processado ou já tenha sido julgado pela justiça estrangeira.",
+    "comment": "**Certo.** Art. 7º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A extraterritorialidade da lei penal militar depende da entrada do agente no território nacional.",
+    "comment": "**Errado.** É incondicionada; não há as condições do CP comum.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Navios e aeronaves sob comando militar consideram-se extensão do território nacional, ainda que de propriedade privada.",
+    "comment": "**Certo.** Art. 7º, § 1º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Para o CPM, navio é apenas a embarcação de propriedade das Forças Armadas.",
+    "comment": "**Errado.** É toda embarcação sob comando militar (art. 7º, § 3º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A pena cumprida no estrangeiro atenua a imposta no Brasil pelo mesmo crime, quando diversas, ou nela é computada, quando idênticas.",
+    "comment": "**Certo.** Art. 8º.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "O militar da reserva empregado na administração militar é equiparado ao civil para a aplicação da lei penal militar.",
+    "comment": "**Errado.** É equiparado ao militar da ativa (art. 12).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "O militar reformado conserva as responsabilidades e prerrogativas do posto ou graduação quando pratica crime militar.",
+    "comment": "**Certo.** Art. 13.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "O defeito do ato de incorporação sempre exclui a aplicação da lei penal militar.",
+    "comment": "**Errado.** Só exclui se alegado ou conhecido antes da prática do crime (art. 14).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "A Lei 14.688/2023 revogou a figura do assemelhado no CPM.",
+    "comment": "**Certo.** Art. 21 revogado.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Para o CPM, superior é exclusivamente o militar de posto ou graduação mais elevado.",
+    "comment": "**Errado.** Também o que, pela função, exerce autoridade sobre outro de igual posto ou graduação (art. 24, II).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "A definição de superior do CPM considera também as leis que regulam as carreiras dos militares dos Estados.",
+    "comment": "**Certo.** Art. 24, I, com a redação da Lei 14.688/2023.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "Aos crimes praticados em tempo de guerra, salvo disposição especial, aplicam-se as penas do tempo de paz aumentadas da metade.",
+    "comment": "**Errado.** O aumento é de um terço (art. 20).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "As infrações disciplinares não estão compreendidas no CPM, sendo reguladas em regulamentos próprios.",
+    "comment": "**Certo.** Art. 19.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Para efeitos penais, o CPM considera salário mínimo o menor valor vigente no país ao tempo do fato.",
+    "comment": "**Errado.** É o maior mensal vigente no país ao tempo da sentença (art. 17).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "Código Penal Militar (Decreto-Lei 1.001/1969), arts. 1º a 28, com a redação da Lei 14.688/2023.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

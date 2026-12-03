@@ -1,0 +1,314 @@
+{
+ "id": "dpm-imputabilidade-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-03"
+ ],
+ "kind": "resumo",
+ "title": "Imputabilidade penal no CPM",
+ "subtitle": "Direito Penal Militar · Parte Geral",
+ "minutes": 20,
+ "pdf": "penal_militar_imputabilidade.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "As **diferenças** do CPM em tentativa, erro, obediência, estado de necessidade e menores."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal Militar, o AOCP cobra a **letra do CPM** com a redação da **Lei 14.688/2023**: hipóteses do **art. 9º**, penas e seus limites, prazos de prescrição, idades e as **diferenças em relação ao CP comum**. As alternativas erradas trocam **um número** (8 x 30 dias, 1/3 x metade) ou **a justiça competente**. Súmulas de competência do STJ também aparecem."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra do CPM"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "Tentativa",
+       "Reduz **1/3 a 2/3**; pena do **consumado** se **excepcional gravidade**"
+      ],
+      [
+       "Crime impossível",
+       "Meio ineficaz ou objeto impróprio **absolutos**: sem pena"
+      ],
+      [
+       "Erro de direito",
+       "**Atenua ou substitui**; não vale em crime contra o **dever militar**"
+      ],
+      [
+       "Erro de fato",
+       "Plenamente escusável: **isenta**; culposo: crime culposo; provocado: responde o terceiro"
+      ],
+      [
+       "Obediência hierárquica",
+       "Ordem direta, em serviço: **não é culpado**; ordem **manifestamente criminosa** ou excesso: o inferior **também** responde"
+      ],
+      [
+       "Coação e dever militar",
+       "Só coação **física ou material**"
+      ],
+      [
+       "Necessidade exculpante (39)",
+       "Protege a si ou pessoa **próxima**; bem sacrificado pode ser **superior**"
+      ],
+      [
+       "Necessidade justificante (43)",
+       "Mal causado **consideravelmente inferior**; sem dever legal de enfrentar o perigo"
+      ],
+      [
+       "Comandante em perigo",
+       "Compelir subordinados com **violência** para salvar a unidade: **não há crime**"
+      ],
+      [
+       "Excesso",
+       "Culposo: responde por culpa; por **surpresa** escusável: impune; doloso: pode **atenuar**"
+      ],
+      [
+       "Inimputável",
+       "Critério **biopsicológico**; semi-imputável: reduz **1/3 a 2/3**"
+      ],
+      [
+       "Embriaguez",
+       "Exclui só se **completa** por caso fortuito ou força maior"
+      ],
+      [
+       "Menor de 18",
+       "**Inimputável** (art. 50); arts. 51 e 52 **revogados**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Tentativa grave: pena **cheia**.",
+      "Erro de direito **não isenta**.",
+      "Ordem criminosa: **ambos** respondem.",
+      "Dever militar: coação **física**.",
+      "Exculpante: bem **superior**.",
+      "Justificante: **muito inferior**.",
+      "Embriaguez **fortuita** completa.",
+      "Menor de **18**: inimputável."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CPM, ARTS. 29 A 52",
+  "rootSub": "Crime e imputabilidade",
+  "left": [
+   {
+    "label": "Causalidade",
+    "items": [
+     "Conditio sine qua non",
+     "Causa superveniente",
+     "Omissão relevante"
+    ]
+   },
+   {
+    "label": "Tentativa",
+    "items": [
+     "Reduz 1/3 a 2/3",
+     "Gravidade: pena cheia",
+     "Crime impossível"
+    ]
+   },
+   {
+    "label": "Erro",
+    "items": [
+     "Direito: atenua",
+     "Fato: isenta",
+     "Pessoa: a visada"
+    ]
+   },
+   {
+    "label": "Culpabilidade",
+    "items": [
+     "Coação irresistível",
+     "Obediência em serviço",
+     "Ordem criminosa pune"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Necessidade",
+    "items": [
+     "Exculpante: art. 39",
+     "Justificante: art. 43",
+     "Teoria diferenciadora"
+    ]
+   },
+   {
+    "label": "Excludentes",
+    "items": [
+     "Legítima defesa",
+     "Dever legal e direito",
+     "Comandante em perigo"
+    ]
+   },
+   {
+    "label": "Excesso",
+    "items": [
+     "Culposo",
+     "Surpresa escusável",
+     "Doloso atenuável"
+    ]
+   },
+   {
+    "label": "Imputabilidade",
+    "items": [
+     "Biopsicológico",
+     "Embriaguez fortuita",
+     "Menor de 18 anos"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No CPM, em caso de excepcional gravidade, o juiz pode punir a tentativa com a pena do crime consumado.",
+    "comment": "**Certo.** Art. 30, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O erro de direito escusável isenta de pena no CPM.",
+    "comment": "**Errado.** Apenas atenua ou substitui (art. 35).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O inferior que cumpre ordem manifestamente criminosa do superior também é punível.",
+    "comment": "**Certo.** Art. 38, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Nos crimes contra o dever militar, qualquer coação irresistível exclui a culpabilidade.",
+    "comment": "**Errado.** Só a física ou material (art. 40).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O CPM admite estado de necessidade que exclui a culpabilidade mesmo quando o bem sacrificado é superior ao protegido.",
+    "comment": "**Certo.** Art. 39.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "O crime impossível ocorre por",
+    "options": [
+     "desistência voluntária.",
+     "arrependimento eficaz.",
+     "ineficácia absoluta do meio ou absoluta impropriedade do objeto.",
+     "erro de direito.",
+     "coação moral."
+    ],
+    "comment": "**Gabarito: C.** Art. 32.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Na desistência voluntária, o agente",
+    "options": [
+     "responde só pelos atos já praticados.",
+     "responde pela tentativa.",
+     "é isento de qualquer pena.",
+     "responde pelo crime consumado.",
+     "tem a pena aumentada."
+    ],
+    "comment": "**Gabarito: A.** Art. 31.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "No erro de fato provocado por terceiro, responde pelo crime",
+    "options": [
+     "apenas quem agiu em erro.",
+     "ninguém.",
+     "o superior hierárquico.",
+     "o Ministério Público.",
+     "o terceiro que provocou o erro."
+    ],
+    "comment": "**Gabarito: E.** Art. 36, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "A qualidade de superior deixa de ser elemento do crime quando",
+    "options": [
+     "o fato ocorre fora do quartel.",
+     "não é conhecida do agente.",
+     "o superior está de folga.",
+     "o agente é civil.",
+     "o crime é culposo."
+    ],
+    "comment": "**Gabarito: B.** Art. 47, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "No excesso doloso, o juiz",
+    "options": [
+     "deve absolver.",
+     "deve aumentar a pena.",
+     "não pode atenuar a pena.",
+     "aplica medida de segurança.",
+     "pode atenuar a pena."
+    ],
+    "comment": "**Gabarito: D.** Art. 46.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Código Penal Militar, arts. 29 a 52.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

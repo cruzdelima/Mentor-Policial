@@ -1,0 +1,314 @@
+{
+ "id": "dpm-servico-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-09"
+ ],
+ "kind": "resumo",
+ "title": "Crimes contra o serviço e o dever militar",
+ "subtitle": "Direito Penal Militar · Parte Especial",
+ "minutes": 20,
+ "pdf": "penal_militar_servico_dever.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "A **deserção** em detalhe e os crimes de **serviço**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal Militar, o AOCP cobra a **letra do CPM** com a redação da **Lei 14.688/2023**: hipóteses do **art. 9º**, penas e seus limites, prazos de prescrição, idades e as **diferenças em relação ao CP comum**. As alternativas erradas trocam **um número** (8 x 30 dias, 1/3 x metade) ou **a justiça competente**. Súmulas de competência do STJ também aparecem."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "Insubmissão (183)",
+       "Convocado não se apresenta; **impedimento 3 meses a 1 ano**; **- 1/3** se apresentação em **1 ano**"
+      ],
+      [
+       "Deserção (187)",
+       "Ausência sem licença por **mais de 8 dias**; detenção **6 meses a 2 anos**; oficial: **agravada**"
+      ],
+      [
+       "Consumação",
+       "**9º dia**; contagem a partir da **0h do dia seguinte**; crime **permanente**"
+      ],
+      [
+       "Atenuação (189)",
+       "Apresentação em **8 dias**: **metade**; até **60 dias**: **- 1/3**; fronteira ou exterior: **+ 1/3**"
+      ],
+      [
+       "Assimilados (188)",
+       "Fim de **férias ou trânsito**; após **cumprir pena**; **simular** incapacidade"
+      ],
+      [
+       "Especial (190)",
+       "Não se apresenta na **partida** do navio, aeronave ou unidade"
+      ],
+      [
+       "Evasão ou fuga (192)",
+       "Foge da escolta ou prisão e fica ausente **mais de 8 dias**"
+      ],
+      [
+       "Favorecimento (193)",
+       "Dar asilo ou transporte ao desertor; parentes próximos **isentos**"
+      ],
+      [
+       "Regras próprias",
+       "**Sem sursis**; extinção só aos **45** (praça) ou **60** (oficial); praça sem estabilidade **excluída** e reincluída para o processo"
+      ],
+      [
+       "Abandono de posto (195)",
+       "Sem ordem; **3 meses a 1 ano**"
+      ],
+      [
+       "Descumprimento de missão (196)",
+       "**6 meses a 2 anos**; admite **culpa**"
+      ],
+      [
+       "Embriaguez em serviço (202)",
+       "**6 meses a 2 anos**"
+      ],
+      [
+       "Dormir em serviço (203)",
+       "Sentinela, vigia, plantão, oficial de quarto; **3 meses a 1 ano**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Deserção: **mais de 8 dias**.",
+      "Consuma no **9º dia**.",
+      "Volta em 8: **metade**.",
+      "Até 60: **- 1/3**.",
+      "Fronteira: **+ 1/3**.",
+      "Insubmissão: **impedimento**.",
+      "Parente favorecedor: **isento**.",
+      "Sem **sursis**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "SERVIÇO E DEVER MILITAR",
+  "rootSub": "CPM, arts. 183 a 204",
+  "left": [
+   {
+    "label": "Insubmissão",
+    "items": [
+     "Convocado ausente",
+     "Impedimento",
+     "Apresentação: - 1/3"
+    ]
+   },
+   {
+    "label": "Deserção",
+    "items": [
+     "Mais de 8 dias",
+     "Crime permanente",
+     "Oficial agravado"
+    ]
+   },
+   {
+    "label": "Pena",
+    "items": [
+     "Volta em 8: metade",
+     "Até 60: - 1/3",
+     "Fronteira: + 1/3"
+    ]
+   },
+   {
+    "label": "Formas",
+    "items": [
+     "Casos assimilados",
+     "Deserção especial",
+     "Evasão ou fuga"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Favorecimento",
+    "items": [
+     "Asilo ao desertor",
+     "Parente isento",
+     "Omissão do oficial"
+    ]
+   },
+   {
+    "label": "Processo",
+    "items": [
+     "Termo de deserção",
+     "Reinclusão da praça",
+     "Sem sursis"
+    ]
+   },
+   {
+    "label": "Abandono",
+    "items": [
+     "Posto sem ordem",
+     "Missão descumprida",
+     "Forma culposa"
+    ]
+   },
+   {
+    "label": "Serviço",
+    "items": [
+     "Embriaguez",
+     "Dormir em serviço",
+     "Comércio por oficial"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A deserção exige ausência sem licença por mais de oito dias.",
+    "comment": "**Certo.** Art. 187.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A insubmissão é punida com detenção de seis meses a dois anos.",
+    "comment": "**Errado.** Com impedimento de 3 meses a 1 ano (art. 183).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A apresentação voluntária do desertor em até oito dias reduz a pena à metade.",
+    "comment": "**Certo.** Art. 189, I.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Não se apresentar após o término das férias nunca configura deserção.",
+    "comment": "**Errado.** É caso assimilado (art. 188).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O ascendente que oculta o desertor é isento de pena.",
+    "comment": "**Certo.** Art. 193, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "A deserção consuma-se",
+    "options": [
+     "no 1º dia de ausência.",
+     "no 9º dia de ausência.",
+     "no 30º dia.",
+     "com a captura.",
+     "no 8º dia."
+    ],
+    "comment": "**Gabarito: B.** Ausência por mais de 8 dias.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "Se o desertor se apresenta voluntariamente até 60 dias, a pena é",
+    "options": [
+     "extinta.",
+     "dobrada.",
+     "reduzida à metade.",
+     "aumentada de 1/3.",
+     "diminuída de 1/3."
+    ],
+    "comment": "**Gabarito: D.** Art. 189, II.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "A punibilidade da deserção de praça só se extingue quando o desertor atinge",
+    "options": [
+     "45 anos.",
+     "30 anos.",
+     "60 anos.",
+     "50 anos.",
+     "70 anos."
+    ],
+    "comment": "**Gabarito: A.** Art. 132.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "Apresentar-se embriagado para prestar serviço configura",
+    "options": [
+     "fato atípico.",
+     "transgressão leve.",
+     "abandono de posto.",
+     "dormir em serviço.",
+     "embriaguez em serviço."
+    ],
+    "comment": "**Gabarito: E.** Art. 202.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "Abandonar, sem ordem superior, o posto antes de terminar o serviço configura",
+    "options": [
+     "deserção.",
+     "insubmissão.",
+     "abandono de posto.",
+     "descumprimento de missão.",
+     "evasão."
+    ],
+    "comment": "**Gabarito: C.** Art. 195.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Código Penal Militar, arts. 183 a 204.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

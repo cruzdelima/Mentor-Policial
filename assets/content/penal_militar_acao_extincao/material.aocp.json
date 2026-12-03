@@ -1,0 +1,310 @@
+{
+ "id": "dpm-acao-extincao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-07"
+ ],
+ "kind": "resumo",
+ "title": "Ação penal e extinção da punibilidade no CPM",
+ "subtitle": "Direito Penal Militar · Parte Geral",
+ "minutes": 20,
+ "pdf": "penal_militar_acao_extincao.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Ação **pública**, as causas extintivas e a **tabela** de prescrição com as regras especiais."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal Militar, o AOCP cobra a **letra do CPM** com a redação da **Lei 14.688/2023**: hipóteses do **art. 9º**, penas e seus limites, prazos de prescrição, idades e as **diferenças em relação ao CP comum**. As alternativas erradas trocam **um número** (8 x 30 dias, 1/3 x metade) ou **a justiça competente**. Súmulas de competência do STJ também aparecem."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Ação **pública** por denúncia do **MP**; privada apenas **subsidiária**; **requisição** nos crimes dos arts. **136 a 141**.",
+      "**Lei 9.099/1995**: não se aplica na Justiça Militar (art. 90-A).",
+      "Extinção: **morte**, **anistia, graça ou indulto**, **abolitio**, **prescrição**, ressarcimento no **peculato culposo**, **perdão judicial**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Pena máxima",
+      "Prescreve em"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Morte",
+       "**30 anos**"
+      ],
+      [
+       "> 12 anos",
+       "**20 anos**"
+      ],
+      [
+       "> 8 até 12",
+       "**16 anos**"
+      ],
+      [
+       "> 4 até 8",
+       "**12 anos**"
+      ],
+      [
+       "> 2 até 4",
+       "**8 anos**"
+      ],
+      [
+       "1 a 2 anos",
+       "**4 anos**"
+      ],
+      [
+       "< 1 ano",
+       "**3 anos**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Termo inicial: consumação; tentativa, fim da atividade; **permanente**, fim da permanência; **falsidade**, quando conhecido.",
+      "Concurso e continuado: prescrição **isolada** de cada crime.",
+      "Interrompem: **instauração do processo**, sentença ou acórdão condenatório, início ou continuação da pena, **reincidência**.",
+      "Executória: pena imposta; **+ 1/3** para criminoso habitual ou por tendência.",
+      "**Metade**: menor de 21 ou maior de 70. **Acessórias**: imprescritíveis.",
+      "**Insubmissão**: corre a partir dos **30 anos**. **Deserção**: extingue só aos **45** (praça) ou **60** (oficial).",
+      "**Reabilitação**: após **5 anos**; nova tentativa em **2 anos**; cancela antecedentes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Ação **pública**.",
+      "Sem Lei 9.099.",
+      "Morte prescreve em **30**.",
+      "Menor de 1 ano: **3**.",
+      "21 ou 70: **metade**.",
+      "Insubmissão: **30 anos**.",
+      "Deserção: **45 ou 60**.",
+      "Reabilitação: **5 anos**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "AÇÃO E EXTINÇÃO",
+  "rootSub": "CPM, arts. 121 a 135",
+  "left": [
+   {
+    "label": "Ação penal",
+    "items": [
+     "Pública, pelo MP",
+     "Privada subsidiária",
+     "Requisição: 136 a 141"
+    ]
+   },
+   {
+    "label": "Extinção",
+    "items": [
+     "Morte e anistia",
+     "Abolitio e prescrição",
+     "Perdão judicial"
+    ]
+   },
+   {
+    "label": "Tabela",
+    "items": [
+     "Morte: 30 anos",
+     "Acima de 12: 20 anos",
+     "Menos de 1: 3 anos"
+    ]
+   },
+   {
+    "label": "Termo inicial",
+    "items": [
+     "Consumação",
+     "Fim da permanência",
+     "Falsidade conhecida"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Interrupção",
+    "items": [
+     "Instauração",
+     "Sentença condenatória",
+     "Reincidência"
+    ]
+   },
+   {
+    "label": "Especiais",
+    "items": [
+     "21 ou 70: metade",
+     "Insubmissão: 30 anos",
+     "Deserção: 45 ou 60"
+    ]
+   },
+   {
+    "label": "Acessórias",
+    "items": [
+     "Imprescritíveis",
+     "Executória + 1/3",
+     "Habitual ou tendência"
+    ]
+   },
+   {
+    "label": "Reabilitação",
+    "items": [
+     "Após 5 anos",
+     "Renova em 2",
+     "Cancela antecedentes"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No CPM, a ação penal é promovida por denúncia do Ministério Público.",
+    "comment": "**Certo.** Art. 121.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A suspensão condicional do processo da Lei 9.099/1995 aplica-se na Justiça Militar.",
+    "comment": "**Errado.** Art. 90-A da Lei 9.099.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Crime com pena máxima superior a doze anos prescreve em vinte anos no CPM.",
+    "comment": "**Certo.** Art. 125.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "No CPM, a pena de morte é imprescritível.",
+    "comment": "**Errado.** Prescreve em 30 anos (art. 125).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A reincidência interrompe a prescrição.",
+    "comment": "**Certo.** Art. 125, § 5º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "A Lei 9.099/1995, no âmbito da Justiça Militar,",
+    "options": [
+     "aplica-se integralmente.",
+     "aplica-se só à transação.",
+     "não se aplica.",
+     "aplica-se aos civis.",
+     "aplica-se só à suspensão do processo."
+    ],
+    "comment": "**Gabarito: C.** Art. 90-A.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Crime com pena máxima inferior a 1 ano prescreve, no CPM, em",
+    "options": [
+     "3 anos.",
+     "2 anos.",
+     "4 anos.",
+     "1 ano.",
+     "6 anos."
+    ],
+    "comment": "**Gabarito: A.** Art. 125.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "No concurso de crimes, a prescrição",
+    "options": [
+     "incide sobre a soma das penas.",
+     "não corre.",
+     "dobra.",
+     "é suspensa.",
+     "incide isoladamente sobre cada crime."
+    ],
+    "comment": "**Gabarito: E.** Art. 125, § 3º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Interrompe a prescrição",
+    "options": [
+     "o inquérito.",
+     "a instauração do processo.",
+     "a prisão em flagrante.",
+     "a citação por edital.",
+     "o interrogatório."
+    ],
+    "comment": "**Gabarito: B.** Art. 125, § 5º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Negada a reabilitação, o pedido pode ser renovado após",
+    "options": [
+     "5 anos.",
+     "1 ano.",
+     "6 meses.",
+     "10 anos.",
+     "2 anos."
+    ],
+    "comment": "**Gabarito: D.** Art. 134.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Código Penal Militar, arts. 121 a 135; Lei 9.099/1995, art. 90-A.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "id": "dpm-medidas-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-06"
+ ],
+ "kind": "resumo",
+ "title": "Medidas de segurança no CPM",
+ "subtitle": "Direito Penal Militar · Parte Geral",
+ "minutes": 15,
+ "pdf": "penal_militar_medidas_seguranca.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "As **espécies**, quem recebe e os **prazos mínimos**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal Militar, o AOCP cobra a **letra do CPM** com a redação da **Lei 14.688/2023**: hipóteses do **art. 9º**, penas e seus limites, prazos de prescrição, idades e as **diferenças em relação ao CP comum**. As alternativas erradas trocam **um número** (8 x 30 dias, 1/3 x metade) ou **a justiça competente**. Súmulas de competência do STJ também aparecem."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Medida",
+      "Regra"
+     ],
+     "widths": [
+      0.34,
+      0.66
+     ],
+     "rows": [
+      [
+       "Pessoais detentivas",
+       "**Internação** em custódia e tratamento ou seção especial"
+      ],
+      [
+       "Pessoais não detentivas",
+       "Tratamento ambulatorial, cassação de licença, **exílio local**, proibição de frequentar"
+      ],
+      [
+       "Patrimoniais",
+       "**Interdição** de estabelecimento e **confisco**"
+      ],
+      [
+       "Destinatários",
+       "Civis; militares com pena **> 2 anos** ou que perderam o posto; inimputáveis; excluídos"
+      ],
+      [
+       "Internação",
+       "Indeterminada; mínimo **1 a 3 anos**; perícia **anual**; desinternação **condicional**"
+      ],
+      [
+       "Semi-imputável",
+       "Substituição da pena por internação ou tratamento; vale para ébrio habitual e toxicômano"
+      ],
+      [
+       "Licença, exílio, lugares",
+       "Mínimo de **1 ano** cada"
+      ],
+      [
+       "Interdição",
+       "**15 dias a 6 meses**"
+      ],
+      [
+       "Confisco",
+       "Coisas de uso ilícito, **mesmo sem autoria** apurada"
+      ],
+      [
+       "Lei aplicável",
+       "A da **sentença**, ou a da **execução**, se diversa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Pessoais e **patrimoniais**.",
+      "Internação: **1 a 3** anos mínimo.",
+      "Perícia **anual**.",
+      "Desinternação **condicional**.",
+      "Exílio: **1 ano**.",
+      "Licença: **1 ano**.",
+      "Interdição: **15 dias a 6 meses**.",
+      "Confisco **sem condenação**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "MEDIDAS DE SEGURANÇA",
+  "rootSub": "CPM, arts. 110 a 120",
+  "left": [
+   {
+    "label": "Detentivas",
+    "items": [
+     "Internação",
+     "Seção especial",
+     "Prazo indeterminado"
+    ]
+   },
+   {
+    "label": "Não detentivas",
+    "items": [
+     "Ambulatorial",
+     "Exílio local",
+     "Proibir lugares"
+    ]
+   },
+   {
+    "label": "Patrimoniais",
+    "items": [
+     "Interdição",
+     "Confisco",
+     "Sem autoria apurada"
+    ]
+   },
+   {
+    "label": "Destinatários",
+    "items": [
+     "Civis",
+     "Pena acima de 2 anos",
+     "Excluídos"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Inimputável",
+    "items": [
+     "Mínimo de 1 a 3 anos",
+     "Perícia anual",
+     "Saída condicional"
+    ]
+   },
+   {
+    "label": "Semi-imputável",
+    "items": [
+     "Substitui a pena",
+     "Cura: volta ao presídio",
+     "Ébrio e toxicômano"
+    ]
+   },
+   {
+    "label": "Prazos",
+    "items": [
+     "Licença: 1 ano",
+     "Exílio: 1 ano",
+     "Interdição: até 6 meses"
+    ]
+   },
+   {
+    "label": "Lei",
+    "items": [
+     "Da sentença",
+     "Ou da execução",
+     "Não impede expulsão"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A interdição de estabelecimento e o confisco são medidas de segurança patrimoniais.",
+    "comment": "**Certo.** Art. 110.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O tratamento ambulatorial é medida de segurança detentiva.",
+    "comment": "**Errado.** É não detentiva.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A internação do inimputável tem prazo mínimo de um a três anos.",
+    "comment": "**Certo.** Art. 112.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A perícia médica do internado é realizada apenas uma vez, ao fim do prazo mínimo.",
+    "comment": "**Errado.** Repete-se anualmente.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O exílio local tem prazo mínimo de um ano.",
+    "comment": "**Certo.** Art. 116.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "A internação é medida de segurança",
+    "options": [
+     "patrimonial.",
+     "não detentiva.",
+     "acessória.",
+     "aplicável só a civis.",
+     "pessoal detentiva."
+    ],
+    "comment": "**Gabarito: D.** Art. 110.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "As medidas de segurança aplicam-se aos civis e aos militares condenados a pena privativa de liberdade",
+    "options": [
+     "superior a 2 anos.",
+     "superior a 4 anos.",
+     "de qualquer duração.",
+     "inferior a 1 ano.",
+     "superior a 8 anos."
+    ],
+    "comment": "**Gabarito: A.** Art. 111.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "A perícia médica do internado é realizada ao fim do prazo mínimo e repetida",
+    "options": [
+     "a cada 5 anos.",
+     "a cada 2 anos.",
+     "a cada 6 meses.",
+     "a cada 3 anos.",
+     "anualmente."
+    ],
+    "comment": "**Gabarito: E.** Art. 112.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "A proibição de frequentar determinados lugares tem prazo mínimo de",
+    "options": [
+     "30 dias.",
+     "1 ano.",
+     "6 meses.",
+     "2 anos.",
+     "15 dias."
+    ],
+    "comment": "**Gabarito: B.** Art. 117.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "A medida de segurança aplicada ao estrangeiro",
+    "options": [
+     "impede a expulsão.",
+     "converte-se em pena.",
+     "não impede a expulsão.",
+     "é sempre substituída por multa.",
+     "só se cumpre no exterior."
+    ],
+    "comment": "**Gabarito: C.** Art. 120.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Código Penal Militar, arts. 110 a 120.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

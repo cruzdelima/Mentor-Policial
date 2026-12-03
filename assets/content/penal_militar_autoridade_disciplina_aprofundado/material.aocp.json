@@ -1,0 +1,510 @@
+{
+ "id": "dpm-autoridade-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPM",
+ "topicIds": [
+  "DPM-08"
+ ],
+ "kind": "aprofundado",
+ "title": "Crimes contra a autoridade e a disciplina militar",
+ "subtitle": "Direito Penal Militar · Parte Especial",
+ "minutes": 110,
+ "pdf": "penal_militar_autoridade_disciplina_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "São os crimes que protegem a **hierarquia e a disciplina**. A banca cobra a **diferença entre motim e revolta** (a revolta é o motim com agentes **armados**), a **conspiração** (punida mesmo sem tentativa), a **violência contra superior** x **contra militar de serviço**, o **desrespeito** (na **presença** de outro militar) e a **recusa de obediência**. Muitos desses crimes **não admitem sursis** (art. 88)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal Militar, o AOCP cobra a **letra do CPM** com a redação da **Lei 14.688/2023**: hipóteses do **art. 9º**, penas e seus limites, prazos de prescrição, idades e as **diferenças em relação ao CP comum**. As alternativas erradas trocam **um número** (8 x 30 dias, 1/3 x metade) ou **a justiça competente**. Súmulas de competência do STJ também aparecem."
+    },
+    {
+     "t": "h2",
+     "text": "1. Motim, revolta e crimes afins"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Conduta",
+      "Pena"
+     ],
+     "widths": [
+      0.2,
+      0.55,
+      0.25
+     ],
+     "rows": [
+      [
+       "**Motim** (art. 149)",
+       "Militares **reunidos**: agindo contra a ordem recebida de superior ou negando-se a cumpri-la; recusando obediência ou praticando violência; assentindo em recusa conjunta; ocupando quartel, navio, aeronave ou meio de transporte militar, em desobediência",
+       "Reclusão de **4 a 8 anos**, **+ 1/3** para os cabeças"
+      ],
+      [
+       "**Revolta** (art. 149, parágrafo único)",
+       "O motim em que os agentes estavam **armados**",
+       "Reclusão de **8 a 20 anos**, **+ 1/3** para os cabeças"
+      ],
+      [
+       "**Conspiração** (art. 152)",
+       "**Concertarem-se** militares para a prática do motim ou da revolta",
+       "Reclusão de **3 a 5 anos**; isento quem **denuncia** antes da execução"
+      ],
+      [
+       "**Aliciação** (art. 154)",
+       "Aliciar militar para a prática de motim ou revolta",
+       "Reclusão de **2 a 4 anos**"
+      ],
+      [
+       "**Incitamento** (art. 155)",
+       "Incitar à **desobediência**, à **indisciplina** ou à prática de crime militar, inclusive com material impresso ou eletrônico em local militar",
+       "Reclusão de **2 a 4 anos**"
+      ],
+      [
+       "**Apologia** (art. 156)",
+       "Fazer apologia de fato que a lei militar considera crime, ou do autor, em lugar sujeito à administração militar",
+       "Detenção de **6 meses a 1 ano**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O motim e a revolta são crimes de **autoria coletiva necessária**: exigem **militares reunidos** (o número mínimo não é fixado na lei, e a doutrina aponta ao menos dois).",
+      "Em **tempo de guerra**, os cabeças do motim ou da revolta podem ser punidos com **morte** (art. 368)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Violência, desrespeito e ultraje"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Conduta",
+      "Pena"
+     ],
+     "widths": [
+      0.22,
+      0.5,
+      0.28
+     ],
+     "rows": [
+      [
+       "**Violência contra superior** (art. 157)",
+       "Praticar **violência** contra superior",
+       "Detenção de **3 meses a 2 anos**; contra **comandante** da unidade ou **oficial-general**, reclusão de **3 a 9 anos**; se resulta **morte**, reclusão de **12 a 30 anos**"
+      ],
+      [
+       "**Violência contra militar de serviço** (art. 158)",
+       "Contra **oficial de dia, de serviço ou de quarto**, ou contra **sentinela, vigia ou plantão**",
+       "Reclusão de **3 a 8 anos**; se resulta morte, **12 a 30 anos**"
+      ],
+      [
+       "**Desrespeito a superior** (art. 160)",
+       "Desrespeitar superior **diante de outro militar**",
+       "Detenção de **3 meses a 1 ano**, **+ metade** se contra comandante, oficial-general ou oficial de serviço"
+      ],
+      [
+       "**Desrespeito a símbolo nacional** (art. 161)",
+       "Praticar ato **ofensivo** a símbolo nacional, diante da tropa ou em local militar",
+       "Pena de detenção"
+      ],
+      [
+       "**Despojamento desprezível** (art. 162)",
+       "**Despojar-se** de uniforme, condecoração, insígnia ou distintivo, **por menosprezo ou vilipêndio**",
+       "Pena de detenção"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: desrespeito exige plateia",
+     "text": "O desrespeito a superior (art. 160) só se configura **diante de outro militar**. Sem testemunha militar, o fato pode ser apenas **transgressão disciplinar** ou outro crime (como injúria)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Insubordinação"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Conduta",
+      "Pena"
+     ],
+     "widths": [
+      0.22,
+      0.53,
+      0.25
+     ],
+     "rows": [
+      [
+       "**Recusa de obediência** (art. 163)",
+       "Recusar obedecer a **ordem do superior** sobre **assunto ou matéria de serviço**, ou relativamente a dever imposto em lei, regulamento ou instrução",
+       "Detenção de **1 a 2 anos**, se o fato não constitui crime mais grave"
+      ],
+      [
+       "**Oposição a ordem de sentinela** (art. 164)",
+       "Opor-se às ordens da **sentinela**",
+       "Detenção de **6 meses a 1 ano**"
+      ],
+      [
+       "**Reunião ilícita** (art. 165)",
+       "Promover reunião de militares, ou nela tomar parte, para **discussão de ato de superior** ou assunto atinente à disciplina militar",
+       "Pena de detenção, maior para quem promove"
+      ],
+      [
+       "**Publicação ou crítica indevida** (art. 166)",
+       "Publicar o militar, **sem licença**, ato ou documento oficial, ou **criticar publicamente** ato de superior ou assunto atinente à disciplina militar, ou qualquer resolução do Governo",
+       "Detenção de **2 meses a 1 ano**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Usurpação, excesso e abuso de autoridade"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Usurpação**: assumir **comando** sem ordem ou autorização (art. 167); **conservar** comando ou função contra ordem superior (art. 168); ordenar ou praticar **operação militar** sem ordem (art. 169); ordenar **invasão** arbitrária de território estrangeiro (art. 170).",
+      "**Uso indevido de uniforme** por militar (art. 171): usar uniforme, distintivo ou insígnia de **posto ou graduação superior** — detenção de **6 meses a 1 ano**. **Uso indevido** por **qualquer pessoa** (art. 172): uniforme, distintivo ou insígnia **militar** a que não tenha direito — detenção **até 6 meses**.",
+      "**Abuso de requisição militar** (art. 173)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Conduta",
+      "Pena"
+     ],
+     "widths": [
+      0.22,
+      0.5,
+      0.28
+     ],
+     "rows": [
+      [
+       "**Rigor excessivo** (art. 174)",
+       "Exceder a faculdade de **punir** o subordinado, fazendo-o com **rigor não permitido**, ou ofendê-lo por palavra, ato ou escrito",
+       "Detenção de **1 a 2 anos**"
+      ],
+      [
+       "**Violência contra inferior** (art. 175)",
+       "Praticar **violência** contra **inferior hierárquico**",
+       "Detenção de **3 meses a 2 anos**; havendo lesão ou morte, **também** a pena do crime contra a pessoa"
+      ],
+      [
+       "**Ofensa aviltante a inferior** (art. 176)",
+       "Ofender inferior **mediante ato de violência** que, por natureza ou meio empregado, se considere **aviltante**",
+       "Detenção de **1 a 2 anos**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Resistência, fuga e evasão"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Conduta",
+      "Pena"
+     ],
+     "widths": [
+      0.22,
+      0.5,
+      0.28
+     ],
+     "rows": [
+      [
+       "**Resistência** (art. 177)",
+       "Opor-se à execução de **ato legal**, mediante **ameaça ou violência** ao executor ou a quem lhe presta auxílio",
+       "Detenção de **6 meses a 2 anos**; se o ato **não se executa**, reclusão de **2 a 4 anos**; se resulta **morte**, reclusão de **6 a 20 anos**"
+      ],
+      [
+       "**Fuga de preso** (art. 178)",
+       "**Promover ou facilitar** a fuga de pessoa legalmente presa ou submetida a medida de segurança detentiva",
+       "Detenção de **6 meses a 2 anos**; com **arma**, por mais de uma pessoa ou com **arrombamento**, reclusão de **2 a 6 anos**"
+      ],
+      [
+       "**Modalidade culposa** (art. 179)",
+       "Deixar, **por culpa**, fugir o preso confiado à sua guarda",
+       "Detenção de **3 meses a 1 ano**"
+      ],
+      [
+       "**Evasão** (art. 180)",
+       "**Evadir-se**, ou tentar evadir-se, o preso, **usando de violência** contra a pessoa",
+       "Detenção de **1 a 2 anos**, além da pena da violência"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "A **evasão sem violência** não é crime. **Súmula 75 do STJ**: compete à Justiça comum estadual processar e julgar o policial militar por promover ou facilitar a fuga de preso de **estabelecimento penal** (comum)."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Compare cada número com o CPM **atual**: a Lei 14.688/2023 revogou penas (reforma, suspensão do posto) e mudou regras (menoridade, concurso formal, sistema trifásico).",
+      "Nas questões de **competência**, pergunte: o réu é **civil** ou **militar estadual**? A vítima de crime doloso contra a vida é **civil**? Isso resolve a maioria das alternativas.",
+      "Desconfie de alternativas que aplicam ao CPM institutos do CP comum que ele **não tem**: ação privada exclusiva, perdão do ofendido, Lei 9.099/1995 e insignificância para drogas.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Motim x revolta**: revolta = motim com agentes **armados**; cabeças **+ 1/3**.",
+      "**Conspiração**: punida sem tentativa; quem denuncia antes é **isento**.",
+      "**Violência contra superior**: pena maior contra **comandante** ou **oficial-general**; contra **sentinela** é o art. 158.",
+      "**Desrespeito**: só **diante de outro militar**.",
+      "**Recusa de obediência**: ordem sobre **matéria de serviço**.",
+      "**Evasão**: só é crime **com violência**; fuga culposa de preso é crime."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Configura motim a reunião de militares que se recusam a cumprir ordem de superior.",
+    "comment": "**Certo.** Art. 149.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A revolta é o motim praticado sem armas.",
+    "comment": "**Errado.** É o motim com agentes armados (art. 149, parágrafo único).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "No motim e na revolta, a pena dos cabeças é aumentada de um terço.",
+    "comment": "**Certo.** Art. 149, com a redação da Lei 14.688/2023.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A conspiração só é punida se o motim chegar a ser tentado.",
+    "comment": "**Errado.** O simples concerto já é crime (art. 152).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Incitar militares à desobediência ou à indisciplina é crime militar.",
+    "comment": "**Certo.** Art. 155.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A apologia de crime militar só é punida se feita pela imprensa.",
+    "comment": "**Errado.** O tipo exige lugar sujeito à administração militar (art. 156).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A violência contra superior que seja comandante da unidade ou oficial-general tem pena mais grave.",
+    "comment": "**Certo.** Art. 157, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A violência praticada contra sentinela configura o crime de violência contra superior.",
+    "comment": "**Errado.** É violência contra militar de serviço (art. 158).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O crime de desrespeito a superior exige que o fato ocorra diante de outro militar.",
+    "comment": "**Certo.** Art. 160.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Despojar-se de uniforme por menosprezo não é crime militar, apenas transgressão.",
+    "comment": "**Errado.** É o crime do art. 162.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "Configura motim a reunião de militares que",
+    "options": [
+     "critica publicamente o comandante.",
+     "se recusa a cumprir ordem superior ou a ela resiste.",
+     "deixa o quartel para almoçar.",
+     "apresenta petição coletiva por escrito.",
+     "se ausenta por mais de oito dias."
+    ],
+    "comment": "**Gabarito: B.** Art. 149.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "D",
+    "text": "A revolta distingue-se do motim porque",
+    "options": [
+     "é praticada por civis.",
+     "só ocorre em guerra.",
+     "é culposa.",
+     "exige morte.",
+     "os agentes estão armados."
+    ],
+    "comment": "**Gabarito: D.** Art. 149, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "A conspiração para motim ou revolta",
+    "options": [
+     "é punida pelo simples concerto de militares, ainda que o crime não seja tentado.",
+     "só é punida se o motim for tentado.",
+     "é mera transgressão.",
+     "é atípica.",
+     "só é punida em tempo de guerra."
+    ],
+    "comment": "**Gabarito: A.** Art. 152.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "A violência contra sentinela configura",
+    "options": [
+     "violência contra superior.",
+     "desrespeito a superior.",
+     "desacato a superior.",
+     "recusa de obediência.",
+     "violência contra militar de serviço."
+    ],
+    "comment": "**Gabarito: E.** Art. 158.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "O crime de desrespeito a superior exige que o fato ocorra",
+    "options": [
+     "por escrito.",
+     "em tempo de guerra.",
+     "diante de outro militar.",
+     "com violência.",
+     "fora do quartel."
+    ],
+    "comment": "**Gabarito: C.** Art. 160.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "Recusar obedecer a ordem do superior sobre assunto ou matéria de serviço configura",
+    "options": [
+     "desobediência.",
+     "recusa de obediência.",
+     "motim.",
+     "insubordinação culposa.",
+     "desacato."
+    ],
+    "comment": "**Gabarito: B.** Art. 163.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "D",
+    "text": "Opor-se às ordens da sentinela é",
+    "options": [
+     "fato atípico.",
+     "transgressão leve.",
+     "desacato a superior.",
+     "violência contra inferior.",
+     "crime militar."
+    ],
+    "comment": "**Gabarito: D.** Art. 164.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "Exceder a faculdade de punir o subordinado, fazendo-o com rigor não permitido, configura",
+    "options": [
+     "rigor excessivo.",
+     "abuso de requisição.",
+     "violência arbitrária.",
+     "maus-tratos.",
+     "prevaricação."
+    ],
+    "comment": "**Gabarito: A.** Art. 174.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "E",
+    "text": "Na resistência mediante ameaça ou violência, se o ato legal não se executa em razão dela,",
+    "options": [
+     "há isenção de pena.",
+     "a pena é reduzida.",
+     "o crime se torna culposo.",
+     "o fato é atípico.",
+     "a pena é mais grave."
+    ],
+    "comment": "**Gabarito: E.** Art. 177, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "C",
+    "text": "Deixar fugir, por culpa, o preso confiado à sua guarda é",
+    "options": [
+     "fato atípico.",
+     "infração disciplinar apenas.",
+     "crime militar.",
+     "crime comum sempre.",
+     "crime de evasão."
+    ],
+    "comment": "**Gabarito: C.** Art. 179.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Código Penal Militar, arts. 149 a 182, com a redação da Lei 14.688/2023; Súmula 75 do STJ.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}
