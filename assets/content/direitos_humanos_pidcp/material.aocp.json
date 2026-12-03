@@ -1,0 +1,301 @@
+{
+ "id": "dh-pidcp-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "PMPE26_TEN:pacto-internacional-sobre-direitos-civis-e-polit"
+ ],
+ "kind": "resumo",
+ "title": "Pacto Internacional sobre Direitos Civis e Políticos",
+ "subtitle": "Direitos Humanos · Sistema global",
+ "minutes": 25,
+ "pdf": "direitos_humanos_pidcp.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Pena de morte, **direitos inderrogáveis**, **Comitê** e **Protocolos**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direitos Humanos, o AOCP cobra sobretudo o **texto dos tratados e das leis** (DUDH, Pacto de San José, convenções, Estatutos) e as **características** dos direitos humanos. Atenção a **números** (idades, prazos, quóruns), a **quem cabe** cada competência (Comissão x Corte) e a termos trocados por vizinhos (“derrogável” x “inderrogável”, “progressivo” x “imediato”)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Pontos-chave"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "ONU, **1966**; Brasil: **Decreto 592/1992**; supralegal; aplicação **imediata**.",
+      "Art. 1º: **autodeterminação dos povos** (comum aos dois Pactos).",
+      "Pena de morte: crimes mais graves; nunca a **menor de 18** nem execução de **grávida**.",
+      "Experiências médicas só com **livre consentimento**; processados separados dos condenados; jovens separados dos adultos.",
+      "Prisão por **obrigação contratual**: proibida. Prisão preventiva **não** é a regra.",
+      "A lei **proibirá** propaganda de guerra e apologia do ódio (art. 20)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Inderrogáveis (art. 4º)",
+      "Comitê de Direitos Humanos"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Vida e proibição de tortura",
+       "**18 membros**, mandato de **4 anos**"
+      ],
+      [
+       "Escravidão e servidão",
+       "Atuam a **título pessoal**"
+      ],
+      [
+       "Prisão por dívida contratual",
+       "Examina **relatórios** dos Estados"
+      ],
+      [
+       "Legalidade penal e personalidade jurídica",
+       "Comunicações **interestatais** (com declaração)"
+      ],
+      [
+       "Pensamento, consciência e religião",
+       "Petições **individuais**: **1º Protocolo**"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "2º Protocolo: **abolição da pena de morte**. O Brasil aderiu aos dois Protocolos em 2009."
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Decreto **592/1992**.",
+      "Autodeterminação no **art. 1º**.",
+      "Menor de 18 e **grávida**: sem pena de morte.",
+      "Sem regra dos 70 anos.",
+      "Dívida **contratual**: sem prisão.",
+      "Religião é **inderrogável**.",
+      "Comitê: **18** membros, **4** anos.",
+      "Petição individual: **Protocolo**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PIDCP",
+  "rootSub": "Pacto de Direitos Civis e Políticos",
+  "left": [
+   {
+    "label": "Origem",
+    "items": [
+     "ONU, 1966",
+     "Decreto 592/1992",
+     "Aplicação imediata"
+    ]
+   },
+   {
+    "label": "Vida",
+    "items": [
+     "Crimes mais graves",
+     "Menor de 18: nunca",
+     "Grávida: não executa"
+    ]
+   },
+   {
+    "label": "Liberdade",
+    "items": [
+     "Juiz sem demora",
+     "Preventiva não é regra",
+     "Sem prisão contratual"
+    ]
+   },
+   {
+    "label": "Processo",
+    "items": [
+     "Presunção de inocência",
+     "Não se autoincriminar",
+     "Recurso superior"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Emergência",
+    "items": [
+     "Ameaça à nação",
+     "Proclamação oficial",
+     "Aviso à ONU"
+    ]
+   },
+   {
+    "label": "Inderrogáveis",
+    "items": [
+     "Vida e tortura",
+     "Escravidão",
+     "Religião e legalidade"
+    ]
+   },
+   {
+    "label": "Comitê",
+    "items": [
+     "Dezoito membros",
+     "Mandato de 4 anos",
+     "Relatórios"
+    ]
+   },
+   {
+    "label": "Protocolos",
+    "items": [
+     "Petições individuais",
+     "Fim da pena de morte",
+     "Brasil aderiu em 2009"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O direito à autodeterminação dos povos está previsto no art. 1º do PIDCP.",
+    "comment": "**Certo.** Comum aos dois Pactos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O PIDCP proíbe a pena de morte para maiores de setenta anos.",
+    "comment": "**Errado.** Essa regra é do Pacto de San José.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A sentença de morte não pode ser executada em mulher grávida.",
+    "comment": "**Certo.** Art. 6º, 5.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O PIDCP admite prisão por descumprimento de obrigação contratual.",
+    "comment": "**Errado.** Art. 11 proíbe.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A proibição de tortura é inderrogável, mesmo em emergência que ameace a nação.",
+    "comment": "**Certo.** Art. 4º, 2.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "O Segundo Protocolo Facultativo ao PIDCP trata",
+    "options": [
+     "da abolição da pena de morte.",
+     "das petições individuais.",
+     "dos direitos das minorias.",
+     "da tortura.",
+     "do trabalho infantil."
+    ],
+    "comment": "**Gabarito: A.** Protocolo de 1989.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "C",
+    "text": "NÃO está entre os direitos inderrogáveis do art. 4º do PIDCP",
+    "options": [
+     "o direito à vida.",
+     "a proibição da tortura.",
+     "a liberdade de expressão.",
+     "a personalidade jurídica.",
+     "a legalidade penal."
+    ],
+    "comment": "**Gabarito: C.** A expressão admite derrogação.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "Os membros do Comitê de Direitos Humanos exercem suas funções",
+    "options": [
+     "como representantes dos governos.",
+     "por indicação da Corte Interamericana.",
+     "com mandato vitalício.",
+     "apenas em tempo de guerra.",
+     "a título pessoal."
+    ],
+    "comment": "**Gabarito: E.** Art. 28, 3.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "O PIDCP prevê que toda criança será registrada",
+    "options": [
+     "até os 7 anos.",
+     "imediatamente após seu nascimento e deverá receber um nome.",
+     "somente com autorização judicial.",
+     "após o batismo.",
+     "aos 18 anos."
+    ],
+    "comment": "**Gabarito: B.** Art. 24, 2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Ninguém será submetido, sem seu livre consentimento, a",
+    "options": [
+     "prisão em flagrante.",
+     "serviço militar.",
+     "processo judicial.",
+     "experiências médicas ou científicas.",
+     "cobrança de tributos."
+    ],
+    "comment": "**Gabarito: D.** Art. 7º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "PIDCP (1966), Decreto 592/1992; Protocolos Facultativos.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

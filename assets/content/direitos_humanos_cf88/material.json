@@ -1,0 +1,253 @@
+{
+ "id": "dh-cf88-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "DH-02"
+ ],
+ "kind": "resumo",
+ "title": "Direitos humanos na Constituição de 1988",
+ "subtitle": "Direitos Humanos · Direito interno",
+ "minutes": 25,
+ "pdf": "direitos_humanos_cf88.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Art. 5º, §§ 1º a 4º, **hierarquia dos tratados** e **IDC**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Fundamentos e tratados"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Dignidade da pessoa humana: **fundamento** (art. 1º, III). Prevalência dos DH: princípio das **relações internacionais** (art. 4º, II).",
+      "§ 1º: **aplicação imediata**. § 2º: **cláusula de abertura** (regime, princípios e tratados).",
+      "§ 3º: tratado de **DH**, **cada Casa**, **dois turnos**, **3/5** = **emenda constitucional**.",
+      "§ 4º: submissão ao **TPI**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tratado",
+      "Hierarquia"
+     ],
+     "widths": [
+      0.55,
+      0.45
+     ],
+     "rows": [
+      [
+       "DH com o rito do § 3º (PcD, Marraqueche, Racismo)",
+       "**Emenda constitucional**"
+      ],
+      [
+       "DH sem o rito (San José, PIDCP, Tortura)",
+       "**Supralegal** (RE 466.343)"
+      ],
+      [
+       "Tratado comum",
+       "**Lei ordinária**"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "SV 25: é **ilícita** a prisão civil do **depositário infiel**, em qualquer modalidade; só cabe a do devedor de **alimentos**."
+    },
+    {
+     "t": "h2",
+     "text": "2. IDC e proteção reforçada"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "IDC: **grave violação** de DH; **PGR** suscita no **STJ**, **em qualquer fase**, deslocando para a **Justiça Federal**.",
+      "Requisitos do STJ: gravidade, risco de **responsabilização internacional** e **incapacidade** das autoridades locais.",
+      "Direitos individuais são **cláusulas pétreas** (art. 60, § 4º, IV).",
+      "Intervenção federal por **direitos da pessoa humana**: representação do **PGR** provida pelo **STF**.",
+      "ADCT, art. 7º: o Brasil propugnará por um **tribunal internacional** dos direitos humanos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Dignidade: **fundamento**.",
+      "Prevalência dos DH: **art. 4º**.",
+      "Emenda: **3/5**, dois turnos, cada Casa.",
+      "Sem o rito: **supralegal**.",
+      "SV 25: sem depositário infiel.",
+      "IDC: **PGR** no **STJ**.",
+      "Destino do IDC: **Justiça Federal**.",
+      "TPI: art. 5º, **§ 4º**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CF/88",
+  "rootSub": "Direitos humanos na Constituição",
+  "left": [
+   {
+    "label": "Fundamentos",
+    "items": [
+     "Dignidade humana",
+     "Prevalência dos DH",
+     "Repúdio ao racismo"
+    ]
+   },
+   {
+    "label": "Art. 5º",
+    "items": [
+     "Aplicação imediata",
+     "Cláusula de abertura",
+     "Submissão ao TPI"
+    ]
+   },
+   {
+    "label": "Rito especial",
+    "items": [
+     "Tratado de DH",
+     "Dois turnos, 3/5",
+     "Vale como emenda"
+    ]
+   },
+   {
+    "label": "Supralegal",
+    "items": [
+     "RE 466.343",
+     "Súmula Vinculante 25",
+     "Controle de convencionalidade"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Com força de emenda",
+    "items": [
+     "Pessoa com deficiência",
+     "Marraqueche",
+     "Contra o racismo"
+    ]
+   },
+   {
+    "label": "IDC",
+    "items": [
+     "Grave violação",
+     "PGR no STJ",
+     "Vai à Justiça Federal"
+    ]
+   },
+   {
+    "label": "Proteção",
+    "items": [
+     "Cláusula pétrea",
+     "Intervenção federal",
+     "Remédios"
+    ]
+   },
+   {
+    "label": "Jurisdição",
+    "items": [
+     "TPI complementar",
+     "Corte IDH desde 1998",
+     "Tribunal de DH no ADCT"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Os tratados de direitos humanos aprovados pelo rito do art. 5º, § 3º, equivalem às emendas constitucionais.",
+    "comment": "**Certo.** Dois turnos, 3/5, em cada Casa."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Os tratados de direitos humanos aprovados por maioria simples têm hierarquia de lei complementar.",
+    "comment": "**Errado.** Têm status supralegal (RE 466.343)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito.",
+    "comment": "**Certo.** SV 25."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O Pacto de San José foi aprovado com força de emenda constitucional.",
+    "comment": "**Errado.** Tem status supralegal."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O Tratado de Marraqueche foi incorporado com equivalência de emenda constitucional.",
+    "comment": "**Certo.** Rito do art. 5º, § 3º."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O incidente de deslocamento de competência é julgado pelo STF.",
+    "comment": "**Errado.** É julgado pelo STJ."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Somente o Procurador-Geral da República pode suscitar o IDC.",
+    "comment": "**Certo.** Art. 109, § 5º."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O IDC só pode ser suscitado antes do oferecimento da denúncia.",
+    "comment": "**Errado.** Em qualquer fase do inquérito ou do processo."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A prevalência dos direitos humanos rege o Brasil nas relações internacionais.",
+    "comment": "**Certo.** Art. 4º, II."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O Brasil não se submete à jurisdição de nenhum tribunal penal internacional.",
+    "comment": "**Errado.** Submete-se ao TPI (art. 5º, § 4º)."
+   }
+  ]
+ },
+ "sources": [
+  "Constituição Federal de 1988; STF, RE 466.343 e SV 25.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

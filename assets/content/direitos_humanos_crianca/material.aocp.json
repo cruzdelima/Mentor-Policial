@@ -1,0 +1,264 @@
+{
+ "id": "dh-crianca-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "PMPE26_TEN:convencao-sobre-os-direitos-da-crianca-decreto-9"
+ ],
+ "kind": "resumo",
+ "title": "Convenção sobre os Direitos da Criança (Decreto 99.710/1990)",
+ "subtitle": "Direitos Humanos · Proteção específica",
+ "minutes": 20,
+ "pdf": "direitos_humanos_crianca.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Conceito de criança, **interesse superior**, **art. 37** e as **idades**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direitos Humanos, o AOCP cobra sobretudo o **texto dos tratados e das leis** (DUDH, Pacto de San José, convenções, Estatutos) e as **características** dos direitos humanos. Atenção a **números** (idades, prazos, quóruns), a **quem cabe** cada competência (Comissão x Corte) e a termos trocados por vizinhos (“derrogável” x “inderrogável”, “progressivo” x “imediato”)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "ONU, **20/11/1989**; Brasil, **Decreto 99.710/1990**; **proteção integral**; tratado mais ratificado.",
+      "Criança: menor de **18 anos**, salvo maioridade antes (o ECA divide criança, até 12, e adolescente).",
+      "Princípios: **não discriminação** (também pela condição dos pais), **interesse superior** (consideração primordial), **vida e desenvolvimento**, **ser ouvida** conforme idade e maturidade.",
+      "Registro **imediato**, nome e nacionalidade; separação dos pais só no **interesse maior**, com revisão judicial.",
+      "Adoção internacional **subsidiária**; ensino **primário** obrigatório e gratuito.",
+      "Art. 37: sem tortura; sem **pena de morte** nem **perpétua sem livramento** para menores de 18; prisão como **último recurso**, pelo menor tempo, **separada dos adultos**.",
+      "Cada Estado fixa a **idade mínima** de responsabilidade penal (art. 40).",
+      "Recrutamento: Convenção, **15 anos**; Protocolo, **18 anos**.",
+      "Comitê: **18** membros, **4 anos**; relatórios em **2 anos** e depois a cada **5**.",
+      "Prevalece a norma **mais favorável** (art. 41)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Criança: menor de **18**.",
+      "**Interesse superior** primordial.",
+      "Criança é **ouvida**.",
+      "Sem pena de morte nem perpétua.",
+      "Prisão: **último recurso**.",
+      "Recrutar: não antes de **15**.",
+      "Protocolo: **18** anos.",
+      "Relatórios: **2**, depois **5** anos."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CONVENÇÃO DE 1989",
+  "rootSub": "Direitos da Criança (ONU)",
+  "left": [
+   {
+    "label": "Conceito",
+    "items": [
+     "Menor de 18 anos",
+     "Salvo maioridade antes",
+     "Proteção integral"
+    ]
+   },
+   {
+    "label": "Princípios",
+    "items": [
+     "Não discriminação",
+     "Interesse superior",
+     "Ser ouvida"
+    ]
+   },
+   {
+    "label": "Família",
+    "items": [
+     "Registro imediato",
+     "Separação excepcional",
+     "Adoção subsidiária"
+    ]
+   },
+   {
+    "label": "Proteção",
+    "items": [
+     "Contra violência",
+     "Contra exploração",
+     "Ensino primário"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Art. 37",
+    "items": [
+     "Sem pena de morte",
+     "Sem perpétua",
+     "Último recurso"
+    ]
+   },
+   {
+    "label": "Justiça juvenil",
+    "items": [
+     "Idade mínima nacional",
+     "Separada dos adultos",
+     "Medidas alternativas"
+    ]
+   },
+   {
+    "label": "Guerra",
+    "items": [
+     "Convenção: 15 anos",
+     "Protocolo: 18 anos",
+     "Mais velhos primeiro"
+    ]
+   },
+   {
+    "label": "Comitê",
+    "items": [
+     "Dezoito membros",
+     "Relatório em 2 anos",
+     "Depois a cada 5"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Pela Convenção, criança é o ser humano com menos de dezoito anos, salvo maioridade alcançada antes.",
+    "comment": "**Certo.** Art. 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O interesse superior da criança só deve ser considerado pelos tribunais, não pelos órgãos legislativos.",
+    "comment": "**Errado.** Vale para todas as instituições e órgãos (art. 3º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A criança capaz de formar juízo próprio tem direito de expressar suas opiniões livremente sobre os assuntos que a afetem.",
+    "comment": "**Certo.** Art. 12.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A Convenção admite prisão perpétua sem livramento para menores de dezoito anos, em crimes hediondos.",
+    "comment": "**Errado.** É proibida (art. 37, a).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A detenção de criança deve ser medida de último recurso e pelo período mais breve possível.",
+    "comment": "**Certo.** Art. 37, b.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "A Convenção sobre os Direitos da Criança consagra a doutrina da",
+    "options": [
+     "situação irregular.",
+     "proteção integral.",
+     "tutela estatal exclusiva.",
+     "menoridade penal relativa.",
+     "incapacidade absoluta."
+    ],
+    "comment": "**Gabarito: B.** Criança como sujeito de direitos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "A idade mínima abaixo da qual se presume que a criança não tem capacidade para infringir a lei penal é",
+    "options": [
+     "fixada em 12 anos pela Convenção.",
+     "fixada em 14 anos pela Convenção.",
+     "fixada pela ONU.",
+     "estabelecida por cada Estado.",
+     "18 anos em todos os Estados."
+    ],
+    "comment": "**Gabarito: D.** Art. 40, 3, a.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "O Protocolo Facultativo relativo ao envolvimento de crianças em conflitos armados elevou para 18 anos a idade mínima para",
+    "options": [
+     "a participação direta nas hostilidades e o recrutamento obrigatório.",
+     "o alistamento eleitoral.",
+     "o casamento.",
+     "o trabalho.",
+     "a responsabilidade penal."
+    ],
+    "comment": "**Gabarito: A.** Decreto 5.006/2004.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "A criança privada de liberdade, segundo a Convenção,",
+    "options": [
+     "fica com adultos em qualquer caso.",
+     "não pode receber visitas.",
+     "não tem direito a assistência jurídica.",
+     "cumpre pena perpétua.",
+     "fica separada dos adultos, salvo se o contrário atender a seu interesse maior."
+    ],
+    "comment": "**Gabarito: E.** Art. 37, c.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "Segundo o art. 41 da Convenção, prevalecem",
+    "options": [
+     "sempre as normas internacionais.",
+     "sempre as leis nacionais.",
+     "as normas mais favoráveis à realização dos direitos da criança.",
+     "as decisões do Comitê.",
+     "as normas mais recentes."
+    ],
+    "comment": "**Gabarito: C.** Art. 41.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Convenção sobre os Direitos da Criança, Decreto 99.710/1990; Decretos 5.006 e 5.007/2004.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

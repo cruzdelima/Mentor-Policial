@@ -1,7 +1,7 @@
 name: mentor_policial
 description: "Taticum — ciclo básico de estudos para carreiras policiais (Windows e macOS)."
 publish_to: 'none'
-version: 0.13.7+27
+version: 0.13.8+28
 
 environment:
   sdk: ^3.9.0
@@ -95,6 +95,28 @@ flutter:
     - assets/content/constitucional_teoria_aprofundado/
     - assets/content/contabilidade_conceitos/
     - assets/content/contabilidade_conceitos_aprofundado/
+    - assets/content/direitos_humanos_cf88/
+    - assets/content/direitos_humanos_cf88_aprofundado/
+    - assets/content/direitos_humanos_crianca/
+    - assets/content/direitos_humanos_crianca_aprofundado/
+    - assets/content/direitos_humanos_deficiencia/
+    - assets/content/direitos_humanos_deficiencia_aprofundado/
+    - assets/content/direitos_humanos_discriminacao/
+    - assets/content/direitos_humanos_discriminacao_aprofundado/
+    - assets/content/direitos_humanos_dudh/
+    - assets/content/direitos_humanos_dudh_aprofundado/
+    - assets/content/direitos_humanos_intolerancia/
+    - assets/content/direitos_humanos_intolerancia_aprofundado/
+    - assets/content/direitos_humanos_pessoa_idosa/
+    - assets/content/direitos_humanos_pessoa_idosa_aprofundado/
+    - assets/content/direitos_humanos_pidcp/
+    - assets/content/direitos_humanos_pidcp_aprofundado/
+    - assets/content/direitos_humanos_sanjose/
+    - assets/content/direitos_humanos_sanjose_aprofundado/
+    - assets/content/direitos_humanos_tortura/
+    - assets/content/direitos_humanos_tortura_aprofundado/
+    - assets/content/direitos_humanos_uso_forca/
+    - assets/content/direitos_humanos_uso_forca_aprofundado/
     - assets/content/informatica_virus/
     - assets/content/informatica_virus_aprofundado/
     - assets/content/institucional_codigo_disciplinar/

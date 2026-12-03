@@ -1,0 +1,239 @@
+{
+ "id": "dh-uso-forca-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "DH-08"
+ ],
+ "kind": "resumo",
+ "title": "Uso da força: Lei 13.060/2014 e princípios da ONU",
+ "subtitle": "Direitos Humanos · Atividade policial",
+ "minutes": 20,
+ "pdf": "direitos_humanos_uso_forca.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Princípios, as **duas vedações** da Lei 13.060, o **socorro** e o **Princípio 9** da ONU."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Norma",
+      "Pontos-chave"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Código de Conduta** (ONU, 1979)",
+       "8 artigos; força só quando **estritamente necessária**; tortura nunca; saúde dos presos; combater corrupção"
+      ],
+      [
+       "**PBUFAF** (Havana, 1990)",
+       "26 princípios; meios **não violentos** primeiro; arma de fogo só contra **ameaça iminente** de morte ou ferimento grave e se meios menores forem **insuficientes**; **identificar-se e advertir**"
+      ],
+      [
+       "**Lei 13.060/2014**",
+       "**Legalidade, necessidade, razoabilidade e proporcionalidade**; prioridade aos instrumentos de **menor potencial ofensivo**; **2** por agente; **socorro** e aviso à **família**"
+      ],
+      [
+       "**Decreto 12.341/2024**",
+       "Sete princípios: os quatro da lei + **precaução, responsabilização e não discriminação**; força **gradual**; arma de fogo como **último recurso**; relatório se houver lesão ou morte; comitê nacional"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Vedações ao uso de arma de fogo",
+     "text": "**I** – contra **pessoa em fuga desarmada** ou que não represente **risco imediato** de morte ou lesão; **II** – contra **veículo que fura bloqueio** policial, **salvo** se o ato representar risco de morte ou lesão."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Superior responde se sabia do uso ilícito e não agiu; quem **recusa ordem ilegal** não é punido; ordem **manifestamente ilegal** não exime o agente."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "1979: Código de Conduta.",
+      "1990: Princípios de **Havana**.",
+      "Força: **estritamente necessária**.",
+      "Arma: **último recurso**.",
+      "Fuga desarmada: **não atira**.",
+      "Bloqueio: só com **risco**.",
+      "**2** instrumentos por agente.",
+      "Socorro e aviso à **família**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "USO DA FORÇA",
+  "rootSub": "ONU, Lei 13.060 e Decreto 12.341",
+  "left": [
+   {
+    "label": "Código 1979",
+    "items": [
+     "Oito artigos",
+     "Estritamente necessária",
+     "Tortura nunca"
+    ]
+   },
+   {
+    "label": "Havana 1990",
+    "items": [
+     "Meios não violentos",
+     "Ameaça iminente",
+     "Identificar e advertir"
+    ]
+   },
+   {
+    "label": "Princípios",
+    "items": [
+     "Legalidade e necessidade",
+     "Proporcionalidade",
+     "Razoabilidade"
+    ]
+   },
+   {
+    "label": "Decreto 2024",
+    "items": [
+     "Precaução",
+     "Responsabilização",
+     "Não discriminação"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Vedações",
+    "items": [
+     "Fuga desarmada",
+     "Furar bloqueio",
+     "Salvo risco de morte"
+    ]
+   },
+   {
+    "label": "Instrumentos",
+    "items": [
+     "Menor potencial",
+     "Dois por agente",
+     "Treino anual"
+    ]
+   },
+   {
+    "label": "Após o uso",
+    "items": [
+     "Socorro médico",
+     "Aviso à família",
+     "Relatório detalhado"
+    ]
+   },
+   {
+    "label": "Ordens",
+    "items": [
+     "Recusar a ilegal",
+     "Superior responde",
+     "Sem defesa se ilegal"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O Código de Conduta da ONU para os Encarregados da Aplicação da Lei é de 1979.",
+    "comment": "**Certo.** Resolução 34/169."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Os Princípios Básicos sobre o Uso da Força e Armas de Fogo permitem o uso de arma de fogo para dispersar qualquer reunião ilegal.",
+    "comment": "**Errado.** Em reuniões não violentas, evita-se a força (Princípio 13)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O agente deve identificar-se e advertir claramente antes de usar arma de fogo, salvo se isso o puser em risco.",
+    "comment": "**Certo.** Princípio 10."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A Lei 13.060/2014 permite atirar em pessoa desarmada em fuga, se houver mandado de prisão.",
+    "comment": "**Errado.** É vedado se ela não representa risco imediato."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "É legítimo o uso de arma de fogo contra veículo que fura bloqueio quando o ato representar risco de morte ou lesão.",
+    "comment": "**Certo.** Art. 2º, parágrafo único, II."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O poder público deve fornecer a cada agente pelo menos três instrumentos de menor potencial ofensivo.",
+    "comment": "**Errado.** São dois (art. 5º)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Se do uso da força resultar lesão, deve ser assegurado o socorro médico imediato aos feridos.",
+    "comment": "**Certo.** Art. 6º."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O Decreto 12.341/2024 tem apenas os quatro princípios da Lei 13.060/2014.",
+    "comment": "**Errado.** Acrescenta precaução, responsabilização e não discriminação."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O agente que se recusa a cumprir ordem ilegal de usar a força não deve sofrer punição.",
+    "comment": "**Certo.** Princípio 25."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A ordem superior é sempre excludente de responsabilidade no uso da força letal.",
+    "comment": "**Errado.** Não, se manifestamente ilegal (Princípio 26)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Código de Conduta (ONU, 1979); PBUFAF (1990); Lei 13.060/2014; Decreto 12.341/2024.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "id": "dh-discriminacao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "DH-07"
+ ],
+ "kind": "resumo",
+ "title": "Convenções contra a discriminação racial e contra a mulher",
+ "subtitle": "Direitos Humanos · Proteção específica",
+ "minutes": 25,
+ "pdf": "direitos_humanos_discriminacao.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Os **conceitos**, as **ações afirmativas**, os **comitês** e o **status** de cada tratado."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tratado",
+      "Pontos-chave"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Racial (ONU, 1965)**",
+       "Raça, cor, **descendência**, origem nacional ou étnica; não abrange cidadão x estrangeiro; difusão de ódio racial deve ser **crime**; **CERD**: 18 peritos; petição individual com **declaração** (Brasil, 2002)"
+      ],
+      [
+       "**Racismo (OEA, 2013)**",
+       "Força de **emenda constitucional** (Decreto 10.932/2022); discriminação **indireta** e **múltipla**"
+      ],
+      [
+       "**CEDAW (ONU, 1979)**",
+       "Distinção baseada no **sexo**, independente do **estado civil**; Comitê de **23** peritos; **Protocolo**: petições, sem reservas"
+      ],
+      [
+       "**Belém do Pará (OEA, 1994)**",
+       "Violência **física, sexual ou psicológica**, baseada no **gênero**, pública ou privada, inclusive a tolerada pelo **Estado**; petição à **Comissão Interamericana**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Ações afirmativas e **proteção à maternidade** **não** são discriminação; as medidas especiais são **temporárias**.",
+      "CEDAW: mudar **padrões socioculturais** e estereótipos; vedada a demissão por **gravidez** ou **casamento**; casamento de **crianças** sem efeito.",
+      "Caso **Maria da Penha** (2001): responsabilização pela **Comissão** Interamericana; origem da Lei 11.340/2006."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Racial: inclui **descendência**.",
+      "Ação afirmativa **não** discrimina.",
+      "CERD: **18** peritos.",
+      "Racismo 2013: **emenda**.",
+      "CEDAW: **23** peritos.",
+      "Maternidade: proteção legítima.",
+      "Belém: **público e privado**.",
+      "Maria da Penha: **Comissão**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "DISCRIMINAÇÃO",
+  "rootSub": "Raça e gênero nos tratados",
+  "left": [
+   {
+    "label": "Racial 1965",
+    "items": [
+     "Raça e descendência",
+     "Ódio racial é crime",
+     "Não cobre estrangeiro"
+    ]
+   },
+   {
+    "label": "CERD",
+    "items": [
+     "Dezoito peritos",
+     "Relatórios",
+     "Petição com declaração"
+    ]
+   },
+   {
+    "label": "Racismo 2013",
+    "items": [
+     "Força de emenda",
+     "Discriminação indireta",
+     "Ações afirmativas"
+    ]
+   },
+   {
+    "label": "Ação afirmativa",
+    "items": [
+     "Temporária",
+     "Não discrimina",
+     "Cotas: ADPF 186"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "CEDAW 1979",
+    "items": [
+     "Baseada no sexo",
+     "Qualquer estado civil",
+     "Fim dos estereótipos"
+    ]
+   },
+   {
+    "label": "Comitê CEDAW",
+    "items": [
+     "Vinte e três peritos",
+     "Protocolo: petições",
+     "Sem reservas"
+    ]
+   },
+   {
+    "label": "Belém do Pará",
+    "items": [
+     "Física, sexual, psíquica",
+     "Pública e privada",
+     "Tolerada pelo Estado"
+    ]
+   },
+   {
+    "label": "Maria da Penha",
+    "items": [
+     "Comissão, 2001",
+     "Omissão do Brasil",
+     "Lei 11.340/2006"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A Convenção de 1965 considera discriminação racial a distinção baseada em descendência.",
+    "comment": "**Certo.** Art. 1º."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As cotas raciais violam a Convenção contra a Discriminação Racial.",
+    "comment": "**Errado.** Medidas especiais não são discriminação (art. 1º, 4)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A Convenção Interamericana contra o Racismo tem equivalência de emenda constitucional no Brasil.",
+    "comment": "**Certo.** Decreto 10.932/2022."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O CERD tem vinte e três membros.",
+    "comment": "**Errado.** Tem dezoito; o Comitê CEDAW é que tem vinte e três."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A CEDAW considera discriminatória a distinção baseada no sexo, independentemente do estado civil da mulher.",
+    "comment": "**Certo.** Art. 1º."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "As medidas de proteção à maternidade configuram discriminação segundo a CEDAW.",
+    "comment": "**Errado.** Não são discriminação (art. 4º, 2)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O Protocolo Facultativo à CEDAW prevê petições individuais.",
+    "comment": "**Certo.** Decreto 4.316/2002."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A Convenção de Belém do Pará não alcança a violência ocorrida no âmbito familiar.",
+    "comment": "**Errado.** Alcança a violência na família e na unidade doméstica."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Pela Convenção de Belém do Pará, a violência psicológica é forma de violência contra a mulher.",
+    "comment": "**Certo.** Art. 1º."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "As petições com base na Convenção de Belém do Pará são dirigidas ao Comitê CEDAW.",
+    "comment": "**Errado.** São dirigidas à Comissão Interamericana (art. 12)."
+   }
+  ]
+ },
+ "sources": [
+  "Decretos 65.810/1969, 10.932/2022, 4.377/2002, 4.316/2002 e 1.973/1996.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

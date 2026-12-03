@@ -95,6 +95,17 @@ MODULES = [
     'da_militares_pe_aprof', 'da_militares_pe_resumo',
     'inst_organizacao_cbmpe_aprof', 'inst_organizacao_cbmpe_resumo', 'inst_codigo_disciplinar_aprof', 'inst_codigo_disciplinar_resumo',
     'inst_lei_organica_aprof', 'inst_lei_organica_resumo',
+    'dh_cf88_aprof', 'dh_cf88_resumo',
+    'dh_dudh_aprof', 'dh_dudh_resumo',
+    'dh_intolerancia_aprof', 'dh_intolerancia_resumo',
+    'dh_discriminacao_aprof', 'dh_discriminacao_resumo',
+    'dh_crianca_aprof', 'dh_crianca_resumo',
+    'dh_sanjose_aprof', 'dh_sanjose_resumo',
+    'dh_idosa_aprof', 'dh_idosa_resumo',
+    'dh_tortura_aprof', 'dh_tortura_resumo',
+    'dh_deficiencia_aprof', 'dh_deficiencia_resumo',
+    'dh_pidcp_aprof', 'dh_pidcp_resumo',
+    'dh_uso_forca_aprof', 'dh_uso_forca_resumo',
     'rlm_proposicoes_aprof', 'rlm_proposicoes_resumo',
     'rlm_tabela_aprof', 'rlm_tabela_resumo',
     'rlm_equivalencias_aprof', 'rlm_equivalencias_resumo',
@@ -651,7 +662,7 @@ def check(C):
 
 
 if __name__ == '__main__':
-    index = {'version': '2026.12.1', 'materials': []}
+    index = {'version': '2026.12.2', 'materials': []}
     for name in MODULES:
         C = importlib.import_module(name)
         m = C.MATERIAL

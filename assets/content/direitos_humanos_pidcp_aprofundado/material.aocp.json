@@ -1,0 +1,469 @@
+{
+ "id": "dh-pidcp-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "PMPE26_TEN:pacto-internacional-sobre-direitos-civis-e-polit"
+ ],
+ "kind": "aprofundado",
+ "title": "Pacto Internacional sobre Direitos Civis e Políticos",
+ "subtitle": "Direitos Humanos · Sistema global",
+ "minutes": 90,
+ "pdf": "direitos_humanos_pidcp_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "O PIDCP é o “irmão” global do Pacto de San José: muitos direitos coincidem. A banca cobra as diferenças: **pena de morte** (proibida para menores de 18 e **grávidas**, sem limite de 70 anos), a lista de **direitos inderrogáveis** do art. 4º e o **Comitê de Direitos Humanos** (18 membros, 4 anos, relatórios e petições pelo **Protocolo Facultativo**)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direitos Humanos, o AOCP cobra sobretudo o **texto dos tratados e das leis** (DUDH, Pacto de San José, convenções, Estatutos) e as **características** dos direitos humanos. Atenção a **números** (idades, prazos, quóruns), a **quem cabe** cada competência (Comissão x Corte) e a termos trocados por vizinhos (“derrogável” x “inderrogável”, “progressivo” x “imediato”)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Origem e incorporação"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Adotado pela **Assembleia Geral da ONU** em **16 de dezembro de 1966**, junto com o **Pacto Internacional dos Direitos Econômicos, Sociais e Culturais (PIDESC)**; entrou em vigor internacional em **1976**.",
+      "O Brasil aderiu em **1992**, promulgando-o pelo **Decreto 592/1992**; tem status **supralegal**.",
+      "Com a DUDH e o PIDESC, forma a **Carta Internacional de Direitos Humanos**.",
+      "Diferença central entre os Pactos: os direitos civis e políticos são de **aplicação imediata**; os do PIDESC, de **realização progressiva**, até o máximo dos recursos disponíveis."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Autodeterminação e obrigações (arts. 1º a 3º)",
+     "text": "O art. 1º, comum aos dois Pactos, garante a **todos os povos** o direito à **autodeterminação**: determinar livremente seu estatuto político e seu desenvolvimento econômico, social e cultural, e dispor de suas **riquezas e recursos naturais**. Os Estados se comprometem a **respeitar e garantir** os direitos a todos os indivíduos em seu território e sujeitos à sua jurisdição, **sem discriminação**, a adotar as medidas legislativas necessárias e a assegurar **recurso efetivo** às vítimas. Homens e mulheres têm **igualdade** no gozo dos direitos (art. 3º)."
+    },
+    {
+     "t": "h2",
+     "text": "2. Direitos protegidos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Artigo",
+      "Direito"
+     ],
+     "widths": [
+      0.14,
+      0.86
+     ],
+     "rows": [
+      [
+       "**6º**",
+       "**Vida**, inerente à pessoa humana; ninguém será arbitrariamente privado dela"
+      ],
+      [
+       "**7º**",
+       "Proibição de **tortura** e de penas ou tratamentos cruéis, desumanos ou degradantes; ninguém será submetido, **sem seu livre consentimento**, a experiências **médicas ou científicas**"
+      ],
+      [
+       "**8º**",
+       "Proibição da **escravidão**, da **servidão** e do **trabalho forçado** (com exceções, como serviço militar e trabalho de presos por decisão judicial)"
+      ],
+      [
+       "**9º**",
+       "**Liberdade e segurança**: ninguém preso arbitrariamente; preso levado **sem demora** à presença de juiz; prisão preventiva **não é a regra**; indenização por prisão ilegal"
+      ],
+      [
+       "**10**",
+       "Pessoa privada de liberdade tratada com **humanidade**; **processados separados dos condenados**; **jovens separados dos adultos**; finalidade da pena: **reforma e reabilitação**"
+      ],
+      [
+       "**11**",
+       "Ninguém será preso **apenas por não poder cumprir obrigação contratual**"
+      ],
+      [
+       "**12 e 13**",
+       "**Circulação** e residência; **expulsão** de estrangeiro só por decisão conforme a lei, com direito de defesa"
+      ],
+      [
+       "**14**",
+       "**Garantias processuais**: igualdade perante os tribunais, **presunção de inocência**, defesa, intérprete, não ser obrigado a **depor contra si** nem **confessar-se culpado**, **recurso** a instância superior, ne bis in idem"
+      ],
+      [
+       "**15**",
+       "**Legalidade penal** e retroatividade da lei mais benéfica"
+      ],
+      [
+       "**16 e 17**",
+       "**Personalidade jurídica**; **vida privada**, família, domicílio e correspondência"
+      ],
+      [
+       "**18 e 19**",
+       "**Pensamento, consciência e religião**; **opinião e expressão**"
+      ],
+      [
+       "**20**",
+       "A lei **proibirá** a **propaganda em favor da guerra** e a apologia do **ódio nacional, racial ou religioso** que incite à discriminação, à hostilidade ou à violência"
+      ],
+      [
+       "**21 e 22**",
+       "**Reunião pacífica**; **associação**, inclusive sindical"
+      ],
+      [
+       "**23 e 24**",
+       "**Família** (casamento com livre e pleno consentimento); **criança**: registro **imediatamente após o nascimento**, nome e **nacionalidade**"
+      ],
+      [
+       "**25 a 27**",
+       "**Direitos políticos** (votar e ser votado em eleições periódicas, com **voto secreto**); **igualdade** perante a lei; **minorias** étnicas, religiosas e linguísticas"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pena de morte no PIDCP (art. 6º)",
+     "text": "Onde não foi abolida, só para os **crimes mais graves**, por sentença definitiva de tribunal competente; **não se impõe** a quem tinha **menos de 18 anos** na data do crime nem se executa em **mulher grávida**. Todo condenado pode pedir **anistia, indulto ou comutação**. Diferente do Pacto de San José, **não há** a regra dos **70 anos**."
+    },
+    {
+     "t": "h2",
+     "text": "3. Derrogação em situação de emergência (art. 4º)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Em situação **excepcional** que **ameace a existência da nação**, **oficialmente proclamada**, o Estado pode adotar medidas que suspendam obrigações do Pacto, **na estrita medida** exigida pela situação, sem discriminação, comunicando os demais Estados por meio do **Secretário-Geral da ONU**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Direitos inderrogáveis (art. 4º, 2)",
+      ""
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "**Vida** (6º)",
+       "Prisão por **dívida contratual** (11)"
+      ],
+      [
+       "Proibição de **tortura** (7º)",
+       "**Legalidade** e irretroatividade penal (15)"
+      ],
+      [
+       "Proibição de **escravidão e servidão** (8º, 1 e 2)",
+       "**Personalidade jurídica** (16)"
+      ],
+      [
+       "—",
+       "**Pensamento, consciência e religião** (18)"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "A proibição de **trabalho forçado** (art. 8º, 3) **não** está na lista de inderrogáveis; a de escravidão e servidão, sim."
+    },
+    {
+     "t": "h2",
+     "text": "4. Comitê de Direitos Humanos e Protocolos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Mecanismo",
+      "Regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Comitê de Direitos Humanos**",
+       "**18 membros**, nacionais dos Estados-partes, de **alta reputação moral** e competência, eleitos por votação secreta e que atuam a **título pessoal**; mandato de **4 anos**, admitida reeleição; não pode haver dois nacionais do mesmo Estado"
+      ],
+      [
+       "**Relatórios**",
+       "Os Estados apresentam relatórios sobre as medidas adotadas, **um ano** após a entrada em vigor e depois sempre que o Comitê solicitar; o Comitê faz **comentários gerais**"
+      ],
+      [
+       "**Comunicações interestatais** (art. 41)",
+       "Um Estado denuncia outro; vale só entre Estados que fizeram a **declaração** de aceitação"
+      ],
+      [
+       "**1º Protocolo Facultativo**",
+       "Permite **petições individuais** ao Comitê, após o **esgotamento dos recursos internos**"
+      ],
+      [
+       "**2º Protocolo Facultativo** (1989)",
+       "**Abolição da pena de morte**; admite reserva para crimes militares gravíssimos **em tempo de guerra**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O Brasil aderiu aos **dois Protocolos Facultativos** em **2009** (com reserva ao 2º, quanto à pena de morte em caso de guerra declarada, permitida pelo art. 5º, XLVII, a, da Constituição).",
+      "O Comitê de Direitos Humanos do PIDCP **não se confunde** com o **Conselho de Direitos Humanos** da ONU (órgão intergovernamental, de 2006, que conduz a Revisão Periódica Universal)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Nos tratados, a troca costuma estar em **quem faz o quê**: a **Comissão** recebe petições; a **Corte** julga; só **Estados e a Comissão** levam casos à Corte Interamericana.",
+      "Desconfie de alternativas que tornam **absolutos** direitos que admitem restrição, ou que dizem que um direito inderrogável pode ser suspenso no estado de emergência.",
+      "Nos Estatutos (Pessoa Idosa, Pessoa com Deficiência, ECA), decore as **idades** e os **números** (60 e 80 anos, 12 e 18 anos, prioridades e percentuais).",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Datas**: 1966; Brasil, **Decreto 592/1992**; supralegal.",
+      "**Pena de morte**: proibida a quem tinha **menos de 18** e a **grávida**; **não** há limite de 70 anos.",
+      "**Prisão por dívida**: proibida por **obrigação contratual**.",
+      "**Inderrogáveis**: vida, tortura, escravidão, dívida contratual, legalidade penal, personalidade jurídica e religião.",
+      "**Comitê**: **18 membros**, **4 anos**; petições individuais só pelo **1º Protocolo**.",
+      "**Art. 20**: a lei **proibirá** propaganda de guerra e apologia do ódio."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O Pacto Internacional sobre Direitos Civis e Políticos foi adotado pela Assembleia Geral da ONU em 1966 e promulgado no Brasil pelo Decreto 592/1992.",
+    "comment": "**Certo.** Adesão em 1992.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O direito dos povos à autodeterminação é previsto apenas no Pacto Internacional dos Direitos Econômicos, Sociais e Culturais.",
+    "comment": "**Errado.** O art. 1º é comum aos dois Pactos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Ninguém será submetido, sem seu livre consentimento, a experiências médicas ou científicas.",
+    "comment": "**Certo.** Art. 7º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Segundo o PIDCP, a pena de morte não pode ser imposta a pessoas com mais de setenta anos.",
+    "comment": "**Errado.** A regra dos 70 anos é do Pacto de San José; o PIDCP protege menores de 18 e grávidas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A sentença de morte não será executada em mulher grávida.",
+    "comment": "**Certo.** Art. 6º, 5.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Segundo o PIDCP, a prisão preventiva de pessoas que aguardam julgamento deve ser a regra geral.",
+    "comment": "**Errado.** Não deverá constituir a regra geral (art. 9º, 3).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "As pessoas processadas devem, salvo circunstâncias excepcionais, ficar separadas das condenadas.",
+    "comment": "**Certo.** Art. 10, 2.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O PIDCP admite a prisão de quem não puder cumprir obrigação contratual.",
+    "comment": "**Errado.** Ninguém poderá ser preso apenas por não poder cumprir obrigação contratual (art. 11).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Toda pessoa acusada de delito tem direito de não ser obrigada a depor contra si mesma nem a confessar-se culpada.",
+    "comment": "**Certo.** Art. 14, 3, g.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O PIDCP veda que os Estados proíbam por lei a propaganda em favor da guerra, em respeito à liberdade de expressão.",
+    "comment": "**Errado.** Ao contrário: a lei deverá proibir essa propaganda (art. 20).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "O PIDCP foi promulgado no Brasil pelo",
+    "options": [
+     "Decreto 678/1992.",
+     "Decreto 592/1992.",
+     "Decreto 40/1991.",
+     "Decreto 4.377/2002.",
+     "Decreto 65.810/1969."
+    ],
+    "comment": "**Gabarito: B.** Adesão em 1992.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "O direito de todos os povos à autodeterminação está previsto",
+    "options": [
+     "apenas no PIDESC.",
+     "apenas na DUDH.",
+     "no Pacto de San José.",
+     "na Convenção contra a Tortura.",
+     "no art. 1º comum ao PIDCP e ao PIDESC."
+    ],
+    "comment": "**Gabarito: E.** Art. 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "Segundo o PIDCP, a pena de morte",
+    "options": [
+     "não pode ser imposta por crimes cometidos por menores de 18 anos nem executada em mulher grávida.",
+     "não pode ser aplicada a maiores de 70 anos.",
+     "pode ser imposta a qualquer crime.",
+     "é proibida em todos os Estados-partes.",
+     "aplica-se a crimes políticos."
+    ],
+    "comment": "**Gabarito: A.** Art. 6º, 5.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "C",
+    "text": "O art. 11 do PIDCP proíbe a prisão de pessoa",
+    "options": [
+     "por crime culposo.",
+     "sem flagrante.",
+     "apenas por não poder cumprir obrigação contratual.",
+     "por dívida alimentar.",
+     "estrangeira."
+    ],
+    "comment": "**Gabarito: C.** Art. 11.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "Segundo o art. 20 do PIDCP, será proibida por lei",
+    "options": [
+     "toda crítica ao governo.",
+     "a imprensa estrangeira.",
+     "a greve.",
+     "a propaganda em favor da guerra.",
+     "a religião minoritária."
+    ],
+    "comment": "**Gabarito: D.** Art. 20, 1.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "Entre os direitos inderrogáveis do art. 4º do PIDCP está",
+    "options": [
+     "a liberdade de reunião.",
+     "a liberdade de pensamento, de consciência e de religião.",
+     "a liberdade de associação.",
+     "a liberdade de circulação.",
+     "o direito de propriedade."
+    ],
+    "comment": "**Gabarito: B.** Art. 4º, 2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "A suspensão de obrigações do PIDCP em situação excepcional exige que a situação",
+    "options": [
+     "ameace a existência da nação e seja oficialmente proclamada.",
+     "dure mais de um ano.",
+     "seja aprovada pelo Conselho de Segurança.",
+     "seja reconhecida pela Corte Internacional de Justiça.",
+     "atinja todos os direitos."
+    ],
+    "comment": "**Gabarito: A.** Art. 4º, 1.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "O Comitê de Direitos Humanos do PIDCP é composto de",
+    "options": [
+     "7 membros com mandato de 6 anos.",
+     "10 peritos com mandato de 4 anos.",
+     "23 peritos.",
+     "15 juízes vitalícios.",
+     "18 membros, eleitos para mandato de 4 anos."
+    ],
+    "comment": "**Gabarito: E.** Arts. 28 e 32.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "C",
+    "text": "As petições individuais ao Comitê de Direitos Humanos estão previstas",
+    "options": [
+     "no próprio art. 41 do PIDCP.",
+     "na Carta da ONU.",
+     "no Primeiro Protocolo Facultativo ao PIDCP.",
+     "na DUDH.",
+     "no Segundo Protocolo Facultativo."
+    ],
+    "comment": "**Gabarito: C.** O 2º Protocolo trata da pena de morte.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "As pessoas processadas, segundo o PIDCP, ressalvadas circunstâncias excepcionais,",
+    "options": [
+     "ficam junto dos condenados.",
+     "não têm direito a defensor.",
+     "podem ser submetidas a trabalho forçado.",
+     "ficam separadas das condenadas e recebem tratamento distinto.",
+     "perdem os direitos políticos."
+    ],
+    "comment": "**Gabarito: D.** Art. 10, 2, a.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Pacto Internacional sobre Direitos Civis e Políticos (1966), Decreto 592/1992; Protocolos Facultativos.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

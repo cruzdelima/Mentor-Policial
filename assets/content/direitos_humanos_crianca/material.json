@@ -1,0 +1,212 @@
+{
+ "id": "dh-crianca-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "PMPE26_TEN:convencao-sobre-os-direitos-da-crianca-decreto-9"
+ ],
+ "kind": "resumo",
+ "title": "Convenção sobre os Direitos da Criança (Decreto 99.710/1990)",
+ "subtitle": "Direitos Humanos · Proteção específica",
+ "minutes": 20,
+ "pdf": "direitos_humanos_crianca.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Conceito de criança, **interesse superior**, **art. 37** e as **idades**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "ONU, **20/11/1989**; Brasil, **Decreto 99.710/1990**; **proteção integral**; tratado mais ratificado.",
+      "Criança: menor de **18 anos**, salvo maioridade antes (o ECA divide criança, até 12, e adolescente).",
+      "Princípios: **não discriminação** (também pela condição dos pais), **interesse superior** (consideração primordial), **vida e desenvolvimento**, **ser ouvida** conforme idade e maturidade.",
+      "Registro **imediato**, nome e nacionalidade; separação dos pais só no **interesse maior**, com revisão judicial.",
+      "Adoção internacional **subsidiária**; ensino **primário** obrigatório e gratuito.",
+      "Art. 37: sem tortura; sem **pena de morte** nem **perpétua sem livramento** para menores de 18; prisão como **último recurso**, pelo menor tempo, **separada dos adultos**.",
+      "Cada Estado fixa a **idade mínima** de responsabilidade penal (art. 40).",
+      "Recrutamento: Convenção, **15 anos**; Protocolo, **18 anos**.",
+      "Comitê: **18** membros, **4 anos**; relatórios em **2 anos** e depois a cada **5**.",
+      "Prevalece a norma **mais favorável** (art. 41)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Criança: menor de **18**.",
+      "**Interesse superior** primordial.",
+      "Criança é **ouvida**.",
+      "Sem pena de morte nem perpétua.",
+      "Prisão: **último recurso**.",
+      "Recrutar: não antes de **15**.",
+      "Protocolo: **18** anos.",
+      "Relatórios: **2**, depois **5** anos."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CONVENÇÃO DE 1989",
+  "rootSub": "Direitos da Criança (ONU)",
+  "left": [
+   {
+    "label": "Conceito",
+    "items": [
+     "Menor de 18 anos",
+     "Salvo maioridade antes",
+     "Proteção integral"
+    ]
+   },
+   {
+    "label": "Princípios",
+    "items": [
+     "Não discriminação",
+     "Interesse superior",
+     "Ser ouvida"
+    ]
+   },
+   {
+    "label": "Família",
+    "items": [
+     "Registro imediato",
+     "Separação excepcional",
+     "Adoção subsidiária"
+    ]
+   },
+   {
+    "label": "Proteção",
+    "items": [
+     "Contra violência",
+     "Contra exploração",
+     "Ensino primário"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Art. 37",
+    "items": [
+     "Sem pena de morte",
+     "Sem perpétua",
+     "Último recurso"
+    ]
+   },
+   {
+    "label": "Justiça juvenil",
+    "items": [
+     "Idade mínima nacional",
+     "Separada dos adultos",
+     "Medidas alternativas"
+    ]
+   },
+   {
+    "label": "Guerra",
+    "items": [
+     "Convenção: 15 anos",
+     "Protocolo: 18 anos",
+     "Mais velhos primeiro"
+    ]
+   },
+   {
+    "label": "Comitê",
+    "items": [
+     "Dezoito membros",
+     "Relatório em 2 anos",
+     "Depois a cada 5"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Pela Convenção, criança é o ser humano com menos de dezoito anos, salvo maioridade alcançada antes.",
+    "comment": "**Certo.** Art. 1º."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O interesse superior da criança só deve ser considerado pelos tribunais, não pelos órgãos legislativos.",
+    "comment": "**Errado.** Vale para todas as instituições e órgãos (art. 3º)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A criança capaz de formar juízo próprio tem direito de expressar suas opiniões livremente sobre os assuntos que a afetem.",
+    "comment": "**Certo.** Art. 12."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A Convenção admite prisão perpétua sem livramento para menores de dezoito anos, em crimes hediondos.",
+    "comment": "**Errado.** É proibida (art. 37, a)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A detenção de criança deve ser medida de último recurso e pelo período mais breve possível.",
+    "comment": "**Certo.** Art. 37, b."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A Convenção permite o recrutamento de crianças a partir dos doze anos.",
+    "comment": "**Errado.** Veda o recrutamento de menores de 15 (art. 38)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O Protocolo Facultativo relativo a conflitos armados elevou para dezoito anos a idade para participação direta nas hostilidades.",
+    "comment": "**Certo.** Decreto 5.006/2004."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A adoção internacional tem preferência sobre o acolhimento no país de origem.",
+    "comment": "**Errado.** É subsidiária (art. 21, b)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Os Estados apresentam o primeiro relatório ao Comitê em até dois anos da entrada em vigor da Convenção.",
+    "comment": "**Certo.** Art. 44."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A Convenção afasta a aplicação de leis internas mais favoráveis à criança.",
+    "comment": "**Errado.** Prevalecem as normas mais favoráveis (art. 41)."
+   }
+  ]
+ },
+ "sources": [
+  "Convenção sobre os Direitos da Criança, Decreto 99.710/1990; Decretos 5.006 e 5.007/2004.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

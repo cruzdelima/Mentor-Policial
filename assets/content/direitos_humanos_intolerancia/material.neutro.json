@@ -1,0 +1,212 @@
+{
+ "id": "dh-intolerancia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "PMPE26_TEN:declaracao-sobre-a-eliminacao-da-intolerancia-re"
+ ],
+ "kind": "resumo",
+ "title": "Declaração sobre a eliminação da intolerância religiosa (ONU, 1981)",
+ "subtitle": "Direitos Humanos · Sistema global",
+ "minutes": 20,
+ "pdf": "direitos_humanos_intolerancia.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "O conteúdo da liberdade, os **limites**, a **criança** e as liberdades do **art. 6º**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Resolução **36/55**, **25/11/1981**; **declaração** (soft law), com **8 artigos**.",
+      "Protege **religião ou convicção**, inclusive não religiosa: ter, adotar e **manifestar**, individual ou coletivamente, em público ou em particular (culto, observância, prática e ensino).",
+      "Ninguém sofrerá **coação** que limite a liberdade de ter a crença.",
+      "Limites à **manifestação**: só **por lei** e se **necessários** à segurança, ordem, saúde, moral públicas ou direitos alheios.",
+      "Discriminação vedada a **Estado, instituição, grupo ou particular**; é ofensa à **dignidade humana** e negação da **Carta da ONU**.",
+      "Estados: medidas eficazes e **leis** contra a discriminação.",
+      "Pais organizam a vida familiar segundo sua religião; criança **não é obrigada** a ensino contrário à vontade dos pais; princípio diretor: **interesse superior da criança**; a prática não pode prejudicar sua **saúde** ou desenvolvimento.",
+      "Art. 6º: culto e locais, beneficência, artigos de ritos, publicações, ensino, **contribuições**, dirigentes, **dias de descanso** e festas, comunicação nacional e **internacional**.",
+      "Brasil: crença **inviolável**; escusa de consciência com **prestação alternativa**; ensino religioso **facultativo**; 21 de janeiro (Lei 11.635/2007)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Resolução **36/55**, 1981.",
+      "Declaração, **não** tratado.",
+      "Religião **ou convicção**.",
+      "Limite só **por lei**.",
+      "Particular também discrimina.",
+      "Criança: **interesse superior**.",
+      "Ensino religioso: **facultativo**.",
+      "21 de janeiro."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "DECLARAÇÃO DE 1981",
+  "rootSub": "Intolerância religiosa (ONU)",
+  "left": [
+   {
+    "label": "Natureza",
+    "items": [
+     "Resolução 36/55",
+     "Soft law",
+     "Oito artigos"
+    ]
+   },
+   {
+    "label": "Liberdade",
+    "items": [
+     "Ter e manifestar",
+     "Público ou privado",
+     "Inclui convicções"
+    ]
+   },
+   {
+    "label": "Limites",
+    "items": [
+     "Só por lei",
+     "Ordem, saúde, moral",
+     "Direitos alheios"
+    ]
+   },
+   {
+    "label": "Discriminação",
+    "items": [
+     "Estado e particulares",
+     "Ofende a dignidade",
+     "Leis para combater"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Família",
+    "items": [
+     "Pais organizam",
+     "Educação moral",
+     "Sem ensino forçado"
+    ]
+   },
+   {
+    "label": "Criança",
+    "items": [
+     "Interesse superior",
+     "Tolerância e paz",
+     "Saúde preservada"
+    ]
+   },
+   {
+    "label": "Art. 6º",
+    "items": [
+     "Culto e locais",
+     "Publicações e ensino",
+     "Dias de descanso"
+    ]
+   },
+   {
+    "label": "Brasil",
+    "items": [
+     "Crença inviolável",
+     "Estado laico",
+     "Dia 21 de janeiro"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A Declaração de 1981 foi proclamada pela Resolução 36/55 da Assembleia Geral da ONU.",
+    "comment": "**Certo.** 25/11/1981."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A Declaração de 1981 tem força vinculante de tratado.",
+    "comment": "**Errado.** É declaração (soft law)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A liberdade de manifestar a religião sujeita-se apenas às limitações prescritas em lei e necessárias à proteção da ordem pública.",
+    "comment": "**Certo.** Art. 1º, 3."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A Declaração não protege quem não tem religião.",
+    "comment": "**Errado.** Protege também as convicções."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Particulares também podem praticar discriminação religiosa vedada pela Declaração.",
+    "comment": "**Certo.** Art. 2º, 1."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A criança deve receber o ensino religioso definido pelo Estado, ainda que contrário à vontade dos pais.",
+    "comment": "**Errado.** Art. 5º, 2."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O interesse superior da criança é princípio diretor da sua educação religiosa.",
+    "comment": "**Certo.** Art. 5º, 2."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A Declaração não inclui o direito de observar dias de descanso religioso.",
+    "comment": "**Errado.** Está no art. 6º, h."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A Declaração protege a comunicação de comunidades religiosas nos planos nacional e internacional.",
+    "comment": "**Certo.** Art. 6º, i."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A Constituição permite a privação de direitos por motivo de crença em qualquer hipótese de recusa de obrigação legal.",
+    "comment": "**Errado.** Só se recusar também a prestação alternativa (art. 5º, VIII)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Resolução 36/55 da AGNU (1981); CF, art. 5º, VI a VIII.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

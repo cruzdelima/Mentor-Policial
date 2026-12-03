@@ -1,0 +1,261 @@
+{
+ "id": "dh-tortura-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "DH-06"
+ ],
+ "kind": "resumo",
+ "title": "Convenção contra a Tortura",
+ "subtitle": "Direitos Humanos · Sistemas global e interamericano",
+ "minutes": 25,
+ "pdf": "direitos_humanos_tortura.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Conceito **ONU x OEA**, proibição **absoluta**, **non-refoulement**, órgãos e **Lei 9.455/1997**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Convenções"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "ONU (1984, Decreto 40/1991)",
+      "OEA (1985, Decreto 98.386/1989)"
+     ],
+     "widths": [
+      0.2,
+      0.4,
+      0.4
+     ],
+     "rows": [
+      [
+       "Sofrimento",
+       "**Agudo**, físico ou mental",
+       "Qualquer; inclui métodos **sem dor** que anulam a personalidade"
+      ],
+      [
+       "Finalidade",
+       "Informação, confissão, castigo, intimidação, discriminação",
+       "Também **qualquer outro fim**"
+      ],
+      [
+       "Agente",
+       "**Público** ou com sua aquiescência",
+       "Público ou pessoa por ele instigada"
+      ],
+      [
+       "Controle",
+       "**Comitê**: 10 peritos, 4 anos",
+       "**Comissão Interamericana**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Sanções **legítimas** não são tortura.",
+      "Nem **guerra**, nem **emergência**, nem **ordem superior** justificam.",
+      "Prova obtida sob tortura: **inválida**, salvo contra o próprio torturador.",
+      "**Non-refoulement**: não expulsar, devolver ou extraditar para risco de tortura.",
+      "**Extraditar ou julgar**; tortura é crime extraditável.",
+      "Protocolo Facultativo: **Subcomitê de Prevenção** e **mecanismos preventivos** nacionais (MNPCT, Lei 12.847/2013)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Brasil"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "CF: ninguém será torturado; crime **inafiançável**, sem **graça ou anistia**; **não** é imprescritível.",
+      "Lei 9.455/1997: crime **comum**; agente público tem pena aumentada de **1/6 a 1/3**.",
+      "Efeito **automático**: perda do cargo e interdição pelo **dobro** da pena.",
+      "Omissão de quem devia evitar ou apurar: **detenção de 1 a 4 anos**.",
+      "Aplica-se a fatos no exterior com vítima **brasileira** ou agente sob jurisdição brasileira."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "ONU: sofrimento **agudo**.",
+      "OEA: até **sem dor**.",
+      "Nada justifica a tortura.",
+      "Non-refoulement.",
+      "Comitê: **10** peritos.",
+      "Protocolo: **visitas**.",
+      "Lei 9.455: crime **comum**.",
+      "Perda do cargo: **automática**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "TORTURA",
+  "rootSub": "Convenções e Lei 9.455/1997",
+  "left": [
+   {
+    "label": "ONU 1984",
+    "items": [
+     "Sofrimento agudo",
+     "Agente público",
+     "Sanção legítima fora"
+    ]
+   },
+   {
+    "label": "Proibição",
+    "items": [
+     "Sem exceção de guerra",
+     "Sem ordem superior",
+     "Prova inválida"
+    ]
+   },
+   {
+    "label": "Non-refoulement",
+    "items": [
+     "Não expulsar",
+     "Não extraditar",
+     "Risco substancial"
+    ]
+   },
+   {
+    "label": "Jurisdição",
+    "items": [
+     "Extraditar ou julgar",
+     "Crime extraditável",
+     "Autor no território"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Órgãos ONU",
+    "items": [
+     "Comitê: 10 peritos",
+     "Subcomitê de Prevenção",
+     "Mecanismo nacional"
+    ]
+   },
+   {
+    "label": "OEA 1985",
+    "items": [
+     "Conceito mais amplo",
+     "Método sem dor",
+     "Comissão fiscaliza"
+    ]
+   },
+   {
+    "label": "Constituição",
+    "items": [
+     "Inafiançável",
+     "Sem graça ou anistia",
+     "Prescritível"
+    ]
+   },
+   {
+    "label": "Lei 9.455",
+    "items": [
+     "Crime comum",
+     "Perda automática",
+     "Interdição em dobro"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A Convenção da ONU exige que os sofrimentos sejam agudos para configurar tortura.",
+    "comment": "**Certo.** Art. 1º."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A Convenção Interamericana exige dor física para configurar tortura.",
+    "comment": "**Errado.** Inclui métodos que anulam a personalidade mesmo sem dor."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Nenhuma circunstância excepcional, como o estado de guerra, justifica a tortura.",
+    "comment": "**Certo.** Art. 2º, 2, da Convenção da ONU."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A ordem de superior hierárquico exclui a responsabilidade do torturador, segundo a Convenção Interamericana.",
+    "comment": "**Errado.** Não exime da responsabilidade penal."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "É vedada a extradição de pessoa para Estado onde haja razões substanciais para crer que será torturada.",
+    "comment": "**Certo.** Art. 3º."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O Comitê contra a Tortura da ONU tem dezoito membros.",
+    "comment": "**Errado.** Tem dez peritos."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na Lei 9.455/1997, a perda do cargo é efeito automático da condenação.",
+    "comment": "**Certo.** Art. 1º, § 5º."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Na Lei 9.455/1997, a tortura só pode ser praticada por agente público.",
+    "comment": "**Errado.** É crime comum; o agente público tem pena aumentada."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A tortura é insuscetível de graça ou anistia.",
+    "comment": "**Certo.** CF, art. 5º, XLIII."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O Protocolo Facultativo à Convenção da ONU dispensa a criação de mecanismos nacionais.",
+    "comment": "**Errado.** Obriga os Estados a mantê-los."
+   }
+  ]
+ },
+ "sources": [
+  "Convenções da ONU (1984) e da OEA (1985) contra a tortura; Lei 9.455/1997.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "id": "dh-deficiencia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "PMPE26_TEN:pessoa-com-deficiencia-convencoes-e-estatuto-lei"
+ ],
+ "kind": "resumo",
+ "title": "Pessoa com deficiência: convenções e Estatuto (Lei 13.146/2015)",
+ "subtitle": "Direitos Humanos · Proteção específica",
+ "minutes": 25,
+ "pdf": "direitos_humanos_deficiencia.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Status de **emenda**, **conceito**, **capacidade civil**, **curatela** e **percentuais**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Convenção de **Nova York** (2007) e Protocolo: **emenda constitucional** (Decreto 6.949/2009), o **primeiro** tratado com esse status. **Marraqueche** (deficiência visual) também.",
+      "Conceito: impedimento de **longo prazo** (físico, mental, intelectual ou sensorial) + **barreiras** = deficiência (**modelo social**); avaliação **biopsicossocial**.",
+      "Discriminação inclui **recusa de adaptação razoável** e de tecnologia assistiva; ninguém é obrigado a usar ação afirmativa.",
+      "**Capacidade civil plena**: casar, ter filhos, **conservar a fertilidade** (sem esterilização compulsória), guarda, tutela e adoção.",
+      "**Curatela**: extraordinária, proporcional, pelo **menor tempo**; só atos **patrimoniais e negociais** (nunca corpo, sexualidade, matrimônio, saúde, trabalho, **voto**).",
+      "**Decisão apoiada**: a própria pessoa escolhe **2 apoiadores** idôneos.",
+      "Absolutamente incapaz: só o **menor de 16**.",
+      "Escola privada **não cobra** a mais; sem tratamento **forçado**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Percentual",
+      "Onde"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**2%**",
+       "Vagas de estacionamento (mínimo 1)"
+      ],
+      [
+       "**10%**",
+       "Dormitórios em hotéis (mínimo 1) e frota de táxis"
+      ],
+      [
+       "**1 a cada 20**",
+       "Veículos adaptados em locadoras"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Crimes: discriminar, **1 a 3 anos** (2 a 5 pela mídia); apropriar-se de bens, **1 a 4**; abandonar, **6 meses a 3 anos**; reter cartão, **6 meses a 2 anos**."
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Nova York: **emenda**.",
+      "Impedimento + **barreiras**.",
+      "Recusar adaptação = **discriminar**.",
+      "Capacidade **plena**.",
+      "Sem esterilização forçada.",
+      "Curatela: só **patrimônio**.",
+      "Decisão apoiada: **2** apoiadores.",
+      "Estacionamento: **2%**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PESSOA COM DEFICIÊNCIA",
+  "rootSub": "Convenção de Nova York e LBI",
+  "left": [
+   {
+    "label": "Status",
+    "items": [
+     "Emenda constitucional",
+     "Decreto 6.949/2009",
+     "Marraqueche também"
+    ]
+   },
+   {
+    "label": "Conceito",
+    "items": [
+     "Longo prazo",
+     "Interação com barreiras",
+     "Biopsicossocial"
+    ]
+   },
+   {
+    "label": "Princípios",
+    "items": [
+     "Autonomia",
+     "Inclusão plena",
+     "Acessibilidade"
+    ]
+   },
+   {
+    "label": "Discriminação",
+    "items": [
+     "Recusa de adaptação",
+     "Sem tecnologia assistiva",
+     "Crime: 1 a 3 anos"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Capacidade",
+    "items": [
+     "Casar e ter filhos",
+     "Sem esterilização",
+     "Adotar e ser tutor"
+    ]
+   },
+   {
+    "label": "Curatela",
+    "items": [
+     "Extraordinária",
+     "Só patrimonial",
+     "Menor tempo possível"
+    ]
+   },
+   {
+    "label": "Apoio",
+    "items": [
+     "Decisão apoiada",
+     "Dois apoiadores",
+     "Escolha da pessoa"
+    ]
+   },
+   {
+    "label": "Percentuais",
+    "items": [
+     "Estacionamento: 2%",
+     "Hotéis: 10%",
+     "Táxis: 10%"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A Convenção de Nova York foi o primeiro tratado aprovado no Brasil com equivalência de emenda constitucional.",
+    "comment": "**Certo.** Decreto 6.949/2009."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Para a LBI, a deficiência decorre exclusivamente do impedimento físico, independentemente de barreiras.",
+    "comment": "**Errado.** Resulta da interação do impedimento com barreiras."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A recusa de adaptação razoável configura discriminação.",
+    "comment": "**Certo.** LBI, art. 4º, § 1º."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A deficiência afeta a capacidade civil para o casamento.",
+    "comment": "**Errado.** Não afeta (art. 6º, I)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A curatela afeta somente os atos de natureza patrimonial e negocial.",
+    "comment": "**Certo.** Art. 85."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A curatela suspende o direito ao voto da pessoa com deficiência.",
+    "comment": "**Errado.** Não alcança o voto (art. 85, § 1º)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na tomada de decisão apoiada, a pessoa com deficiência escolhe ao menos duas pessoas idôneas.",
+    "comment": "**Certo.** CC, art. 1.783-A."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A pessoa com deficiência intelectual é absolutamente incapaz.",
+    "comment": "**Errado.** Só os menores de 16 anos são absolutamente incapazes."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Devem ser reservadas 2% das vagas de estacionamento a veículos que transportem pessoa com deficiência com mobilidade reduzida.",
+    "comment": "**Certo.** Art. 47."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "As escolas privadas podem cobrar taxa adicional para custear o atendimento educacional especializado.",
+    "comment": "**Errado.** É vedado (art. 28, § 1º)."
+   }
+  ]
+ },
+ "sources": [
+  "Decreto 6.949/2009; Decreto 9.522/2018; Lei 13.146/2015.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

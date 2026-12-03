@@ -1,0 +1,327 @@
+{
+ "id": "dh-dudh-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "DH-03"
+ ],
+ "kind": "resumo",
+ "title": "Declaração Universal dos Direitos Humanos",
+ "subtitle": "Direitos Humanos · Sistema global",
+ "minutes": 25,
+ "pdf": "direitos_humanos_dudh.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "A **letra** dos artigos clássicos e a **natureza** de resolução (soft law)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direitos Humanos, o AOCP cobra sobretudo o **texto dos tratados e das leis** (DUDH, Pacto de San José, convenções, Estatutos) e as **características** dos direitos humanos. Atenção a **números** (idades, prazos, quóruns), a **quem cabe** cada competência (Comissão x Corte) e a termos trocados por vizinhos (“derrogável” x “inderrogável”, “progressivo” x “imediato”)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Origem e estrutura"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Assembleia Geral da ONU, **10/12/1948**, Paris, Resolução **217-A (III)**: 48 votos a favor, 0 contra, 8 abstenções.",
+      "**Resolução**, não tratado; muitos preceitos valem como **costume internacional**.",
+      "Com os dois Pactos de 1966, forma a **Carta Internacional de Direitos Humanos**.",
+      "Arts. 1º e 2º: liberdade, igualdade e **não discriminação**; 3º a 21: civis e políticos; 22 a 27: sociais e culturais; 28 a 30: ordem, deveres e interpretação."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Artigos que mais caem"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Artigo",
+      "Regra"
+     ],
+     "widths": [
+      0.14,
+      0.86
+     ],
+     "rows": [
+      [
+       "**5º**",
+       "Proibição de **tortura** e de tratamento cruel, desumano ou degradante"
+      ],
+      [
+       "**9º**",
+       "Ninguém **arbitrariamente** preso, detido ou **exilado**"
+      ],
+      [
+       "**11**",
+       "**Presunção de inocência**; irretroatividade da lei penal mais grave"
+      ],
+      [
+       "**13**",
+       "Locomoção interna; **sair** de qualquer país e **regressar** ao seu"
+      ],
+      [
+       "**14**",
+       "**Asilo**, salvo crimes de **direito comum**"
+      ],
+      [
+       "**15**",
+       "**Nacionalidade**; vedada a privação arbitrária; direito de **mudar**"
+      ],
+      [
+       "**16**",
+       "Casamento: **maior idade**, **livre e pleno** consentimento"
+      ],
+      [
+       "**20**",
+       "Reunião e associação **pacíficas**; ninguém **obrigado** a associar-se"
+      ],
+      [
+       "**21**",
+       "Eleições periódicas, sufrágio universal, **voto secreto**"
+      ],
+      [
+       "**24**",
+       "Repouso, lazer e **férias remuneradas** periódicas"
+      ],
+      [
+       "**26**",
+       "Instrução **gratuita** nos graus elementares; **elementar obrigatória**; **pais** escolhem"
+      ],
+      [
+       "**29**",
+       "**Deveres** com a comunidade; limites **só por lei**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**10/12/1948**, Paris.",
+      "Resolução: **soft law**.",
+      "Asilo: não para crime **comum**.",
+      "Sair e **voltar**, não entrar.",
+      "Ninguém obrigado a associar-se.",
+      "Instrução elementar **obrigatória**.",
+      "Pais escolhem a instrução.",
+      "Limites só **por lei**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "DUDH",
+  "rootSub": "Declaração Universal de 1948",
+  "left": [
+   {
+    "label": "Origem",
+    "items": [
+     "Assembleia Geral da ONU",
+     "10 de dezembro de 1948",
+     "Resolução 217-A"
+    ]
+   },
+   {
+    "label": "Natureza",
+    "items": [
+     "Não é tratado",
+     "Costume internacional",
+     "Carta Internacional"
+    ]
+   },
+   {
+    "label": "Liberdades",
+    "items": [
+     "Vida e segurança",
+     "Sem tortura",
+     "Sem prisão arbitrária"
+    ]
+   },
+   {
+    "label": "Garantias",
+    "items": [
+     "Presunção de inocência",
+     "Asilo, salvo crime comum",
+     "Nacionalidade"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Família",
+    "items": [
+     "Maior idade",
+     "Consentimento livre",
+     "Núcleo da sociedade"
+    ]
+   },
+   {
+    "label": "Política",
+    "items": [
+     "Eleições periódicas",
+     "Voto secreto",
+     "Acesso ao serviço público"
+    ]
+   },
+   {
+    "label": "Sociais",
+    "items": [
+     "Trabalho e sindicato",
+     "Férias remuneradas",
+     "Instrução gratuita"
+    ]
+   },
+   {
+    "label": "Limites",
+    "items": [
+     "Deveres comunitários",
+     "Restrição só por lei",
+     "Propósitos da ONU"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A DUDH foi proclamada por resolução da Assembleia Geral da ONU, e não por tratado.",
+    "comment": "**Certo.** Resolução 217-A (III), de 1948.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A DUDH foi aprovada por unanimidade, sem abstenções.",
+    "comment": "**Errado.** Houve oito abstenções e nenhum voto contrário.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Ninguém será arbitrariamente preso, detido ou exilado.",
+    "comment": "**Certo.** Art. 9º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O asilo pode ser invocado por qualquer pessoa perseguida, inclusive por crime de direito comum.",
+    "comment": "**Errado.** Não pode ser invocado nesses casos (art. 14, 2).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Toda pessoa tem o direito de deixar qualquer país, inclusive o próprio, e a ele regressar.",
+    "comment": "**Certo.** Art. 13, 2.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "A DUDH foi aprovada pela Assembleia Geral da ONU com",
+    "options": [
+     "unanimidade.",
+     "56 votos favoráveis.",
+     "48 votos favoráveis, nenhum contra e 8 abstenções.",
+     "maioria simples e 2 votos contra.",
+     "aclamação."
+    ],
+    "comment": "**Gabarito: C.** Votação de 1948.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Pela DUDH, ninguém será arbitrariamente",
+    "options": [
+     "preso, detido ou exilado.",
+     "julgado.",
+     "tributado.",
+     "convocado.",
+     "identificado."
+    ],
+    "comment": "**Gabarito: A.** Art. 9º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "B",
+    "text": "A DUDH assegura que a vontade do povo será expressa em eleições",
+    "options": [
+     "indiretas.",
+     "periódicas e legítimas, por sufrágio universal, por voto secreto ou processo equivalente.",
+     "a cada dez anos.",
+     "por voto aberto.",
+     "censitárias."
+    ],
+    "comment": "**Gabarito: B.** Art. 21, 3.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "Segundo a DUDH, toda pessoa tem direito a uma nacionalidade e ninguém será arbitrariamente privado",
+    "options": [
+     "do voto.",
+     "do emprego.",
+     "da propriedade rural.",
+     "do serviço militar.",
+     "de sua nacionalidade nem do direito de mudá-la."
+    ],
+    "comment": "**Gabarito: E.** Art. 15.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Os pais, segundo a DUDH,",
+    "options": [
+     "não interferem na instrução dos filhos.",
+     "devem matricular os filhos em escola pública.",
+     "escolhem a religião oficial do Estado.",
+     "têm prioridade de direito na escolha do gênero de instrução dos filhos.",
+     "são obrigados ao ensino religioso."
+    ],
+    "comment": "**Gabarito: D.** Art. 26, 3.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Declaração Universal dos Direitos Humanos (1948).",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

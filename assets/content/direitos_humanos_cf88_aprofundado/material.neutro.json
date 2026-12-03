@@ -1,0 +1,305 @@
+{
+ "id": "dh-cf88-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "DH-02"
+ ],
+ "kind": "aprofundado",
+ "title": "Direitos humanos na Constituição de 1988",
+ "subtitle": "Direitos Humanos · Direito interno",
+ "minutes": 90,
+ "pdf": "direitos_humanos_cf88_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "O tema une **Constitucional** e **Direitos Humanos**. A banca cobra: **dignidade da pessoa humana** como fundamento; **prevalência dos direitos humanos** nas relações internacionais; os §§ 1º a 4º do **art. 5º**; a **hierarquia dos tratados** (emenda, supralegal ou lei ordinária); e o **incidente de deslocamento de competência**. Decore **quóruns, legitimados e órgãos**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Fundamentos e abertura"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A **dignidade da pessoa humana** é **fundamento** da República (art. 1º, III).",
+      "Nas relações internacionais, o Brasil rege-se, entre outros, pela **prevalência dos direitos humanos** (art. 4º, II), pelo **repúdio ao terrorismo e ao racismo** (art. 4º, VIII) e pela **concessão de asilo político** (art. 4º, X).",
+      "As normas definidoras de direitos e garantias fundamentais têm **aplicação imediata** (art. 5º, § 1º).",
+      "**Cláusula de abertura** (art. 5º, § 2º): os direitos expressos na Constituição **não excluem** outros decorrentes do **regime e dos princípios** por ela adotados ou dos **tratados internacionais** em que o Brasil seja parte."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Tratados com força de emenda (art. 5º, § 3º, EC 45/2004)",
+     "text": "Os tratados e convenções internacionais **sobre direitos humanos** aprovados, **em cada Casa do Congresso**, em **dois turnos**, por **três quintos** dos votos dos respectivos membros, serão **equivalentes às emendas constitucionais**. É o mesmo rito de aprovação das emendas (art. 60, § 2º)."
+    },
+    {
+     "t": "h2",
+     "text": "2. Hierarquia dos tratados no Brasil"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tratado",
+      "Hierarquia",
+      "Exemplos"
+     ],
+     "widths": [
+      0.3,
+      0.26,
+      0.44
+     ],
+     "rows": [
+      [
+       "De direitos humanos aprovado pelo **rito do § 3º**",
+       "**Emenda constitucional**",
+       "Convenção sobre os Direitos das Pessoas com Deficiência e seu Protocolo; **Tratado de Marraqueche**; **Convenção Interamericana contra o Racismo**"
+      ],
+      [
+       "De direitos humanos aprovado **sem** esse rito",
+       "**Supralegal**: abaixo da Constituição e acima das leis",
+       "Pacto de San José, PIDCP, Convenção contra a Tortura"
+      ],
+      [
+       "**Comum** (não trata de direitos humanos)",
+       "**Lei ordinária**",
+       "Tratados comerciais em geral"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A **supralegalidade** foi firmada pelo STF no **RE 466.343** (2008): o tratado de direitos humanos não aprovado pelo rito do § 3º **paralisa a eficácia** da legislação infraconstitucional em conflito com ele.",
+      "Consequência: é **ilícita a prisão civil do depositário infiel**, qualquer que seja a modalidade do depósito (**Súmula Vinculante 25**). A única prisão civil admitida é a do **devedor de alimentos** (Pacto de San José, art. 7º, 7).",
+      "Os tratados com força de emenda podem servir de **parâmetro** para o controle de constitucionalidade (**bloco de constitucionalidade**); os supralegais, para o **controle de convencionalidade** das leis."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Jurisdição internacional"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O Brasil se submete à jurisdição do **Tribunal Penal Internacional** a cuja criação tenha manifestado adesão (art. 5º, § 4º, EC 45/2004). O TPI (**Estatuto de Roma**) julga **genocídio, crimes contra a humanidade, crimes de guerra e agressão**, de forma **complementar** à jurisdição nacional.",
+      "O **ADCT, art. 7º**, determina que o Brasil propugne pela formação de um **tribunal internacional dos direitos humanos**.",
+      "O Brasil reconheceu a **competência contenciosa da Corte Interamericana** em **1998**, para fatos posteriores ao reconhecimento."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: entrega x extradição",
+     "text": "A Constituição proíbe a **extradição de brasileiro nato** (art. 5º, LI). A **entrega** ao TPI é instituto diferente: ocorre a um tribunal internacional de que o Brasil faz parte, e não a outro Estado."
+    },
+    {
+     "t": "h2",
+     "text": "4. Incidente de deslocamento de competência"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "IDC (art. 109, V-A e § 5º)",
+     "text": "Nas hipóteses de **grave violação de direitos humanos**, o **Procurador-Geral da República**, com a finalidade de assegurar o cumprimento de obrigações decorrentes de **tratados internacionais de direitos humanos** dos quais o Brasil seja parte, pode suscitar, perante o **Superior Tribunal de Justiça**, **em qualquer fase do inquérito ou processo**, o deslocamento da competência para a **Justiça Federal**. É a chamada **federalização** dos crimes contra os direitos humanos."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Requisitos firmados pelo STJ: **grave violação** de direitos humanos; risco de **responsabilização internacional** do Brasil pelo descumprimento de tratados; e **incapacidade** (inércia, omissão, ineficácia) das instâncias locais em dar resposta adequada.",
+      "O primeiro IDC (caso **Dorothy Stang**) foi negado; o primeiro deferido foi o do caso **Manoel Mattos** (2010).",
+      "Só o **PGR** pode suscitar; o julgamento é do **STJ**; o destino é a **Justiça Federal**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Proteção reforçada dos direitos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Não será objeto de deliberação a proposta de emenda tendente a abolir os **direitos e garantias individuais** (art. 60, § 4º, IV): são **cláusulas pétreas**.",
+      "A União pode **intervir** nos Estados para assegurar a observância dos **direitos da pessoa humana**, princípio constitucional sensível (art. 34, VII, b). A intervenção depende de **representação do PGR** provida pelo **STF** (art. 36, III).",
+      "Mandados de criminalização: a lei punirá a **discriminação** atentatória dos direitos fundamentais; o **racismo** é crime inafiançável e imprescritível; **tortura**, tráfico, terrorismo e crimes hediondos são inafiançáveis e insuscetíveis de graça ou anistia (art. 5º, XLI a XLIII).",
+      "Remédios constitucionais: **habeas corpus, mandado de segurança, mandado de injunção, habeas data** e **ação popular**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Rito do § 3º**: tratado de **direitos humanos**, **cada Casa**, **dois turnos**, **três quintos**.",
+      "**Supralegal**: tratados de DH sem o rito; **SV 25**: sem prisão do depositário infiel.",
+      "**Emenda**: Convenção da Pessoa com Deficiência, **Marraqueche** e Convenção Interamericana contra o **Racismo**.",
+      "**IDC**: **PGR** suscita no **STJ**, em qualquer fase, para a **Justiça Federal**.",
+      "**TPI**: submissão do Brasil prevista no **§ 4º** do art. 5º."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A dignidade da pessoa humana é fundamento da República Federativa do Brasil.",
+    "comment": "**Certo.** Art. 1º, III.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A prevalência dos direitos humanos é objetivo fundamental da República, previsto no art. 3º da Constituição.",
+    "comment": "**Errado.** É princípio das relações internacionais (art. 4º, II).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.",
+    "comment": "**Certo.** Art. 5º, § 1º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Os direitos expressos na Constituição excluem outros decorrentes de tratados internacionais.",
+    "comment": "**Errado.** Não excluem (art. 5º, § 2º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Os tratados de direitos humanos aprovados em cada Casa do Congresso, em dois turnos, por três quintos dos votos dos respectivos membros, equivalem às emendas constitucionais.",
+    "comment": "**Certo.** Art. 5º, § 3º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Qualquer tratado internacional aprovado por três quintos dos votos, em dois turnos, equivale a emenda constitucional.",
+    "comment": "**Errado.** Só tratados sobre direitos humanos (art. 5º, § 3º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Segundo o STF, os tratados de direitos humanos não aprovados pelo rito do § 3º do art. 5º têm status supralegal.",
+    "comment": "**Certo.** RE 466.343.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "É lícita a prisão civil do depositário infiel, desde que se trate de depósito judicial.",
+    "comment": "**Errado.** É ilícita qualquer que seja a modalidade do depósito (SV 25).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A Convenção sobre os Direitos das Pessoas com Deficiência foi incorporada ao ordenamento brasileiro com equivalência de emenda constitucional.",
+    "comment": "**Certo.** Aprovada pelo rito do art. 5º, § 3º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O Pacto de San José da Costa Rica tem, no Brasil, hierarquia de emenda constitucional.",
+    "comment": "**Errado.** Tem status supralegal, pois não foi aprovado pelo rito do § 3º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "O Brasil se submete à jurisdição do Tribunal Penal Internacional a cuja criação tenha manifestado adesão.",
+    "comment": "**Certo.** Art. 5º, § 4º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A entrega de brasileiro nato ao Tribunal Penal Internacional equivale à extradição, vedada pela Constituição.",
+    "comment": "**Errado.** Entrega e extradição são institutos distintos.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "O incidente de deslocamento de competência pode ser suscitado em qualquer fase do inquérito ou do processo.",
+    "comment": "**Certo.** Art. 109, § 5º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "O incidente de deslocamento de competência é suscitado pelo Ministro da Justiça perante o STF.",
+    "comment": "**Errado.** É suscitado pelo PGR perante o STJ.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Deferido o incidente de deslocamento, a competência passa para a Justiça Federal.",
+    "comment": "**Certo.** Art. 109, V-A e § 5º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Para o deferimento do IDC, basta a gravidade da violação de direitos humanos.",
+    "comment": "**Errado.** O STJ exige também risco de responsabilização internacional e incapacidade das instâncias locais.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Os direitos e garantias individuais são cláusulas pétreas.",
+    "comment": "**Certo.** Art. 60, § 4º, IV.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "A intervenção federal para assegurar os direitos da pessoa humana independe de provimento do STF.",
+    "comment": "**Errado.** Depende de provimento, pelo STF, de representação do PGR (art. 36, III).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "O ADCT determina que o Brasil propugne pela formação de um tribunal internacional dos direitos humanos.",
+    "comment": "**Certo.** ADCT, art. 7º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "A Constituição prevê a concessão de asilo político apenas para nacionais de países do Mercosul.",
+    "comment": "**Errado.** A concessão de asilo político é princípio das relações internacionais, sem essa restrição (art. 4º, X).",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Constituição Federal de 1988, arts. 1º, 4º, 5º, 34, 36, 60 e 109; ADCT, art. 7º.",
+  "STF, RE 466.343 (2008) e Súmula Vinculante 25; STJ, IDC 1 e IDC 2.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

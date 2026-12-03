@@ -1,0 +1,335 @@
+{
+ "id": "dh-sanjose-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "DH-04"
+ ],
+ "kind": "resumo",
+ "title": "Convenção Americana (Pacto de San José da Costa Rica)",
+ "subtitle": "Direitos Humanos · Sistema interamericano",
+ "minutes": 30,
+ "pdf": "direitos_humanos_sanjose.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Vida e pena de morte, **prisão civil**, **art. 27** e **Comissão x Corte**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direitos Humanos, o AOCP cobra sobretudo o **texto dos tratados e das leis** (DUDH, Pacto de San José, convenções, Estatutos) e as **características** dos direitos humanos. Atenção a **números** (idades, prazos, quóruns), a **quem cabe** cada competência (Comissão x Corte) e a termos trocados por vizinhos (“derrogável” x “inderrogável”, “progressivo” x “imediato”)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Direitos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "OEA, **1969**; Brasil: **Decreto 678/1992**; status **supralegal**; Corte reconhecida em **1998**.",
+      "Vida: **em geral** desde a concepção; pena de morte: só crimes mais graves, sem extensão, **sem restabelecimento**, nunca a **menor de 18**, **maior de 70** ou **grávida**.",
+      "Prisão por dívida: vedada, salvo **alimentos** (SV 25).",
+      "Garantias: juiz sem demora, presunção de inocência, não se autoincriminar, **duplo grau**, ne bis in idem.",
+      "Expressão **sem censura prévia** (salvo espetáculos, para proteger a infância); direito de **resposta**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Art. 27: não suspensos",
+      "Podem ser suspensos"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Personalidade, vida, integridade, escravidão",
+       "Liberdade pessoal, garantias judiciais em geral"
+      ],
+      [
+       "Legalidade, consciência e religião",
+       "Expressão, reunião, associação"
+      ],
+      [
+       "Família, nome, criança, nacionalidade",
+       "Propriedade, circulação"
+      ],
+      [
+       "Direitos políticos e garantias indispensáveis",
+       "—"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Órgãos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Comissão",
+      "Corte"
+     ],
+     "widths": [
+      0.2,
+      0.4,
+      0.4
+     ],
+     "rows": [
+      [
+       "Sede",
+       "Washington",
+       "San José"
+      ],
+      [
+       "Membros",
+       "**7**, mandato de **4 anos**",
+       "**7**, mandato de **6 anos**"
+      ],
+      [
+       "Quem aciona",
+       "**Qualquer pessoa**, grupo ou ONG",
+       "Só **Estados-partes** e a **Comissão**"
+      ],
+      [
+       "Decisão",
+       "Recomendações e medidas cautelares",
+       "Sentença **definitiva e inapelável**"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Admissibilidade: **esgotamento** dos recursos internos e **6 meses** da decisão definitiva, salvo falta de devido processo, impedimento ou **demora injustificada**."
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Decreto **678/1992**; supralegal.",
+      "Vida desde a concepção, **em geral**.",
+      "Pena de morte não volta.",
+      "Prisão civil: só **alimentos**.",
+      "Família e nome: **não** se suspendem.",
+      "Comissão: 7 membros, **4 anos**.",
+      "Corte: 7 juízes, **6 anos**.",
+      "Corte: só **Estados e Comissão**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PACTO DE SAN JOSÉ",
+  "rootSub": "Convenção Americana de 1969",
+  "left": [
+   {
+    "label": "Incorporação",
+    "items": [
+     "Decreto 678/1992",
+     "Status supralegal",
+     "Corte desde 1998"
+    ]
+   },
+   {
+    "label": "Vida",
+    "items": [
+     "Em geral, da concepção",
+     "Sem restabelecer a pena",
+     "Nunca a menor de 18"
+    ]
+   },
+   {
+    "label": "Liberdade",
+    "items": [
+     "Juiz sem demora",
+     "Prisão civil: alimentos",
+     "Duplo grau"
+    ]
+   },
+   {
+    "label": "Art. 27",
+    "items": [
+     "Guerra ou emergência",
+     "Família e nome ficam",
+     "Reunião pode cair"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Comissão",
+    "items": [
+     "Sete membros",
+     "Mandato de 4 anos",
+     "Petição de qualquer um"
+    ]
+   },
+   {
+    "label": "Corte",
+    "items": [
+     "Sete juízes",
+     "Mandato de 6 anos",
+     "Estados e Comissão"
+    ]
+   },
+   {
+    "label": "Petição",
+    "items": [
+     "Esgotar o interno",
+     "Prazo de 6 meses",
+     "Sem litispendência"
+    ]
+   },
+   {
+    "label": "Sentença",
+    "items": [
+     "Definitiva",
+     "Inapelável",
+     "Indenização executável"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A Convenção Americana não admite o restabelecimento da pena de morte nos Estados que a aboliram.",
+    "comment": "**Certo.** Art. 4º, 3.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A Convenção Americana admite a prisão civil do depositário infiel.",
+    "comment": "**Errado.** Só admite a do devedor de alimentos (art. 7º, 7).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O direito ao nome não pode ser suspenso no estado de emergência.",
+    "comment": "**Certo.** Art. 27, 2.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A liberdade de associação está na lista de direitos que nunca podem ser suspensos.",
+    "comment": "**Errado.** Não está no art. 27, 2.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Qualquer pessoa, ainda que não seja a vítima, pode apresentar petição à Comissão Interamericana.",
+    "comment": "**Certo.** Art. 44.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "Os juízes da Corte Interamericana são eleitos para mandato de",
+    "options": [
+     "seis anos, admitida uma reeleição.",
+     "quatro anos, sem reeleição.",
+     "nove anos.",
+     "cinco anos.",
+     "vitalício."
+    ],
+    "comment": "**Gabarito: A.** Art. 54.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "C",
+    "text": "Pode apresentar petição à Comissão Interamericana",
+    "options": [
+     "somente o Estado.",
+     "somente a vítima.",
+     "qualquer pessoa ou grupo de pessoas, ou entidade não governamental legalmente reconhecida.",
+     "apenas o Ministério Público.",
+     "apenas advogado inscrito."
+    ],
+    "comment": "**Gabarito: C.** Art. 44.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "A pena de morte, pela Convenção Americana, não será imposta a quem, no momento do delito, tinha",
+    "options": [
+     "menos de 21 anos.",
+     "mais de 60 anos.",
+     "menos de 16 anos.",
+     "mais de 65 anos.",
+     "menos de 18 anos ou mais de 70 anos."
+    ],
+    "comment": "**Gabarito: E.** Art. 4º, 5.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "O Pacto de San José tem, no Brasil, hierarquia",
+    "options": [
+     "constitucional.",
+     "supralegal.",
+     "de lei ordinária.",
+     "de decreto.",
+     "de lei complementar."
+    ],
+    "comment": "**Gabarito: B.** RE 466.343.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "O esgotamento dos recursos internos NÃO é exigido quando",
+    "options": [
+     "o Estado assim decidir.",
+     "a petição for coletiva.",
+     "a vítima for estrangeira.",
+     "houver demora injustificada na decisão sobre os recursos.",
+     "o caso for criminal."
+    ],
+    "comment": "**Gabarito: D.** Art. 46, 2, c.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Convenção Americana sobre Direitos Humanos, Decreto 678/1992.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "id": "dh-deficiencia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "PMPE26_TEN:pessoa-com-deficiencia-convencoes-e-estatuto-lei"
+ ],
+ "kind": "resumo",
+ "title": "Pessoa com deficiência: convenções e Estatuto (Lei 13.146/2015)",
+ "subtitle": "Direitos Humanos · Proteção específica",
+ "minutes": 25,
+ "pdf": "direitos_humanos_deficiencia.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Status de **emenda**, **conceito**, **capacidade civil**, **curatela** e **percentuais**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direitos Humanos, o AOCP cobra sobretudo o **texto dos tratados e das leis** (DUDH, Pacto de San José, convenções, Estatutos) e as **características** dos direitos humanos. Atenção a **números** (idades, prazos, quóruns), a **quem cabe** cada competência (Comissão x Corte) e a termos trocados por vizinhos (“derrogável” x “inderrogável”, “progressivo” x “imediato”)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Convenção de **Nova York** (2007) e Protocolo: **emenda constitucional** (Decreto 6.949/2009), o **primeiro** tratado com esse status. **Marraqueche** (deficiência visual) também.",
+      "Conceito: impedimento de **longo prazo** (físico, mental, intelectual ou sensorial) + **barreiras** = deficiência (**modelo social**); avaliação **biopsicossocial**.",
+      "Discriminação inclui **recusa de adaptação razoável** e de tecnologia assistiva; ninguém é obrigado a usar ação afirmativa.",
+      "**Capacidade civil plena**: casar, ter filhos, **conservar a fertilidade** (sem esterilização compulsória), guarda, tutela e adoção.",
+      "**Curatela**: extraordinária, proporcional, pelo **menor tempo**; só atos **patrimoniais e negociais** (nunca corpo, sexualidade, matrimônio, saúde, trabalho, **voto**).",
+      "**Decisão apoiada**: a própria pessoa escolhe **2 apoiadores** idôneos.",
+      "Absolutamente incapaz: só o **menor de 16**.",
+      "Escola privada **não cobra** a mais; sem tratamento **forçado**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Percentual",
+      "Onde"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**2%**",
+       "Vagas de estacionamento (mínimo 1)"
+      ],
+      [
+       "**10%**",
+       "Dormitórios em hotéis (mínimo 1) e frota de táxis"
+      ],
+      [
+       "**1 a cada 20**",
+       "Veículos adaptados em locadoras"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Crimes: discriminar, **1 a 3 anos** (2 a 5 pela mídia); apropriar-se de bens, **1 a 4**; abandonar, **6 meses a 3 anos**; reter cartão, **6 meses a 2 anos**."
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Nova York: **emenda**.",
+      "Impedimento + **barreiras**.",
+      "Recusar adaptação = **discriminar**.",
+      "Capacidade **plena**.",
+      "Sem esterilização forçada.",
+      "Curatela: só **patrimônio**.",
+      "Decisão apoiada: **2** apoiadores.",
+      "Estacionamento: **2%**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PESSOA COM DEFICIÊNCIA",
+  "rootSub": "Convenção de Nova York e LBI",
+  "left": [
+   {
+    "label": "Status",
+    "items": [
+     "Emenda constitucional",
+     "Decreto 6.949/2009",
+     "Marraqueche também"
+    ]
+   },
+   {
+    "label": "Conceito",
+    "items": [
+     "Longo prazo",
+     "Interação com barreiras",
+     "Biopsicossocial"
+    ]
+   },
+   {
+    "label": "Princípios",
+    "items": [
+     "Autonomia",
+     "Inclusão plena",
+     "Acessibilidade"
+    ]
+   },
+   {
+    "label": "Discriminação",
+    "items": [
+     "Recusa de adaptação",
+     "Sem tecnologia assistiva",
+     "Crime: 1 a 3 anos"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Capacidade",
+    "items": [
+     "Casar e ter filhos",
+     "Sem esterilização",
+     "Adotar e ser tutor"
+    ]
+   },
+   {
+    "label": "Curatela",
+    "items": [
+     "Extraordinária",
+     "Só patrimonial",
+     "Menor tempo possível"
+    ]
+   },
+   {
+    "label": "Apoio",
+    "items": [
+     "Decisão apoiada",
+     "Dois apoiadores",
+     "Escolha da pessoa"
+    ]
+   },
+   {
+    "label": "Percentuais",
+    "items": [
+     "Estacionamento: 2%",
+     "Hotéis: 10%",
+     "Táxis: 10%"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A Convenção de Nova York foi o primeiro tratado aprovado no Brasil com equivalência de emenda constitucional.",
+    "comment": "**Certo.** Decreto 6.949/2009.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Para a LBI, a deficiência decorre exclusivamente do impedimento físico, independentemente de barreiras.",
+    "comment": "**Errado.** Resulta da interação do impedimento com barreiras.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A recusa de adaptação razoável configura discriminação.",
+    "comment": "**Certo.** LBI, art. 4º, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A deficiência afeta a capacidade civil para o casamento.",
+    "comment": "**Errado.** Não afeta (art. 6º, I).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A curatela afeta somente os atos de natureza patrimonial e negocial.",
+    "comment": "**Certo.** Art. 85.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "Após a LBI, são absolutamente incapazes de exercer pessoalmente os atos da vida civil",
+    "options": [
+     "as pessoas com deficiência intelectual.",
+     "os que não puderem exprimir a vontade.",
+     "os pródigos.",
+     "os menores de 16 anos, apenas.",
+     "os ébrios habituais."
+    ],
+    "comment": "**Gabarito: D.** CC, art. 3º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Os hotéis e pousadas devem dispor de dormitórios acessíveis em percentual mínimo de",
+    "options": [
+     "10%, garantida ao menos uma unidade.",
+     "2%.",
+     "5%.",
+     "20%.",
+     "1%."
+    ],
+    "comment": "**Gabarito: A.** Art. 45.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "O Tratado de Marraqueche, incorporado com força de emenda, trata",
+    "options": [
+     "do trabalho da pessoa com deficiência.",
+     "da acessibilidade em transportes.",
+     "do acesso a obras publicadas por pessoas cegas ou com deficiência visual.",
+     "da educação inclusiva.",
+     "da curatela."
+    ],
+    "comment": "**Gabarito: C.** Decreto 9.522/2018.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "Segundo a LBI, a pessoa com deficiência",
+    "options": [
+     "é obrigada a usufruir de ações afirmativas.",
+     "pode ser submetida a tratamento forçado.",
+     "perde a capacidade de adotar.",
+     "deve ser interditada.",
+     "não está obrigada à fruição de benefícios decorrentes de ação afirmativa."
+    ],
+    "comment": "**Gabarito: E.** Art. 4º, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "Quanto às escolas privadas, a LBI",
+    "options": [
+     "permite cobrança adicional.",
+     "veda a cobrança de valores adicionais em mensalidades e matrículas pelo cumprimento das obrigações de inclusão.",
+     "dispensa a inclusão.",
+     "permite recusar a matrícula.",
+     "exige laudo anual."
+    ],
+    "comment": "**Gabarito: B.** Art. 28, § 1º; ADI 5.357.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Decreto 6.949/2009; Decreto 9.522/2018; Lei 13.146/2015.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

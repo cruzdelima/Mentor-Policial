@@ -1,5 +1,5 @@
 {
- "version": "2026.12.1",
+ "version": "2026.12.2",
  "materials": [
   {
    "id": "lp-ortografia-02",
@@ -2479,6 +2479,424 @@
    ],
    "kind": "resumo",
    "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-cf88-02",
+   "folder": "direitos_humanos_cf88_aprofundado",
+   "title": "Direitos humanos na Constituição de 1988",
+   "subtitle": "Direitos Humanos · Direito interno",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-02"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-cf88-01",
+   "folder": "direitos_humanos_cf88",
+   "title": "Direitos humanos na Constituição de 1988",
+   "subtitle": "Direitos Humanos · Direito interno",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-02"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-dudh-02",
+   "folder": "direitos_humanos_dudh_aprofundado",
+   "title": "Declaração Universal dos Direitos Humanos",
+   "subtitle": "Direitos Humanos · Sistema global",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-03"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-dudh-01",
+   "folder": "direitos_humanos_dudh",
+   "title": "Declaração Universal dos Direitos Humanos",
+   "subtitle": "Direitos Humanos · Sistema global",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-03"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-intolerancia-02",
+   "folder": "direitos_humanos_intolerancia_aprofundado",
+   "title": "Declaração sobre a eliminação da intolerância religiosa (ONU, 1981)",
+   "subtitle": "Direitos Humanos · Sistema global",
+   "subjectId": "DH",
+   "topicIds": [
+    "PMPE26_TEN:declaracao-sobre-a-eliminacao-da-intolerancia-re"
+   ],
+   "kind": "aprofundado",
+   "minutes": 70,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-intolerancia-01",
+   "folder": "direitos_humanos_intolerancia",
+   "title": "Declaração sobre a eliminação da intolerância religiosa (ONU, 1981)",
+   "subtitle": "Direitos Humanos · Sistema global",
+   "subjectId": "DH",
+   "topicIds": [
+    "PMPE26_TEN:declaracao-sobre-a-eliminacao-da-intolerancia-re"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-discriminacao-02",
+   "folder": "direitos_humanos_discriminacao_aprofundado",
+   "title": "Convenções contra a discriminação racial e contra a mulher",
+   "subtitle": "Direitos Humanos · Proteção específica",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-07"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-discriminacao-01",
+   "folder": "direitos_humanos_discriminacao",
+   "title": "Convenções contra a discriminação racial e contra a mulher",
+   "subtitle": "Direitos Humanos · Proteção específica",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-07"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-crianca-02",
+   "folder": "direitos_humanos_crianca_aprofundado",
+   "title": "Convenção sobre os Direitos da Criança (Decreto 99.710/1990)",
+   "subtitle": "Direitos Humanos · Proteção específica",
+   "subjectId": "DH",
+   "topicIds": [
+    "PMPE26_TEN:convencao-sobre-os-direitos-da-crianca-decreto-9"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-crianca-01",
+   "folder": "direitos_humanos_crianca",
+   "title": "Convenção sobre os Direitos da Criança (Decreto 99.710/1990)",
+   "subtitle": "Direitos Humanos · Proteção específica",
+   "subjectId": "DH",
+   "topicIds": [
+    "PMPE26_TEN:convencao-sobre-os-direitos-da-crianca-decreto-9"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-sanjose-02",
+   "folder": "direitos_humanos_sanjose_aprofundado",
+   "title": "Convenção Americana (Pacto de San José da Costa Rica)",
+   "subtitle": "Direitos Humanos · Sistema interamericano",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-04"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-sanjose-01",
+   "folder": "direitos_humanos_sanjose",
+   "title": "Convenção Americana (Pacto de San José da Costa Rica)",
+   "subtitle": "Direitos Humanos · Sistema interamericano",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-04"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-idosa-02",
+   "folder": "direitos_humanos_pessoa_idosa_aprofundado",
+   "title": "Estatuto da Pessoa Idosa (Lei 10.741/2003)",
+   "subtitle": "Direitos Humanos · Proteção específica",
+   "subjectId": "DH",
+   "topicIds": [
+    "PMPE26_TEN:estatuto-da-pessoa-idosa-lei-10-741-2003"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-idosa-01",
+   "folder": "direitos_humanos_pessoa_idosa",
+   "title": "Estatuto da Pessoa Idosa (Lei 10.741/2003)",
+   "subtitle": "Direitos Humanos · Proteção específica",
+   "subjectId": "DH",
+   "topicIds": [
+    "PMPE26_TEN:estatuto-da-pessoa-idosa-lei-10-741-2003"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-tortura-02",
+   "folder": "direitos_humanos_tortura_aprofundado",
+   "title": "Convenção contra a Tortura",
+   "subtitle": "Direitos Humanos · Sistemas global e interamericano",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-06"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-tortura-01",
+   "folder": "direitos_humanos_tortura",
+   "title": "Convenção contra a Tortura",
+   "subtitle": "Direitos Humanos · Sistemas global e interamericano",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-06"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-deficiencia-02",
+   "folder": "direitos_humanos_deficiencia_aprofundado",
+   "title": "Pessoa com deficiência: convenções e Estatuto (Lei 13.146/2015)",
+   "subtitle": "Direitos Humanos · Proteção específica",
+   "subjectId": "DH",
+   "topicIds": [
+    "PMPE26_TEN:pessoa-com-deficiencia-convencoes-e-estatuto-lei"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-deficiencia-01",
+   "folder": "direitos_humanos_deficiencia",
+   "title": "Pessoa com deficiência: convenções e Estatuto (Lei 13.146/2015)",
+   "subtitle": "Direitos Humanos · Proteção específica",
+   "subjectId": "DH",
+   "topicIds": [
+    "PMPE26_TEN:pessoa-com-deficiencia-convencoes-e-estatuto-lei"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-pidcp-02",
+   "folder": "direitos_humanos_pidcp_aprofundado",
+   "title": "Pacto Internacional sobre Direitos Civis e Políticos",
+   "subtitle": "Direitos Humanos · Sistema global",
+   "subjectId": "DH",
+   "topicIds": [
+    "PMPE26_TEN:pacto-internacional-sobre-direitos-civis-e-polit"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-pidcp-01",
+   "folder": "direitos_humanos_pidcp",
+   "title": "Pacto Internacional sobre Direitos Civis e Políticos",
+   "subtitle": "Direitos Humanos · Sistema global",
+   "subjectId": "DH",
+   "topicIds": [
+    "PMPE26_TEN:pacto-internacional-sobre-direitos-civis-e-polit"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-uso-forca-02",
+   "folder": "direitos_humanos_uso_forca_aprofundado",
+   "title": "Uso da força: Lei 13.060/2014 e princípios da ONU",
+   "subtitle": "Direitos Humanos · Atividade policial",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-08"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dh-uso-forca-01",
+   "folder": "direitos_humanos_uso_forca",
+   "title": "Uso da força: Lei 13.060/2014 e princípios da ONU",
+   "subtitle": "Direitos Humanos · Atividade policial",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-08"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
    "questions": 10,
    "version": "0.1.0",
    "status": "Em revisão pelo autor",

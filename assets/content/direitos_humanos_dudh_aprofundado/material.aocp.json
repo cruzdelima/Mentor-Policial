@@ -1,0 +1,458 @@
+{
+ "id": "dh-dudh-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "DH-03"
+ ],
+ "kind": "aprofundado",
+ "title": "Declaração Universal dos Direitos Humanos",
+ "subtitle": "Direitos Humanos · Sistema global",
+ "minutes": 90,
+ "pdf": "direitos_humanos_dudh_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra a **letra da DUDH**: quase todo item reproduz um artigo com uma palavra trocada. Memorize as **datas** (10/12/1948), a **natureza** (resolução da Assembleia Geral, sem força de tratado) e os detalhes de artigos clássicos: **asilo** (não vale para crimes de direito comum), **nacionalidade**, **família** (homem e mulher de maior idade), **associação** (ninguém é obrigado a se associar), **instrução** (gratuita e obrigatória no grau elementar) e os **deveres** do art. 29."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direitos Humanos, o AOCP cobra sobretudo o **texto dos tratados e das leis** (DUDH, Pacto de San José, convenções, Estatutos) e as **características** dos direitos humanos. Atenção a **números** (idades, prazos, quóruns), a **quem cabe** cada competência (Comissão x Corte) e a termos trocados por vizinhos (“derrogável” x “inderrogável”, “progressivo” x “imediato”)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Origem e natureza jurídica"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Foi adotada e proclamada pela **Assembleia Geral da ONU** em **10 de dezembro de 1948**, em **Paris**, pela **Resolução 217-A (III)**. Houve **48 votos a favor**, **nenhum contra** e **8 abstenções**.",
+      "Surge como resposta às atrocidades da Segunda Guerra e concretiza a promessa da **Carta da ONU** (1945) de promover os direitos humanos.",
+      "É uma **resolução**, e não um tratado: formalmente, **não exige ratificação** e não tem força vinculante própria (**soft law**). Parte da doutrina e a prática internacional reconhecem, porém, que muitos de seus preceitos têm força de **costume internacional** e até de **jus cogens** (como a proibição da tortura e da escravidão).",
+      "Junto com o **Pacto Internacional dos Direitos Civis e Políticos** e o **Pacto Internacional dos Direitos Econômicos, Sociais e Culturais** (ambos de 1966), forma a **Carta Internacional de Direitos Humanos** (International Bill of Human Rights).",
+      "Consagra a **universalidade**, a **indivisibilidade** e a **inter-relação** dos direitos: no mesmo documento convivem direitos civis e políticos e direitos sociais, econômicos e culturais."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Preâmbulo",
+     "text": "Reconhece a **dignidade inerente** a todos os membros da família humana e seus **direitos iguais e inalienáveis** como fundamento da **liberdade, da justiça e da paz** no mundo. Afirma ser essencial que os direitos humanos sejam protegidos pelo **império da lei**, para que o homem não seja compelido, como último recurso, à **rebelião contra a tirania e a opressão**. A Declaração é proclamada como **ideal comum** a ser atingido por todos os povos e nações."
+    },
+    {
+     "t": "h2",
+     "text": "2. Estrutura dos 30 artigos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Artigos",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.18,
+      0.82
+     ],
+     "rows": [
+      [
+       "**1º e 2º**",
+       "Princípios: todos nascem **livres e iguais em dignidade e direitos**, dotados de **razão e consciência**, e devem agir com **espírito de fraternidade**; **não discriminação** por raça, cor, sexo, língua, religião, opinião, origem, riqueza, nascimento ou qualquer outra condição, nem pela condição política do país ou território"
+      ],
+      [
+       "**3º a 21**",
+       "Direitos **civis e políticos**"
+      ],
+      [
+       "**22 a 27**",
+       "Direitos **econômicos, sociais e culturais**"
+      ],
+      [
+       "**28 a 30**",
+       "Ordem social e internacional, **deveres** e regra de **interpretação**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Liberdades e garantias (arts. 3º a 20)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Artigo",
+      "O que assegura"
+     ],
+     "widths": [
+      0.14,
+      0.86
+     ],
+     "rows": [
+      [
+       "**3º**",
+       "Direito à **vida, à liberdade e à segurança pessoal**"
+      ],
+      [
+       "**4º**",
+       "Ninguém será mantido em **escravidão ou servidão**; escravidão e tráfico de escravos são proibidos em **todas as suas formas**"
+      ],
+      [
+       "**5º**",
+       "Ninguém será submetido a **tortura** nem a tratamento ou castigo **cruel, desumano ou degradante**"
+      ],
+      [
+       "**6º e 7º**",
+       "Reconhecimento como **pessoa perante a lei**; **igualdade** perante a lei e igual proteção contra a discriminação"
+      ],
+      [
+       "**8º**",
+       "**Recurso efetivo** aos tribunais nacionais contra atos que violem direitos fundamentais"
+      ],
+      [
+       "**9º**",
+       "Ninguém será **arbitrariamente preso, detido ou exilado**"
+      ],
+      [
+       "**10**",
+       "Audiência **justa e pública** por tribunal **independente e imparcial**"
+      ],
+      [
+       "**11**",
+       "**Presunção de inocência** até prova de culpa em julgamento público com garantias de defesa; **irretroatividade** da lei penal mais grave"
+      ],
+      [
+       "**12**",
+       "Proteção contra interferências arbitrárias na **vida privada**, família, lar, correspondência, honra e reputação"
+      ],
+      [
+       "**13**",
+       "Liberdade de **locomoção** e residência dentro do Estado; direito de **deixar qualquer país**, inclusive o próprio, e a **ele regressar**"
+      ],
+      [
+       "**14**",
+       "Direito de procurar e gozar **asilo**, que **não pode ser invocado** em perseguição motivada por **crimes de direito comum** ou por atos contrários aos propósitos da ONU"
+      ],
+      [
+       "**15**",
+       "Direito a uma **nacionalidade**; ninguém será **arbitrariamente privado** dela nem do direito de **mudá-la**"
+      ],
+      [
+       "**16**",
+       "Homens e mulheres **de maior idade**, sem restrição de raça, nacionalidade ou religião, têm direito de **casar e fundar família**; casamento só com **livre e pleno consentimento**; a família é o **núcleo natural e fundamental** da sociedade"
+      ],
+      [
+       "**17**",
+       "Direito à **propriedade**, só ou em sociedade; ninguém será arbitrariamente privado dela"
+      ],
+      [
+       "**18**",
+       "Liberdade de **pensamento, consciência e religião**, inclusive de **mudar** de religião ou crença e de manifestá-la em público ou em particular"
+      ],
+      [
+       "**19**",
+       "Liberdade de **opinião e expressão**, inclusive de procurar, receber e transmitir informações **sem interferência e independentemente de fronteiras**"
+      ],
+      [
+       "**20**",
+       "Liberdade de **reunião e associação pacíficas**; **ninguém pode ser obrigado a fazer parte** de uma associação"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: asilo e nacionalidade",
+     "text": "O asilo **não** protege quem é perseguido por **crime comum**. E a DUDH não garante o direito de **entrar** em qualquer país, apenas o de **sair** de qualquer país e **regressar** ao seu."
+    },
+    {
+     "t": "h2",
+     "text": "4. Direitos políticos, sociais e culturais (arts. 21 a 27)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Art. 21**: todos têm direito de tomar parte no **governo** de seu país, diretamente ou por representantes livremente escolhidos, e de **acesso ao serviço público**; a **vontade do povo** é a base da autoridade, expressa em **eleições periódicas e legítimas**, por **sufrágio universal**, **voto secreto** ou processo equivalente.",
+      "**Art. 22**: direito à **segurança social** e à realização dos direitos econômicos, sociais e culturais, pelo esforço nacional e pela **cooperação internacional**, de acordo com os recursos de cada Estado.",
+      "**Art. 23**: direito ao **trabalho**, à livre escolha de emprego, a condições **justas e favoráveis** e à **proteção contra o desemprego**; **salário igual por trabalho igual**, sem distinção; remuneração que assegure existência digna; direito de **organizar sindicatos** e neles ingressar.",
+      "**Art. 24**: direito a **repouso e lazer**, a **limitação razoável das horas de trabalho** e a **férias remuneradas periódicas**.",
+      "**Art. 25**: padrão de vida capaz de assegurar **saúde e bem-estar** (alimentação, vestuário, habitação, cuidados médicos); **maternidade e infância** têm direito a cuidados especiais; todas as crianças, **nascidas dentro ou fora do matrimônio**, gozam da mesma proteção social.",
+      "**Art. 26**: direito à **instrução**, que será **gratuita, pelo menos nos graus elementares e fundamentais**; a instrução **elementar** será **obrigatória**; a técnico-profissional será acessível a todos, e a superior, baseada no **mérito**. Os **pais têm prioridade** de direito na escolha do gênero de instrução dos filhos.",
+      "**Art. 27**: direito de participar livremente da **vida cultural**, das artes e do **progresso científico**; proteção dos interesses morais e materiais do **autor**.",
+      "**Art. 28**: direito a uma **ordem social e internacional** em que os direitos da Declaração possam ser plenamente realizados."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Deveres, limites e interpretação"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Arts. 29 e 30",
+     "text": "Toda pessoa tem **deveres para com a comunidade**. No exercício de seus direitos, só se sujeita às **limitações determinadas por lei**, exclusivamente para assegurar o **reconhecimento e respeito dos direitos alheios** e satisfazer as justas exigências da **moral, da ordem pública e do bem-estar** de uma sociedade democrática. Os direitos não podem ser exercidos contrariamente aos **propósitos e princípios da ONU**. Nenhuma disposição da Declaração pode ser interpretada como autorização a qualquer Estado, grupo ou pessoa para destruir os direitos nela previstos (art. 30)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A DUDH **não prevê** órgão próprio de fiscalização nem mecanismo de petição; o monitoramento atual é feito, por exemplo, pela **Revisão Periódica Universal** do **Conselho de Direitos Humanos** da ONU, que tem a Declaração como parâmetro.",
+      "A Declaração **não proíbe expressamente a pena de morte**; protege a vida (art. 3º) e veda a tortura (art. 5º)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Nos tratados, a troca costuma estar em **quem faz o quê**: a **Comissão** recebe petições; a **Corte** julga; só **Estados e a Comissão** levam casos à Corte Interamericana.",
+      "Desconfie de alternativas que tornam **absolutos** direitos que admitem restrição, ou que dizem que um direito inderrogável pode ser suspenso no estado de emergência.",
+      "Nos Estatutos (Pessoa Idosa, Pessoa com Deficiência, ECA), decore as **idades** e os **números** (60 e 80 anos, 12 e 18 anos, prioridades e percentuais).",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Natureza**: resolução de 1948, sem força de tratado; parte de seus preceitos é **costume internacional**.",
+      "**Asilo**: não vale para crimes de **direito comum**.",
+      "**Família**: homens e mulheres de **maior idade**; casamento com **livre e pleno** consentimento.",
+      "**Associação**: ninguém é **obrigado** a associar-se.",
+      "**Instrução**: gratuita nos graus **elementares e fundamentais**; obrigatória a **elementar**; **pais** escolhem o gênero de instrução.",
+      "**Limites**: só os previstos **em lei**, para direitos alheios, moral, ordem pública e bem-estar."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A DUDH foi adotada pela Assembleia Geral das Nações Unidas em 10 de dezembro de 1948.",
+    "comment": "**Certo.** Resolução 217-A (III), em Paris.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A DUDH é um tratado internacional que exigiu ratificação dos Estados para entrar em vigor.",
+    "comment": "**Errado.** É resolução da Assembleia Geral; não depende de ratificação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Segundo a DUDH, todos os seres humanos nascem livres e iguais em dignidade e direitos.",
+    "comment": "**Certo.** Art. 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A DUDH aceita distinções baseadas na condição política do país ou território a que pertença a pessoa.",
+    "comment": "**Errado.** O art. 2º proíbe expressamente essa distinção.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A DUDH proíbe a escravidão e o tráfico de escravos em todas as suas formas.",
+    "comment": "**Certo.** Art. 4º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A DUDH admite a prisão arbitrária quando necessária à ordem pública.",
+    "comment": "**Errado.** Ninguém será arbitrariamente preso, detido ou exilado (art. 9º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Toda pessoa acusada de ato delituoso tem o direito de ser presumida inocente até que sua culpabilidade tenha sido provada.",
+    "comment": "**Certo.** Art. 11.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A DUDH assegura a toda pessoa o direito de ingressar e fixar residência em qualquer país.",
+    "comment": "**Errado.** Assegura a locomoção dentro do Estado e o direito de deixar qualquer país e regressar ao próprio (art. 13).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O direito de asilo não pode ser invocado em caso de perseguição legitimamente motivada por crimes de direito comum.",
+    "comment": "**Certo.** Art. 14, 2.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Segundo a DUDH, ninguém pode mudar de nacionalidade.",
+    "comment": "**Errado.** Ninguém será arbitrariamente privado de sua nacionalidade nem do direito de mudá-la (art. 15).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "A Declaração Universal dos Direitos Humanos foi adotada em",
+    "options": [
+     "1945, pelo Conselho de Segurança da ONU.",
+     "1948, pela Assembleia Geral da ONU.",
+     "1966, como tratado multilateral.",
+     "1969, pela OEA.",
+     "1950, pelo Conselho da Europa."
+    ],
+    "comment": "**Gabarito: B.** Resolução 217-A (III), de 10/12/1948.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "Quanto à natureza jurídica da DUDH, é correto afirmar que",
+    "options": [
+     "é tratado internacional ratificado pelo Brasil em 1992.",
+     "foi promulgada por decreto presidencial com status de emenda.",
+     "é norma de jus cogens em todos os seus dispositivos, por força de seu texto.",
+     "vincula apenas os Estados que a assinaram.",
+     "é resolução da Assembleia Geral, sem forma de tratado, mas parte de seus preceitos tem força de costume internacional."
+    ],
+    "comment": "**Gabarito: E.** A DUDH não é tratado.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "Segundo a DUDH, o direito de asilo",
+    "options": [
+     "não pode ser invocado em caso de perseguição legitimamente motivada por crimes de direito comum.",
+     "é absoluto.",
+     "depende de autorização do Conselho de Segurança.",
+     "só alcança nacionais de Estados-membros.",
+     "é proibido."
+    ],
+    "comment": "**Gabarito: A.** Art. 14.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "C",
+    "text": "Sobre a liberdade de locomoção, a DUDH assegura a toda pessoa o direito de",
+    "options": [
+     "ingressar em qualquer país.",
+     "obter outra nacionalidade sem requisitos.",
+     "deixar qualquer país, inclusive o próprio, e a este regressar.",
+     "fixar residência em qualquer Estado.",
+     "circular livremente apenas em tempo de paz."
+    ],
+    "comment": "**Gabarito: C.** Art. 13, 2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "A respeito da família, a DUDH estabelece que",
+    "options": [
+     "o casamento depende de autorização estatal prévia.",
+     "só os nacionais podem casar.",
+     "a família é dispensável para a sociedade.",
+     "os homens e as mulheres de maior idade, sem restrição de raça, nacionalidade ou religião, têm o direito de contrair matrimônio.",
+     "o consentimento dos pais substitui o dos nubentes."
+    ],
+    "comment": "**Gabarito: D.** Art. 16.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "Sobre a liberdade de associação, a DUDH dispõe que",
+    "options": [
+     "a filiação a associação profissional é obrigatória.",
+     "ninguém pode ser obrigado a fazer parte de uma associação.",
+     "só se admitem associações autorizadas pelo Estado.",
+     "a associação depende de reunião prévia.",
+     "é proibida a associação política."
+    ],
+    "comment": "**Gabarito: B.** Art. 20, 2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "Quanto à instrução, segundo a DUDH, é correto afirmar que",
+    "options": [
+     "será gratuita, ao menos nos graus elementares e fundamentais, sendo a elementar obrigatória.",
+     "será obrigatória em todos os graus.",
+     "o Estado escolhe o gênero de instrução dos filhos.",
+     "o ensino superior será gratuito e obrigatório.",
+     "a instrução técnica é vedada."
+    ],
+    "comment": "**Gabarito: A.** Art. 26.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "NÃO é direito expressamente previsto na DUDH",
+    "options": [
+     "o direito a férias remuneradas periódicas.",
+     "o direito à nacionalidade.",
+     "o direito de propriedade.",
+     "a presunção de inocência.",
+     "o direito à objeção de consciência ao serviço militar."
+    ],
+    "comment": "**Gabarito: E.** A objeção de consciência não consta expressamente da DUDH.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "C",
+    "text": "Segundo o art. 29 da DUDH, no exercício de seus direitos, a pessoa está sujeita às limitações",
+    "options": [
+     "fixadas livremente pelo governo.",
+     "impostas por organizações internacionais.",
+     "determinadas por lei, exclusivamente para assegurar os direitos alheios e satisfazer as justas exigências da moral, da ordem pública e do bem-estar.",
+     "previstas em regulamentos administrativos.",
+     "decididas pela maioria."
+    ],
+    "comment": "**Gabarito: C.** Art. 29, 2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "A DUDH, os Pactos Internacionais de 1966 (PIDCP e PIDESC) e seus protocolos compõem a",
+    "options": [
+     "Carta da ONU.",
+     "Convenção de Viena.",
+     "Declaração de Teerã.",
+     "Carta Internacional de Direitos Humanos.",
+     "Convenção Americana."
+    ],
+    "comment": "**Gabarito: D.** International Bill of Human Rights.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Declaração Universal dos Direitos Humanos, Resolução 217-A (III) da Assembleia Geral da ONU, 10/12/1948.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}
