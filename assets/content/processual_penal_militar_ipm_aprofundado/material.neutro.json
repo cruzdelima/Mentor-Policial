@@ -1,0 +1,446 @@
+{
+ "id": "dppm-ipm-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "DPPM-01"
+ ],
+ "kind": "aprofundado",
+ "title": "Polícia judiciária militar e inquérito policial militar",
+ "subtitle": "Direito Processual Penal Militar · Investigação",
+ "minutes": 110,
+ "pdf": "processual_penal_militar_ipm_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É o assunto **mais cobrado** de Processual Penal Militar e o que o oficial mais usa: o tenente é **autoridade de polícia judiciária militar**. A banca cobra **quem pode ser encarregado** (posto superior ou mesmo posto e mais antigo), os **prazos de 20 e 40 dias**, a **detenção de 30 dias**, a **vedação de a autoridade militar arquivar** o IPM e as hipóteses de **dispensa** do inquérito."
+    },
+    {
+     "t": "h2",
+     "text": "1. Polícia judiciária militar (arts. 7º e 8º)"
+    },
+    {
+     "t": "p",
+     "text": "A polícia judiciária militar é exercida pelas **autoridades militares com comando**, conforme as respectivas jurisdições (art. 7º): na União, os Comandantes das Forças, chefes de Estado-Maior, comandantes de região e de unidades; nas corporações estaduais, por simetria, o **Comandante-Geral**, o corregedor e os **comandantes de unidades**, conforme a lei e os regulamentos de cada Estado."
+    },
+    {
+     "t": "h3",
+     "text": "Delegação (art. 7º, §§ 1º a 5º)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**A quem**",
+       "A **oficiais da ativa**, para **fins especificados** e por **tempo limitado**, obedecidas as normas de jurisdição, hierarquia e comando"
+      ],
+      [
+       "**Posto do encarregado**",
+       "Deve ser de **posto superior** ao do indiciado, seja ele da ativa, da reserva ou reformado"
+      ],
+      [
+       "**Se não for possível**",
+       "Pode ser do **mesmo posto**, desde que **mais antigo**"
+      ],
+      [
+       "**Indiciado da reserva ou reformado**",
+       "**Não prevalece** a antiguidade de posto para a delegação"
+      ],
+      [
+       "**Sem oficial adequado**",
+       "A autoridade superior pode designar oficial da **reserva** de posto mais elevado ou **avocar** o inquérito"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O encarregado do IPM deve ser, sempre que possível, oficial de posto **não inferior ao de capitão** ou capitão-tenente (art. 15).",
+      "Surgindo indícios contra oficial de posto **superior** ao do encarregado, ou mais antigo, os autos voltam à autoridade para **nova delegação** (art. 10, § 5º)."
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "Atribuições (art. 8º)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Apurar** os crimes militares e sua **autoria**.",
+      "Prestar informações aos juízes e ao Ministério Público; **cumprir mandados de prisão** expedidos pela Justiça Militar.",
+      "**Representar** ao juiz sobre a **prisão preventiva** e a **insanidade mental** do indiciado.",
+      "Cumprir as determinações da Justiça Militar sobre os presos sob sua guarda.",
+      "Solicitar informações às autoridades civis e **requisitar** da polícia civil e de repartições técnicas pesquisas e exames.",
+      "Atender ao pedido de apresentação de militar à autoridade civil competente."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Natureza e instauração do IPM"
+    },
+    {
+     "t": "p",
+     "text": "O IPM é a **apuração sumária** de fato que, nos termos legais, configure **crime militar**, e de sua **autoria**. Tem **caráter de instrução provisória** e serve para fornecer ao MP os elementos necessários à **propositura da ação penal** (art. 9º). São, porém, **efetivamente instrutórios** da ação penal os **exames, perícias e avaliações** feitos regularmente no inquérito, por peritos idôneos (art. 9º, parágrafo único)."
+    },
+    {
+     "t": "h3",
+     "text": "Instauração: sempre por portaria (art. 10)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Hipótese",
+      "Como"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "**De ofício**",
+       "Pela autoridade militar em cujo âmbito de jurisdição ou comando ocorreu a infração"
+      ],
+      [
+       "**Determinação ou delegação**",
+       "Da autoridade militar superior"
+      ],
+      [
+       "**Requisição do MP**",
+       "O Ministério Público requisita a instauração"
+      ],
+      [
+       "**Decisão do tribunal**",
+       "Quando o STM (no Estado, o TJ) decide pela instauração (art. 25)"
+      ],
+      [
+       "**Requerimento ou representação**",
+       "Do **ofendido** ou de seu representante, ou de quem tenha conhecimento da infração"
+      ],
+      [
+       "**Sindicância**",
+       "Quando a sindicância revela indícios de crime militar"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Se o fato **não for crime militar**, a autoridade comunica a **autoridade policial** competente; sendo o infrator **menor civil**, ao juiz da infância (art. 10, § 3º).",
+      "A autoridade militar pode tomar as **providências imediatas** do art. 12 **sem aguardar** a delegação (art. 10, § 2º)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Condução do inquérito"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Escrivão** (art. 11)",
+       "Designado pelo encarregado: **1º ou 2º-tenente** se o indiciado for oficial; **sargento, subtenente ou suboficial** nos demais casos. Presta **compromisso** de manter o sigilo"
+      ],
+      [
+       "**Providências iniciais** (art. 12)",
+       "Dirigir-se ao local, **preservar** o local do crime, **apreender** instrumentos e objetos, **prender** o infrator nos termos do art. 244 e colher as provas"
+      ],
+      [
+       "**Diligências** (art. 13)",
+       "Ouvir o ofendido, o indiciado e as testemunhas; reconhecimentos e **acareações**; exames e perícias; buscas e apreensões. Admite **reconstituição** dos fatos, se não ofender a moralidade, a ordem pública ou a disciplina"
+      ],
+      [
+       "**Horário** (art. 19)",
+       "Inquirições **durante o dia**, entre **7 e 18 horas**, salvo urgência; a testemunha não é inquirida por mais de **4 horas consecutivas** (descanso de meia hora)"
+      ],
+      [
+       "**Sigilo** (art. 16)",
+       "O IPM é **sigiloso**; o advogado pode tomar conhecimento. Hoje vale a **Súmula Vinculante 14**: o defensor tem acesso aos elementos **já documentados** que digam respeito ao direito de defesa"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 16-A: uso da força letal (Lei 13.964/2019)",
+     "text": "Quando **policiais e bombeiros militares** forem investigados em IPM por **uso da força letal** no exercício profissional (inclusive em legítima defesa), o investigado é **citado** da instauração e pode **constituir defensor em até 48 horas**. Esgotado o prazo sem defensor, a **instituição** a que estava vinculado é intimada para, em **48 horas**, indicar defensor."
+    },
+    {
+     "t": "h2",
+     "text": "4. Prazos, detenção e incomunicabilidade"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situação",
+      "Prazo para concluir o IPM (art. 20)"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "**Indiciado preso**",
+       "**20 dias**, contados da execução da ordem de prisão"
+      ],
+      [
+       "**Indiciado solto**",
+       "**40 dias**, contados da instauração; prorrogável por **mais 20 dias** pela autoridade superior, se houver diligências indispensáveis (§ 1º)"
+      ],
+      [
+       "**Nova prorrogação**",
+       "Só por **dificuldade insuperável**, a juízo da autoridade máxima da Força (§ 2º)"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Medida",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Detenção do indiciado** (art. 18)",
+       "Independentemente de flagrante, o indiciado pode ficar **detido** durante as investigações **até 30 dias**, comunicando-se a detenção ao juiz; prorrogável por **mais 20 dias** pelo comandante da Região (na corporação estadual, pela autoridade superior)"
+      ],
+      [
+       "**Incomunicabilidade** (art. 17)",
+       "O CPPM prevê até **3 dias**. A doutrina majoritária entende que **não foi recepcionada**: a CF veda a incomunicabilidade até no **estado de defesa** (art. 136, § 3º, IV)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: detenção do art. 18 e a Constituição",
+     "text": "A CF (art. 5º, LXI) só admite prisão sem flagrante e sem ordem judicial nos casos de **transgressão militar** ou **crime propriamente militar**. Por isso, a doutrina limita a detenção do art. 18 aos **crimes propriamente militares**, com **comunicação imediata** ao juiz. Em prova de letra de lei, guarde: **30 + 20 dias**."
+    },
+    {
+     "t": "h2",
+     "text": "5. Encerramento, arquivamento e dispensa"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Relatório** (art. 22): o encarregado faz minucioso relatório e, havendo delegação, a autoridade que delegou dá a **solução** (homologa ou não); discordando, pode **avocar** o inquérito e dar solução diferente.",
+      "Os autos são remetidos ao **juiz** competente (art. 23).",
+      "**A autoridade militar não pode mandar arquivar** o IPM, **ainda que conclusivo** pela inexistência de crime ou de inimputabilidade (art. 24).",
+      "O **arquivamento** não impede **novo inquérito** se surgirem **novas provas** (art. 25).",
+      "Depois de remetidos, os autos só voltam à polícia judiciária militar por **requisição do MP** ou **determinação do juiz**, para diligências imprescindíveis, no prazo de até **20 dias** (art. 26).",
+      "O **auto de prisão em flagrante** pode valer como o próprio inquérito, se for suficiente para esclarecer o fato e a autoria (art. 27)."
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "Dispensa do IPM (art. 28)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Quando o **fato e a autoria** já estiverem esclarecidos por documentos ou outras provas materiais.",
+      "Nos **crimes contra a honra** praticados por escrito, quando identificado o autor.",
+      "Nos crimes dos **arts. 341 e 349 do CPM** (desacato a autoridade judiciária militar e desobediência a decisão judicial).",
+      "A dispensa ocorre **sem prejuízo** das diligências **requisitadas pelo MP**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Encarregado: posto **superior** ou mesmo posto e **mais antigo**; indiciado da reserva: **não importa** a antiguidade.",
+      "IPM: **apuração sumária**, **instrução provisória**; perícias são **efetivamente instrutórias**.",
+      "Instauração **sempre por portaria**.",
+      "Prazos: **20** (preso) e **40** (solto) dias, **+ 20** para o solto.",
+      "Detenção do indiciado: **30 + 20** dias.",
+      "Autoridade militar **não arquiva** IPM.",
+      "Defensor do investigado por **força letal**: **48 horas** (art. 16-A)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "As atribuições de polícia judiciária militar podem ser delegadas a oficiais da ativa, para fins especificados e por tempo limitado.",
+    "comment": "**Certo.** Art. 7º, § 1º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na delegação para a instauração de IPM, o encarregado pode ser de posto inferior ao do indiciado, desde que mais antigo.",
+    "comment": "**Errado.** Deve ser de posto superior ou, não sendo possível, do mesmo posto e mais antigo (art. 7º, §§ 2º e 3º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Sendo o indiciado oficial da reserva ou reformado, não prevalece a antiguidade de posto para a designação do encarregado.",
+    "comment": "**Certo.** Art. 7º, § 4º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O IPM é instaurado por despacho verbal da autoridade militar quando o fato for urgente.",
+    "comment": "**Errado.** O IPM é instaurado sempre por portaria (art. 10).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O inquérito policial militar tem caráter de instrução provisória e destina-se a fornecer elementos para a propositura da ação penal.",
+    "comment": "**Certo.** Art. 9º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Os exames e perícias realizados no IPM não têm valor instrutório para a ação penal, devendo ser obrigatoriamente repetidos em juízo.",
+    "comment": "**Errado.** São efetivamente instrutórios se feitos regularmente por peritos idôneos (art. 9º, parágrafo único).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Representar à autoridade judiciária sobre a prisão preventiva do indiciado é atribuição da polícia judiciária militar.",
+    "comment": "**Certo.** Art. 8º, *d*.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Estando o indiciado solto, o IPM deve terminar em vinte dias, improrrogáveis.",
+    "comment": "**Errado.** São 40 dias, prorrogáveis por mais 20 (art. 20).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A autoridade militar não pode mandar arquivar autos de IPM, embora conclusivo da inexistência de crime.",
+    "comment": "**Certo.** Art. 24.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O arquivamento do IPM impede a instauração de novo inquérito sobre o mesmo fato, ainda que surjam novas provas.",
+    "comment": "**Errado.** Novas provas autorizam novo inquérito (art. 25).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Estando o indiciado preso, o prazo para conclusão do IPM é de vinte dias, contados da execução da ordem de prisão.",
+    "comment": "**Certo.** Art. 20.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A detenção do indiciado durante as investigações pode durar até sessenta dias, prorrogáveis por mais trinta.",
+    "comment": "**Errado.** Até 30 dias, prorrogáveis por mais 20 (art. 18).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "O encarregado do IPM deve ser, sempre que possível, oficial de posto não inferior ao de capitão.",
+    "comment": "**Certo.** Art. 15.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "O escrivão do IPM, quando o indiciado for oficial, pode ser um sargento.",
+    "comment": "**Errado.** Deve ser primeiro ou segundo-tenente (art. 11).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "O IPM pode ser dispensado quando o fato e sua autoria já estiverem esclarecidos por documentos ou outras provas materiais.",
+    "comment": "**Certo.** Art. 28, *a*.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Remetidos os autos do IPM à Justiça Militar, a autoridade de polícia judiciária pode reabri-los de ofício para novas diligências.",
+    "comment": "**Errado.** Só voltam por requisição do MP ou determinação do juiz, no prazo de até 20 dias (art. 26).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "O policial militar investigado em IPM por uso da força letal no exercício profissional pode constituir defensor em até 48 horas da citação.",
+    "comment": "**Certo.** Art. 16-A, § 1º (Lei 13.964/2019).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "As testemunhas no IPM podem ser ouvidas em qualquer horário, inclusive de madrugada, independentemente de urgência.",
+    "comment": "**Errado.** Em regra, entre 7 e 18 horas, salvo urgência inadiável (art. 19).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Havendo delegação, a autoridade que delegou pode discordar da solução do encarregado, avocar o inquérito e dar-lhe solução diferente.",
+    "comment": "**Certo.** Art. 22, § 2º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Segundo a Súmula Vinculante 14, o defensor não tem acesso aos elementos de prova já documentados no inquérito, por causa do sigilo.",
+    "comment": "**Errado.** Tem acesso aos elementos já documentados que digam respeito ao direito de defesa.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CPPM, arts. 7º a 28, com o art. 16-A incluído pela Lei 13.964/2019; CF, arts. 5º, LXI, e 136, § 3º, IV; Súmula Vinculante 14.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

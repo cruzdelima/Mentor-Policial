@@ -135,6 +135,11 @@ AOCP_INTRO = {
             "Militar, o AOCP cobra a **letra do CPM** com a redação da **Lei 14.688/2023**: hipóteses do **art. 9º**, penas e seus limites, "
             "prazos de prescrição, idades e as **diferenças em relação ao CP comum**. As alternativas erradas trocam **um número** (8 x 30 dias, "
             "1/3 x metade) ou **a justiça competente**. Súmulas de competência do STJ também aparecem."),
+    'DPPM': ("Sua banca: Instituto AOCP",
+             "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito "
+             "Processual Penal Militar, o AOCP cobra a **letra do CPPM**: **prazos** (IPM em 20 e 40 dias, denúncia em 5 e 15, recursos em 3 e "
+             "5), **quem pode** praticar cada ato (encarregado, juiz, Conselho, MP), os requisitos da **menagem** e da **preventiva** e a "
+             "**competência** da Justiça Militar estadual (CF, art. 125). As alternativas erradas trocam **um número** ou **uma autoridade**."),
 }
 
 AOCP_HOW = {
@@ -145,6 +150,13 @@ AOCP_HOW = {
             "Desconfie de alternativas que aplicam ao CPM institutos do CP comum que ele **não tem**: ação privada exclusiva, perdão do "
             "ofendido, Lei 9.099/1995 e insignificância para drogas.",
             "Sem desconto por erro: elimine o que souber e marque a mais provável."],
+    'DPPM': ["Monte uma tabela de **prazos** e revise antes da prova: IPM (20 preso, 40 + 20 solto), detenção (30 + 20), denúncia (5 e 15), "
+             "nota de culpa (24 h), instrução (50 e 90), alegações (8), RESE (3), apelação e embargos (5).",
+             "Nas questões de **competência**, pergunte: o réu é **civil** (justiça comum) ou **militar estadual**? A vítima é **civil**? O crime é "
+             "**doloso contra a vida** (júri)? Isso resolve a maioria das alternativas.",
+             "Desconfie de alternativas que trazem para o CPPM institutos do CPP comum que ele **não tem**: **fiança**, ação **privada**, exceção de "
+             "**ilegitimidade de parte**, Lei 9.099/1995.",
+             "Sem desconto por erro: elimine o que souber e marque a mais provável."],
     'INST': ["As alternativas erradas trocam **um número** (2 x 5 dias úteis, 30 x 60 dias, 3 x 10 anos) ou **uma autoridade** (Comandante x "
              "Subcomandante, Governador x Secretário). Confira o detalhe numérico antes de marcar.",
              "Em listas (penas, princípios, requisitos, órgãos), procure o **intruso**: um item de outra lei ou de outro órgão.",

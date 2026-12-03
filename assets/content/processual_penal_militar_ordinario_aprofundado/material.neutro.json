@@ -1,0 +1,399 @@
+{
+ "id": "dppm-ordinario-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "PMPE26_TEN:processo-ordinario-no-cppm"
+ ],
+ "kind": "aprofundado",
+ "title": "Processo ordinário",
+ "subtitle": "Direito Processual Penal Militar · Processos em espécie",
+ "minutes": 100,
+ "pdf": "processual_penal_militar_ordinario_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "O processo ordinário é o **rito comum** do processo penal militar. A banca cobra os **prazos da instrução** (**50** dias com réu preso e **90** com réu solto), o **número de testemunhas**, as **alegações escritas em 8 dias**, os **tempos da sustentação oral** (3 horas e 1 hora), a **ordem de votação** e o poder do Conselho de **condenar** mesmo com o **MP pedindo a absolvição**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Instrução criminal (arts. 384 a 395)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Os processos de **réus presos** têm **preferência** sobre os demais (art. 384).",
+      "A instrução deve terminar em **50 dias**, com o acusado **preso**, e em **90 dias**, com ele **solto**, contados do **recebimento da denúncia** (art. 390).",
+      "Os atos da instrução são **públicos**, salvo quando o interesse da justiça, da disciplina ou da segurança recomendar o **segredo**."
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Na Justiça Militar estadual, onde o CPPM fala em **auditor** leia **juiz de direito do juízo militar**; e lembre que os crimes militares **contra civis** são julgados pelo juiz **singularmente** (CF, art. 125, § 5º). O rito descrito a seguir, com o Conselho, vale para os **demais** crimes."
+    },
+    {
+     "t": "h2",
+     "text": "2. Início do processo"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ato",
+      "Regra"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Início** (art. 396)",
+       "O processo ordinário **inicia-se com o recebimento da denúncia**"
+      ],
+      [
+       "**Pedido de arquivamento** (art. 397)",
+       "Se o MP pedir o arquivamento e o juiz **discordar**, os autos vão ao **procurador-geral**"
+      ],
+      [
+       "**Instalação do Conselho** (art. 399)",
+       "Recebida a denúncia, o juiz **sorteia ou convoca** o Conselho de Justiça (Especial ou Permanente), designa dia e hora para a instalação e manda **citar** o acusado"
+      ],
+      [
+       "**Qualificação e interrogatório** (art. 402)",
+       "Pela letra do CPPM, logo na instalação. Pelo **STF** (HC 127.900), o interrogatório passou a ser o **último ato** da instrução"
+      ],
+      [
+       "**Exceções** (art. 407)",
+       "Podem ser opostas em **48 horas** após o interrogatório"
+      ],
+      [
+       "**Revelia** (arts. 411 e 412)",
+       "O acusado **preso** que se recusa a comparecer e o **solto** que, citado, não comparece sem justa causa são processados **à revelia**, sempre com defensor"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Ponto-chave: Conselho Especial x Permanente",
+     "text": "**Especial**: julga **oficiais**, é formado **para cada processo** e dissolvido ao final. **Permanente**: julga **praças**, é sorteado para servir por **três meses**. Em ambos, **quatro juízes militares** + o juiz togado, que hoje **preside** o Conselho (CF, art. 125, § 5º, na esfera estadual)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Produção da prova"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ato",
+      "Regra"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Testemunhas de acusação**",
+       "Até **6**, arroladas na **denúncia** (art. 77, *h*)"
+      ],
+      [
+       "**Testemunhas de defesa** (art. 417, § 2º)",
+       "Até **3 por acusado**, além de testemunhas **referidas** e informantes, a critério do juiz"
+      ],
+      [
+       "**Notificação** (art. 421)",
+       "Com antecedência mínima de **3 dias**"
+      ],
+      [
+       "**Ordem**",
+       "Primeiro as testemunhas de **acusação**, depois as de **defesa**"
+      ],
+      [
+       "**Diligências** (art. 427)",
+       "Encerrada a inquirição, as partes podem requerer diligências **necessárias**"
+      ],
+      [
+       "**Alegações escritas** (art. 428)",
+       "Prazo **sucessivo de 8 dias** para acusação e defesa; com **mais de 5 acusados** e defensores diferentes, **12 dias**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Sessão de julgamento (arts. 431 a 437)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Fase",
+      "Regra"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Abertura**",
+       "Leitura das peças essenciais do processo"
+      ],
+      [
+       "**Sustentação oral** (art. 433)",
+       "**3 horas** para a **acusação** e **3 horas** para a **defesa**"
+      ],
+      [
+       "**Réplica e tréplica**",
+       "**1 hora** cada"
+      ],
+      [
+       "**Assistente**",
+       "Fala depois do MP, com **metade** do tempo da acusação"
+      ],
+      [
+       "**Votação** (art. 435)",
+       "Sessão **secreta**; vota **primeiro o juiz togado**, depois os **juízes militares por ordem inversa de hierarquia** (do mais moderno ao mais antigo) e, por último, o **presidente**"
+      ],
+      [
+       "**Decisão**",
+       "Por **maioria de votos**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Pelo art. 437, o Conselho de Justiça **pode**:"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Dar ao fato **definição jurídica diversa** da denúncia, **ainda que** tenha de aplicar **pena mais grave**, desde que essa definição tenha sido formulada pelo **MP nas alegações escritas** e a defesa tenha podido **responder**.",
+      "Proferir **sentença condenatória** por fato articulado na denúncia, **mesmo que o MP tenha opinado pela absolvição**, e reconhecer **agravante objetiva**, ainda que não alegada."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: MP pede absolvição, Conselho condena",
+     "text": "O pedido de absolvição do MP **não vincula** o Conselho de Justiça (art. 437, *b*). E a definição jurídica mais grave só é possível se o **MP** a tiver proposto nas alegações e a **defesa** tiver tido oportunidade de rebatê-la."
+    },
+    {
+     "t": "h2",
+     "text": "5. Sentença (arts. 438 a 450)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**Conteúdo** (art. 438)",
+       "Relatório, **fundamentação** (motivos de fato e de direito), indicação dos artigos de lei e **dispositivo**; é redigida pelo **juiz togado**, **ainda que vencido** (ele pode justificar seu voto)"
+      ],
+      [
+       "**Absolvição** (art. 439)",
+       "Provada a **inexistência do fato** ou sem prova de que existiu; o fato **não é crime**; **não há prova** de que o acusado concorreu; há **excludente** de ilicitude ou de culpabilidade; prova **insuficiente** para condenar; **extinção da punibilidade**"
+      ],
+      [
+       "**Condenação** (art. 440)",
+       "Menciona as **circunstâncias** apuradas, fixa a **pena** e as **penas acessórias** e as **medidas de segurança** cabíveis"
+      ],
+      [
+       "**Leitura** (art. 443)",
+       "Não lida na sessão, é lida em audiência pública em até **8 dias**"
+      ],
+      [
+       "**Ciência ao MP**",
+       "O escrivão dá ciência ao MP em **3 dias**"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Não se aplica a **Lei 9.099/1995** (transação, suspensão condicional do processo) à Justiça Militar (art. 90-A da própria Lei 9.099)."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Réu **preso** tem **preferência**; instrução em **50 (preso)** e **90 (solto)** dias.",
+      "Testemunhas: acusação **6**; defesa **3 por acusado**.",
+      "Alegações escritas: **8 dias** sucessivos (**12** com mais de 5 acusados).",
+      "Sustentação: **3 h** + **3 h**; réplica e tréplica de **1 h**; assistente: **metade**.",
+      "Votação: togado **primeiro**, militares do **mais moderno** ao mais antigo, presidente **por último**.",
+      "Conselho **pode condenar** com o MP pedindo absolvição.",
+      "Sentença lida em até **8 dias**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O processo ordinário inicia-se com o recebimento da denúncia.",
+    "comment": "**Certo.** Art. 396.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No processo penal militar, os processos de réus soltos têm preferência sobre os de réus presos.",
+    "comment": "**Errado.** Os de réus presos têm preferência (art. 384).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Com o acusado preso, a instrução criminal deve terminar em cinquenta dias, contados do recebimento da denúncia.",
+    "comment": "**Certo.** Art. 390.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Com o acusado solto, o prazo da instrução criminal é de sessenta dias.",
+    "comment": "**Errado.** É de 90 dias (art. 390).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Cada acusado pode indicar até três testemunhas de defesa.",
+    "comment": "**Certo.** Art. 417, § 2º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O prazo para as alegações escritas é comum de cinco dias para acusação e defesa.",
+    "comment": "**Errado.** É sucessivo, de 8 dias (art. 428).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na sessão de julgamento, acusação e defesa dispõem de três horas cada para a sustentação oral.",
+    "comment": "**Certo.** Art. 433, § 1º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A réplica e a tréplica têm duração de duas horas cada.",
+    "comment": "**Errado.** Uma hora cada (art. 433, § 2º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O assistente de acusação dispõe de metade do prazo concedido ao Ministério Público para a sustentação oral.",
+    "comment": "**Certo.** Art. 433, § 3º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O Conselho de Justiça fica vinculado ao pedido de absolvição formulado pelo Ministério Público.",
+    "comment": "**Errado.** Pode condenar mesmo com o parecer absolutório (art. 437, *b*).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Na votação, os juízes militares votam por ordem inversa de hierarquia.",
+    "comment": "**Certo.** Art. 435.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "O Conselho de Justiça pode dar ao fato definição jurídica mais grave, mesmo que não proposta pelo MP nem submetida à defesa.",
+    "comment": "**Errado.** Exige proposta do MP nas alegações escritas e oportunidade de resposta da defesa (art. 437, *a*).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "A sentença não lida na sessão de julgamento deve ser lida em audiência pública em até oito dias.",
+    "comment": "**Certo.** Art. 443.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "A falta de prova suficiente para a condenação não é fundamento de absolvição previsto no CPPM.",
+    "comment": "**Errado.** É fundamento expresso (art. 439, *e*).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "O Conselho Especial de Justiça julga os oficiais e é constituído para cada processo.",
+    "comment": "**Certo.** Lei 8.457/1992, modelo das leis estaduais.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "O Conselho Permanente de Justiça julga oficiais e funciona por seis meses.",
+    "comment": "**Errado.** Julga praças e funciona por três meses.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Segundo o STF, o interrogatório do acusado no processo penal militar deve ser realizado ao final da instrução.",
+    "comment": "**Certo.** HC 127.900.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "A suspensão condicional do processo prevista na Lei 9.099/1995 aplica-se aos crimes militares de menor potencial ofensivo.",
+    "comment": "**Errado.** A Lei 9.099/1995 não se aplica à Justiça Militar (art. 90-A).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Na Justiça Militar estadual, o crime militar praticado contra civil é julgado singularmente pelo juiz de direito, e não pelo Conselho.",
+    "comment": "**Certo.** CF, art. 125, § 5º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Com mais de cinco acusados e defensores diferentes, o prazo das alegações escritas é reduzido para seis dias.",
+    "comment": "**Errado.** É ampliado para 12 dias (art. 428, § 1º).",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CPPM, arts. 77 e 384 a 450; CF, art. 125, § 5º; Lei 8.457/1992; Lei 9.099/1995, art. 90-A; STF, HC 127.900.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

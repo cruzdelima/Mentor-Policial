@@ -1,0 +1,267 @@
+{
+ "id": "dppm-prisao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "DPPM-04"
+ ],
+ "kind": "resumo",
+ "title": "Medidas preventivas e assecuratórias: prisões e menagem",
+ "subtitle": "Direito Processual Penal Militar · Medidas preventivas",
+ "minutes": 25,
+ "pdf": "processual_penal_militar_prisao.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Prazos**, **quem pode** e as **diferenças** em relação ao CPP comum."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Busca domiciliar",
+       "**De dia**; à noite, só com **consentimento**; pela CF, ordem **judicial**"
+      ],
+      [
+       "Busca em mulher",
+       "Por **outra mulher**, se não atrasar a diligência"
+      ],
+      [
+       "Sequestro",
+       "Bens com **proventos** do crime; levantado sem ação em **60 dias**"
+      ],
+      [
+       "Hipoteca e arresto",
+       "Imóveis do acusado; arresto cai sem hipoteca em **15 dias**"
+      ],
+      [
+       "Quem prende (art. 243)",
+       "Qualquer pessoa **pode**; militar **deve** (flagrante, desertor, insubmisso)"
+      ],
+      [
+       "Militar preso por",
+       "Superior, ou igual **mais antigo** (art. 223)"
+      ],
+      [
+       "Nota de culpa",
+       "**24 horas**; relaxamento por autoridade **militar ou judiciária**"
+      ],
+      [
+       "Preventiva (art. 254)",
+       "Juiz ou Conselho; **de ofício**, MP ou encarregado; prova do fato + indícios"
+      ],
+      [
+       "Fundamentos (art. 255)",
+       "Ordem pública, instrução, periculosidade, aplicação da lei, **hierarquia e disciplina**"
+      ],
+      [
+       "Recurso",
+       "**RESE** da decisão que decreta, nega ou revoga a preventiva"
+      ],
+      [
+       "Menagem",
+       "Pena máxima **até 4 anos**; **não** ao reincidente; MP ouvido em **3 dias**"
+      ],
+      [
+       "Fim da menagem",
+       "Com a sentença condenatória, **mesmo sem trânsito**"
+      ],
+      [
+       "Cômputo",
+       "Menagem em **residência ou cidade** não conta na pena"
+      ],
+      [
+       "Liberdade provisória",
+       "Sem pena privativa: livra-se solto; **sem fiança** no CPPM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Militar **deve** prender em flagrante.",
+      "Nota de culpa: **24 h**.",
+      "Preventiva: **hierarquia e disciplina**.",
+      "Decreto de preventiva: cabe **RESE**.",
+      "Menagem: **4 anos**, sem reincidente.",
+      "Insubmisso: **quartel** por menagem.",
+      "Menagem acaba com a **condenação**.",
+      "CPPM: **sem fiança**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PRISÕES E MENAGEM",
+  "rootSub": "CPPM, arts. 170 a 276",
+  "left": [
+   {
+    "label": "Busca",
+    "items": [
+     "De dia; noite: aceite",
+     "Mulher por mulher",
+     "CF: ordem judicial"
+    ]
+   },
+   {
+    "label": "Sobre coisas",
+    "items": [
+     "Sequestro: 60 dias",
+     "Hipoteca legal",
+     "Arresto: 15 dias"
+    ]
+   },
+   {
+    "label": "Flagrante",
+    "items": [
+     "Militar deve prender",
+     "Nota de culpa: 24 h",
+     "Militar pode relaxar"
+    ]
+   },
+   {
+    "label": "Preventiva",
+    "items": [
+     "Juiz ou Conselho",
+     "Hierarquia/disciplina",
+     "Cabe RESE"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Menagem",
+    "items": [
+     "Pena até 4 anos",
+     "Sem reincidente",
+     "MP em 3 dias"
+    ]
+   },
+   {
+    "label": "Local",
+    "items": [
+     "Residência ou juízo",
+     "Quartel, navio",
+     "Insubmisso: quartel"
+    ]
+   },
+   {
+    "label": "Fim e cômputo",
+    "items": [
+     "Fim: condenação",
+     "Casa ou cidade: não",
+     "Quartel: conta"
+    ]
+   },
+   {
+    "label": "Liberdade",
+    "items": [
+     "Sem pena de prisão",
+     "Detenção até 2 anos",
+     "Sem fiança"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Os militares têm o dever de prender quem for encontrado em flagrante delito.",
+    "comment": "**Certo.** Art. 243."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A nota de culpa deve ser entregue ao preso em até quarenta e oito horas.",
+    "comment": "**Errado.** Em até 24 horas (art. 247)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A prisão preventiva pode ser decretada mediante representação do encarregado do IPM.",
+    "comment": "**Certo.** Art. 254."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A manutenção da hierarquia e da disciplina não pode fundamentar a prisão preventiva.",
+    "comment": "**Errado.** É fundamento expresso (art. 255, *e*)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Não se concede menagem ao reincidente.",
+    "comment": "**Certo.** Art. 269."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A menagem só cessa com o trânsito em julgado da sentença condenatória.",
+    "comment": "**Errado.** Cessa com a sentença condenatória, ainda que não transitada (art. 267)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A menagem pode ser concedida nos crimes cuja pena máxima não exceda quatro anos.",
+    "comment": "**Certo.** Art. 263."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A busca domiciliar pode ser feita à noite, independentemente do consentimento do morador.",
+    "comment": "**Errado.** À noite, só com consentimento (art. 175)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O arresto de imóvel é revogado se a hipoteca legal não for requerida em quinze dias.",
+    "comment": "**Certo.** Art. 215, § 1º."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O CPPM prevê a liberdade provisória mediante fiança para os crimes punidos com detenção.",
+    "comment": "**Errado.** Não há fiança no CPPM."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CPPM, arts. 170 a 276 e 516.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

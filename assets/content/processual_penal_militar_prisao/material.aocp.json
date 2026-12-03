@@ -1,0 +1,318 @@
+{
+ "id": "dppm-prisao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "DPPM-04"
+ ],
+ "kind": "resumo",
+ "title": "Medidas preventivas e assecuratórias: prisões e menagem",
+ "subtitle": "Direito Processual Penal Militar · Medidas preventivas",
+ "minutes": 25,
+ "pdf": "processual_penal_militar_prisao.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Prazos**, **quem pode** e as **diferenças** em relação ao CPP comum."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Processual Penal Militar, o AOCP cobra a **letra do CPPM**: **prazos** (IPM em 20 e 40 dias, denúncia em 5 e 15, recursos em 3 e 5), **quem pode** praticar cada ato (encarregado, juiz, Conselho, MP), os requisitos da **menagem** e da **preventiva** e a **competência** da Justiça Militar estadual (CF, art. 125). As alternativas erradas trocam **um número** ou **uma autoridade**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Busca domiciliar",
+       "**De dia**; à noite, só com **consentimento**; pela CF, ordem **judicial**"
+      ],
+      [
+       "Busca em mulher",
+       "Por **outra mulher**, se não atrasar a diligência"
+      ],
+      [
+       "Sequestro",
+       "Bens com **proventos** do crime; levantado sem ação em **60 dias**"
+      ],
+      [
+       "Hipoteca e arresto",
+       "Imóveis do acusado; arresto cai sem hipoteca em **15 dias**"
+      ],
+      [
+       "Quem prende (art. 243)",
+       "Qualquer pessoa **pode**; militar **deve** (flagrante, desertor, insubmisso)"
+      ],
+      [
+       "Militar preso por",
+       "Superior, ou igual **mais antigo** (art. 223)"
+      ],
+      [
+       "Nota de culpa",
+       "**24 horas**; relaxamento por autoridade **militar ou judiciária**"
+      ],
+      [
+       "Preventiva (art. 254)",
+       "Juiz ou Conselho; **de ofício**, MP ou encarregado; prova do fato + indícios"
+      ],
+      [
+       "Fundamentos (art. 255)",
+       "Ordem pública, instrução, periculosidade, aplicação da lei, **hierarquia e disciplina**"
+      ],
+      [
+       "Recurso",
+       "**RESE** da decisão que decreta, nega ou revoga a preventiva"
+      ],
+      [
+       "Menagem",
+       "Pena máxima **até 4 anos**; **não** ao reincidente; MP ouvido em **3 dias**"
+      ],
+      [
+       "Fim da menagem",
+       "Com a sentença condenatória, **mesmo sem trânsito**"
+      ],
+      [
+       "Cômputo",
+       "Menagem em **residência ou cidade** não conta na pena"
+      ],
+      [
+       "Liberdade provisória",
+       "Sem pena privativa: livra-se solto; **sem fiança** no CPPM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Militar **deve** prender em flagrante.",
+      "Nota de culpa: **24 h**.",
+      "Preventiva: **hierarquia e disciplina**.",
+      "Decreto de preventiva: cabe **RESE**.",
+      "Menagem: **4 anos**, sem reincidente.",
+      "Insubmisso: **quartel** por menagem.",
+      "Menagem acaba com a **condenação**.",
+      "CPPM: **sem fiança**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PRISÕES E MENAGEM",
+  "rootSub": "CPPM, arts. 170 a 276",
+  "left": [
+   {
+    "label": "Busca",
+    "items": [
+     "De dia; noite: aceite",
+     "Mulher por mulher",
+     "CF: ordem judicial"
+    ]
+   },
+   {
+    "label": "Sobre coisas",
+    "items": [
+     "Sequestro: 60 dias",
+     "Hipoteca legal",
+     "Arresto: 15 dias"
+    ]
+   },
+   {
+    "label": "Flagrante",
+    "items": [
+     "Militar deve prender",
+     "Nota de culpa: 24 h",
+     "Militar pode relaxar"
+    ]
+   },
+   {
+    "label": "Preventiva",
+    "items": [
+     "Juiz ou Conselho",
+     "Hierarquia/disciplina",
+     "Cabe RESE"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Menagem",
+    "items": [
+     "Pena até 4 anos",
+     "Sem reincidente",
+     "MP em 3 dias"
+    ]
+   },
+   {
+    "label": "Local",
+    "items": [
+     "Residência ou juízo",
+     "Quartel, navio",
+     "Insubmisso: quartel"
+    ]
+   },
+   {
+    "label": "Fim e cômputo",
+    "items": [
+     "Fim: condenação",
+     "Casa ou cidade: não",
+     "Quartel: conta"
+    ]
+   },
+   {
+    "label": "Liberdade",
+    "items": [
+     "Sem pena de prisão",
+     "Detenção até 2 anos",
+     "Sem fiança"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Os militares têm o dever de prender quem for encontrado em flagrante delito.",
+    "comment": "**Certo.** Art. 243.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A nota de culpa deve ser entregue ao preso em até quarenta e oito horas.",
+    "comment": "**Errado.** Em até 24 horas (art. 247).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A prisão preventiva pode ser decretada mediante representação do encarregado do IPM.",
+    "comment": "**Certo.** Art. 254.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A manutenção da hierarquia e da disciplina não pode fundamentar a prisão preventiva.",
+    "comment": "**Errado.** É fundamento expresso (art. 255, *e*).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Não se concede menagem ao reincidente.",
+    "comment": "**Certo.** Art. 269.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "Ao reincidente, quanto à menagem, o CPPM determina que",
+    "options": [
+     "será concedida em quartel.",
+     "será concedida em residência.",
+     "não se concederá menagem.",
+     "será concedida mediante fiança.",
+     "dependerá de parecer do comandante."
+    ],
+    "comment": "**Gabarito: C.** Art. 269.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "A menagem concedida em residência ou cidade",
+    "options": [
+     "não será levada em conta no cumprimento da pena.",
+     "será computada em dobro.",
+     "será integralmente computada.",
+     "converte-se em prisão domiciliar definitiva.",
+     "impede a condenação."
+    ],
+    "comment": "**Gabarito: A.** Art. 268.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "O militar só poderá ser preso por militar",
+    "options": [
+     "de qualquer posto.",
+     "de posto inferior, se estiver de serviço.",
+     "da mesma unidade.",
+     "do mesmo posto, ainda que mais moderno.",
+     "de posto ou graduação superior ou, se igual, mais antigo."
+    ],
+    "comment": "**Gabarito: E.** Art. 223.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Sobre a liberdade provisória no CPPM, é correto afirmar que",
+    "options": [
+     "depende sempre de fiança.",
+     "livra-se solto o acusado de infração a que não for cominada pena privativa de liberdade.",
+     "é vedada nos crimes culposos.",
+     "é concedida pelo comandante.",
+     "só cabe após a sentença."
+    ],
+    "comment": "**Gabarito: B.** Art. 270; o CPPM não prevê fiança.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "O relaxamento da prisão em flagrante, quando verificada a manifesta inexistência de infração penal militar, pode ser feito",
+    "options": [
+     "apenas pelo tribunal.",
+     "somente pelo juiz.",
+     "pelo Ministério Público.",
+     "pela autoridade militar ou judiciária.",
+     "pelo defensor."
+    ],
+    "comment": "**Gabarito: D.** Art. 247, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPPM, arts. 170 a 276 e 516.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

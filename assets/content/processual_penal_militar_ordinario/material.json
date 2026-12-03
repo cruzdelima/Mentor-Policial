@@ -1,0 +1,262 @@
+{
+ "id": "dppm-ordinario-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "PMPE26_TEN:processo-ordinario-no-cppm"
+ ],
+ "kind": "resumo",
+ "title": "Processo ordinário",
+ "subtitle": "Direito Processual Penal Militar · Processos em espécie",
+ "minutes": 20,
+ "pdf": "processual_penal_militar_ordinario.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Os **números** do rito e o art. **437**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Preferência (art. 384)",
+       "Réus **presos**"
+      ],
+      [
+       "Instrução (art. 390)",
+       "**50** dias (preso) e **90** (solto), do recebimento da denúncia"
+      ],
+      [
+       "Início (art. 396)",
+       "**Recebimento** da denúncia"
+      ],
+      [
+       "Conselho (art. 399)",
+       "Juiz sorteia ou convoca e manda **citar**"
+      ],
+      [
+       "Interrogatório",
+       "**Último ato** (STF, HC 127.900)"
+      ],
+      [
+       "Exceções (art. 407)",
+       "**48 h**"
+      ],
+      [
+       "Testemunhas",
+       "Acusação **6**; defesa **3** por acusado; notificação **3 dias** antes"
+      ],
+      [
+       "Alegações (art. 428)",
+       "**8 dias** sucessivos; **12** com mais de 5 acusados"
+      ],
+      [
+       "Sustentação (art. 433)",
+       "**3 h** + **3 h**; réplica e tréplica **1 h**; assistente: **metade**"
+      ],
+      [
+       "Votação (art. 435)",
+       "Togado, militares do **mais moderno** ao mais antigo, presidente"
+      ],
+      [
+       "Art. 437",
+       "Definição mais grave (se proposta pelo MP); **condena** mesmo com pedido de absolvição"
+      ],
+      [
+       "Sentença",
+       "Redigida pelo **togado**, ainda que vencido; lida em até **8 dias**"
+      ],
+      [
+       "Lei 9.099/1995",
+       "**Não** se aplica (art. 90-A)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Instrução: **50** preso, **90** solto.",
+      "Defesa: **3** testemunhas por acusado.",
+      "Alegações: **8 dias**.",
+      "Sustentação: **3 h**; réplica: **1 h**.",
+      "Vota primeiro o **togado**.",
+      "Militares: do **mais moderno** ao mais antigo.",
+      "Conselho **pode condenar** contra o MP.",
+      "Sem **Lei 9.099**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PROCESSO ORDINÁRIO",
+  "rootSub": "CPPM, arts. 384 a 450",
+  "left": [
+   {
+    "label": "Instrução",
+    "items": [
+     "Réu preso primeiro",
+     "Preso: 50 dias",
+     "Solto: 90 dias"
+    ]
+   },
+   {
+    "label": "Início",
+    "items": [
+     "Recebe a denúncia",
+     "Sorteia o Conselho",
+     "Cita o acusado"
+    ]
+   },
+   {
+    "label": "Conselhos",
+    "items": [
+     "Especial: oficiais",
+     "Permanente: praças",
+     "4 militares + togado"
+    ]
+   },
+   {
+    "label": "Prova",
+    "items": [
+     "Acusação: 6",
+     "Defesa: 3 por réu",
+     "Interrogatório: fim"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Alegações",
+    "items": [
+     "8 dias sucessivos",
+     "Mais de 5 réus: 12",
+     "Depois: julgamento"
+    ]
+   },
+   {
+    "label": "Sessão",
+    "items": [
+     "3 h para cada parte",
+     "Réplica: 1 hora",
+     "Assistente: metade"
+    ]
+   },
+   {
+    "label": "Votação",
+    "items": [
+     "Togado primeiro",
+     "Mais moderno a seguir",
+     "Presidente por último"
+    ]
+   },
+   {
+    "label": "Sentença",
+    "items": [
+     "Condena contra o MP",
+     "Togado redige",
+     "Leitura em 8 dias"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A instrução criminal com réu solto deve terminar em noventa dias, contados do recebimento da denúncia.",
+    "comment": "**Certo.** Art. 390."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As alegações escritas têm prazo de quinze dias para cada parte.",
+    "comment": "**Errado.** Oito dias, sucessivos (art. 428)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na sustentação oral, a réplica e a tréplica têm uma hora cada.",
+    "comment": "**Certo.** Art. 433, § 2º."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Na votação do Conselho de Justiça, os juízes militares votam do mais antigo para o mais moderno.",
+    "comment": "**Errado.** Votam por ordem inversa de hierarquia (art. 435)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O Conselho de Justiça pode condenar o acusado ainda que o Ministério Público tenha opinado pela absolvição.",
+    "comment": "**Certo.** Art. 437, *b*."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A sentença é redigida pelo juiz militar mais antigo do Conselho.",
+    "comment": "**Errado.** É redigida pelo juiz togado, ainda que vencido (art. 438)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Os processos de réus presos têm preferência sobre os demais.",
+    "comment": "**Certo.** Art. 384."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Aplica-se a transação penal da Lei 9.099/1995 aos crimes militares punidos com detenção de até dois anos.",
+    "comment": "**Errado.** Não se aplica (Lei 9.099/1995, art. 90-A)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "As exceções podem ser opostas em quarenta e oito horas após o interrogatório.",
+    "comment": "**Certo.** Art. 407."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A defesa pode arrolar até seis testemunhas por acusado no processo ordinário.",
+    "comment": "**Errado.** Até três por acusado (art. 417, § 2º)."
+   }
+  ]
+ },
+ "sources": [
+  "CPPM, arts. 384 a 450; Lei 9.099/1995, art. 90-A.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

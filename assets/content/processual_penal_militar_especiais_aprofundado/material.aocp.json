@@ -1,0 +1,532 @@
+{
+ "id": "dppm-especiais-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "DPPM-05"
+ ],
+ "kind": "aprofundado",
+ "title": "Processos especiais, nulidades e recursos",
+ "subtitle": "Direito Processual Penal Militar · Processos especiais e recursos",
+ "minutes": 115,
+ "pdf": "processual_penal_militar_especiais_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Aqui ficam os **prazos recursais** (RESE em **3 dias**, apelação em **5**, embargos em **5**), o **processo de deserção** (termo como **instrução provisória** e soltura em **60 dias**), o **habeas corpus contra punição disciplinar** e as **nulidades** (sem prejuízo, não há nulidade). Lembre-se do art. 6º: na Justiça Militar estadual, os **recursos** seguem a organização estadual, e o tribunal é o **TJ** (ou TJM)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Processual Penal Militar, o AOCP cobra a **letra do CPPM**: **prazos** (IPM em 20 e 40 dias, denúncia em 5 e 15, recursos em 3 e 5), **quem pode** praticar cada ato (encarregado, juiz, Conselho, MP), os requisitos da **menagem** e da **preventiva** e a **competência** da Justiça Militar estadual (CF, art. 125). As alternativas erradas trocam **um número** ou **uma autoridade**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Deserção e insubmissão (arts. 451 a 465)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Termo de deserção** (art. 451)",
+       "Consumada a deserção, o comandante manda lavrar **imediatamente** o termo, assinado por ele e por **duas testemunhas** idôneas. A contagem dos dias de ausência começa à **zero hora do dia seguinte** à falta"
+      ],
+      [
+       "**Natureza** (art. 452)",
+       "O termo tem caráter de **instrução provisória**, fornece os elementos para a denúncia e sujeita o desertor, **desde logo**, à **prisão**"
+      ],
+      [
+       "**Prazo** (art. 453)",
+       "O desertor **não julgado em 60 dias**, a contar da apresentação ou captura, é **posto em liberdade**, salvo se deu causa à demora"
+      ],
+      [
+       "**Oficial desertor** (art. 454)",
+       "É **agregado** até o trânsito em julgado"
+      ],
+      [
+       "**Praça desertora** (art. 456)",
+       "A **sem estabilidade** é **excluída** do serviço ativo; a **estável** é **agregada**. Faz-se o **inventário** dos bens deixados"
+      ],
+      [
+       "**Inspeção de saúde** (art. 457)",
+       "Apresentada ou capturada, a praça sem estabilidade é inspecionada: **apta**, é **reincluída**; **incapaz definitivamente**, fica **isenta** da reinclusão e do processo"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A jurisprudência exige a **condição de militar** para que o processo de deserção comece e prossiga: excluída a praça e não reincluída, o processo não segue.",
+      "**Insubmissão** (arts. 463 a 465): só alcança o **convocado à incorporação** nas Forças Armadas. O termo de insubmissão autoriza a captura; o insubmisso tem o **quartel por menagem** e é solto se não julgado em **60 dias**. Aplica-se o rito da deserção."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Habeas corpus, restauração de autos e correição parcial"
+    },
+    {
+     "t": "h3",
+     "text": "Habeas corpus (arts. 466 a 480)"
+    },
+    {
+     "t": "p",
+     "text": "Cabe sempre que alguém sofrer ou se achar ameaçado de sofrer **violência ou coação** na liberdade de locomoção, por **ilegalidade ou abuso de poder** (art. 466). O CPPM **exclui** o *habeas corpus* contra **punição disciplinar** aplicada segundo os regulamentos (inclusive aos policiais e bombeiros militares), contra a **prisão administrativa** e contra medidas do **estado de sítio**. A CF repete: não cabe HC em relação a **punições disciplinares militares** (art. 142, § 2º)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Ponto-chave: HC e punição disciplinar",
+     "text": "O STF admite o *habeas corpus* para examinar a **legalidade** da punição disciplinar (competência da autoridade, previsão da sanção, procedimento e ligação com a função), mas **não o mérito** (conveniência e oportunidade). E a **Súmula 694 do STF** afasta o HC contra a pena de **exclusão** do militar ou de **perda de patente** ou de função pública: ali não há ameaça à locomoção."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O tribunal pode conceder a ordem **de ofício** (art. 470); a autoridade coatora presta **informações em 5 dias** (art. 472).",
+      "**Restauração de autos** (arts. 481 a 488): **cópia autêntica** ou certidão vale como original; diligências em até **40 dias**.",
+      "**Correição parcial** (art. 498): a requerimento das partes, corrige **erro ou omissão inescusável**, **abuso** ou **ato tumultuário** do juiz, quando **não houver recurso** previsto; prazo de **5 dias**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Nulidades (arts. 499 a 509)"
+    },
+    {
+     "t": "p",
+     "text": "**Nenhum ato será declarado nulo se da nulidade não resultar prejuízo** para a acusação ou para a defesa (art. 499: *pas de nullité sans grief*). Também não se declara a nulidade de ato que **não influiu** na apuração da verdade ou na decisão da causa."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Causas de nulidade (art. 500)",
+      "Exemplos"
+     ],
+     "widths": [
+      0.35,
+      0.65
+     ],
+     "rows": [
+      [
+       "**I** · Juiz",
+       "**Incompetência**, **impedimento**, **suspeição** ou **suborno** do juiz"
+      ],
+      [
+       "**II** · Partes",
+       "**Ilegitimidade** de parte"
+      ],
+      [
+       "**III** · Preterição de fórmulas",
+       "Falta de **denúncia**, de **exame de corpo de delito**, de **citação**, de **defensor** ao réu, de intervenção do **MP**, do **sorteio** dos juízes militares, de **intimação** para a sentença, entre outras"
+      ],
+      [
+       "**IV** · Formalidade essencial",
+       "Omissão de formalidade que constitua **elemento essencial** do processo"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Ninguém pode arguir nulidade a que deu causa** ou para a qual concorreu, nem a que se refira a formalidade que só interesse à parte contrária (art. 501).",
+      "O **comparecimento** do interessado **sana** a falta de citação ou intimação (art. 503).",
+      "As nulidades da instrução devem ser arguidas até as **alegações escritas**; a **incompetência** pode ser declarada **a qualquer tempo** (art. 504).",
+      "O **silêncio** da parte sana a nulidade de formalidade de seu exclusivo interesse (art. 505).",
+      "**Súmula 523 do STF**: a **falta** de defesa é nulidade **absoluta**; a **deficiência** só anula se houver **prova de prejuízo**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Recursos (arts. 510 a 549)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Das decisões do Conselho de Justiça ou do juiz cabem **recurso em sentido estrito** e **apelação** (art. 510).",
+      "Podem recorrer o **MP** e o **réu** (art. 511). O **MP não pode desistir** do recurso que interpôs (art. 512)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Recurso",
+      "Cabimento",
+      "Prazo"
+     ],
+     "widths": [
+      0.18,
+      0.6,
+      0.22
+     ],
+     "rows": [
+      [
+       "**Recurso em sentido estrito** (arts. 516 a 525)",
+       "Decisões do **art. 516**: reconhecer a inexistência de crime militar em tese; **indeferir** o pedido de arquivamento; não receber a denúncia; julgar procedente exceção (salvo suspeição); **decretar ou não** a preventiva, ou revogá-la; **conceder ou negar menagem**; decretar a **extinção da punibilidade**; conceder ou negar *sursis* e livramento condicional; anular o processo; entre outras",
+       "**3 dias** para interpor; **5 dias** para razões"
+      ],
+      [
+       "**Apelação** (arts. 526 a 537)",
+       "Da **sentença definitiva** de condenação ou de absolvição",
+       "**5 dias** para interpor; **10 dias** para razões"
+      ],
+      [
+       "**Embargos** (arts. 538 a 549)",
+       "Contra **acórdão** do tribunal: **de nulidade**, **infringentes** e **de declaração**. **Não** cabem contra acórdão **unânime**, salvo os de declaração",
+       "**5 dias**"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Apelação: regras",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Recolhimento à prisão** (art. 527)",
+       "O CPPM exige que o réu se recolha à prisão para apelar, salvo se primário e de bons antecedentes. **Não recepcionado**: o conhecimento da apelação **independe** da prisão (**Súmula 347 do STJ**)"
+      ],
+      [
+       "**Efeitos**",
+       "A apelação da sentença **condenatória** tem efeito **suspensivo**; a da **absolutória** não impede que o réu seja **solto** imediatamente"
+      ],
+      [
+       "**Empate** (art. 535, § 4º)",
+       "Prevalece a decisão **mais favorável ao réu**"
+      ],
+      [
+       "**Reformatio in pejus**",
+       "Em recurso **exclusivo da defesa**, a situação do réu **não pode ser agravada**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: RESE contra a prisão preventiva",
+     "text": "No CPP comum, contra o **decreto** de preventiva não cabe RESE (usa-se *habeas corpus*). No **CPPM**, cabe RESE da decisão que **decreta ou não** a preventiva e da que a **revoga** (art. 516, *h*)."
+    },
+    {
+     "t": "h2",
+     "text": "5. Revisão, reclamação e jurisprudência"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Instituto",
+      "Regra"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "**Revisão criminal** (arts. 550 a 562)",
+       "Cabe em **processos findos**, **a qualquer tempo**, quando a condenação for contrária à prova dos autos, fundar-se em prova **falsa** ou surgirem **provas novas** de inocência ou que reduzam a pena. Pedem o **condenado** ou seu procurador e, se morto, o **cônjuge, ascendente, descendente ou irmão**. **Em hipótese alguma** a pena pode ser **agravada**. Só se reitera com **novas provas** ou novo fundamento"
+      ],
+      [
+       "**Reclamação** (arts. 584 a 587)",
+       "Para **preservar a competência** do tribunal ou garantir a **autoridade de suas decisões**; pedida pelo procurador-geral ou pela defesa"
+      ],
+      [
+       "**Recurso extraordinário**",
+       "Contra decisões de única ou última instância, nos casos da Constituição; **sem efeito suspensivo**"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Súmula",
+      "Enunciado (em síntese)"
+     ],
+     "widths": [
+      0.2,
+      0.8
+     ],
+     "rows": [
+      [
+       "**347 do STJ**",
+       "O conhecimento da apelação do réu **independe de sua prisão**"
+      ],
+      [
+       "**523 do STF**",
+       "Falta de defesa: nulidade **absoluta**; deficiência: só com **prejuízo**"
+      ],
+      [
+       "**694 do STF**",
+       "Não cabe HC contra a **exclusão** do militar ou a **perda de patente** ou de função pública"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Monte uma tabela de **prazos** e revise antes da prova: IPM (20 preso, 40 + 20 solto), detenção (30 + 20), denúncia (5 e 15), nota de culpa (24 h), instrução (50 e 90), alegações (8), RESE (3), apelação e embargos (5).",
+      "Nas questões de **competência**, pergunte: o réu é **civil** (justiça comum) ou **militar estadual**? A vítima é **civil**? O crime é **doloso contra a vida** (júri)? Isso resolve a maioria das alternativas.",
+      "Desconfie de alternativas que trazem para o CPPM institutos do CPP comum que ele **não tem**: **fiança**, ação **privada**, exceção de **ilegitimidade de parte**, Lei 9.099/1995.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Termo de deserção: **instrução provisória** e **prisão** imediata; soltura se não julgado em **60 dias**.",
+      "Oficial desertor: **agregado**; praça sem estabilidade: **excluída** (reincluída se apta).",
+      "HC: **não** cabe contra punição disciplinar, mas o STF admite o exame da **legalidade**.",
+      "**Sem prejuízo, não há nulidade**; quem deu causa **não** argui.",
+      "Prazos: **RESE 3**, **apelação 5**, **embargos 5** dias.",
+      "Apelação **sem prisão** (Súmula 347 do STJ).",
+      "Revisão: **a qualquer tempo**, só **a favor** do réu."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O termo de deserção tem caráter de instrução provisória e sujeita o desertor, desde logo, à prisão.",
+    "comment": "**Certo.** Art. 452.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O desertor preso não julgado em noventa dias, contados da apresentação ou captura, deve ser posto em liberdade.",
+    "comment": "**Errado.** O prazo é de 60 dias (art. 453).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na deserção, a contagem dos dias de ausência inicia-se à zero hora do dia seguinte àquele em que verificada a falta.",
+    "comment": "**Certo.** Art. 451, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O oficial desertor é imediatamente excluído do serviço ativo.",
+    "comment": "**Errado.** É agregado até o trânsito em julgado (art. 454, § 1º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A praça sem estabilidade, considerada apta na inspeção de saúde, é reincluída no serviço ativo.",
+    "comment": "**Certo.** Art. 457.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Segundo o CPPM, cabe habeas corpus para discutir o mérito de punição disciplinar aplicada de acordo com o regulamento.",
+    "comment": "**Errado.** O CPPM e a CF (art. 142, § 2º) excluem o HC; o STF só admite o exame da legalidade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Não cabe habeas corpus contra a imposição da pena de exclusão de militar ou de perda de patente.",
+    "comment": "**Certo.** Súmula 694 do STF.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "No processo penal militar, a nulidade é declarada independentemente de prejuízo para a acusação ou a defesa.",
+    "comment": "**Errado.** Sem prejuízo não há nulidade (art. 499).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A parte não pode arguir nulidade a que tenha dado causa.",
+    "comment": "**Certo.** Art. 501.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O prazo para interposição da apelação no processo penal militar é de quinze dias.",
+    "comment": "**Errado.** É de 5 dias (art. 529).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "O termo de deserção",
+    "options": [
+     "é lavrado após a sentença.",
+     "depende de autorização judicial.",
+     "tem caráter de instrução provisória e sujeita o desertor, desde logo, à prisão.",
+     "dispensa testemunhas.",
+     "só é lavrado 30 dias após a ausência."
+    ],
+    "comment": "**Gabarito: C.** Arts. 451 e 452.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "O desertor que não for julgado dentro de 60 dias, a contar de sua apresentação voluntária ou captura,",
+    "options": [
+     "será posto em liberdade, salvo se tiver dado causa ao retardamento do processo.",
+     "terá o processo extinto.",
+     "será excluído das fileiras.",
+     "será julgado à revelia.",
+     "terá a pena reduzida pela metade."
+    ],
+    "comment": "**Gabarito: A.** Art. 453.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "Consumada a deserção de oficial, ele",
+    "options": [
+     "é imediatamente demitido.",
+     "é reformado.",
+     "é transferido para a reserva.",
+     "perde o posto automaticamente.",
+     "é agregado."
+    ],
+    "comment": "**Gabarito: E.** Art. 454, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "Acerca do habeas corpus no CPPM, é correto afirmar que",
+    "options": [
+     "cabe contra qualquer punição disciplinar.",
+     "não cabe quando a coação resultar de punição aplicada de acordo com os regulamentos disciplinares.",
+     "só pode ser impetrado por advogado.",
+     "não pode ser concedido de ofício.",
+     "cabe contra a pena de exclusão de militar."
+    ],
+    "comment": "**Gabarito: B.** Art. 466, parágrafo único; Súmula 694 do STF.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "Segundo o art. 499 do CPPM, nenhum ato será declarado nulo",
+    "options": [
+     "se praticado por juiz militar.",
+     "se o MP não arguir.",
+     "após a sentença.",
+     "se da nulidade não resultar prejuízo para a acusação ou para a defesa.",
+     "se o acusado for revel."
+    ],
+    "comment": "**Gabarito: D.** Art. 499.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "O prazo para interposição do recurso em sentido estrito no CPPM é de",
+    "options": [
+     "3 dias.",
+     "5 dias.",
+     "8 dias.",
+     "10 dias.",
+     "15 dias."
+    ],
+    "comment": "**Gabarito: A.** Art. 518.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "O prazo para interposição da apelação no CPPM é de",
+    "options": [
+     "3 dias.",
+     "10 dias.",
+     "5 dias.",
+     "15 dias.",
+     "30 dias."
+    ],
+    "comment": "**Gabarito: C.** Art. 529.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "Os embargos previstos no CPPM",
+    "options": [
+     "cabem contra sentença de 1º grau.",
+     "têm prazo de 10 dias.",
+     "cabem contra acórdão unânime, em qualquer espécie.",
+     "só podem ser opostos pelo MP.",
+     "não cabem contra acórdão unânime, salvo os de declaração."
+    ],
+    "comment": "**Gabarito: E.** Arts. 538 a 540.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "Quanto à revisão criminal no processo penal militar, é correto afirmar que",
+    "options": [
+     "pode agravar a pena.",
+     "pode ser requerida a qualquer tempo, e em hipótese alguma a pena imposta poderá ser agravada.",
+     "deve ser proposta em 2 anos.",
+     "só pode ser pedida pelo MP.",
+     "não cabe após a morte do condenado."
+    ],
+    "comment": "**Gabarito: B.** Arts. 552, 553 e 558.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "Conforme a Súmula 347 do STJ, o conhecimento do recurso de apelação do réu",
+    "options": [
+     "depende de fiança.",
+     "depende de seu recolhimento à prisão.",
+     "exige bons antecedentes.",
+     "independe de sua prisão.",
+     "depende de parecer do MP."
+    ],
+    "comment": "**Gabarito: D.** Súmula 347 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPPM, arts. 451 a 587; CF, art. 142, § 2º; Súmulas 523 e 694 do STF e 347 do STJ.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

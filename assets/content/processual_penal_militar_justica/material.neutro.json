@@ -1,0 +1,259 @@
+{
+ "id": "dppm-justica-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "DPPM-03"
+ ],
+ "kind": "resumo",
+ "title": "Justiça Militar: aplicação do CPPM, foro e competência",
+ "subtitle": "Direito Processual Penal Militar · Jurisdição e competência",
+ "minutes": 25,
+ "pdf": "processual_penal_militar_justica.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Quem julga** cada caso e o **art. 6º** do CPPM."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Aplicação (art. 1º)",
+       "Paz e guerra; **tratado prevalece** sobre o CPPM"
+      ],
+      [
+       "Omissões (art. 3º)",
+       "Processo penal comum, jurisprudência, costumes militares, princípios gerais, **analogia**"
+      ],
+      [
+       "Lei no tempo (art. 5º)",
+       "Imediata, **inclusive** processos pendentes; atos anteriores válidos"
+      ],
+      [
+       "JM estadual (art. 6º)",
+       "Aplica o CPPM, **salvo** organização, recursos e execução"
+      ],
+      [
+       "JM da União",
+       "Julga militares das Forças Armadas **e civis**; 2º grau: **STM**"
+      ],
+      [
+       "JM dos Estados",
+       "Só **militares estaduais**; 2º grau: TJ ou **TJM** (efetivo **> 20 mil**)"
+      ],
+      [
+       "Juiz de direito singular",
+       "Crimes militares **contra civis** e ações contra **atos disciplinares**"
+      ],
+      [
+       "Conselho de Justiça",
+       "**Demais** crimes militares; Especial (oficiais) e Permanente (praças, trimestre)"
+      ],
+      [
+       "Doloso contra a vida de civil",
+       "**Júri**; IPM remetido à justiça comum (art. 82, § 2º)"
+      ],
+      [
+       "Lugar da infração (art. 88)",
+       "Regra; na tentativa, **último ato de execução**"
+      ],
+      [
+       "Conexão (art. 102)",
+       "Unidade, **salvo** militar x comum e militar x menores"
+      ],
+      [
+       "Súmulas do STJ",
+       "**53** (civil: justiça comum), **78** (outro Estado: JM), **90** (crimes separados)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Tratado **prevalece** sobre o CPPM.",
+      "Art. 6º: tudo, **menos** organização, recursos e execução.",
+      "JM estadual **nunca** julga civil.",
+      "Contra civil: **juiz singular**; os demais: **Conselho**.",
+      "Doloso contra a vida de civil: **júri**.",
+      "TJM: efetivo **acima de 20 mil** (PE não tem).",
+      "Crime militar + comum: processos **separados**.",
+      "Tentativa: lugar do **último ato**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "JUSTIÇA MILITAR",
+  "rootSub": "foro e competência",
+  "left": [
+   {
+    "label": "Aplicação do CPPM",
+    "items": [
+     "Paz e guerra",
+     "Tratado prevalece",
+     "Lei nova: imediata"
+    ]
+   },
+   {
+    "label": "Art. 6º",
+    "items": [
+     "Vale na JM estadual",
+     "Exceto organização",
+     "Recursos e execução"
+    ]
+   },
+   {
+    "label": "JM da União",
+    "items": [
+     "Forças Armadas",
+     "Julga civis",
+     "2º grau: STM"
+    ]
+   },
+   {
+    "label": "JM dos Estados",
+    "items": [
+     "Só PM e CBM",
+     "Atos disciplinares",
+     "TJ ou TJM (20 mil)"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "1º grau estadual",
+    "items": [
+     "Juiz: crime contra civil",
+     "Conselho: os demais",
+     "Especial e Permanente"
+    ]
+   },
+   {
+    "label": "Foro militar",
+    "items": [
+     "Doloso vida civil: júri",
+     "IPM vai à comum",
+     "Lei 9.299/1996"
+    ]
+   },
+   {
+    "label": "Competência",
+    "items": [
+     "Lugar da infração",
+     "Residência, prevenção",
+     "Sede do serviço"
+    ]
+   },
+   {
+    "label": "Súmulas STJ",
+    "items": [
+     "53: civil na comum",
+     "78: outro Estado",
+     "90: separação"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A Justiça Militar estadual aplica o CPPM, salvo quanto à organização da Justiça, aos recursos e à execução da sentença.",
+    "comment": "**Certo.** Art. 6º."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Em caso de divergência, o CPPM prevalece sobre tratado internacional ratificado pelo Brasil.",
+    "comment": "**Errado.** O tratado prevalece (art. 1º, § 1º)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A Justiça Militar da União pode julgar civis.",
+    "comment": "**Certo.** CF, art. 124; a estadual, não."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A Justiça Militar estadual julga o civil que comete crime contra a polícia militar.",
+    "comment": "**Errado.** Justiça comum estadual (Súmula 53 do STJ)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O crime doloso contra a vida de civil praticado por policial militar é julgado pelo tribunal do júri.",
+    "comment": "**Certo.** CF, art. 125, § 4º."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Os crimes militares praticados contra civis são julgados pelo Conselho de Justiça.",
+    "comment": "**Errado.** Pelo juiz de direito, singularmente (CF, art. 125, § 5º)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O Tribunal de Justiça Militar só pode ser criado nos Estados com efetivo militar superior a vinte mil integrantes.",
+    "comment": "**Certo.** CF, art. 125, § 3º."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Crime militar e crime comum conexos são julgados conjuntamente pela Justiça Militar.",
+    "comment": "**Errado.** Há separação (art. 102 e Súmula 90 do STJ)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Na tentativa, a competência é do lugar do último ato de execução.",
+    "comment": "**Certo.** Art. 88."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A lei processual penal militar nova não se aplica aos processos já em curso.",
+    "comment": "**Errado.** Aplica-se aos pendentes, preservados os atos anteriores (art. 5º)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CPPM, arts. 1º a 6º e 82 a 121; CF, art. 125; Súmulas 53, 78 e 90 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

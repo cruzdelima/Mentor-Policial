@@ -1,0 +1,311 @@
+{
+ "id": "dppm-incidentes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "PMPE26_TEN:questoes-prejudiciais-e-incidentes-no-cppm"
+ ],
+ "kind": "resumo",
+ "title": "Questões prejudiciais e incidentes",
+ "subtitle": "Direito Processual Penal Militar · Questões e processos incidentes",
+ "minutes": 20,
+ "pdf": "processual_penal_militar_incidentes.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Suspensão **obrigatória x facultativa** e o **rol de exceções**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Processual Penal Militar, o AOCP cobra a **letra do CPPM**: **prazos** (IPM em 20 e 40 dias, denúncia em 5 e 15, recursos em 3 e 5), **quem pode** praticar cada ato (encarregado, juiz, Conselho, MP), os requisitos da **menagem** e da **preventiva** e a **competência** da Justiça Militar estadual (CF, art. 125). As alternativas erradas trocam **um número** ou **uma autoridade**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Prejudicial de estado civil (art. 123)",
+       "Séria e fundada: suspensão **obrigatória** até o trânsito no cível"
+      ],
+      [
+       "Demais prejudiciais (art. 124)",
+       "Suspensão **facultativa**: ação civil já proposta, difícil solução; **prazo** do juiz"
+      ],
+      [
+       "De ofício (art. 127)",
+       "O julgador pode reconhecer a prejudicial **de ofício**"
+      ],
+      [
+       "Exceções (art. 128)",
+       "**Quatro**: suspeição ou impedimento, incompetência, litispendência, coisa julgada"
+      ],
+      [
+       "Suspeição (art. 129)",
+       "**Precede** as demais, salvo motivo superveniente; até **2 testemunhas**"
+      ],
+      [
+       "Encarregado do IPM (art. 142)",
+       "**Não** se lhe opõe suspeição; ele **se declara** suspeito"
+      ],
+      [
+       "Incompetência",
+       "Resposta em **48 h**; MP alega antes da denúncia; juiz declara **de ofício**"
+      ],
+      [
+       "Litispendência (art. 152)",
+       "Decisão **de plano e sem recurso**"
+      ],
+      [
+       "Coisa julgada (art. 155)",
+       "Só alcança as **partes**"
+      ],
+      [
+       "Insanidade (arts. 156 a 162)",
+       "Laudo em **45 dias**; autos apartados; preso vai a manicômio judiciário"
+      ],
+      [
+       "Insanidade x momento",
+       "Ao tempo do fato: **segue** com curador; superveniente: **suspende**"
+      ],
+      [
+       "Falsidade (arts. 163 a 169)",
+       "Apartado; **48 h** + **3 dias**; não faz coisa julgada em outro processo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Estado civil: suspensão **obrigatória**.",
+      "Outras prejudiciais: **pode** suspender, com prazo.",
+      "**Quatro** exceções; sem ilegitimidade.",
+      "Suspeição vem **primeiro**.",
+      "Encarregado do IPM: **declara-se** suspeito.",
+      "Litispendência: **sem recurso**.",
+      "Laudo de sanidade: **45 dias**.",
+      "Doença **depois** do crime: processo **para**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INCIDENTES",
+  "rootSub": "CPPM, arts. 122 a 169",
+  "left": [
+   {
+    "label": "Prejudicial civil",
+    "items": [
+     "Estado civil",
+     "Suspensão obrigatória",
+     "Até o trânsito cível"
+    ]
+   },
+   {
+    "label": "Outras prejudiciais",
+    "items": [
+     "Ação civil proposta",
+     "Suspensão facultativa",
+     "Prazo do juiz"
+    ]
+   },
+   {
+    "label": "Exceções",
+    "items": [
+     "Suspeição, impedimento",
+     "Incompetência",
+     "Litispendência",
+     "Coisa julgada"
+    ]
+   },
+   {
+    "label": "Suspeição",
+    "items": [
+     "Vem antes das outras",
+     "Até 2 testemunhas",
+     "IPM: declara-se"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Incompetência",
+    "items": [
+     "Resposta em 48 h",
+     "MP antes da denúncia",
+     "Juiz de ofício"
+    ]
+   },
+   {
+    "label": "Litispendência",
+    "items": [
+     "Um fato, um processo",
+     "Decisão de plano",
+     "Sem recurso"
+    ]
+   },
+   {
+    "label": "Insanidade",
+    "items": [
+     "Laudo em 45 dias",
+     "Ao tempo: curador",
+     "Depois: suspende"
+    ]
+   },
+   {
+    "label": "Falsidade",
+    "items": [
+     "Autos apartados",
+     "48 h e 3 dias",
+     "Não faz coisa julgada"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A prejudicial relativa ao estado civil das pessoas, séria e fundada, suspende obrigatoriamente o processo.",
+    "comment": "**Certo.** Art. 123.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Nas prejudiciais que não envolvem estado civil, o juiz é obrigado a suspender o processo por tempo indeterminado.",
+    "comment": "**Errado.** A suspensão é facultativa e tem prazo (art. 124).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A exceção de suspeição precede as demais, salvo se fundada em motivo superveniente.",
+    "comment": "**Certo.** Art. 129.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A ilegitimidade de parte é uma das exceções previstas no CPPM.",
+    "comment": "**Errado.** Não consta do art. 128.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O encarregado do IPM deve declarar-se suspeito quando ocorrer motivo legal.",
+    "comment": "**Certo.** Art. 142.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "O CPPM prevê quantas espécies de exceção?",
+    "options": [
+     "Duas.",
+     "Três.",
+     "Cinco.",
+     "Quatro.",
+     "Seis."
+    ],
+    "comment": "**Gabarito: D.** Art. 128: suspeição ou impedimento, incompetência, litispendência e coisa julgada.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Reconhecida a inimputabilidade do acusado ao tempo do fato, o processo",
+    "options": [
+     "prosseguirá com a presença de curador.",
+     "ficará suspenso.",
+     "será arquivado.",
+     "será anulado.",
+     "será remetido à justiça comum."
+    ],
+    "comment": "**Gabarito: A.** Art. 160.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "A incompetência do juízo",
+    "options": [
+     "só pode ser arguida pelo acusado.",
+     "não pode ser reconhecida de ofício.",
+     "pode ser declarada de ofício pelo juiz.",
+     "preclui após a denúncia.",
+     "é decidida pelo comandante."
+    ],
+    "comment": "**Gabarito: C.** Art. 147.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "A coisa julgada, no processo penal militar,",
+    "options": [
+     "alcança terceiros.",
+     "não pode ser arguida pelo acusado.",
+     "só vale para a absolvição.",
+     "depende de decisão do STF.",
+     "somente alcança as partes."
+    ],
+    "comment": "**Gabarito: E.** Art. 155.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "O incidente de insanidade mental tramita",
+    "options": [
+     "nos próprios autos principais.",
+     "em autos apartados, apensados aos principais após o laudo.",
+     "no juízo cível.",
+     "na corregedoria.",
+     "na unidade militar."
+    ],
+    "comment": "**Gabarito: B.** Art. 162.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPPM, arts. 122 a 169.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "id": "dppm-atos-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "PMPE26_TEN:citacao-intimacao-e-atos-probatorios-no-cppm"
+ ],
+ "kind": "resumo",
+ "title": "Citação, intimação e atos probatórios",
+ "subtitle": "Direito Processual Penal Militar · Comunicação dos atos e provas",
+ "minutes": 25,
+ "pdf": "processual_penal_militar_atos.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "A **letra do CPPM** e o que a **CF e o STF** mudaram."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Processual Penal Militar, o AOCP cobra a **letra do CPPM**: **prazos** (IPM em 20 e 40 dias, denúncia em 5 e 15, recursos em 3 e 5), **quem pode** praticar cada ato (encarregado, juiz, Conselho, MP), os requisitos da **menagem** e da **preventiva** e a **competência** da Justiça Militar estadual (CF, art. 125). As alternativas erradas trocam **um número** ou **uma autoridade**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Formas de citação",
+       "Mandado, precatória, **requisição** (militar da ativa), correio, edital"
+      ],
+      [
+       "Edital",
+       "Acusado oculto, em lugar incerto ou após **2 tentativas**"
+      ],
+      [
+       "Intimação",
+       "Pelo escrivão, por carta, telegrama ou telefone; **24 h** de antecedência"
+      ],
+      [
+       "Revelia (art. 292)",
+       "Citado que falta sem motivo: processo **segue**"
+      ],
+      [
+       "Prova (art. 295)",
+       "Qualquer uma, salvo contra moral, saúde, segurança, **hierarquia e disciplina**"
+      ],
+      [
+       "Interrogatório",
+       "CPPM: no início; **STF**: último ato (HC 127.900)"
+      ],
+      [
+       "Silêncio (art. 305)",
+       "CPPM: prejudica; **CF**: não prejudica (não recepcionado)"
+      ],
+      [
+       "Confissão",
+       "**Retratável e divisível**; silêncio **não** é confissão; não supre corpo de delito"
+      ],
+      [
+       "Perícia",
+       "**Dois peritos**; juiz **não** fica preso ao laudo; perito: **21 anos** ou mais"
+      ],
+      [
+       "Corpo de delito (art. 328)",
+       "**Indispensável** se há vestígios"
+      ],
+      [
+       "Sem compromisso",
+       "**Menor de 14**, doente mental, parentes do acusado"
+      ],
+      [
+       "Proibidos de depor",
+       "Quem deve **sigilo** profissional, salvo se desobrigado"
+      ],
+      [
+       "Número de testemunhas",
+       "Acusação **6**; defesa **3** por acusado"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Militar da ativa: citação por **requisição**.",
+      "Edital: **2 tentativas** frustradas.",
+      "Revel: processo **continua**.",
+      "Interrogatório: **por último** (STF).",
+      "Silêncio **não** prejudica.",
+      "Confissão: **retratável**, **divisível**.",
+      "Perícia: **2 peritos**.",
+      "Vestígios: corpo de delito **obrigatório**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ATOS E PROVAS",
+  "rootSub": "CPPM, arts. 277 a 383",
+  "left": [
+   {
+    "label": "Citação",
+    "items": [
+     "Mandado, precatória",
+     "Militar: requisição",
+     "Edital: 2 tentativas"
+    ]
+   },
+   {
+    "label": "Intimação",
+    "items": [
+     "Pelo escrivão",
+     "Carta ou telefone",
+     "24 h de antecedência"
+    ]
+   },
+   {
+    "label": "Revelia",
+    "items": [
+     "Citado e ausente",
+     "Sem justificativa",
+     "Processo prossegue"
+    ]
+   },
+   {
+    "label": "Prova",
+    "items": [
+     "Livre apreciação",
+     "Não fere hierarquia",
+     "Ilícita: inadmissível"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Interrogatório",
+    "items": [
+     "Pelo juiz",
+     "Último ato (STF)",
+     "Silêncio é direito"
+    ]
+   },
+   {
+    "label": "Confissão",
+    "items": [
+     "Livre e verossímil",
+     "Retratável",
+     "Divisível"
+    ]
+   },
+   {
+    "label": "Perícia",
+    "items": [
+     "Dois peritos",
+     "Laudo não vincula",
+     "Vestígio: exame"
+    ]
+   },
+   {
+    "label": "Testemunhas",
+    "items": [
+     "Acusação 6, defesa 3",
+     "Menor de 14: sem",
+     "Sigilo: proibido"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O militar em situação de atividade é citado mediante requisição à autoridade a que está subordinado.",
+    "comment": "**Certo.** Art. 277, III.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No CPPM, o acusado citado que deixa de comparecer sem justificativa tem o processo suspenso.",
+    "comment": "**Errado.** O processo segue à sua revelia (art. 292).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A confissão é retratável e divisível.",
+    "comment": "**Certo.** Art. 309.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A confissão do acusado supre a falta do exame de corpo de delito.",
+    "comment": "**Errado.** Não supre (art. 328).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O silêncio do acusado não pode ser interpretado em prejuízo da defesa, por força da Constituição.",
+    "comment": "**Certo.** CF, art. 5º, LXIII; o art. 305 do CPPM não foi recepcionado.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "E",
+    "text": "Segundo a Constituição, o silêncio do acusado no interrogatório",
+    "options": [
+     "importa confissão.",
+     "pode ser interpretado em seu prejuízo.",
+     "gera revelia.",
+     "autoriza a prisão preventiva.",
+     "não pode prejudicá-lo."
+    ],
+    "comment": "**Gabarito: E.** CF, art. 5º, LXIII; o art. 305 do CPPM não foi recepcionado.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "B",
+    "text": "A citação por edital é cabível quando o acusado",
+    "options": [
+     "for militar da ativa.",
+     "se ocultar, estiver em lugar incerto ou não for encontrado após duas tentativas.",
+     "residir em outra comarca.",
+     "estiver preso.",
+     "tiver advogado."
+    ],
+    "comment": "**Gabarito: B.** Art. 277, V, e parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "A testemunha que, regularmente intimada, deixar de comparecer sem motivo justificado",
+    "options": [
+     "poderá ser conduzida coercitivamente e multada.",
+     "será presa preventivamente.",
+     "será processada por deserção.",
+     "terá o depoimento dispensado.",
+     "será substituída pelo MP."
+    ],
+    "comment": "**Gabarito: A.** Art. 347.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "D",
+    "text": "As intimações, no processo penal militar, devem ser feitas com antecedência de, pelo menos,",
+    "options": [
+     "2 horas.",
+     "6 horas.",
+     "12 horas.",
+     "24 horas.",
+     "5 dias."
+    ],
+    "comment": "**Gabarito: D.** Art. 291.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "A acareação será admitida quando",
+    "options": [
+     "o acusado confessar.",
+     "não houver testemunhas.",
+     "acusados, testemunhas ou ofendidos divergirem sobre fatos ou circunstâncias relevantes.",
+     "o juiz quiser confirmar o laudo.",
+     "a defesa desistir das testemunhas."
+    ],
+    "comment": "**Gabarito: C.** Art. 365.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPPM, arts. 277 a 383 e 417; CF, art. 5º, LXIII; STF, HC 127.900.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

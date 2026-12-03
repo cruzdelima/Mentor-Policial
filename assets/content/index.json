@@ -3400,6 +3400,310 @@
    ]
   },
   {
+   "id": "dppm-justica-02",
+   "folder": "processual_penal_militar_justica_aprofundado",
+   "title": "Justiça Militar: aplicação do CPPM, foro e competência",
+   "subtitle": "Direito Processual Penal Militar · Jurisdição e competência",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "DPPM-03"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dppm-justica-01",
+   "folder": "processual_penal_militar_justica",
+   "title": "Justiça Militar: aplicação do CPPM, foro e competência",
+   "subtitle": "Direito Processual Penal Militar · Jurisdição e competência",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "DPPM-03"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dppm-ipm-02",
+   "folder": "processual_penal_militar_ipm_aprofundado",
+   "title": "Polícia judiciária militar e inquérito policial militar",
+   "subtitle": "Direito Processual Penal Militar · Investigação",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "DPPM-01"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dppm-ipm-01",
+   "folder": "processual_penal_militar_ipm",
+   "title": "Polícia judiciária militar e inquérito policial militar",
+   "subtitle": "Direito Processual Penal Militar · Investigação",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "DPPM-01"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dppm-acao-02",
+   "folder": "processual_penal_militar_acao_aprofundado",
+   "title": "Ação penal militar, sujeitos do processo e denúncia",
+   "subtitle": "Direito Processual Penal Militar · Ação penal",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "DPPM-02"
+   ],
+   "kind": "aprofundado",
+   "minutes": 105,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dppm-acao-01",
+   "folder": "processual_penal_militar_acao",
+   "title": "Ação penal militar, sujeitos do processo e denúncia",
+   "subtitle": "Direito Processual Penal Militar · Ação penal",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "DPPM-02"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dppm-incidentes-02",
+   "folder": "processual_penal_militar_incidentes_aprofundado",
+   "title": "Questões prejudiciais e incidentes",
+   "subtitle": "Direito Processual Penal Militar · Questões e processos incidentes",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "PMPE26_TEN:questoes-prejudiciais-e-incidentes-no-cppm"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dppm-incidentes-01",
+   "folder": "processual_penal_militar_incidentes",
+   "title": "Questões prejudiciais e incidentes",
+   "subtitle": "Direito Processual Penal Militar · Questões e processos incidentes",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "PMPE26_TEN:questoes-prejudiciais-e-incidentes-no-cppm"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dppm-prisao-02",
+   "folder": "processual_penal_militar_prisao_aprofundado",
+   "title": "Medidas preventivas e assecuratórias: prisões e menagem",
+   "subtitle": "Direito Processual Penal Militar · Medidas preventivas",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "DPPM-04"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dppm-prisao-01",
+   "folder": "processual_penal_militar_prisao",
+   "title": "Medidas preventivas e assecuratórias: prisões e menagem",
+   "subtitle": "Direito Processual Penal Militar · Medidas preventivas",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "DPPM-04"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dppm-atos-02",
+   "folder": "processual_penal_militar_atos_aprofundado",
+   "title": "Citação, intimação e atos probatórios",
+   "subtitle": "Direito Processual Penal Militar · Comunicação dos atos e provas",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "PMPE26_TEN:citacao-intimacao-e-atos-probatorios-no-cppm"
+   ],
+   "kind": "aprofundado",
+   "minutes": 105,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dppm-atos-01",
+   "folder": "processual_penal_militar_atos",
+   "title": "Citação, intimação e atos probatórios",
+   "subtitle": "Direito Processual Penal Militar · Comunicação dos atos e provas",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "PMPE26_TEN:citacao-intimacao-e-atos-probatorios-no-cppm"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dppm-ordinario-02",
+   "folder": "processual_penal_militar_ordinario_aprofundado",
+   "title": "Processo ordinário",
+   "subtitle": "Direito Processual Penal Militar · Processos em espécie",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "PMPE26_TEN:processo-ordinario-no-cppm"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dppm-ordinario-01",
+   "folder": "processual_penal_militar_ordinario",
+   "title": "Processo ordinário",
+   "subtitle": "Direito Processual Penal Militar · Processos em espécie",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "PMPE26_TEN:processo-ordinario-no-cppm"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dppm-especiais-02",
+   "folder": "processual_penal_militar_especiais_aprofundado",
+   "title": "Processos especiais, nulidades e recursos",
+   "subtitle": "Direito Processual Penal Militar · Processos especiais e recursos",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "DPPM-05"
+   ],
+   "kind": "aprofundado",
+   "minutes": 115,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dppm-especiais-01",
+   "folder": "processual_penal_militar_especiais",
+   "title": "Processos especiais, nulidades e recursos",
+   "subtitle": "Direito Processual Penal Militar · Processos especiais e recursos",
+   "subjectId": "DPPM",
+   "topicIds": [
+    "DPPM-05"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
    "id": "rlm-proposicoes-02",
    "folder": "raciocinio_proposicoes_aprofundado",
    "title": "Proposições e conectivos lógicos",

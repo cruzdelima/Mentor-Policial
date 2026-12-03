@@ -1,0 +1,263 @@
+{
+ "id": "dppm-ipm-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "DPPM-01"
+ ],
+ "kind": "resumo",
+ "title": "Polícia judiciária militar e inquérito policial militar",
+ "subtitle": "Direito Processual Penal Militar · Investigação",
+ "minutes": 25,
+ "pdf": "processual_penal_militar_ipm.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Números** (prazos e postos) e **quem pode** fazer o quê no IPM."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Delegação (art. 7º)",
+       "A oficial **da ativa**, fim específico, tempo limitado"
+      ],
+      [
+       "Encarregado",
+       "Posto **superior**; ou mesmo posto e **mais antigo**; se possível, **capitão** ou acima"
+      ],
+      [
+       "Indiciado da reserva",
+       "**Não prevalece** a antiguidade de posto"
+      ],
+      [
+       "Natureza (art. 9º)",
+       "Apuração **sumária**, **instrução provisória**; perícias são instrutórias"
+      ],
+      [
+       "Instauração (art. 10)",
+       "**Portaria**: ofício, delegação, requisição do MP, tribunal, ofendido, sindicância"
+      ],
+      [
+       "Escrivão (art. 11)",
+       "Tenente (indiciado oficial); sargento a subtenente (demais)"
+      ],
+      [
+       "Horário (art. 19)",
+       "**7 às 18 h**; testemunha: até **4 h** seguidas"
+      ],
+      [
+       "Força letal (art. 16-A)",
+       "Defensor em **48 h**; sem defensor, a instituição indica em **48 h**"
+      ],
+      [
+       "Prazos (art. 20)",
+       "Preso **20**; solto **40 + 20**"
+      ],
+      [
+       "Detenção (art. 18)",
+       "**30 + 20** dias, comunicada ao juiz"
+      ],
+      [
+       "Incomunicabilidade (art. 17)",
+       "**3 dias**; não recepcionada (doutrina)"
+      ],
+      [
+       "Arquivamento (art. 24)",
+       "Autoridade militar **não arquiva**; novas provas: novo IPM"
+      ],
+      [
+       "Dispensa (art. 28)",
+       "Fato e autoria provados; honra por escrito; CPM, arts. **341 e 349**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Encarregado: **superior** ou igual **mais antigo**.",
+      "IPM: **portaria**, sempre.",
+      "Preso **20**, solto **40 + 20**.",
+      "Detenção: **30 + 20**.",
+      "Militar **não arquiva** IPM.",
+      "Volta à PJM: só por **MP ou juiz** (20 dias).",
+      "Força letal: defensor em **48 h**.",
+      "SV 14: defensor vê o que já está **documentado**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "IPM",
+  "rootSub": "CPPM, arts. 7º a 28",
+  "left": [
+   {
+    "label": "Polícia judiciária",
+    "items": [
+     "Autoridade com comando",
+     "Delega a oficial ativo",
+     "Fim e prazo definidos"
+    ]
+   },
+   {
+    "label": "Encarregado",
+    "items": [
+     "Posto superior",
+     "Ou igual mais antigo",
+     "Capitão ou acima"
+    ]
+   },
+   {
+    "label": "Natureza",
+    "items": [
+     "Apuração sumária",
+     "Instrução provisória",
+     "Perícia é instrutória"
+    ]
+   },
+   {
+    "label": "Instauração",
+    "items": [
+     "Sempre por portaria",
+     "Ofício ou requisição",
+     "Ofendido, sindicância"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Prazos",
+    "items": [
+     "Preso: 20 dias",
+     "Solto: 40 + 20 dias",
+     "Volta à PJM: 20 dias"
+    ]
+   },
+   {
+    "label": "Indiciado",
+    "items": [
+     "Detenção 30 + 20",
+     "Incomunicável 3 dias",
+     "Força letal: 48 h"
+    ]
+   },
+   {
+    "label": "Encerramento",
+    "items": [
+     "Relatório e solução",
+     "Militar não arquiva",
+     "Nova prova, novo IPM"
+    ]
+   },
+   {
+    "label": "Dispensa",
+    "items": [
+     "Fato e autor provados",
+     "Honra por escrito",
+     "CPM, 341 e 349"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O encarregado do IPM deve ter posto superior ao do indiciado ou, não sendo possível, o mesmo posto e maior antiguidade.",
+    "comment": "**Certo.** Art. 7º, §§ 2º e 3º."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A delegação das atribuições de polícia judiciária militar pode recair em oficial da reserva não convocado, por prazo indeterminado.",
+    "comment": "**Errado.** Recai em oficiais da ativa, para fins especificados e por tempo limitado (art. 7º, § 1º)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O IPM é sempre instaurado mediante portaria.",
+    "comment": "**Certo.** Art. 10."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Com o indiciado preso, o IPM deve ser concluído em quarenta dias.",
+    "comment": "**Errado.** Vinte dias (art. 20)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O prazo do IPM com indiciado solto pode ser prorrogado por mais vinte dias pela autoridade militar superior.",
+    "comment": "**Certo.** Art. 20, § 1º."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A autoridade militar pode arquivar o IPM quando concluir que não houve crime.",
+    "comment": "**Errado.** É vedado (art. 24)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O indiciado pode ser detido durante as investigações por até trinta dias, com comunicação à autoridade judiciária.",
+    "comment": "**Certo.** Art. 18."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O IPM não pode ser dispensado em nenhuma hipótese.",
+    "comment": "**Errado.** O art. 28 prevê hipóteses de dispensa."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Os exames e perícias realizados regularmente no IPM são efetivamente instrutórios da ação penal.",
+    "comment": "**Certo.** Art. 9º, parágrafo único."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O policial militar investigado por uso de força letal só pode constituir defensor após o recebimento da denúncia.",
+    "comment": "**Errado.** Pode constituir defensor já no IPM, em até 48 horas da citação (art. 16-A)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CPPM, arts. 7º a 28; Súmula Vinculante 14.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

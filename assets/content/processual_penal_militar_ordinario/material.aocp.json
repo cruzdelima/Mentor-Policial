@@ -1,0 +1,314 @@
+{
+ "id": "dppm-ordinario-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "PMPE26_TEN:processo-ordinario-no-cppm"
+ ],
+ "kind": "resumo",
+ "title": "Processo ordinário",
+ "subtitle": "Direito Processual Penal Militar · Processos em espécie",
+ "minutes": 20,
+ "pdf": "processual_penal_militar_ordinario.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Os **números** do rito e o art. **437**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Processual Penal Militar, o AOCP cobra a **letra do CPPM**: **prazos** (IPM em 20 e 40 dias, denúncia em 5 e 15, recursos em 3 e 5), **quem pode** praticar cada ato (encarregado, juiz, Conselho, MP), os requisitos da **menagem** e da **preventiva** e a **competência** da Justiça Militar estadual (CF, art. 125). As alternativas erradas trocam **um número** ou **uma autoridade**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Preferência (art. 384)",
+       "Réus **presos**"
+      ],
+      [
+       "Instrução (art. 390)",
+       "**50** dias (preso) e **90** (solto), do recebimento da denúncia"
+      ],
+      [
+       "Início (art. 396)",
+       "**Recebimento** da denúncia"
+      ],
+      [
+       "Conselho (art. 399)",
+       "Juiz sorteia ou convoca e manda **citar**"
+      ],
+      [
+       "Interrogatório",
+       "**Último ato** (STF, HC 127.900)"
+      ],
+      [
+       "Exceções (art. 407)",
+       "**48 h**"
+      ],
+      [
+       "Testemunhas",
+       "Acusação **6**; defesa **3** por acusado; notificação **3 dias** antes"
+      ],
+      [
+       "Alegações (art. 428)",
+       "**8 dias** sucessivos; **12** com mais de 5 acusados"
+      ],
+      [
+       "Sustentação (art. 433)",
+       "**3 h** + **3 h**; réplica e tréplica **1 h**; assistente: **metade**"
+      ],
+      [
+       "Votação (art. 435)",
+       "Togado, militares do **mais moderno** ao mais antigo, presidente"
+      ],
+      [
+       "Art. 437",
+       "Definição mais grave (se proposta pelo MP); **condena** mesmo com pedido de absolvição"
+      ],
+      [
+       "Sentença",
+       "Redigida pelo **togado**, ainda que vencido; lida em até **8 dias**"
+      ],
+      [
+       "Lei 9.099/1995",
+       "**Não** se aplica (art. 90-A)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Instrução: **50** preso, **90** solto.",
+      "Defesa: **3** testemunhas por acusado.",
+      "Alegações: **8 dias**.",
+      "Sustentação: **3 h**; réplica: **1 h**.",
+      "Vota primeiro o **togado**.",
+      "Militares: do **mais moderno** ao mais antigo.",
+      "Conselho **pode condenar** contra o MP.",
+      "Sem **Lei 9.099**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PROCESSO ORDINÁRIO",
+  "rootSub": "CPPM, arts. 384 a 450",
+  "left": [
+   {
+    "label": "Instrução",
+    "items": [
+     "Réu preso primeiro",
+     "Preso: 50 dias",
+     "Solto: 90 dias"
+    ]
+   },
+   {
+    "label": "Início",
+    "items": [
+     "Recebe a denúncia",
+     "Sorteia o Conselho",
+     "Cita o acusado"
+    ]
+   },
+   {
+    "label": "Conselhos",
+    "items": [
+     "Especial: oficiais",
+     "Permanente: praças",
+     "4 militares + togado"
+    ]
+   },
+   {
+    "label": "Prova",
+    "items": [
+     "Acusação: 6",
+     "Defesa: 3 por réu",
+     "Interrogatório: fim"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Alegações",
+    "items": [
+     "8 dias sucessivos",
+     "Mais de 5 réus: 12",
+     "Depois: julgamento"
+    ]
+   },
+   {
+    "label": "Sessão",
+    "items": [
+     "3 h para cada parte",
+     "Réplica: 1 hora",
+     "Assistente: metade"
+    ]
+   },
+   {
+    "label": "Votação",
+    "items": [
+     "Togado primeiro",
+     "Mais moderno a seguir",
+     "Presidente por último"
+    ]
+   },
+   {
+    "label": "Sentença",
+    "items": [
+     "Condena contra o MP",
+     "Togado redige",
+     "Leitura em 8 dias"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A instrução criminal com réu solto deve terminar em noventa dias, contados do recebimento da denúncia.",
+    "comment": "**Certo.** Art. 390.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As alegações escritas têm prazo de quinze dias para cada parte.",
+    "comment": "**Errado.** Oito dias, sucessivos (art. 428).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na sustentação oral, a réplica e a tréplica têm uma hora cada.",
+    "comment": "**Certo.** Art. 433, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Na votação do Conselho de Justiça, os juízes militares votam do mais antigo para o mais moderno.",
+    "comment": "**Errado.** Votam por ordem inversa de hierarquia (art. 435).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O Conselho de Justiça pode condenar o acusado ainda que o Ministério Público tenha opinado pela absolvição.",
+    "comment": "**Certo.** Art. 437, *b*.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "Estando o acusado solto, a instrução criminal deverá terminar em",
+    "options": [
+     "30 dias.",
+     "50 dias.",
+     "60 dias.",
+     "90 dias.",
+     "180 dias."
+    ],
+    "comment": "**Gabarito: D.** Art. 390.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "O processo ordinário inicia-se",
+    "options": [
+     "com o recebimento da denúncia.",
+     "com a instauração do IPM.",
+     "com a prisão do acusado.",
+     "com o interrogatório.",
+     "com a sessão de julgamento."
+    ],
+    "comment": "**Gabarito: A.** Art. 396.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "Na sessão de julgamento, a réplica e a tréplica têm duração de",
+    "options": [
+     "30 minutos.",
+     "2 horas.",
+     "1 hora cada.",
+     "3 horas cada.",
+     "15 minutos."
+    ],
+    "comment": "**Gabarito: C.** Art. 433, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "A sentença, no processo ordinário, é redigida",
+    "options": [
+     "pelo presidente militar do Conselho.",
+     "pelo juiz militar mais moderno.",
+     "pelo MP.",
+     "pelo escrivão.",
+     "pelo juiz togado, ainda que vencido."
+    ],
+    "comment": "**Gabarito: E.** Art. 438.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "As exceções, no processo ordinário, podem ser opostas no prazo de",
+    "options": [
+     "24 horas após a citação.",
+     "48 horas após o interrogatório.",
+     "5 dias após a denúncia.",
+     "3 dias após a sentença.",
+     "10 dias após a instalação do Conselho."
+    ],
+    "comment": "**Gabarito: B.** Art. 407.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPPM, arts. 384 a 450; Lei 9.099/1995, art. 90-A.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

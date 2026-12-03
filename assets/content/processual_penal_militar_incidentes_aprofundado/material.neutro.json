@@ -1,0 +1,403 @@
+{
+ "id": "dppm-incidentes-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "PMPE26_TEN:questoes-prejudiciais-e-incidentes-no-cppm"
+ ],
+ "kind": "aprofundado",
+ "title": "Questões prejudiciais e incidentes",
+ "subtitle": "Direito Processual Penal Militar · Questões e processos incidentes",
+ "minutes": 90,
+ "pdf": "processual_penal_militar_incidentes_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Assunto curto e muito literal. A banca cobra a **diferença entre a prejudicial de estado civil** (suspensão **obrigatória**) e as **demais** (suspensão **facultativa**), o **rol de exceções** do CPPM (são **quatro**: não há exceção de ilegitimidade de parte), a **preferência da suspeição** e os efeitos do **incidente de insanidade mental**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Questões prejudiciais (arts. 122 a 127)"
+    },
+    {
+     "t": "p",
+     "text": "Prejudicial é a questão de **direito material** cuja solução **antecede** a decisão do mérito e dela depende a existência do crime (art. 122): por exemplo, a validade do casamento num crime que pressuponha a condição de cônjuge."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Regra"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Estado civil das pessoas** (art. 123)",
+       "Se a alegação for **séria e fundada**, o juiz colhe as provas **inadiáveis** e **suspende o processo** até que a questão seja decidida no **juízo cível** por sentença transitada em julgado. A suspensão é **obrigatória**"
+      ],
+      [
+       "**Demais questões** (art. 124)",
+       "O juiz **pode** suspender o processo se: já houver **ação civil proposta**; a questão for de **difícil solução**; e não envolver direito cuja prova a lei civil limite. A suspensão é **facultativa** e tem **prazo** fixado pelo juiz, prorrogável se a demora não for imputável à parte; vencido o prazo, o juiz criminal **retoma** o processo e decide a questão"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Quem decide** (art. 125): o juiz, antes de instalado o Conselho; o **Conselho de Justiça**, em 1ª instância; o **relator**, no tribunal; o **plenário**, se o julgamento já começou.",
+      "O julgador pode reconhecer a prejudicial **de ofício** (art. 127)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Exceções (art. 128)"
+    },
+    {
+     "t": "p",
+     "text": "Exceções são defesas **processuais** opostas para afastar o juiz, deslocar a causa ou impedir um segundo processo. O CPPM prevê **quatro**:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Exceção",
+      "Finalidade"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Suspeição ou impedimento**",
+       "Afastar o juiz parcial"
+      ],
+      [
+       "**Incompetência de juízo**",
+       "Levar a causa ao juízo competente"
+      ],
+      [
+       "**Litispendência**",
+       "Impedir dois processos simultâneos sobre o mesmo fato contra o mesmo acusado"
+      ],
+      [
+       "**Coisa julgada**",
+       "Impedir novo processo sobre fato já julgado definitivamente"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: o CPPM não tem exceção de ilegitimidade de parte",
+     "text": "O CPP comum lista cinco exceções (inclui a **ilegitimidade de parte**). O **CPPM** prevê só **quatro**: suspeição ou impedimento, incompetência, litispendência e coisa julgada. A ilegitimidade aparece no CPPM como causa de **rejeição da denúncia** e de **nulidade**."
+    },
+    {
+     "t": "note",
+     "text": "No processo ordinário, as exceções podem ser opostas em **48 horas** após o interrogatório (art. 407)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Suspeição e incompetência"
+    },
+    {
+     "t": "h3",
+     "text": "Suspeição ou impedimento (arts. 129 a 142)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A arguição de suspeição **precede** qualquer outra, **salvo** quando fundada em motivo **superveniente** (art. 129).",
+      "É feita por **petição** da parte, com as provas e o rol de até **duas testemunhas** (art. 131).",
+      "Se o juiz **não aceitar** a suspeição, responde em **3 dias** e os autos sobem ao **tribunal** (art. 133); julgada procedente, ficam **nulos** os atos do processo principal (art. 134).",
+      "Também podem ser arguidos suspeitos o **membro do MP**, os **peritos**, os **intérpretes** e os **serventuários**.",
+      "**Não se pode opor suspeição ao encarregado do IPM**, mas ele **deve declarar-se suspeito** quando ocorrer motivo legal (art. 142)."
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "Incompetência (arts. 143 a 147)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Oposta a exceção, a parte contrária se manifesta em **48 horas** (art. 144).",
+      "Se **rejeitada**, cabe recurso, em autos apartados, ao tribunal (art. 145); se **aceita**, os autos vão ao juízo competente.",
+      "O **MP** pode alegar a incompetência **antes de oferecer a denúncia** (art. 146).",
+      "O juiz pode declarar a incompetência **de ofício**, em qualquer fase do processo (art. 147)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Litispendência e coisa julgada"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Exceção",
+      "Regra"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Litispendência** (arts. 148 a 152)",
+       "Cada fato só pode ser objeto de **um** processo. Reconhecida a identidade, o segundo processo é extinto. Decide-se **de plano** e **sem recurso** (art. 152)"
+      ],
+      [
+       "**Coisa julgada** (arts. 153 a 155)",
+       "Havendo sentença definitiva sobre o mesmo fato, a nova denúncia é **arquivada**. Arguida pelo acusado e reconhecida, decide-se de plano, com **recurso de ofício**. Só alcança as **partes** do processo anterior (art. 155)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Insanidade mental e falsidade documental"
+    },
+    {
+     "t": "h3",
+     "text": "Incidente de insanidade mental (arts. 156 a 162)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Cabimento**",
+       "Havendo **dúvida** sobre a imputabilidade, o acusado é submetido a **perícia médica**; pode ocorrer já na fase do **inquérito**"
+      ],
+      [
+       "**Quem pede**",
+       "O juiz, **de ofício**, ou a requerimento do **MP**, do defensor, do curador, do **cônjuge**, ascendente, descendente ou irmão"
+      ],
+      [
+       "**Acusado preso**",
+       "É internado em **manicômio judiciário** ou estabelecimento adequado; o laudo sai em **45 dias**, prorrogáveis"
+      ],
+      [
+       "**Efeito**",
+       "A perícia **não suspende** diligências urgentes, mas suspende a prova que dependa da presença do acusado"
+      ],
+      [
+       "**Inimputável ao tempo do fato**",
+       "O processo **prossegue** com **curador**; pode levar à absolvição com **medida de segurança**"
+      ],
+      [
+       "**Doença superveniente**",
+       "Se a doença mental **sobrevier** ao crime, o processo fica **suspenso** até o restabelecimento (art. 161)"
+      ],
+      [
+       "**Forma**",
+       "Autos **apartados**, apensados ao processo principal após o laudo (art. 162)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Ponto-chave: insanidade ao tempo do fato x depois dele",
+     "text": "Doente **ao tempo do crime**: o processo **segue**, com curador (inimputabilidade, art. 160). Doença que **surge depois**: o processo **para** até a recuperação (art. 161)."
+    },
+    {
+     "t": "h3",
+     "text": "Incidente de falsidade (arts. 163 a 169)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Arguida a falsidade de documento, o juiz manda autuar a impugnação **em apartado**; a parte contrária responde em **48 horas**; abre-se prazo de **3 dias** para provas.",
+      "Reconhecida a falsidade por decisão irrecorrível, o juiz manda **desentranhar** o documento e remetê-lo, com os autos do incidente, ao **MP**.",
+      "A arguição feita por **procurador** exige **poderes especiais**, e o juiz pode instaurar o incidente **de ofício** (arts. 164 a 166).",
+      "A decisão do incidente **não faz coisa julgada** em prejuízo de processo penal ou civil posterior (art. 169)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Estado civil**: suspensão **obrigatória**; demais prejudiciais: **facultativa**, com prazo.",
+      "Exceções do CPPM: **quatro** (sem ilegitimidade de parte).",
+      "Suspeição **antes** de qualquer outra exceção.",
+      "Encarregado do IPM: **não** se opõe suspeição; ele **se declara** suspeito.",
+      "Litispendência: decisão **de plano e sem recurso**.",
+      "Insanidade **depois** do crime: processo **suspenso**; **ao tempo** do crime: segue com curador.",
+      "Laudo de insanidade: **45 dias**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Questão prejudicial sobre o estado civil das pessoas, quando séria e fundada, impõe a suspensão do processo penal militar.",
+    "comment": "**Certo.** Art. 123.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Nas questões prejudiciais que não versam sobre estado civil, a suspensão do processo é obrigatória e sem prazo.",
+    "comment": "**Errado.** É facultativa e tem prazo fixado pelo juiz (art. 124).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O julgador pode reconhecer de ofício a existência de questão prejudicial.",
+    "comment": "**Certo.** Art. 127.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O CPPM prevê a exceção de ilegitimidade de parte entre as exceções que podem ser opostas.",
+    "comment": "**Errado.** O art. 128 prevê suspeição ou impedimento, incompetência, litispendência e coisa julgada.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A arguição de suspeição precede qualquer outra exceção, salvo quando fundada em motivo superveniente.",
+    "comment": "**Certo.** Art. 129.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "As partes podem opor exceção de suspeição contra o encarregado do inquérito policial militar.",
+    "comment": "**Errado.** Não se pode opor suspeição ao encarregado; ele deve declarar-se suspeito (art. 142).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A incompetência do juízo pode ser declarada de ofício.",
+    "comment": "**Certo.** Art. 147.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A exceção de litispendência é decidida após a instrução, cabendo recurso em sentido estrito da decisão.",
+    "comment": "**Errado.** É decidida de plano e sem recurso (art. 152).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Havendo dúvida sobre a imputabilidade do acusado, ele será submetido a perícia médica.",
+    "comment": "**Certo.** Art. 156.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A decisão que reconhece a falsidade de documento faz coisa julgada em processo civil posterior.",
+    "comment": "**Errado.** Não faz coisa julgada em prejuízo de ulterior processo penal ou civil (art. 169).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Se a doença mental sobrevier à infração, o processo permanecerá suspenso até que o acusado se restabeleça.",
+    "comment": "**Certo.** Art. 161.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Constatada a inimputabilidade do acusado ao tempo do fato, o processo é suspenso até a recuperação da sanidade.",
+    "comment": "**Errado.** O processo prossegue com curador (art. 160); a suspensão é para a doença superveniente (art. 161).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Estando preso o acusado submetido a exame de sanidade, ele será internado em manicômio judiciário ou estabelecimento adequado.",
+    "comment": "**Certo.** Art. 157.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "O laudo do exame de sanidade mental deve ser apresentado em quinze dias improrrogáveis.",
+    "comment": "**Errado.** Em 45 dias, prorrogáveis (art. 157, § 1º).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "O incidente de insanidade mental é processado em autos apartados.",
+    "comment": "**Certo.** Art. 162.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "O cônjuge do acusado não tem legitimidade para requerer o exame de sanidade mental.",
+    "comment": "**Errado.** Cônjuge, ascendente, descendente e irmão podem requerer (art. 156, § 1º).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "A arguição de falsidade feita por procurador exige poderes especiais.",
+    "comment": "**Certo.** Arts. 164 a 166.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "Rejeitada a exceção de incompetência, o processo é imediatamente extinto.",
+    "comment": "**Errado.** Rejeitada, o processo segue e cabe recurso ao tribunal (art. 145).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A exceção de coisa julgada só alcança as partes do processo anterior.",
+    "comment": "**Certo.** Art. 155.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Julgada procedente a suspeição do juiz, os atos do processo principal permanecem válidos.",
+    "comment": "**Errado.** Ficam nulos (art. 134).",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CPPM, arts. 122 a 169 e 407.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

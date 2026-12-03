@@ -1,0 +1,480 @@
+{
+ "id": "dppm-justica-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "DPPM-03"
+ ],
+ "kind": "aprofundado",
+ "title": "Justiça Militar: aplicação do CPPM, foro e competência",
+ "subtitle": "Direito Processual Penal Militar · Jurisdição e competência",
+ "minutes": 110,
+ "pdf": "processual_penal_militar_justica_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Este é o assunto que organiza todos os outros: **quem julga** o crime militar. A banca cobra o **art. 6º do CPPM** (o Código vale na Justiça Militar estadual, salvo organização, recursos e execução), a **diferença entre a Justiça Militar da União e a dos Estados** (a estadual **nunca julga civil**), o **júri** nos crimes dolosos contra a vida de civil e as **súmulas** de competência do STJ."
+    },
+    {
+     "t": "h2",
+     "text": "1. O CPPM e sua aplicação"
+    },
+    {
+     "t": "p",
+     "text": "O **Código de Processo Penal Militar** (Decreto-Lei 1.002/1969) rege o processo dos crimes militares **em tempo de paz e de guerra** (art. 1º). Havendo divergência entre o Código e **tratado ou convenção** de que o Brasil seja signatário, prevalecem as normas internacionais (art. 1º, § 1º). Suas normas aplicam-se **subsidiariamente** aos processos regulados em leis especiais (art. 1º, § 2º)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "O que diz o CPPM"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Interpretação** (art. 2º)",
+       "Pelo **sentido literal**. Admite-se interpretação **extensiva ou restritiva** quando manifesto que a lei disse menos ou mais do que queria, mas **nunca** se ela **cercear a defesa**, alterar o curso normal do processo ou desfigurar os fundamentos da acusação"
+      ],
+      [
+       "**Casos omissos** (art. 3º)",
+       "Supridos, nesta ordem, pela **legislação de processo penal comum** (sem prejuízo da índole do processo militar), pela **jurisprudência**, pelos **usos e costumes militares**, pelos **princípios gerais de direito** e pela **analogia**"
+      ],
+      [
+       "**Lei no espaço** (art. 4º)",
+       "Em tempo de paz: em todo o território nacional e, fora dele, nos crimes contra as instituições militares ou a segurança nacional, **ainda que o agente tenha sido processado ou julgado pela justiça estrangeira**"
+      ],
+      [
+       "**Lei no tempo** (art. 5º)",
+       "Aplicação **imediata**, inclusive aos processos pendentes, **sem invalidar** os atos praticados sob a lei anterior (*tempus regit actum*)"
+      ],
+      [
+       "**Justiça Militar estadual** (art. 6º)",
+       "O CPPM rege os processos dos **policiais e bombeiros militares**, **salvo** quanto à **organização da Justiça**, aos **recursos** e à **execução da sentença**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Ponto-chave para o CFO: art. 6º",
+     "text": "O CPPM é o código de processo **também** da Justiça Militar dos Estados. O que fica de fora é a **organização judiciária** (definida pela Constituição e pela lei estadual), os **recursos** e a **execução** (que seguem a lei estadual e a Lei de Execução Penal). Onde o CPPM fala em **auditor**, leia **juiz de direito do juízo militar**; onde fala em **STM**, leia o **Tribunal de Justiça** (ou o **Tribunal de Justiça Militar**, em MG, SP e RS)."
+    },
+    {
+     "t": "h2",
+     "text": "2. A Justiça Militar na Constituição"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Justiça Militar da União",
+      "Justiça Militar dos Estados"
+     ],
+     "widths": [
+      0.2,
+      0.4,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Base**",
+       "CF, arts. 122 a 124",
+       "CF, art. 125, §§ 3º a 5º"
+      ],
+      [
+       "**Quem julga**",
+       "Militares das **Forças Armadas** e também **civis**",
+       "Somente **militares dos Estados** (PM e CBM); **nunca civis**"
+      ],
+      [
+       "**Competência**",
+       "Crimes militares definidos em lei",
+       "Crimes militares definidos em lei **e ações judiciais contra atos disciplinares militares**"
+      ],
+      [
+       "**1º grau**",
+       "Juiz federal da Justiça Militar e Conselhos de Justiça",
+       "**Juiz de direito** do juízo militar e **Conselhos de Justiça**"
+      ],
+      [
+       "**2º grau**",
+       "**Superior Tribunal Militar** (STM)",
+       "**Tribunal de Justiça** ou **TJM** (estados com efetivo militar **superior a 20 mil**)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A Justiça Militar estadual é **criada por lei estadual, mediante proposta do Tribunal de Justiça** (CF, art. 125, § 3º).",
+      "Cabe ao **tribunal competente** decidir sobre a **perda do posto e da patente dos oficiais** e da **graduação das praças** (art. 125, § 4º). Mas a **Súmula 673 do STF** admite a perda da graduação da praça em **procedimento administrativo**.",
+      "Pernambuco **não tem TJM**: o 2º grau da Justiça Militar estadual é o **TJPE** (só MG, SP e RS têm TJM)."
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "Quem julga no 1º grau estadual (CF, art. 125, § 5º)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Órgão",
+      "Julga"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Juiz de direito**, singularmente",
+       "Os **crimes militares cometidos contra civis** e as **ações judiciais contra atos disciplinares militares**"
+      ],
+      [
+       "**Conselho de Justiça**, sob a presidência do juiz de direito",
+       "Os **demais crimes militares**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Conselho Especial de Justiça**: julga **oficiais**; é formado **para cada processo**, com juízes militares de posto **superior** ao do acusado ou do mesmo posto e **mais antigos**.",
+      "**Conselho Permanente de Justiça**: julga **praças**; funciona por **três meses** (um trimestre).",
+      "Nos dois, o juiz togado se soma a **quatro juízes militares** (modelo da Lei 8.457/1992, reproduzido pelas leis estaduais)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Foro militar (arts. 82 a 84)"
+    },
+    {
+     "t": "p",
+     "text": "O foro militar é **especial**. Em tempo de paz, ele **não abrange os crimes dolosos contra a vida praticados contra civil** (art. 82, com a redação da Lei 9.299/1996). Nesses casos, a Justiça Militar **encaminha os autos do IPM à justiça comum** (art. 82, § 2º)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situação",
+      "Quem julga"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "PM mata **civil** dolosamente em serviço",
+       "**Tribunal do Júri** (CF, art. 125, § 4º)"
+      ],
+      [
+       "PM mata **outro militar** dolosamente, ambos em atividade",
+       "**Justiça Militar estadual**"
+      ],
+      [
+       "PM causa **lesão corporal** em civil durante o serviço",
+       "**Justiça Militar estadual** (juiz de direito, singularmente)"
+      ],
+      [
+       "**Civil** pratica crime contra instituição militar **estadual**",
+       "**Justiça comum estadual** (Súmula 53 do STJ)"
+      ],
+      [
+       "**Civil** pratica crime contra instituição militar **federal**",
+       "**Justiça Militar da União**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: Justiça Militar estadual e civis",
+     "text": "A Justiça Militar **estadual** só julga **militares dos Estados**. O civil que comete crime contra a PM ou o CBM é julgado pela **justiça comum estadual** (Súmula 53 do STJ). Já a Justiça Militar **da União** pode julgar civis."
+    },
+    {
+     "t": "note",
+     "text": "A Lei 13.491/2017 alterou o art. 9º do CPM: os crimes previstos na **legislação penal comum**, quando praticados nas situações do art. 9º, II, passaram a ser **crimes militares** (por extensão). O tema é aprofundado no material de Direito Penal Militar."
+    },
+    {
+     "t": "h2",
+     "text": "4. Competência (arts. 85 a 121)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Critério",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Lugar da infração** (art. 88)",
+       "Regra geral. Na **tentativa**, o lugar do **último ato de execução**"
+      ],
+      [
+       "**Residência ou domicílio**",
+       "Quando **não se conhece** o lugar da infração (art. 93)"
+      ],
+      [
+       "**Prevenção** (arts. 94 e 95)",
+       "Entre juízes igualmente competentes: o que primeiro praticar ato do processo. Usada em local incerto, crime **continuado** ou **permanente**, acusado sem residência certa"
+      ],
+      [
+       "**Sede do lugar de serviço** (art. 96)",
+       "Critério **especial** do militar em atividade: a unidade, navio ou órgão em que serve"
+      ],
+      [
+       "**Prerrogativa de posto ou função** (art. 108)",
+       "Regulada **estritamente** pelo Código"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "Conexão e continência"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A conexão e a continência impõem **unidade de processo** (art. 102), **salvo** no concurso entre a **jurisdição militar e a comum** e entre a jurisdição militar e a do **Juízo de Menores**. Por isso, crime militar e crime comum praticados no mesmo contexto são julgados **separadamente** (Súmula 90 do STJ).",
+      "No concurso entre jurisdição **especializada** e **cumulativa**, prevalece a **especializada**; entre categorias diversas, a de **maior grau** (art. 101).",
+      "O juiz pode **separar** processos (art. 105); a jurisdição prevalente pode **avocar** os processos separados, salvo se já houver sentença definitiva (art. 107)."
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "Desaforamento (arts. 109 e 110)"
+    },
+    {
+     "t": "p",
+     "text": "É o deslocamento do julgamento para outra circunscrição quando: o exigir o **interesse da ordem pública, da justiça ou da disciplina militar**; houver dúvida sobre a **segurança pessoal do acusado**; ou for **impossível constituir o Conselho de Justiça** (ou a dificuldade retardar demasiadamente o processo). Pedem o desaforamento os comandantes, o **Conselho de Justiça ou o juiz**, o **MP** e o **acusado**; o tribunal decide após ouvir o procurador-geral. Negado, o pedido pode ser **renovado** se surgir motivo superveniente."
+    },
+    {
+     "t": "h3",
+     "text": "Conflito de competência"
+    },
+    {
+     "t": "p",
+     "text": "O CPPM manda o **STM** julgar os conflitos entre seus órgãos (arts. 111 a 120) e o **STF**, os conflitos entre a Justiça Militar e a comum (art. 121). Pela **CF/1988**, porém, o **STJ** julga os conflitos entre juízes vinculados a **tribunais diversos** (art. 105, I, *d*). Entre um juiz militar estadual e um juiz comum do **mesmo Estado**, decide o **Tribunal de Justiça**."
+    },
+    {
+     "t": "h2",
+     "text": "5. Súmulas e jurisprudência"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Súmula",
+      "Enunciado (em síntese)"
+     ],
+     "widths": [
+      0.2,
+      0.8
+     ],
+     "rows": [
+      [
+       "**53 do STJ**",
+       "Compete à **justiça comum estadual** julgar **civil** acusado de crime contra instituições militares **estaduais**"
+      ],
+      [
+       "**78 do STJ**",
+       "Compete à **Justiça Militar** julgar **policial de corporação estadual**, ainda que o delito tenha sido praticado **em outra unidade da Federação**"
+      ],
+      [
+       "**90 do STJ**",
+       "Compete à Justiça Militar estadual o **crime militar** e à justiça comum o **crime comum** simultâneo"
+      ],
+      [
+       "**75 do STJ**",
+       "Compete à **justiça comum estadual** julgar o policial militar que promove ou facilita a fuga de preso de **estabelecimento penal**"
+      ],
+      [
+       "**673 do STF**",
+       "O art. 125, § 4º, da CF **não impede** a perda da graduação de militar mediante **procedimento administrativo**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Art. 6º**: CPPM na Justiça Militar estadual, **salvo** organização, recursos e execução.",
+      "**Civil** nunca é julgado pela Justiça Militar **estadual** (Súmula 53 do STJ).",
+      "**Doloso contra a vida de civil** por militar estadual: **júri**; o IPM é remetido à justiça comum.",
+      "**Juiz de direito singular**: crimes militares **contra civis** e ações contra **atos disciplinares**; **Conselho**: os demais.",
+      "**TJM** só onde o efetivo militar passa de **20 mil**.",
+      "**Crime militar + crime comum**: processos **separados** (art. 102 e Súmula 90 do STJ).",
+      "Na **tentativa**, competência do lugar do **último ato de execução**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O Código de Processo Penal Militar aplica-se tanto em tempo de paz quanto em tempo de guerra.",
+    "comment": "**Certo.** Art. 1º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Havendo divergência entre o CPPM e tratado internacional de que o Brasil seja signatário, prevalece o CPPM.",
+    "comment": "**Errado.** Prevalecem as normas do tratado (art. 1º, § 1º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A interpretação extensiva da lei processual penal militar não é admitida quando cercear a defesa pessoal do acusado.",
+    "comment": "**Certo.** Art. 2º, § 2º, *a*.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Nos casos omissos, o CPPM manda aplicar primeiro a analogia e, só na falta dela, a legislação de processo penal comum.",
+    "comment": "**Errado.** A ordem do art. 3º começa pela legislação processual comum e termina na analogia.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "As normas do CPPM aplicam-se aos processos pendentes, sem prejuízo da validade dos atos realizados sob a lei anterior.",
+    "comment": "**Certo.** Art. 5º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O CPPM não se aplica aos processos da Justiça Militar estadual, que seguem integralmente o Código de Processo Penal comum.",
+    "comment": "**Errado.** O CPPM se aplica, salvo quanto à organização da Justiça, aos recursos e à execução (art. 6º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A Justiça Militar estadual não tem competência para julgar civis.",
+    "comment": "**Certo.** CF, art. 125, § 4º, e Súmula 53 do STJ.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Em tempo de paz, o foro militar abrange os crimes dolosos contra a vida praticados por militar contra civil.",
+    "comment": "**Errado.** Não abrange (art. 82, com a redação da Lei 9.299/1996).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Na tentativa, a competência é determinada pelo lugar em que foi praticado o último ato de execução.",
+    "comment": "**Certo.** Art. 88.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A conexão entre crime militar e crime comum impõe a reunião dos processos na Justiça Militar.",
+    "comment": "**Errado.** A unidade de processo não se aplica no concurso entre a jurisdição militar e a comum (art. 102, *a*).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Compete ao juiz de direito do juízo militar processar e julgar, singularmente, os crimes militares cometidos contra civis.",
+    "comment": "**Certo.** CF, art. 125, § 5º.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Os crimes militares praticados por policial militar contra outro militar são julgados pelo juiz de direito singularmente.",
+    "comment": "**Errado.** Cabem ao Conselho de Justiça, sob a presidência do juiz de direito (CF, art. 125, § 5º).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "As ações judiciais contra atos disciplinares militares são da competência da Justiça Militar estadual.",
+    "comment": "**Certo.** CF, art. 125, § 4º.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Qualquer Estado pode criar Tribunal de Justiça Militar, independentemente do efetivo de sua polícia militar e de seu corpo de bombeiros.",
+    "comment": "**Errado.** O TJM só é possível nos Estados com efetivo militar superior a 20 mil integrantes (CF, art. 125, § 3º).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Compete à Justiça Militar estadual julgar policial militar que pratica crime militar em outra unidade da Federação.",
+    "comment": "**Certo.** Súmula 78 do STJ.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "O civil que pratica crime contra a administração militar estadual é julgado pela Justiça Militar estadual.",
+    "comment": "**Errado.** É julgado pela justiça comum estadual (Súmula 53 do STJ).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "A perda da graduação da praça pode decorrer de procedimento administrativo.",
+    "comment": "**Certo.** Súmula 673 do STF.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "O Conselho Permanente de Justiça é formado para cada processo e julga os oficiais.",
+    "comment": "**Errado.** Esse é o Conselho Especial; o Permanente julga praças e funciona por um trimestre.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "O pedido de desaforamento pode fundar-se na dúvida sobre a segurança pessoal do acusado.",
+    "comment": "**Certo.** Art. 109, *b*.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Negado o desaforamento, o pedido não pode ser renovado no mesmo processo.",
+    "comment": "**Errado.** Pode ser renovado se houver motivo superveniente (art. 110).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "CPPM (Decreto-Lei 1.002/1969), arts. 1º a 6º e 82 a 121; CF, arts. 105, 122 a 125; Lei 9.299/1996; Lei 8.457/1992; Súmulas 53, 75, 78 e 90 do STJ e 673 do STF.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "id": "dppm-incidentes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "PMPE26_TEN:questoes-prejudiciais-e-incidentes-no-cppm"
+ ],
+ "kind": "resumo",
+ "title": "Questões prejudiciais e incidentes",
+ "subtitle": "Direito Processual Penal Militar · Questões e processos incidentes",
+ "minutes": 20,
+ "pdf": "processual_penal_militar_incidentes.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Suspensão **obrigatória x facultativa** e o **rol de exceções**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Prejudicial de estado civil (art. 123)",
+       "Séria e fundada: suspensão **obrigatória** até o trânsito no cível"
+      ],
+      [
+       "Demais prejudiciais (art. 124)",
+       "Suspensão **facultativa**: ação civil já proposta, difícil solução; **prazo** do juiz"
+      ],
+      [
+       "De ofício (art. 127)",
+       "O julgador pode reconhecer a prejudicial **de ofício**"
+      ],
+      [
+       "Exceções (art. 128)",
+       "**Quatro**: suspeição ou impedimento, incompetência, litispendência, coisa julgada"
+      ],
+      [
+       "Suspeição (art. 129)",
+       "**Precede** as demais, salvo motivo superveniente; até **2 testemunhas**"
+      ],
+      [
+       "Encarregado do IPM (art. 142)",
+       "**Não** se lhe opõe suspeição; ele **se declara** suspeito"
+      ],
+      [
+       "Incompetência",
+       "Resposta em **48 h**; MP alega antes da denúncia; juiz declara **de ofício**"
+      ],
+      [
+       "Litispendência (art. 152)",
+       "Decisão **de plano e sem recurso**"
+      ],
+      [
+       "Coisa julgada (art. 155)",
+       "Só alcança as **partes**"
+      ],
+      [
+       "Insanidade (arts. 156 a 162)",
+       "Laudo em **45 dias**; autos apartados; preso vai a manicômio judiciário"
+      ],
+      [
+       "Insanidade x momento",
+       "Ao tempo do fato: **segue** com curador; superveniente: **suspende**"
+      ],
+      [
+       "Falsidade (arts. 163 a 169)",
+       "Apartado; **48 h** + **3 dias**; não faz coisa julgada em outro processo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Estado civil: suspensão **obrigatória**.",
+      "Outras prejudiciais: **pode** suspender, com prazo.",
+      "**Quatro** exceções; sem ilegitimidade.",
+      "Suspeição vem **primeiro**.",
+      "Encarregado do IPM: **declara-se** suspeito.",
+      "Litispendência: **sem recurso**.",
+      "Laudo de sanidade: **45 dias**.",
+      "Doença **depois** do crime: processo **para**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INCIDENTES",
+  "rootSub": "CPPM, arts. 122 a 169",
+  "left": [
+   {
+    "label": "Prejudicial civil",
+    "items": [
+     "Estado civil",
+     "Suspensão obrigatória",
+     "Até o trânsito cível"
+    ]
+   },
+   {
+    "label": "Outras prejudiciais",
+    "items": [
+     "Ação civil proposta",
+     "Suspensão facultativa",
+     "Prazo do juiz"
+    ]
+   },
+   {
+    "label": "Exceções",
+    "items": [
+     "Suspeição, impedimento",
+     "Incompetência",
+     "Litispendência",
+     "Coisa julgada"
+    ]
+   },
+   {
+    "label": "Suspeição",
+    "items": [
+     "Vem antes das outras",
+     "Até 2 testemunhas",
+     "IPM: declara-se"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Incompetência",
+    "items": [
+     "Resposta em 48 h",
+     "MP antes da denúncia",
+     "Juiz de ofício"
+    ]
+   },
+   {
+    "label": "Litispendência",
+    "items": [
+     "Um fato, um processo",
+     "Decisão de plano",
+     "Sem recurso"
+    ]
+   },
+   {
+    "label": "Insanidade",
+    "items": [
+     "Laudo em 45 dias",
+     "Ao tempo: curador",
+     "Depois: suspende"
+    ]
+   },
+   {
+    "label": "Falsidade",
+    "items": [
+     "Autos apartados",
+     "48 h e 3 dias",
+     "Não faz coisa julgada"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A prejudicial relativa ao estado civil das pessoas, séria e fundada, suspende obrigatoriamente o processo.",
+    "comment": "**Certo.** Art. 123."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Nas prejudiciais que não envolvem estado civil, o juiz é obrigado a suspender o processo por tempo indeterminado.",
+    "comment": "**Errado.** A suspensão é facultativa e tem prazo (art. 124)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A exceção de suspeição precede as demais, salvo se fundada em motivo superveniente.",
+    "comment": "**Certo.** Art. 129."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A ilegitimidade de parte é uma das exceções previstas no CPPM.",
+    "comment": "**Errado.** Não consta do art. 128."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O encarregado do IPM deve declarar-se suspeito quando ocorrer motivo legal.",
+    "comment": "**Certo.** Art. 142."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Cabe recurso da decisão que julga a exceção de litispendência.",
+    "comment": "**Errado.** É decidida de plano e sem recurso (art. 152)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O laudo do exame de sanidade mental do acusado preso deve ser apresentado em 45 dias, prazo que pode ser prorrogado.",
+    "comment": "**Certo.** Art. 157, § 1º."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Reconhecida a inimputabilidade ao tempo do fato, o processo fica suspenso até a cura.",
+    "comment": "**Errado.** Prossegue com curador (art. 160)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O incidente de falsidade é autuado em apartado.",
+    "comment": "**Certo.** Art. 163."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A coisa julgada alcança terceiros que não foram partes no processo anterior.",
+    "comment": "**Errado.** Só alcança as partes (art. 155)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CPPM, arts. 122 a 169.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

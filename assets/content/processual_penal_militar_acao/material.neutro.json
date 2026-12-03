@@ -1,0 +1,255 @@
+{
+ "id": "dppm-acao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "DPPM-02"
+ ],
+ "kind": "resumo",
+ "title": "Ação penal militar, sujeitos do processo e denúncia",
+ "subtitle": "Direito Processual Penal Militar · Ação penal",
+ "minutes": 25,
+ "pdf": "processual_penal_militar_acao.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Os **princípios** da ação, os **limites do assistente** e os **números** da denúncia."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Ação (art. 29)",
+       "**Pública**, por **denúncia** do MP; não há ação privada nem condicionada"
+      ],
+      [
+       "Obrigatoriedade (art. 30)",
+       "Prova do fato em tese criminoso + **indícios de autoria**: denúncia obrigatória"
+      ],
+      [
+       "Requisição (art. 31)",
+       "CPM, arts. **136 a 141** (segurança externa), agente militar"
+      ],
+      [
+       "Indisponibilidade (art. 32)",
+       "MP **não desiste** da ação nem do recurso; pode **opinar** pela absolvição"
+      ],
+      [
+       "Processo (art. 35)",
+       "Inicia com o **recebimento** da denúncia; efetiva-se com a **citação**"
+      ],
+      [
+       "Juiz impedido (art. 37)",
+       "Atos **inexistentes**"
+      ],
+      [
+       "Assistente (arts. 60 a 68)",
+       "Ofendido, representante ou sucessor; **não arrola** testemunhas; só recorre do **indeferimento**"
+      ],
+      [
+       "Defensor (art. 71)",
+       "Ninguém é processado **sem defensor**, nem o foragido"
+      ],
+      [
+       "Denúncia (art. 77)",
+       "Até **6 testemunhas**; rol dispensável se houver prova documental"
+      ],
+      [
+       "Rejeição (art. 78)",
+       "Sem requisitos (corrige em **3 dias**), fato atípico, punibilidade extinta, incompetência"
+      ],
+      [
+       "Prazo (art. 79)",
+       "Preso **5**, solto **15** dias; dobro, ou triplo se **solto**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Ação militar: **sempre pública**.",
+      "MP: **não desiste**, mas pode pedir absolvição.",
+      "Conselho pode **condenar** mesmo assim.",
+      "Assistente: **sem testemunhas**, sem recurso (salvo do indeferimento).",
+      "Denúncia: **6 testemunhas**.",
+      "Prazo: **5** preso, **15** solto.",
+      "Triplo: só com acusado **solto**.",
+      "Juiz impedido: ato **inexistente**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "AÇÃO PENAL MILITAR",
+  "rootSub": "CPPM, arts. 29 a 81",
+  "left": [
+   {
+    "label": "Ação",
+    "items": [
+     "Pública, pelo MP",
+     "Obrigatória",
+     "Indisponível"
+    ]
+   },
+   {
+    "label": "Requisição",
+    "items": [
+     "CPM, arts. 136 a 141",
+     "Segurança externa",
+     "Agente militar"
+    ]
+   },
+   {
+    "label": "Processo",
+    "items": [
+     "Começa: recebimento",
+     "Efetiva: citação",
+     "Fim: irrecorrível"
+    ]
+   },
+   {
+    "label": "Juiz",
+    "items": [
+     "Impedido: inexistente",
+     "Suspeito: recusável",
+     "Provocada: não vale"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Assistente",
+    "items": [
+     "Ofendido ou sucessor",
+     "Não arrola testemunha",
+     "Recorre só se negado"
+    ]
+   },
+   {
+    "label": "Defesa",
+    "items": [
+     "Sempre com defensor",
+     "Foragido também",
+     "Abandono: novo"
+    ]
+   },
+   {
+    "label": "Denúncia",
+    "items": [
+     "Até 6 testemunhas",
+     "Corrige em 3 dias",
+     "Rejeição: RESE"
+    ]
+   },
+   {
+    "label": "Prazos",
+    "items": [
+     "Preso: 5 dias",
+     "Solto: 15 dias",
+     "Triplo: só solto"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O Ministério Público pode opinar pela absolvição do acusado no processo penal militar.",
+    "comment": "**Certo.** Art. 54, parágrafo único."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Admite-se ação penal privada exclusiva nos crimes militares contra a honra.",
+    "comment": "**Errado.** A ação penal militar é pública (art. 29)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O processo penal militar inicia-se com o recebimento da denúncia.",
+    "comment": "**Certo.** Art. 35."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O assistente de acusação pode recorrer de qualquer decisão desfavorável à acusação.",
+    "comment": "**Errado.** Só do despacho que indefere a assistência (art. 65, § 1º)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A denúncia pode arrolar até seis testemunhas.",
+    "comment": "**Certo.** Art. 77, *h*."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Com o acusado solto, o prazo para oferecimento da denúncia é de cinco dias.",
+    "comment": "**Errado.** Quinze dias; cinco é o prazo com o acusado preso (art. 79)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O rol de testemunhas da denúncia pode ser dispensado se houver prova documental suficiente.",
+    "comment": "**Certo.** Art. 77, parágrafo único."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Oferecida a denúncia, o MP pode desistir da ação penal militar.",
+    "comment": "**Errado.** É vedado (art. 32)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O acusado foragido não pode ser julgado sem defensor.",
+    "comment": "**Certo.** Art. 71."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Os atos praticados por juiz impedido são apenas anuláveis.",
+    "comment": "**Errado.** São inexistentes (art. 37, parágrafo único)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CPPM, arts. 29 a 81.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

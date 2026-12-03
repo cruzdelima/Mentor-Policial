@@ -1,0 +1,597 @@
+{
+ "id": "dppm-prisao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPPM",
+ "topicIds": [
+  "DPPM-04"
+ ],
+ "kind": "aprofundado",
+ "title": "Medidas preventivas e assecuratórias: prisões e menagem",
+ "subtitle": "Direito Processual Penal Militar · Medidas preventivas",
+ "minutes": 120,
+ "pdf": "processual_penal_militar_prisao_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É o assunto com **mais números** de Processual Penal Militar. A banca cobra a **nota de culpa em 24 horas**, os **fundamentos da preventiva** (inclusive a **hierarquia e disciplina**), a **menagem** (pena máxima de **até 4 anos**, **não** para reincidente, cessa com a sentença condenatória) e as diferenças em relação ao CPP comum: no CPPM **não há fiança**, e cabe recurso em sentido estrito **da decisão que decreta** a preventiva."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Processual Penal Militar, o AOCP cobra a **letra do CPPM**: **prazos** (IPM em 20 e 40 dias, denúncia em 5 e 15, recursos em 3 e 5), **quem pode** praticar cada ato (encarregado, juiz, Conselho, MP), os requisitos da **menagem** e da **preventiva** e a **competência** da Justiça Militar estadual (CF, art. 125). As alternativas erradas trocam **um número** ou **uma autoridade**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Busca e apreensão (arts. 170 a 198)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**Espécies** (art. 170)",
+       "**Domiciliar** ou **pessoal**"
+      ],
+      [
+       "**Horário** (art. 175)",
+       "A busca domiciliar é feita **de dia**; à noite, só com **consentimento** do morador"
+      ],
+      [
+       "**Quem ordena** (art. 176)",
+       "O CPPM permite que o juiz **ou a autoridade de polícia judiciária militar** a determine. Pela **CF (art. 5º, XI)**, porém, a busca domiciliar sem consentimento exige **ordem judicial** (salvo flagrante, desastre ou socorro)"
+      ],
+      [
+       "**Mandado** (art. 177)",
+       "Exigido, **salvo** se a busca for feita pessoalmente pelo juiz ou pela autoridade que preside o inquérito"
+      ],
+      [
+       "**Busca pessoal sem mandado** (art. 182)",
+       "No ato da **captura**, quando houver **fundada suspeita** de que a pessoa oculta arma ou objeto do crime, entre outras hipóteses"
+      ],
+      [
+       "**Busca em mulher** (art. 183)",
+       "Feita por **outra mulher**, se não importar retardamento ou prejuízo da diligência"
+      ],
+      [
+       "**Apreensão de cartas** (art. 185, § 1º)",
+       "Só havendo **fundadas razões** de que o conhecimento do conteúdo é útil à prova"
+      ],
+      [
+       "**Documento com o defensor** (art. 185, § 2º)",
+       "**Não** se apreende documento em poder do defensor, **salvo** se for **corpo de delito**"
+      ],
+      [
+       "**Coisas não reclamadas** (art. 198)",
+       "**90 dias** após o trânsito em julgado, vão a **leilão**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: busca domiciliar ordenada pela autoridade militar",
+     "text": "A letra do CPPM (art. 176) permite. A Constituição, não: a **inviolabilidade do domicílio** só cede, sem consentimento, por **flagrante delito**, **desastre**, **socorro** ou, **durante o dia**, por **determinação judicial**. Em questão que cite a CF, a busca domiciliar exige **ordem do juiz**."
+    },
+    {
+     "t": "h2",
+     "text": "2. Medidas que recaem sobre coisas (arts. 199 a 219)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Medida",
+      "Objeto e requisitos"
+     ],
+     "widths": [
+      0.2,
+      0.8
+     ],
+     "rows": [
+      [
+       "**Sequestro**",
+       "Bens **adquiridos com os proventos** do crime, havendo **indícios veementes** da proveniência ilícita. Ordenado de ofício ou a pedido do MP. É **levantado** se a ação penal não for promovida em **60 dias** (art. 204)"
+      ],
+      [
+       "**Hipoteca legal**",
+       "Recai sobre **imóveis do acusado** para garantir a **reparação do dano** ao patrimônio sob administração militar. Exige **certeza da infração** e **indícios suficientes** de autoria (art. 207)"
+      ],
+      [
+       "**Arresto**",
+       "Medida **preparatória** da hipoteca; recai de preferência sobre imóveis. É **revogado** se a hipoteca não for requerida em **15 dias** (art. 215, § 1º). Não alcança bens **impenhoráveis**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Prisão provisória e prisão em flagrante"
+    },
+    {
+     "t": "p",
+     "text": "**Prisão provisória** é a que ocorre **antes da condenação definitiva** (art. 220). Ninguém é preso senão em **flagrante** ou por **ordem escrita** da autoridade competente (art. 221). A CF admite a prisão sem flagrante e sem ordem judicial apenas na **transgressão militar** e no **crime propriamente militar** (art. 5º, LXI), e toda prisão deve ser comunicada **imediatamente** ao juiz (art. 5º, LXII)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra geral",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Hierarquia** (art. 223)",
+       "Militar só é preso por militar de posto ou graduação **superior** ou, se igual, **mais antigo**"
+      ],
+      [
+       "**Mandado** (art. 226)",
+       "Pode ser cumprido a **qualquer hora**, respeitada a inviolabilidade do domicílio"
+      ],
+      [
+       "**Força e algemas** (art. 234)",
+       "Força só quando **indispensável** (resistência ou fuga); algemas **evitadas** e, hoje, só nos casos da **Súmula Vinculante 11** (resistência, fundado receio de fuga ou perigo), com justificativa **por escrito**"
+      ],
+      [
+       "**Separação** (art. 239)",
+       "Presos provisórios ficam **separados** dos condenados"
+      ],
+      [
+       "**Prisão especial** (art. 242)",
+       "Para oficiais, magistrados, diplomados em curso superior e outros, **até** a condenação irrecorrível"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "Prisão em flagrante (arts. 243 a 253)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**Quem prende** (art. 243)",
+       "**Qualquer pessoa pode** e os **militares devem** prender quem for **insubmisso**, **desertor** ou estiver em **flagrante**"
+      ],
+      [
+       "**Hipóteses** (art. 244)",
+       "Está **cometendo** o crime; **acaba** de cometê-lo; é **perseguido logo após**; ou é **encontrado logo depois** com instrumentos, objetos ou papéis que façam presumir a autoria. Nos crimes **permanentes**, o flagrante dura enquanto não cessar a permanência"
+      ],
+      [
+       "**Auto** (art. 245)",
+       "Lavrado pelo **comandante**, pelo **oficial de dia** ou autoridade correspondente: ouve o **condutor**, as **testemunhas** e **interroga** o preso. Sem testemunhas do fato, assinam ao menos **duas pessoas** que presenciaram a apresentação do preso"
+      ],
+      [
+       "**Nota de culpa** (art. 247)",
+       "Entregue ao preso em **até 24 horas**, com o motivo da prisão e os nomes do condutor e das testemunhas"
+      ],
+      [
+       "**Relaxamento** (art. 247, § 2º)",
+       "A **autoridade militar ou judiciária** relaxa a prisão se verificar a **manifesta inexistência** de infração ou a **não participação** do conduzido"
+      ],
+      [
+       "**Remessa** (art. 251)",
+       "O auto é remetido **imediatamente** ao juiz"
+      ],
+      [
+       "**Liberdade provisória** (art. 253)",
+       "O juiz pode concedê-la se o auto mostrar que o agente agiu sob **excludente** de ilicitude ou de culpabilidade"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "A **audiência de custódia** (Resolução CNJ 213/2015) também se aplica à Justiça Militar: o preso em flagrante é apresentado ao juiz em até **24 horas**."
+    },
+    {
+     "t": "h2",
+     "text": "4. Prisão preventiva (arts. 254 a 261)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**Quem decreta** (art. 254)",
+       "O **juiz** ou o **Conselho de Justiça**, **de ofício**, a **requerimento do MP** ou por **representação do encarregado do IPM**, em qualquer fase do inquérito ou do processo; no tribunal, o **relator**"
+      ],
+      [
+       "**Pressupostos**",
+       "**Prova do fato** delituoso e **indícios suficientes de autoria**"
+      ],
+      [
+       "**Fundamentos** (art. 255)",
+       "Garantia da **ordem pública**; **conveniência da instrução**; **periculosidade** do indiciado ou acusado; **segurança da aplicação da lei penal militar**; e **exigência da manutenção da hierarquia e da disciplina** militares, quando ameaçadas pela liberdade do acusado"
+      ],
+      [
+       "**Desnecessidade** (art. 257)",
+       "Não se decreta quando, por sua profissão, condições de vida ou interesse no processo, o acusado não tender a **fugir** nem a perturbar a apuração"
+      ],
+      [
+       "**Vedação** (art. 258)",
+       "Não se decreta se as provas indicarem que o agente agiu sob **excludente** de ilicitude ou culpabilidade"
+      ],
+      [
+       "**Revogação** (art. 259)",
+       "Pode ser **revogada** se desaparecerem os motivos e **novamente decretada** se sobrevierem razões"
+      ],
+      [
+       "**Recurso**",
+       "Cabe **recurso em sentido estrito** da decisão que **decreta ou não** a preventiva, ou a revoga (art. 516, *h*)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Diferenças em relação ao CPP comum",
+     "text": "No CPPM: (1) a preventiva tem o fundamento próprio da **hierarquia e disciplina**; (2) **não há fiança**; (3) cabe RESE **também** da decisão que **decreta** a preventiva (no CPP, contra o decreto cabe *habeas corpus*); (4) o texto ainda admite a decretação **de ofício**, vedada no CPP comum desde a Lei 13.964/2019. Em prova de letra de lei, siga o CPPM."
+    },
+    {
+     "t": "p",
+     "text": "**Comparecimento espontâneo** (art. 262): quem se apresenta à autoridade tem suas declarações tomadas por termo, assinado por **duas testemunhas**, e remetidas ao juiz; isso não impede a preventiva, se cabível."
+    },
+    {
+     "t": "h2",
+     "text": "5. Menagem e liberdade provisória"
+    },
+    {
+     "t": "p",
+     "text": "**Menagem** é a prisão provisória **fora do cárcere**, sob compromisso, em lugar determinado."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**Quem concede** (art. 263)",
+       "O **juiz**, nos crimes cujo **máximo** da pena privativa de liberdade **não exceda 4 anos**, atendendo à natureza do crime e aos antecedentes do acusado"
+      ],
+      [
+       "**Local para militar** (art. 264)",
+       "O lugar onde **residia** ao tempo do crime ou a **sede do juízo**; ou, conforme o posto, **quartel, navio, acampamento** ou órgão militar"
+      ],
+      [
+       "**Local para civil**",
+       "A **sede do juízo** ou lugar sujeito à administração militar"
+      ],
+      [
+       "**Oitiva**",
+       "O **MP** é ouvido previamente em **3 dias**; para menagem em local militar, ouve-se a autoridade responsável"
+      ],
+      [
+       "**Cassação** (art. 265)",
+       "Se o beneficiado **se retirar** do lugar ou **faltar** sem justa causa a ato judicial"
+      ],
+      [
+       "**Insubmisso** (art. 266)",
+       "Tem o **quartel por menagem**, **independentemente de decisão judicial**"
+      ],
+      [
+       "**Cessação** (art. 267)",
+       "Com a **sentença condenatória**, **ainda que não transitada** em julgado"
+      ],
+      [
+       "**Cômputo** (art. 268)",
+       "A menagem em **residência ou cidade não** é levada em conta no cumprimento da pena (a cumprida em quartel ou órgão militar, sim)"
+      ],
+      [
+       "**Reincidente** (art. 269)",
+       "**Não** recebe menagem"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: cessação e cômputo da menagem",
+     "text": "A menagem **cessa com a sentença condenatória**, mesmo **sem trânsito** em julgado. E só a menagem em **residência ou cidade** fica de fora do cômputo da pena."
+    },
+    {
+     "t": "h3",
+     "text": "Liberdade provisória (arts. 270 e 271)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Livra-se solto** quem praticou infração a que **não** se comina pena privativa de liberdade.",
+      "**Pode** livrar-se solto o acusado de crime **culposo** (salvo os contra a segurança externa) ou punido com **detenção não superior a 2 anos** (salvo exceções do próprio artigo).",
+      "Não há **fiança** no CPPM."
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "Medidas de segurança provisórias (arts. 272 a 276)"
+    },
+    {
+     "t": "p",
+     "text": "O juiz pode aplicar **provisoriamente** medida de segurança ao doente mental, ao ébrio habitual e ao toxicômano, entre outros. A decisão é **irrecorrível**, mas pode ser revogada ou modificada; a **perícia médica** continua obrigatória."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Monte uma tabela de **prazos** e revise antes da prova: IPM (20 preso, 40 + 20 solto), detenção (30 + 20), denúncia (5 e 15), nota de culpa (24 h), instrução (50 e 90), alegações (8), RESE (3), apelação e embargos (5).",
+      "Nas questões de **competência**, pergunte: o réu é **civil** (justiça comum) ou **militar estadual**? A vítima é **civil**? O crime é **doloso contra a vida** (júri)? Isso resolve a maioria das alternativas.",
+      "Desconfie de alternativas que trazem para o CPPM institutos do CPP comum que ele **não tem**: **fiança**, ação **privada**, exceção de **ilegitimidade de parte**, Lei 9.099/1995.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Qualquer pessoa pode** e o **militar deve** prender em flagrante, o desertor e o insubmisso.",
+      "**Nota de culpa**: **24 horas**; relaxamento também pela **autoridade militar**.",
+      "Preventiva: **hierarquia e disciplina** é fundamento; cabe **RESE** do decreto.",
+      "Menagem: pena máxima **até 4 anos**; **não** ao reincidente; **cessa** com a sentença condenatória.",
+      "Menagem em **residência ou cidade** não conta na pena.",
+      "**Sem fiança** no CPPM.",
+      "Busca domiciliar **à noite**: só com **consentimento**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A busca domiciliar deve ser realizada durante o dia, salvo consentimento do morador para a realização à noite.",
+    "comment": "**Certo.** Art. 175.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Documentos em poder do defensor do acusado podem ser livremente apreendidos, ainda que não constituam corpo de delito.",
+    "comment": "**Errado.** Não se apreendem, salvo se forem corpo de delito (art. 185, § 2º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O sequestro de bens será levantado se a ação penal não for promovida no prazo de sessenta dias.",
+    "comment": "**Certo.** Art. 204.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O arresto de imóvel permanece válido por tempo indeterminado, ainda que não requerida a hipoteca legal.",
+    "comment": "**Errado.** É revogado se a hipoteca não for requerida em 15 dias (art. 215, § 1º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Qualquer pessoa poderá, e os militares deverão, prender quem for encontrado em flagrante delito.",
+    "comment": "**Certo.** Art. 243.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "No CPPM, só se considera em flagrante quem está cometendo o crime, não havendo flagrante para quem é perseguido logo após.",
+    "comment": "**Errado.** O art. 244 também prevê o flagrante de quem acaba de cometer, é perseguido logo após ou encontrado logo depois.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A nota de culpa deve ser entregue ao preso em até vinte e quatro horas.",
+    "comment": "**Certo.** Art. 247.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Somente a autoridade judiciária pode relaxar a prisão em flagrante no processo penal militar.",
+    "comment": "**Errado.** A autoridade militar também relaxa, se verificar a manifesta inexistência de infração ou a não participação (art. 247, § 2º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A exigência da manutenção das normas de hierarquia e disciplina militares pode fundamentar a prisão preventiva.",
+    "comment": "**Certo.** Art. 255, *e*.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A menagem pode ser concedida nos crimes cuja pena máxima não exceda oito anos.",
+    "comment": "**Errado.** O limite é de 4 anos (art. 263).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "Segundo o CPPM, em relação à prisão em flagrante,",
+    "options": [
+     "somente os militares podem prender.",
+     "qualquer pessoa poderá e os militares deverão prender quem for insubmisso ou desertor, ou seja encontrado em flagrante delito.",
+     "somente a autoridade de polícia judiciária militar pode prender.",
+     "o civil é proibido de prender militar.",
+     "o militar só deve prender se estiver de serviço."
+    ],
+    "comment": "**Gabarito: B.** Art. 243.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "D",
+    "text": "A nota de culpa deverá ser entregue ao preso em flagrante no prazo de até",
+    "options": [
+     "6 horas.",
+     "12 horas.",
+     "48 horas.",
+     "24 horas.",
+     "72 horas."
+    ],
+    "comment": "**Gabarito: D.** Art. 247.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "Constitui fundamento próprio da prisão preventiva no CPPM, sem correspondente no CPP comum,",
+    "options": [
+     "a exigência da manutenção das normas ou princípios de hierarquia e disciplina militares.",
+     "a garantia da ordem pública.",
+     "a conveniência da instrução criminal.",
+     "a segurança da aplicação da lei penal.",
+     "a prova da existência do crime."
+    ],
+    "comment": "**Gabarito: A.** Art. 255, *e*.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "A prisão preventiva, no processo penal militar, pode ser decretada",
+    "options": [
+     "apenas pelo encarregado do IPM.",
+     "somente após o recebimento da denúncia.",
+     "apenas a requerimento do MP.",
+     "pelo comandante da unidade.",
+     "pelo juiz ou Conselho de Justiça, de ofício, a requerimento do MP ou mediante representação da autoridade encarregada do IPM."
+    ],
+    "comment": "**Gabarito: E.** Art. 254.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "A menagem poderá ser concedida pelo juiz nos crimes cujo máximo da pena privativa de liberdade não exceda",
+    "options": [
+     "2 anos.",
+     "3 anos.",
+     "4 anos.",
+     "6 anos.",
+     "8 anos."
+    ],
+    "comment": "**Gabarito: C.** Art. 263.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "Sobre a menagem, assinale a alternativa correta.",
+    "options": [
+     "Pode ser concedida ao reincidente.",
+     "Cessa com a sentença condenatória, ainda que não tenha passado em julgado.",
+     "É sempre computada no cumprimento da pena.",
+     "Não pode ser cassada.",
+     "Depende de fiança."
+    ],
+    "comment": "**Gabarito: B.** Arts. 265, 267, 268 e 269.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "D",
+    "text": "O insubmisso terá o quartel por menagem",
+    "options": [
+     "somente após decisão do Conselho de Justiça.",
+     "mediante fiança.",
+     "se for primário.",
+     "independentemente de decisão judicial.",
+     "apenas em tempo de guerra."
+    ],
+    "comment": "**Gabarito: D.** Art. 266.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "Da decisão que decretar, ou não, a prisão preventiva, ou revogá-la, cabe",
+    "options": [
+     "recurso em sentido estrito.",
+     "apelação.",
+     "embargos infringentes.",
+     "correição parcial, exclusivamente.",
+     "agravo de instrumento."
+    ],
+    "comment": "**Gabarito: A.** Art. 516, *h*.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "E",
+    "text": "A busca domiciliar, segundo o CPPM, será executada",
+    "options": [
+     "a qualquer hora, sem restrições.",
+     "somente à noite.",
+     "apenas com a presença do MP.",
+     "somente por civis.",
+     "de dia, salvo para acudir vítimas de crime ou desastre, e à noite apenas com consentimento expresso do morador."
+    ],
+    "comment": "**Gabarito: E.** Art. 175.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "C",
+    "text": "O arresto de bem imóvel será revogado se, no prazo de 15 dias, não for",
+    "options": [
+     "oferecida a denúncia.",
+     "concluído o IPM.",
+     "requerida a inscrição da hipoteca legal.",
+     "julgado o processo.",
+     "ouvido o acusado."
+    ],
+    "comment": "**Gabarito: C.** Art. 215, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPPM, arts. 170 a 276 e 516; CF, art. 5º, XI, LXI e LXII; Súmula Vinculante 11; Resolução CNJ 213/2015.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}
