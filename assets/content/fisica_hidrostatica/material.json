@@ -1,0 +1,246 @@
+{
+ "id": "fis-hidrostatica-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "FIS-06"
+ ],
+ "kind": "resumo",
+ "title": "Hidrostática",
+ "subtitle": "Física · Fluidos",
+ "minutes": 25,
+ "pdf": "fisica_hidrostatica.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Pressão no mergulho**, **prensa hidráulica** e **empuxo**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Fórmula ou regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Densidade**",
+       "**d = m/V**; água **1 g/cm³ = 1.000 kg/m³**"
+      ],
+      [
+       "**Pressão**",
+       "**p = F/A** (Pa = N/m²); 1 atm ≈ 10⁵ Pa ≈ 76 cmHg ≈ **10 m de água**"
+      ],
+      [
+       "**Stevin**",
+       "**p = p0 + d·g·h**; +1 atm a cada 10 m de água; não depende da forma do recipiente"
+      ],
+      [
+       "**Vasos comunicantes**",
+       "Mesmo líquido, mesma altura; tubo em U: **d1·h1 = d2·h2**"
+      ],
+      [
+       "**Absoluta x manométrica**",
+       "Absoluta = atmosférica + hidrostática"
+      ],
+      [
+       "**Pascal**",
+       "**F1/A1 = F2/A2**; **A1·x1 = A2·x2**; trabalho igual"
+      ],
+      [
+       "**Arquimedes**",
+       "**E = d fluido · V submerso · g**"
+      ],
+      [
+       "**Peso aparente**",
+       "**P - E**"
+      ],
+      [
+       "**Flutuação**",
+       "d corpo menor que d fluido; fração submersa = **d corpo / d fluido**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Menos área, **mais pressão**.",
+      "**10 m** de água = 1 atm.",
+      "Fundo: **só a altura**.",
+      "Absoluta = **atm + d·g·h**.",
+      "Prensa: **F/A igual**.",
+      "Êmbolo maior: **anda menos**.",
+      "Empuxo: **fluido deslocado**.",
+      "Fração submersa: **dc/df**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "HIDROSTÁTICA",
+  "rootSub": "Física · Fluidos",
+  "left": [
+   {
+    "label": "Densidade",
+    "items": [
+     "d = m/V",
+     "Água: 1 g/cm³",
+     "1.000 kg/m³"
+    ]
+   },
+   {
+    "label": "Pressão",
+    "items": [
+     "p = F/A",
+     "Pa = N/m²",
+     "1 atm = 10 m de água"
+    ]
+   },
+   {
+    "label": "Stevin",
+    "items": [
+     "p = p0 + dgh",
+     "Mesma horizontal",
+     "Forma não importa"
+    ]
+   },
+   {
+    "label": "Atmosfera",
+    "items": [
+     "Torricelli: 76 cmHg",
+     "Cai com a altitude",
+     "Absoluta x manométrica"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Pascal",
+    "items": [
+     "Transmite integral",
+     "F1/A1 = F2/A2",
+     "Maior anda menos"
+    ]
+   },
+   {
+    "label": "Aplicações",
+    "items": [
+     "Freio hidráulico",
+     "Macaco",
+     "Desencarcerador"
+    ]
+   },
+   {
+    "label": "Arquimedes",
+    "items": [
+     "E = d·V·g",
+     "Peso aparente",
+     "Fluido deslocado"
+    ]
+   },
+   {
+    "label": "Flutuação",
+    "items": [
+     "Menos denso flutua",
+     "Fração dc/df",
+     "Navio: densidade média"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Um corpo de 600 g e volume de 200 cm³ tem densidade de 3 g/cm³.",
+    "comment": "**Certo.** 600 / 200 = 3."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A pressão atmosférica aumenta com a altitude.",
+    "comment": "**Errado.** Diminui com a altitude."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A 30 m de profundidade em água doce, a pressão absoluta é de cerca de 4 atm.",
+    "comment": "**Certo.** 1 + 3 = 4 atm."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O princípio de Pascal permite obter, na prensa hidráulica, ganho de energia.",
+    "comment": "**Errado.** Ganha-se força; o trabalho é o mesmo."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Numa prensa com êmbolos de 5 cm² e 100 cm², 50 N no menor produzem 1.000 N no maior.",
+    "comment": "**Certo.** 50 × 100 / 5 = 1.000 N."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Quanto mais fundo um corpo totalmente submerso estiver, maior será o empuxo sobre ele.",
+    "comment": "**Errado.** Totalmente submerso, o volume deslocado é constante: o empuxo não muda."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Um corpo flutua no mar com menos volume submerso do que na água doce.",
+    "comment": "**Certo.** A água salgada é mais densa."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Um corpo de densidade igual à da água afunda até o fundo do recipiente.",
+    "comment": "**Errado.** Fica em equilíbrio em qualquer profundidade."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O freio hidráulico de um veículo funciona com base no princípio de Pascal.",
+    "comment": "**Certo.** Transmissão integral da pressão."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Uma bola de 0,5 kg que flutua em equilíbrio na água recebe empuxo de 10 N.",
+    "comment": "**Errado.** Flutuando, E = P = 5 N."
+   }
+  ]
+ },
+ "sources": [
+  "Hidrostática do ensino médio; g = 10 m/s².",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

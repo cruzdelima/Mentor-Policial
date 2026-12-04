@@ -1,0 +1,455 @@
+{
+ "id": "fis-termologia-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "FIS-07"
+ ],
+ "kind": "aprofundado",
+ "title": "Termologia e calorimetria",
+ "subtitle": "Física · Termologia",
+ "minutes": 100,
+ "pdf": "fisica_termologia_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É a física do **fogo**: por que a água apaga o incêndio (calor específico e calor latente altos), por que a fumaça sobe e o calor se espalha pelo teto (convecção), por que o calor atravessa uma parede (condução) e chega a um prédio vizinho sem contato (irradiação). As contas usam sempre **Q = m·c·ΔT**, **Q = m·L** e **soma dos calores igual a zero**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Física, o AOCP cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."
+    },
+    {
+     "t": "h2",
+     "text": "1. Temperatura e calor"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Temperatura** mede o grau de **agitação das partículas** de um corpo. **Calor** é **energia em trânsito**, que passa **espontaneamente** do corpo mais quente para o mais frio. Um corpo **tem** temperatura; ele **não tem** calor.",
+      "**Equilíbrio térmico**: corpos em contato trocam calor até atingir a **mesma temperatura** (lei zero da termodinâmica).",
+      "Unidades de calor: **caloria (cal)** e **joule (J)**; **1 cal ≈ 4,2 J**."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Conversão de escalas",
+     "text": "**TC/5 = (TF - 32)/9 = (TK - 273)/5**. Para **variações**: **ΔC/5 = ΔF/9** e **ΔK = ΔC**. Água ao nível do mar: funde a **0 °C = 32 °F = 273 K** e ferve a **100 °C = 212 °F = 373 K**. O **zero absoluto** é **0 K ≈ -273 °C**; não há temperatura negativa em kelvin."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Exemplo: 25 °C → TF = 25 × 9/5 + 32 = **77 °F**.",
+      "Exemplo: uma variação de **10 °C** corresponde a **18 °F** e a **10 K**.",
+      "As escalas Celsius e Fahrenheit coincidem em **-40**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Dilatação térmica"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Dilatação",
+      "Fórmula",
+      "Coeficiente"
+     ],
+     "widths": [
+      0.22,
+      0.4,
+      0.38
+     ],
+     "rows": [
+      [
+       "**Linear**",
+       "**ΔL = L0·α·ΔT**",
+       "α"
+      ],
+      [
+       "**Superficial**",
+       "**ΔA = A0·β·ΔT**",
+       "**β = 2α**"
+      ],
+      [
+       "**Volumétrica**",
+       "**ΔV = V0·γ·ΔT**",
+       "**γ = 3α**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Exemplo: trilho de aço de **10 m**, α = 1,2 × 10⁻⁵ /°C, aquecido **50 °C**: ΔL = 10 × 1,2 × 10⁻⁵ × 50 = 0,006 m = **6 mm**. Por isso pontes, viadutos e trilhos têm **juntas de dilatação**.",
+      "Uma chapa com **furo**: o furo **aumenta** junto com a chapa, como se fosse do mesmo material.",
+      "**Lâmina bimetálica**: dois metais de α diferentes curvam-se com o aquecimento; usada em **termostatos** e disjuntores térmicos.",
+      "**Líquidos**: o recipiente também dilata; o que se observa é a **dilatação aparente** (real menos a do frasco).",
+      "**Anomalia da água**: entre **0 °C e 4 °C**, a água **contrai** ao ser aquecida. Sua **densidade é máxima a 4 °C**; por isso lagos congelam **de cima para baixo**, e o gelo, menos denso, flutua."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Calor sensível e calor latente"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Efeito",
+      "Fórmula"
+     ],
+     "widths": [
+      0.22,
+      0.42,
+      0.36
+     ],
+     "rows": [
+      [
+       "**Sensível**",
+       "**Muda a temperatura**, sem mudar o estado",
+       "**Q = m·c·ΔT**"
+      ],
+      [
+       "**Latente**",
+       "**Muda o estado**, com temperatura **constante** (a pressão constante)",
+       "**Q = m·L**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Calor específico (c)**: calor para elevar **1 g** do material em **1 °C**. Água: **1 cal/g·°C**, valor alto: a água esquenta e esfria devagar e **absorve muito calor**.",
+      "**Capacidade térmica**: **C = m·c**, em cal/°C. 2 kg de água têm C = **2.000 cal/°C**.",
+      "**Calor latente**: fusão do gelo **80 cal/g**; vaporização da água **540 cal/g**.",
+      "Exemplo: fundir **100 g** de gelo a 0 °C exige 100 × 80 = **8.000 cal**."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Por que a água apaga o fogo",
+     "text": "Aquecer **10 kg** de água de 20 °C a 100 °C absorve 10.000 × 1 × 80 = **800 kcal**; vaporizá-la absorve mais 10.000 × 540 = **5.400 kcal**. A maior parte do calor retirado do incêndio vem da **vaporização**: por isso o jato **neblinado** (gotas pequenas, que evaporam rápido) resfria melhor o ambiente."
+    },
+    {
+     "t": "h2",
+     "text": "4. Trocas de calor"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Num **sistema isolado**, o calor cedido pelos corpos quentes é igual ao recebido pelos frios: **Q1 + Q2 + ... = 0** (cedido com sinal negativo).",
+      "Mistura de **mesma substância**, sem mudança de estado: a temperatura de equilíbrio é a **média ponderada pelas massas**.",
+      "Exemplo: **200 g** de água a **80 °C** + **300 g** a **20 °C**: Te = (200 × 80 + 300 × 20) / 500 = **44 °C**.",
+      "**Calorímetro** ideal não troca calor com o ambiente; se tiver capacidade térmica, ela entra na conta como mais um corpo."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Mudanças de estado e propagação do calor"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Fusão** (sólido → líquido) e **solidificação**; **vaporização** (líquido → gás), que pode ser **evaporação** (lenta, na superfície, a qualquer temperatura), **ebulição** (em todo o líquido, a temperatura definida) ou **calefação** (gotas sobre chapa muito quente); **condensação** ou liquefação; **sublimação** (sólido ↔ gás, como o gelo seco).",
+      "A **pressão** altera o ponto de ebulição: na **panela de pressão** a água ferve **acima** de 100 °C; em **grandes altitudes**, **abaixo** de 100 °C."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Processo",
+      "Como ocorre",
+      "Exemplos"
+     ],
+     "widths": [
+      0.18,
+      0.42,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Condução**",
+       "Partícula a partícula, **sem transporte de matéria**; principal nos **sólidos**",
+       "Metais são bons condutores; ar, lã, isopor e madeira são isolantes; calor atravessando uma parede"
+      ],
+      [
+       "**Convecção**",
+       "**Correntes** de fluido (líquido ou gás) por diferença de **densidade**: o quente sobe, o frio desce",
+       "Fumaça e gases quentes sobem e se acumulam no **teto**; congelador no alto da geladeira; brisas"
+      ],
+      [
+       "**Irradiação**",
+       "**Ondas eletromagnéticas** (infravermelho); **dispensa meio material**, ocorre no **vácuo**",
+       "Calor do Sol; incêndio que aquece prédio vizinho sem contato; superfícies **escuras** absorvem mais"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Garrafa térmica**: o **vácuo** entre as paredes reduz **condução e convecção**; as paredes **espelhadas** reduzem a **irradiação**.",
+      "Num incêndio em ambiente fechado, a convecção leva a fumaça quente ao **teto**; a camada quente irradia calor para baixo. Por isso a orientação é manter-se **abaixado**, perto do piso, onde o ar é mais frio e respirável."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Converta as unidades **antes** da conta (km/h ÷ 3,6; gramas em kg; cm em m) e escreva a fórmula; só então olhe as alternativas.",
+      "Confira a **ordem de grandeza** do resultado: um carro não freia em 2 m a 100 km/h, nem um passageiro de 70 kg pesa 70 N.",
+      "Nos itens conceituais, procure a palavra que estraga a alternativa: “sempre”, “nunca”, “depende da massa”, “se anulam”.",
+      "Sem desconto por erro: elimine as alternativas absurdas e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Calor é energia **em trânsito**; temperatura mede **agitação**.",
+      "**TC/5 = (TF - 32)/9 = (TK - 273)/5**; variação de 1 °C = 1,8 °F = 1 K.",
+      "**β = 2α**, **γ = 3α**; água mais densa a **4 °C**.",
+      "**Q = m·c·ΔT** e **Q = m·L**; na mudança de estado, temperatura constante.",
+      "**Mistura**: soma dos calores = 0.",
+      "**Condução** (sólidos), **convecção** (fluidos), **irradiação** (sem meio)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Calor é a energia térmica em trânsito entre corpos, motivada por uma diferença de temperatura entre eles.",
+    "comment": "**Certo.** Definição.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Temperatura e calor são grandezas sinônimas, ambas medidas em graus Celsius.",
+    "comment": "**Errado.** Temperatura mede agitação; calor é energia (cal, J).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A temperatura de 25 °C corresponde a 77 °F.",
+    "comment": "**Certo.** 25 × 9/5 + 32 = 77.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Uma variação de temperatura de 10 °C corresponde a uma variação de 10 °F.",
+    "comment": "**Errado.** ΔF = 1,8 × ΔC = 18 °F.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Durante a fusão do gelo, sob pressão constante, a temperatura do sistema permanece constante.",
+    "comment": "**Certo.** O calor é latente.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A propagação de calor por irradiação exige um meio material.",
+    "comment": "**Errado.** Ocorre inclusive no vácuo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A convecção ocorre em fluidos e se deve a diferenças de densidade entre porções aquecidas e frias.",
+    "comment": "**Certo.** Correntes de convecção.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A água atinge sua densidade máxima a 0 °C.",
+    "comment": "**Errado.** A densidade máxima ocorre a 4 °C.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Em locais de grande altitude, a água entra em ebulição a temperatura inferior a 100 °C.",
+    "comment": "**Certo.** Menor pressão atmosférica.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O coeficiente de dilatação volumétrica de um sólido é o dobro do coeficiente de dilatação linear.",
+    "comment": "**Errado.** γ = 3α; o dobro é o superficial.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "A",
+    "text": "A temperatura de 104 °F corresponde, na escala Celsius, a",
+    "options": [
+     "40 °C.",
+     "72 °C.",
+     "57,8 °C.",
+     "104 °C.",
+     "313 °C."
+    ],
+    "comment": "**Gabarito: A.** TC/5 = (104 - 32)/9 = 8 → TC = 40 °C. A alternativa B esquece de multiplicar por 5/9.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "B",
+    "text": "A temperatura de 27 °C corresponde, na escala Kelvin, a",
+    "options": [
+     "246 K.",
+     "300 K.",
+     "27 K.",
+     "80,6 K.",
+     "573 K."
+    ],
+    "comment": "**Gabarito: B.** TK = 27 + 273 = 300 K.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "C",
+    "text": "Uma barra metálica de 2 m, com coeficiente de dilatação linear de 2 × 10⁻⁵ °C⁻¹, é aquecida em 100 °C. Sua dilatação é de",
+    "options": [
+     "0,4 mm.",
+     "40 mm.",
+     "4 mm.",
+     "2 mm.",
+     "8 mm."
+    ],
+    "comment": "**Gabarito: C.** ΔL = 2 × 2 × 10⁻⁵ × 100 = 4 × 10⁻³ m = 4 mm.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "D",
+    "text": "A quantidade de calor necessária para aquecer 2 kg de água de 25 °C a 75 °C é de (c = 1 cal/g·°C)",
+    "options": [
+     "50 kcal.",
+     "150 kcal.",
+     "200 kcal.",
+     "100 kcal.",
+     "10 kcal."
+    ],
+    "comment": "**Gabarito: D.** Q = 2.000 × 1 × 50 = 100.000 cal = 100 kcal.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "E",
+    "text": "Para transformar 50 g de gelo a 0 °C em água a 20 °C, são necessárias (L fusão = 80 cal/g; c água = 1 cal/g·°C)",
+    "options": [
+     "4.000 cal.",
+     "1.000 cal.",
+     "3.000 cal.",
+     "4.020 cal.",
+     "5.000 cal."
+    ],
+    "comment": "**Gabarito: E.** Fusão: 50 × 80 = 4.000 cal; aquecimento: 50 × 1 × 20 = 1.000 cal. Total: 5.000 cal. A alternativa A esquece o aquecimento.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "Misturam-se 1 kg de água a 90 °C e 2 kg de água a 30 °C, sem perdas de calor. A temperatura de equilíbrio é de",
+    "options": [
+     "60 °C.",
+     "50 °C.",
+     "40 °C.",
+     "70 °C.",
+     "45 °C."
+    ],
+    "comment": "**Gabarito: B.** Te = (1 × 90 + 2 × 30) / 3 = 50 °C. A média simples (60 °C) ignora as massas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "Em um incêndio em ambiente fechado, a fumaça e os gases quentes sobem e se acumulam junto ao teto principalmente por",
+    "options": [
+     "condução.",
+     "irradiação.",
+     "convecção.",
+     "sublimação.",
+     "calefação."
+    ],
+    "comment": "**Gabarito: C.** Gases aquecidos ficam menos densos e sobem em correntes de convecção.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "D",
+    "text": "A água atinge sua densidade máxima, sob pressão normal, à temperatura de",
+    "options": [
+     "0 °C.",
+     "100 °C.",
+     "-4 °C.",
+     "4 °C.",
+     "32 °C."
+    ],
+    "comment": "**Gabarito: D.** Anomalia da água: densidade máxima a 4 °C.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "A",
+    "text": "Em uma garrafa térmica, o vácuo entre as paredes duplas tem a função de reduzir as perdas de calor por",
+    "options": [
+     "condução e convecção.",
+     "irradiação apenas.",
+     "convecção apenas.",
+     "irradiação e condução.",
+     "condução, convecção e irradiação."
+    ],
+    "comment": "**Gabarito: A.** Sem matéria, não há condução nem convecção; a irradiação é reduzida pelas paredes espelhadas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "E",
+    "text": "Um corpo recebe 600 cal e sua temperatura sobe 20 °C, sem mudança de estado. Sua capacidade térmica é de",
+    "options": [
+     "12.000 cal/°C.",
+     "620 cal/°C.",
+     "0,03 cal/°C.",
+     "580 cal/°C.",
+     "30 cal/°C."
+    ],
+    "comment": "**Gabarito: E.** C = Q/ΔT = 600 / 20 = 30 cal/°C.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Termologia e calorimetria do ensino médio.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

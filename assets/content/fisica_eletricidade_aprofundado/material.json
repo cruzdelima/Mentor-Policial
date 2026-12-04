@@ -1,0 +1,371 @@
+{
+ "id": "fis-eletricidade-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "FIS-08"
+ ],
+ "kind": "aprofundado",
+ "title": "Eletricidade básica",
+ "subtitle": "Física · Eletricidade",
+ "minutes": 100,
+ "pdf": "fisica_eletricidade_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Para o Bombeiro, a eletricidade é a física do **incêndio de origem elétrica** e do **choque**: curto-circuito, sobrecarga, efeito Joule, disjuntor. As contas mais cobradas usam **U = R·i**, **P = U·i** e **energia = P·Δt** (kWh), além das associações em **série** e **paralelo**. Na eletrostática, decore os processos de eletrização e a lei de Coulomb."
+    },
+    {
+     "t": "h2",
+     "text": "1. Eletrostática"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Carga elétrica** é quantizada: Q = n·e, com **e = 1,6 × 10⁻¹⁹ C** (carga elementar). Cargas de **mesmo sinal** se **repelem**; de sinais **opostos** se **atraem**. Em sistema isolado, a carga total se **conserva**.",
+      "**Condutores** (metais, água com sais, corpo humano) têm portadores livres; **isolantes** (borracha, vidro, plástico, ar seco) não.",
+      "Um corpo eletrizado **negativamente** tem **excesso de elétrons**; positivamente, **falta** de elétrons (prótons não se movem)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Eletrização",
+      "Como ocorre",
+      "Resultado"
+     ],
+     "widths": [
+      0.18,
+      0.46,
+      0.36
+     ],
+     "rows": [
+      [
+       "**Atrito**",
+       "Dois materiais diferentes friccionados",
+       "Cargas de **sinais opostos** e mesmo módulo"
+      ],
+      [
+       "**Contato**",
+       "Condutor carregado toca outro",
+       "Cargas de **mesmo sinal**; esferas iguais **dividem** a carga total"
+      ],
+      [
+       "**Indução**",
+       "Aproximação de um indutor, com ligação à terra",
+       "Induzido com carga de **sinal oposto** ao indutor"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Lei de Coulomb",
+     "text": "**F = k·|q1·q2| / d²**, com k = 9 × 10⁹ N·m²/C² no vácuo. A força é inversamente proporcional ao **quadrado** da distância: **dobrar** a distância reduz a força a **um quarto**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Exemplo: duas cargas de **2 × 10⁻⁶ C** a **3 m**: F = 9 × 10⁹ × 4 × 10⁻¹² / 9 = **4 × 10⁻³ N**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Corrente e tensão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Corrente elétrica**: fluxo ordenado de cargas, **i = Q/Δt**, em **ampère (A) = C/s**.",
+      "**Sentido convencional**: do polo **positivo** para o **negativo** (fora do gerador), **contrário** ao movimento real dos **elétrons** nos metais.",
+      "**Tensão (ddp)**: energia por unidade de carga entre dois pontos, em **volt (V)**. É a “pressão” que faz a corrente circular.",
+      "Exemplo: 30 C passando por um fio em 10 s: i = **3 A**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Resistência elétrica"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "1ª lei de Ohm",
+     "text": "Num resistor ôhmico: **U = R·i**. Resistência em **ohm (Ω)**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**2ª lei de Ohm**: **R = ρ·L/A**. Fio mais **longo**, mais resistência; fio mais **grosso** (maior área), **menos** resistência; ρ depende do material e da temperatura.",
+      "**Efeito Joule**: o resistor transforma energia elétrica em **térmica** (chuveiro, ferro de passar, fusível). Fiação **fina** para a corrente que transporta **aquece**: é a sobrecarga que provoca incêndios."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Potência e consumo"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Grandeza",
+      "Fórmula"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "**Potência elétrica**",
+       "**P = U·i = R·i² = U²/R** (watt)"
+      ],
+      [
+       "**Energia consumida**",
+       "**E = P·Δt**; em **kWh** (1 kWh = 3,6 × 10⁶ J)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Exemplo do **chuveiro**: 5.500 W em 220 V. Corrente: i = 5.500 / 220 = **25 A**. Resistência: R = U²/P = 48.400 / 5.500 = **8,8 Ω**.",
+      "Usado **30 min por dia** durante **30 dias**: E = 5,5 kW × 0,5 h × 30 = **82,5 kWh**.",
+      "Com a tensão fixa, **P = U²/R**: posição **inverno** (mais quente, mais potência) tem **menor** resistência; posição **verão**, **maior** resistência."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: chuveiro e resistência",
+     "text": "Muita gente pensa que “mais resistência esquenta mais”. Com tensão **constante**, é o contrário: menor R → maior corrente → maior potência (P = U²/R)."
+    },
+    {
+     "t": "h2",
+     "text": "5. Circuitos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Associação",
+      "O que é igual",
+      "Resistência equivalente"
+     ],
+     "widths": [
+      0.18,
+      0.36,
+      0.46
+     ],
+     "rows": [
+      [
+       "**Série**",
+       "A **corrente** em todos os resistores; a tensão se divide",
+       "**Req = R1 + R2 + ...** (maior que todas)"
+      ],
+      [
+       "**Paralelo**",
+       "A **tensão** em todos; a corrente se divide",
+       "**1/Req = 1/R1 + 1/R2 + ...** (menor que a menor); dois resistores: **R1·R2/(R1 + R2)**; n iguais: **R/n**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Exemplo: 4 Ω e 12 Ω em **paralelo**: Req = 48 / 16 = **3 Ω**; ligados a 12 V, corrente total = **4 A** (3 A no de 4 Ω e 1 A no de 12 Ω).",
+      "Exemplo: três resistores de 10 Ω em **série** ligados a 30 V: Req = 30 Ω; i = **1 A**; cada um recebe **10 V**.",
+      "A instalação **residencial** é em **paralelo**: todos os aparelhos recebem a mesma tensão e funcionam de forma **independente** (queimar uma lâmpada não apaga as outras). Quanto mais aparelhos ligados, **maior** a corrente total no circuito.",
+      "**Amperímetro**: ligado em **série**; ideal tem resistência **nula**. **Voltímetro**: ligado em **paralelo**; ideal tem resistência **infinita**.",
+      "**Gerador real**: **U = ε - r·i** (a ddp nos terminais cai com a corrente por causa da resistência interna r)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Segurança elétrica"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Curto-circuito**: ligação de resistência quase **nula** entre os polos; a corrente fica **muito alta** e o efeito Joule aquece os fios: é uma das principais causas de **incêndio elétrico**.",
+      "**Fusível** e **disjuntor** são ligados em **série** com o circuito que protegem e **interrompem** a corrente quando ela supera o valor nominal. Trocar o disjuntor por outro de corrente **maior** sem trocar a fiação **aumenta** o risco de incêndio.",
+      "**Dispositivo DR** (diferencial residual): desliga o circuito quando detecta **fuga de corrente** (por exemplo, pelo corpo de uma pessoa).",
+      "**Aterramento**: oferece caminho de **baixa resistência** para a terra, protegendo contra choques na carcaça de aparelhos.",
+      "**Choque**: o dano depende da **corrente** que atravessa o corpo, do seu **caminho** e do **tempo**; pele molhada reduz a resistência do corpo e aumenta a corrente.",
+      "**Incêndio em equipamento energizado** (classe C): primeiro **desenergizar**; **não** usar água nem espuma, que conduzem eletricidade; usar **CO₂** ou **pó químico**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "7. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Eletrização**: atrito, sinais opostos; contato, mesmo sinal; indução, sinal oposto ao indutor.",
+      "**Coulomb**: distância ao quadrado; dobrou d, força a 1/4.",
+      "**Ohm**: U = R·i; fio grosso tem menos resistência.",
+      "**Potência**: P = U·i = U²/R; consumo em **kWh**.",
+      "**Série** soma resistências e mantém a corrente; **paralelo** mantém a tensão e reduz a resistência.",
+      "**Proteção**: fusível e disjuntor em **série**; curto-circuito = R quase zero, corrente enorme."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A carga elétrica de qualquer corpo é um múltiplo inteiro da carga elementar.",
+    "comment": "**Certo.** Q = n·e: a carga é quantizada.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na eletrização por contato entre condutores, os corpos adquirem cargas de sinais opostos.",
+    "comment": "**Errado.** Ficam com cargas de mesmo sinal.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Se a distância entre duas cargas puntiformes for dobrada, a força elétrica entre elas ficará reduzida a um quarto.",
+    "comment": "**Certo.** F ∝ 1/d².",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O sentido convencional da corrente elétrica coincide com o sentido do movimento dos elétrons nos condutores metálicos.",
+    "comment": "**Errado.** É o sentido contrário.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Em uma associação em série, a corrente elétrica é a mesma em todos os resistores.",
+    "comment": "**Certo.** Série: mesma corrente.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Em uma associação em paralelo, a resistência equivalente é maior que a maior das resistências associadas.",
+    "comment": "**Errado.** É menor que a menor delas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O amperímetro ideal, ligado em série no circuito, tem resistência interna nula.",
+    "comment": "**Certo.** Para não alterar a corrente.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Um fio mais grosso, do mesmo material e comprimento de outro, tem resistência elétrica maior.",
+    "comment": "**Errado.** R = ρL/A: área maior, R menor.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O efeito Joule corresponde à transformação de energia elétrica em energia térmica em um condutor percorrido por corrente.",
+    "comment": "**Certo.** Definição.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O disjuntor deve ser ligado em paralelo com o circuito que protege.",
+    "comment": "**Errado.** Fusível e disjuntor ficam em série.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Um chuveiro de 5.500 W, ligado em 220 V, é percorrido por corrente de 25 A.",
+    "comment": "**Certo.** i = P/U = 25 A.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A resistência do chuveiro do item anterior é de 22 Ω.",
+    "comment": "**Errado.** R = U²/P = 48.400 / 5.500 = 8,8 Ω.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Usado 30 minutos por dia durante 30 dias, esse chuveiro consome 82,5 kWh.",
+    "comment": "**Certo.** 5,5 kW × 0,5 h × 30.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Ao mudar o chuveiro para a posição de menor aquecimento (verão), mantida a tensão, sua resistência elétrica diminui.",
+    "comment": "**Errado.** P = U²/R: menor potência exige resistência maior.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Dois resistores de 4 Ω e 12 Ω associados em paralelo têm resistência equivalente de 3 Ω.",
+    "comment": "**Certo.** 48 / 16 = 3 Ω.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Ligada a uma fonte de 12 V, a associação do item anterior é percorrida por corrente total de 1 A.",
+    "comment": "**Errado.** i = 12 / 3 = 4 A.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Nas residências, as lâmpadas são ligadas em paralelo, de modo que a queima de uma delas não apaga as demais.",
+    "comment": "**Certo.** Ramos independentes.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "No curto-circuito, a resistência do trecho é muito alta e a corrente elétrica é praticamente nula.",
+    "comment": "**Errado.** A resistência é quase nula e a corrente, muito alta.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Duas cargas de 2 × 10⁻⁶ C, no vácuo, separadas por 3 m, repelem-se com força de 4 × 10⁻³ N.",
+    "comment": "**Certo.** F = 9 × 10⁹ × 4 × 10⁻¹² / 9 = 4 × 10⁻³ N.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Três resistores de 10 Ω, associados em série e ligados a 30 V, são percorridos por corrente de 3 A.",
+    "comment": "**Errado.** Req = 30 Ω; i = 1 A.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "Eletrostática e eletrodinâmica do ensino médio.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

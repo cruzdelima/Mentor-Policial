@@ -1,0 +1,254 @@
+{
+ "id": "ger-etica-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "GER",
+ "topicIds": [
+  "GER-01"
+ ],
+ "kind": "resumo",
+ "title": "Ética e moral; ética no serviço público",
+ "subtitle": "Conhecimentos Gerais e Ética · Ética e cidadania",
+ "minutes": 30,
+ "pdf": "etica_servico_publico.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Conceitos de **ética e moral**, a **letra** dos decretos e os **números** da LAI e das comissões."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Ética x moral**",
+       "Ética: **reflexão**, universal; moral: **normas e costumes**, cultural e histórica"
+      ],
+      [
+       "**Moralidade**",
+       "CF, art. 37; dever do servidor (Lei 8.112, art. 116, IX)"
+      ],
+      [
+       "**Governança (9.203/2017)**",
+       "**Liderança, estratégia e controle**; princípios: capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas, transparência"
+      ],
+      [
+       "**Código de Ética (1.171/1994)**",
+       "Honesto x desonesto; **bem comum**; vida privada conta; **direito à verdade**; filas = dano moral; pena única: **censura**"
+      ],
+      [
+       "**Servidor (Código)**",
+       "Qualquer vínculo, inclusive **temporário** e **sem remuneração**"
+      ],
+      [
+       "**CEP (6.029/2007)**",
+       "**7** membros, designados pelo Presidente; **3 anos**, uma recondução; sem remuneração"
+      ],
+      [
+       "**Comissões dos órgãos**",
+       "**3 titulares + 3 suplentes**, quadro permanente, **3 anos**; denunciante sob reserva **se quiser**"
+      ],
+      [
+       "**Alta Administração**",
+       "Informações à CEP em **10 dias**; sanções: **advertência** (no cargo) e **censura ética** (fora)"
+      ],
+      [
+       "**LAI**",
+       "Sem exigir **motivo**; **20 + 10** dias; recurso em **10**, decisão em **5**; 25/15/5 anos; pessoais **100**"
+      ],
+      [
+       "**Conflito (12.813/2013)**",
+       "Independe de dano ou vantagem; quarentena de **6 meses**; consulta à **CEP** ou à **CGU**"
+      ],
+      [
+       "**Nepotismo**",
+       "Até o **3º grau** (inclui afinidade e cruzado); **primo é 4º grau**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Ética **reflete**; moral **prescreve**.",
+      "Governança: **liderança, estratégia, controle**.",
+      "Comissão aplica só **censura**.",
+      "CEP: **7** e **3 anos**.",
+      "Comissões: **3 + 3**.",
+      "LAI: **20 + 10** dias.",
+      "Quarentena: **6 meses**.",
+      "Nepotismo: **3º grau**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ÉTICA PÚBLICA",
+  "rootSub": "Ética e cidadania",
+  "left": [
+   {
+    "label": "Conceitos",
+    "items": [
+     "Ética: reflexão",
+     "Moral: costumes",
+     "Integridade"
+    ]
+   },
+   {
+    "label": "Governança",
+    "items": [
+     "Liderança",
+     "Estratégia",
+     "Controle"
+    ]
+   },
+   {
+    "label": "Código 1.171",
+    "items": [
+     "Bem comum",
+     "Direito à verdade",
+     "Pena: censura"
+    ]
+   },
+   {
+    "label": "Gestão da ética",
+    "items": [
+     "CEP: 7 membros",
+     "Comissões: 3 + 3",
+     "Mandato: 3 anos"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Alta Administração",
+    "items": [
+     "Informações em 10 dias",
+     "Presentes vedados",
+     "Advertência e censura"
+    ]
+   },
+   {
+    "label": "LAI",
+    "items": [
+     "Sem motivo",
+     "20 + 10 dias",
+     "25, 15 e 5 anos"
+    ]
+   },
+   {
+    "label": "Conflito",
+    "items": [
+     "Sem dano ou vantagem",
+     "Quarentena: 6 meses",
+     "CEP ou CGU"
+    ]
+   },
+   {
+    "label": "Nepotismo",
+    "items": [
+     "Até o 3º grau",
+     "Afinidade e cruzado",
+     "Primo: 4º grau"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A moral tem caráter prático e normativo, enquanto a ética tem caráter reflexivo e teórico.",
+    "comment": "**Certo.** Distinção clássica."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A Comissão de Ética do órgão pode aplicar a pena de demissão ao servidor que violar o Código de Ética.",
+    "comment": "**Errado.** Aplica apenas censura; demissão é penalidade disciplinar da Lei 8.112."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "As comissões de ética dos órgãos federais são compostas por três membros titulares e três suplentes, com mandatos de três anos.",
+    "comment": "**Certo.** Decreto 6.029/2007."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A autoridade da Alta Administração Federal que já deixou o cargo não pode mais ser sancionada pela CEP.",
+    "comment": "**Errado.** Pode receber censura ética."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na LAI, as informações pessoais têm acesso restrito por até cem anos.",
+    "comment": "**Certo.** Art. 31."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A informação classificada como ultrassecreta tem prazo máximo de restrição de quinze anos.",
+    "comment": "**Errado.** São 25 anos; 15 é a secreta."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Após deixar o cargo, o agente público não pode, a qualquer tempo, divulgar ou usar informação privilegiada obtida no exercício.",
+    "comment": "**Certo.** Lei 12.813, art. 6º, I."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A Súmula Vinculante 13 alcança parentes até o 4º grau.",
+    "comment": "**Errado.** Alcança até o 3º grau, inclusive."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O nepotismo cruzado, por designações recíprocas, também viola a Constituição.",
+    "comment": "**Certo.** SV 13."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Pelo Decreto 9.203/2017, os princípios da governança pública são apenas a legalidade e a eficiência.",
+    "comment": "**Errado.** São capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e transparência."
+   }
+  ]
+ },
+ "sources": [
+  "Decretos 1.171/1994, 6.029/2007, 7.203/2010, 7.724/2012 e 9.203/2017; Leis 12.527/2011 e 12.813/2013; SV 13.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

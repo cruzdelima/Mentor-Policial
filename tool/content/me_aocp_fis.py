@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Física · Bloco B no padrão Instituto AOCP (múltipla escolha, 5 alternativas). FIS-01, FIS-03, FIS-04 e FIS-05 (CFO CBMPE).
+"""Física · Bloco B no padrão Instituto AOCP (múltipla escolha, 5 alternativas). FIS-01, 03, 04, 05, 07 e 08 (CFO CBMPE).
 
 Formato: (gabarito, enunciado, [A, B, C, D, E], comentário). Questões inéditas, escritas para o Taticum. Adote g = 10 m/s²."""
 
@@ -231,4 +231,110 @@ ME['fis_momento_resumo'] = [
      ["a variação da quantidade de movimento.", "a quantidade de movimento inicial.", "a massa do motorista.",
       "a velocidade antes da colisão.", "a força média sobre o motorista."],
      "O ΔQ é o mesmo; o air bag aumenta o tempo de parada e reduz a força média."),
+]
+
+ME['fis_termologia_aprof'] = [
+    ('A', "A temperatura de 104 °F corresponde, na escala Celsius, a",
+     ["40 °C.", "72 °C.", "57,8 °C.", "104 °C.", "313 °C."],
+     "TC/5 = (104 - 32)/9 = 8 → TC = 40 °C. A alternativa B esquece de multiplicar por 5/9."),
+    ('B', "A temperatura de 27 °C corresponde, na escala Kelvin, a",
+     ["246 K.", "300 K.", "27 K.", "80,6 K.", "573 K."],
+     "TK = 27 + 273 = 300 K."),
+    ('C', "Uma barra metálica de 2 m, com coeficiente de dilatação linear de 2 × 10⁻⁵ °C⁻¹, é aquecida em 100 °C. Sua dilatação é de",
+     ["0,4 mm.", "40 mm.", "4 mm.", "2 mm.", "8 mm."],
+     "ΔL = 2 × 2 × 10⁻⁵ × 100 = 4 × 10⁻³ m = 4 mm."),
+    ('D', "A quantidade de calor necessária para aquecer 2 kg de água de 25 °C a 75 °C é de (c = 1 cal/g·°C)",
+     ["50 kcal.", "150 kcal.", "200 kcal.", "100 kcal.", "10 kcal."],
+     "Q = 2.000 × 1 × 50 = 100.000 cal = 100 kcal."),
+    ('E', "Para transformar 50 g de gelo a 0 °C em água a 20 °C, são necessárias (L fusão = 80 cal/g; c água = 1 cal/g·°C)",
+     ["4.000 cal.", "1.000 cal.", "3.000 cal.", "4.020 cal.", "5.000 cal."],
+     "Fusão: 50 × 80 = 4.000 cal; aquecimento: 50 × 1 × 20 = 1.000 cal. Total: 5.000 cal. A alternativa A esquece o aquecimento."),
+    ('B', "Misturam-se 1 kg de água a 90 °C e 2 kg de água a 30 °C, sem perdas de calor. A temperatura de equilíbrio é de",
+     ["60 °C.", "50 °C.", "40 °C.", "70 °C.", "45 °C."],
+     "Te = (1 × 90 + 2 × 30) / 3 = 50 °C. A média simples (60 °C) ignora as massas."),
+    ('C', "Em um incêndio em ambiente fechado, a fumaça e os gases quentes sobem e se acumulam junto ao teto principalmente por",
+     ["condução.", "irradiação.", "convecção.", "sublimação.", "calefação."],
+     "Gases aquecidos ficam menos densos e sobem em correntes de convecção."),
+    ('D', "A água atinge sua densidade máxima, sob pressão normal, à temperatura de",
+     ["0 °C.", "100 °C.", "-4 °C.", "4 °C.", "32 °C."],
+     "Anomalia da água: densidade máxima a 4 °C."),
+    ('A', "Em uma garrafa térmica, o vácuo entre as paredes duplas tem a função de reduzir as perdas de calor por",
+     ["condução e convecção.", "irradiação apenas.", "convecção apenas.", "irradiação e condução.", "condução, convecção e irradiação."],
+     "Sem matéria, não há condução nem convecção; a irradiação é reduzida pelas paredes espelhadas."),
+    ('E', "Um corpo recebe 600 cal e sua temperatura sobe 20 °C, sem mudança de estado. Sua capacidade térmica é de",
+     ["12.000 cal/°C.", "620 cal/°C.", "0,03 cal/°C.", "580 cal/°C.", "30 cal/°C."],
+     "C = Q/ΔT = 600 / 20 = 30 cal/°C."),
+]
+
+ME['fis_termologia_resumo'] = [
+    ('C', "A temperatura de 50 °C corresponde a",
+     ["82 °F.", "90 °F.", "122 °F.", "50 °F.", "323 °F."],
+     "TF = 50 × 9/5 + 32 = 122 °F."),
+    ('B', "Uma variação de temperatura de 30 °C corresponde, na escala Kelvin, a uma variação de",
+     ["303 K.", "30 K.", "54 K.", "243 K.", "86 K."],
+     "Nas variações, ΔK = ΔC. A alternativa A soma 273, o que só vale para temperaturas, não para variações."),
+    ('D', "A quantidade de calor para elevar em 10 °C a temperatura de 300 g de água é de",
+     ["300 cal.", "30 cal.", "30.000 cal.", "3.000 cal.", "310 cal."],
+     "Q = 300 × 1 × 10 = 3.000 cal."),
+    ('A', "A única forma de propagação do calor que ocorre no vácuo é a",
+     ["irradiação.", "condução.", "convecção.", "condução e a convecção.", "nenhuma: no vácuo o calor não se propaga."],
+     "A irradiação se dá por ondas eletromagnéticas e dispensa meio material."),
+    ('E', "Para vaporizar 10 g de água já a 100 °C, são necessárias (L vaporização = 540 cal/g)",
+     ["540 cal.", "800 cal.", "1.000 cal.", "54 cal.", "5.400 cal."],
+     "Q = m·L = 10 × 540 = 5.400 cal."),
+]
+
+ME['fis_eletricidade_aprof'] = [
+    ('B', "Uma carga de 120 C atravessa a seção de um fio em 1 minuto. A corrente elétrica média é de",
+     ["120 A.", "2 A.", "0,5 A.", "7.200 A.", "60 A."],
+     "i = Q/Δt = 120 / 60 = 2 A. A alternativa A não converte o tempo para segundos."),
+    ('C', "Um resistor de 50 Ω é ligado a uma tensão de 220 V. A corrente que o percorre é de",
+     ["11.000 A.", "0,23 A.", "4,4 A.", "270 A.", "44 A."],
+     "i = U/R = 220 / 50 = 4,4 A."),
+    ('D', "Um aparelho ligado em 110 V é percorrido por corrente de 5 A. Sua potência é de",
+     ["22 W.", "115 W.", "105 W.", "550 W.", "0,045 W."],
+     "P = U·i = 110 × 5 = 550 W."),
+    ('A', "Quatro lâmpadas de 15 W ficam acesas 5 horas por dia durante 30 dias. O consumo de energia é de",
+     ["9 kWh.", "2,25 kWh.", "0,3 kWh.", "90 kWh.", "9.000 kWh."],
+     "E = 60 W × 150 h = 9.000 Wh = 9 kWh. A alternativa E é o valor em Wh."),
+    ('E', "Três resistores de 2 Ω, 3 Ω e 5 Ω são associados em série e ligados a 20 V. A corrente no circuito é de",
+     ["10 A.", "1 A.", "4 A.", "0,5 A.", "2 A."],
+     "Req = 10 Ω; i = 20 / 10 = 2 A."),
+    ('B', "Dois resistores de 6 Ω e 3 Ω associados em paralelo têm resistência equivalente de",
+     ["9 Ω.", "2 Ω.", "4,5 Ω.", "0,5 Ω.", "18 Ω."],
+     "Req = 6 × 3 / (6 + 3) = 2 Ω. A alternativa A é a associação em série."),
+    ('C', "Duas cargas puntiformes se atraem com força F. Se a distância entre elas for triplicada, a nova força será",
+     ["3F.", "F/3.", "F/9.", "9F.", "F."],
+     "F é inversamente proporcional ao quadrado da distância: (1/3)² = 1/9."),
+    ('D', "Um bastão eletrizado negativamente é aproximado de uma esfera condutora neutra, que é ligada à terra. Desfaz-se a ligação à terra e, "
+     "depois, afasta-se o bastão. A esfera fica",
+     ["neutra.", "eletrizada negativamente.", "com metade da carga do bastão.", "eletrizada positivamente.", "alternando de sinal."],
+     "Na indução, elétrons da esfera escoam para a terra, repelidos pelo bastão; a esfera fica com carga de sinal oposto ao do indutor."),
+    ('A', "Um chuveiro com resistência de 11 Ω é ligado em 220 V. Sua potência é de",
+     ["4.400 W.", "2.420 W.", "20 W.", "2.200 W.", "242 W."],
+     "P = U²/R = 48.400 / 11 = 4.400 W."),
+    ('E', "Um circuito residencial de 127 V é protegido por um disjuntor de 20 A. A potência máxima que pode ser ligada simultaneamente nesse "
+     "circuito, sem desarmar o disjuntor, é de",
+     ["147 W.", "6,35 W.", "107 W.", "25.400 W.", "2.540 W."],
+     "P = U·i = 127 × 20 = 2.540 W."),
+]
+
+ME['fis_eletricidade_resumo'] = [
+    ('B', "Um condutor é percorrido por corrente de 3 A durante 20 s. A carga que atravessa sua seção nesse intervalo é de",
+     ["6,7 C.", "60 C.", "23 C.", "0,15 C.", "17 C."],
+     "Q = i·Δt = 3 × 20 = 60 C."),
+    ('C', "Um resistor submetido a 12 V é percorrido por corrente de 0,5 A. Sua resistência é de",
+     ["6 Ω.", "12,5 Ω.", "24 Ω.", "11,5 Ω.", "0,04 Ω."],
+     "R = U/i = 12 / 0,5 = 24 Ω."),
+    ('D', "Um ferro de passar de 1.000 W funciona durante 2 horas. A energia consumida é de",
+     ["2.000 kWh.", "0,5 kWh.", "1.002 kWh.", "2 kWh.", "500 kWh."],
+     "E = 1 kW × 2 h = 2 kWh."),
+    ('A', "Nas instalações elétricas residenciais, os aparelhos são ligados",
+     ["em paralelo, submetidos à mesma tensão.", "em série, percorridos pela mesma corrente.", "em série, submetidos à mesma tensão.",
+      "em paralelo, percorridos pela mesma corrente.", "obrigatoriamente em associação mista."],
+     "Em paralelo, cada aparelho recebe a tensão da rede e funciona de forma independente."),
+    ('E', "No curto-circuito, ocorre",
+     ["aumento da resistência e queda da corrente.", "corrente nula no trecho.", "tensão infinita nos terminais.", "potência nula dissipada.",
+      "resistência quase nula e corrente muito elevada."],
+     "A resistência do trecho fica quase nula, a corrente dispara e o efeito Joule aquece os condutores."),
 ]

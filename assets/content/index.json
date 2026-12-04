@@ -1,5 +1,5 @@
 {
- "version": "2026.12.5",
+ "version": "2026.12.6",
  "materials": [
   {
    "id": "lp-ortografia-02",
@@ -5349,6 +5349,154 @@
    "variants": [
     "neutro",
     "aocp"
+   ]
+  },
+  {
+   "id": "fis-hidrostatica-02",
+   "folder": "fisica_hidrostatica_aprofundado",
+   "title": "Hidrostática",
+   "subtitle": "Física · Fluidos",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-06"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "fis-hidrostatica-01",
+   "folder": "fisica_hidrostatica",
+   "title": "Hidrostática",
+   "subtitle": "Física · Fluidos",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-06"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "fis-termologia-02",
+   "folder": "fisica_termologia_aprofundado",
+   "title": "Termologia e calorimetria",
+   "subtitle": "Física · Termologia",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-07"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-termologia-01",
+   "folder": "fisica_termologia",
+   "title": "Termologia e calorimetria",
+   "subtitle": "Física · Termologia",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-07"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-eletricidade-02",
+   "folder": "fisica_eletricidade_aprofundado",
+   "title": "Eletricidade básica",
+   "subtitle": "Física · Eletricidade",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-08"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-eletricidade-01",
+   "folder": "fisica_eletricidade",
+   "title": "Eletricidade básica",
+   "subtitle": "Física · Eletricidade",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-08"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "ger-etica-02",
+   "folder": "etica_servico_publico_aprofundado",
+   "title": "Ética e moral; ética no serviço público",
+   "subtitle": "Conhecimentos Gerais e Ética · Ética e cidadania",
+   "subjectId": "GER",
+   "topicIds": [
+    "GER-01"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "ger-etica-01",
+   "folder": "etica_servico_publico",
+   "title": "Ética e moral; ética no serviço público",
+   "subtitle": "Conhecimentos Gerais e Ética · Ética e cidadania",
+   "subjectId": "GER",
+   "topicIds": [
+    "GER-01"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
    ]
   }
  ]

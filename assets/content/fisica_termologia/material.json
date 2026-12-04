@@ -1,0 +1,250 @@
+{
+ "id": "fis-termologia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "FIS-07"
+ ],
+ "kind": "resumo",
+ "title": "Termologia e calorimetria",
+ "subtitle": "Física · Termologia",
+ "minutes": 25,
+ "pdf": "fisica_termologia.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Escalas**, **dilatação**, contas de **calor** e os três modos de **propagação**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Fórmula ou regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Calor x temperatura**",
+       "Calor: energia **em trânsito**; temperatura: agitação das partículas"
+      ],
+      [
+       "**Escalas**",
+       "**TC/5 = (TF - 32)/9 = (TK - 273)/5**; ΔC = ΔK; ΔF = 1,8·ΔC"
+      ],
+      [
+       "**Dilatação**",
+       "**ΔL = L0·α·ΔT**; **β = 2α**; **γ = 3α**"
+      ],
+      [
+       "**Água**",
+       "Densidade máxima a **4 °C**; gelo flutua"
+      ],
+      [
+       "**Calor sensível**",
+       "**Q = m·c·ΔT**; água: c = 1 cal/g·°C"
+      ],
+      [
+       "**Calor latente**",
+       "**Q = m·L**; fusão 80 cal/g; vaporização **540 cal/g**"
+      ],
+      [
+       "**Capacidade térmica**",
+       "**C = m·c** (cal/°C)"
+      ],
+      [
+       "**Trocas**",
+       "Sistema isolado: **soma dos calores = 0**"
+      ],
+      [
+       "**Ebulição**",
+       "Panela de pressão: **acima** de 100 °C; altitude: **abaixo**"
+      ],
+      [
+       "**Propagação**",
+       "**Condução** (sólidos); **convecção** (fluidos); **irradiação** (sem meio)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Corpo **não tem** calor.",
+      "1 °C = **1,8 °F** = 1 K.",
+      "**γ = 3α**.",
+      "Água: **4 °C**.",
+      "Mudança de estado: **T constante**.",
+      "Vaporização: **540 cal/g**.",
+      "Fumaça sobe: **convecção**.",
+      "Vácuo: só **irradiação**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "TERMOLOGIA",
+  "rootSub": "Física · Calor",
+  "left": [
+   {
+    "label": "Conceitos",
+    "items": [
+     "Calor em trânsito",
+     "Temperatura: agitação",
+     "Equilíbrio térmico"
+    ]
+   },
+   {
+    "label": "Escalas",
+    "items": [
+     "0 °C = 32 °F",
+     "100 °C = 373 K",
+     "-40 °C = -40 °F"
+    ]
+   },
+   {
+    "label": "Dilatação",
+    "items": [
+     "Linear, área, volume",
+     "Área 2x, volume 3x",
+     "Juntas de dilatação"
+    ]
+   },
+   {
+    "label": "Água",
+    "items": [
+     "Densidade máx. 4 °C",
+     "Lago congela em cima",
+     "c = 1 cal/g·°C"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Sensível",
+    "items": [
+     "Q = m·c·ΔT",
+     "Muda temperatura",
+     "C = m·c"
+    ]
+   },
+   {
+    "label": "Latente",
+    "items": [
+     "Q = m·L",
+     "Fusão: 80 cal/g",
+     "Vapor: 540 cal/g"
+    ]
+   },
+   {
+    "label": "Trocas",
+    "items": [
+     "Soma dos Q = 0",
+     "Média ponderada",
+     "Calorímetro"
+    ]
+   },
+   {
+    "label": "Propagação",
+    "items": [
+     "Condução: sólidos",
+     "Convecção: fluidos",
+     "Irradiação: vácuo"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A temperatura de 100 °C corresponde a 373 K.",
+    "comment": "**Certo.** TK = TC + 273."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Um aumento de 20 K corresponde a um aumento de 36 °C.",
+    "comment": "**Errado.** ΔC = ΔK = 20 °C (36 seria em °F)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Para aquecer 500 g de água de 20 °C a 70 °C, são necessárias 25.000 cal.",
+    "comment": "**Certo.** 500 × 1 × 50."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Durante a ebulição da água, sob pressão constante, a temperatura continua subindo.",
+    "comment": "**Errado.** Permanece constante."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na panela de pressão, a água ferve a temperatura superior a 100 °C.",
+    "comment": "**Certo.** Maior pressão, maior ponto de ebulição."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A condução de calor envolve transporte de matéria de uma região para outra.",
+    "comment": "**Errado.** A convecção é que transporta matéria."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O gelo flutua na água porque é menos denso que ela.",
+    "comment": "**Certo.** Anomalia da água."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O coeficiente de dilatação superficial é o triplo do linear.",
+    "comment": "**Errado.** β = 2α."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Vaporizar 2 kg de água a 100 °C exige 1.080 kcal.",
+    "comment": "**Certo.** 2.000 × 540 = 1.080.000 cal."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O calor do Sol chega à Terra principalmente por convecção.",
+    "comment": "**Errado.** Chega por irradiação, através do vácuo."
+   }
+  ]
+ },
+ "sources": [
+  "Termologia e calorimetria do ensino médio.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

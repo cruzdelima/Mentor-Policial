@@ -1,0 +1,302 @@
+{
+ "id": "fis-termologia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "FIS-07"
+ ],
+ "kind": "resumo",
+ "title": "Termologia e calorimetria",
+ "subtitle": "Física · Termologia",
+ "minutes": 25,
+ "pdf": "fisica_termologia.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Escalas**, **dilatação**, contas de **calor** e os três modos de **propagação**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Física, o AOCP cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Fórmula ou regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Calor x temperatura**",
+       "Calor: energia **em trânsito**; temperatura: agitação das partículas"
+      ],
+      [
+       "**Escalas**",
+       "**TC/5 = (TF - 32)/9 = (TK - 273)/5**; ΔC = ΔK; ΔF = 1,8·ΔC"
+      ],
+      [
+       "**Dilatação**",
+       "**ΔL = L0·α·ΔT**; **β = 2α**; **γ = 3α**"
+      ],
+      [
+       "**Água**",
+       "Densidade máxima a **4 °C**; gelo flutua"
+      ],
+      [
+       "**Calor sensível**",
+       "**Q = m·c·ΔT**; água: c = 1 cal/g·°C"
+      ],
+      [
+       "**Calor latente**",
+       "**Q = m·L**; fusão 80 cal/g; vaporização **540 cal/g**"
+      ],
+      [
+       "**Capacidade térmica**",
+       "**C = m·c** (cal/°C)"
+      ],
+      [
+       "**Trocas**",
+       "Sistema isolado: **soma dos calores = 0**"
+      ],
+      [
+       "**Ebulição**",
+       "Panela de pressão: **acima** de 100 °C; altitude: **abaixo**"
+      ],
+      [
+       "**Propagação**",
+       "**Condução** (sólidos); **convecção** (fluidos); **irradiação** (sem meio)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Corpo **não tem** calor.",
+      "1 °C = **1,8 °F** = 1 K.",
+      "**γ = 3α**.",
+      "Água: **4 °C**.",
+      "Mudança de estado: **T constante**.",
+      "Vaporização: **540 cal/g**.",
+      "Fumaça sobe: **convecção**.",
+      "Vácuo: só **irradiação**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "TERMOLOGIA",
+  "rootSub": "Física · Calor",
+  "left": [
+   {
+    "label": "Conceitos",
+    "items": [
+     "Calor em trânsito",
+     "Temperatura: agitação",
+     "Equilíbrio térmico"
+    ]
+   },
+   {
+    "label": "Escalas",
+    "items": [
+     "0 °C = 32 °F",
+     "100 °C = 373 K",
+     "-40 °C = -40 °F"
+    ]
+   },
+   {
+    "label": "Dilatação",
+    "items": [
+     "Linear, área, volume",
+     "Área 2x, volume 3x",
+     "Juntas de dilatação"
+    ]
+   },
+   {
+    "label": "Água",
+    "items": [
+     "Densidade máx. 4 °C",
+     "Lago congela em cima",
+     "c = 1 cal/g·°C"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Sensível",
+    "items": [
+     "Q = m·c·ΔT",
+     "Muda temperatura",
+     "C = m·c"
+    ]
+   },
+   {
+    "label": "Latente",
+    "items": [
+     "Q = m·L",
+     "Fusão: 80 cal/g",
+     "Vapor: 540 cal/g"
+    ]
+   },
+   {
+    "label": "Trocas",
+    "items": [
+     "Soma dos Q = 0",
+     "Média ponderada",
+     "Calorímetro"
+    ]
+   },
+   {
+    "label": "Propagação",
+    "items": [
+     "Condução: sólidos",
+     "Convecção: fluidos",
+     "Irradiação: vácuo"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A temperatura de 100 °C corresponde a 373 K.",
+    "comment": "**Certo.** TK = TC + 273.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Um aumento de 20 K corresponde a um aumento de 36 °C.",
+    "comment": "**Errado.** ΔC = ΔK = 20 °C (36 seria em °F).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Para aquecer 500 g de água de 20 °C a 70 °C, são necessárias 25.000 cal.",
+    "comment": "**Certo.** 500 × 1 × 50.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Durante a ebulição da água, sob pressão constante, a temperatura continua subindo.",
+    "comment": "**Errado.** Permanece constante.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na panela de pressão, a água ferve a temperatura superior a 100 °C.",
+    "comment": "**Certo.** Maior pressão, maior ponto de ebulição.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "A temperatura de 50 °C corresponde a",
+    "options": [
+     "82 °F.",
+     "90 °F.",
+     "122 °F.",
+     "50 °F.",
+     "323 °F."
+    ],
+    "comment": "**Gabarito: C.** TF = 50 × 9/5 + 32 = 122 °F.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "B",
+    "text": "Uma variação de temperatura de 30 °C corresponde, na escala Kelvin, a uma variação de",
+    "options": [
+     "303 K.",
+     "30 K.",
+     "54 K.",
+     "243 K.",
+     "86 K."
+    ],
+    "comment": "**Gabarito: B.** Nas variações, ΔK = ΔC. A alternativa A soma 273, o que só vale para temperaturas, não para variações.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "D",
+    "text": "A quantidade de calor para elevar em 10 °C a temperatura de 300 g de água é de",
+    "options": [
+     "300 cal.",
+     "30 cal.",
+     "30.000 cal.",
+     "3.000 cal.",
+     "310 cal."
+    ],
+    "comment": "**Gabarito: D.** Q = 300 × 1 × 10 = 3.000 cal.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "A",
+    "text": "A única forma de propagação do calor que ocorre no vácuo é a",
+    "options": [
+     "irradiação.",
+     "condução.",
+     "convecção.",
+     "condução e a convecção.",
+     "nenhuma: no vácuo o calor não se propaga."
+    ],
+    "comment": "**Gabarito: A.** A irradiação se dá por ondas eletromagnéticas e dispensa meio material.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "E",
+    "text": "Para vaporizar 10 g de água já a 100 °C, são necessárias (L vaporização = 540 cal/g)",
+    "options": [
+     "540 cal.",
+     "800 cal.",
+     "1.000 cal.",
+     "54 cal.",
+     "5.400 cal."
+    ],
+    "comment": "**Gabarito: E.** Q = m·L = 10 × 540 = 5.400 cal.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Termologia e calorimetria do ensino médio.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}
