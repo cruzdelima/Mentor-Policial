@@ -1,0 +1,314 @@
+{
+ "id": "dp-culpabilidade-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-05"
+ ],
+ "kind": "resumo",
+ "title": "Culpabilidade e imputabilidade",
+ "subtitle": "Direito Penal · Teoria geral do crime",
+ "minutes": 20,
+ "pdf": "direito_penal_culpabilidade.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Frações** e **quem é isento** de pena."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Elementos",
+       "Imputabilidade, potencial consciência, exigibilidade"
+      ],
+      [
+       "Doença mental total",
+       "**Isento**; medida de segurança (biopsicológico)"
+      ],
+      [
+       "Semi-imputável",
+       "Reduz **1/3 a 2/3** ou medida de segurança"
+      ],
+      [
+       "Menor de 18",
+       "Inimputável (**biológico**); ECA"
+      ],
+      [
+       "Emoção e paixão",
+       "**Não** excluem"
+      ],
+      [
+       "Embriaguez voluntária/culposa",
+       "**Não** exclui (*actio libera in causa*)"
+      ],
+      [
+       "Fortuita completa",
+       "**Isenta**"
+      ],
+      [
+       "Fortuita incompleta",
+       "Reduz **1/3 a 2/3**"
+      ],
+      [
+       "Preordenada",
+       "**Agravante**"
+      ],
+      [
+       "Desconhecimento da lei",
+       "Inescusável; só **atenua**"
+      ],
+      [
+       "Erro de proibição",
+       "Inevitável: **isenta**; evitável: reduz **1/6 a 1/3**"
+      ],
+      [
+       "Coação moral irresistível",
+       "Só o **coator**"
+      ],
+      [
+       "Ordem não manifestamente ilegal",
+       "Só o **superior**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Art. 26: **biopsicológico**.",
+      "Menor: **biológico**.",
+      "Semi-imputável: **1/3 a 2/3**.",
+      "Bebeu porque quis: **responde**.",
+      "Fortuita completa: **isento**.",
+      "Erro de proibição evitável: **1/6 a 1/3**.",
+      "Coação **física**: sem conduta.",
+      "Coação **moral**: sem culpabilidade."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CULPABILIDADE",
+  "rootSub": "elementos e dirimentes",
+  "left": [
+   {
+    "label": "Elementos",
+    "items": [
+     "Imputabilidade",
+     "Consciência ilicitude",
+     "Exigibilidade"
+    ]
+   },
+   {
+    "label": "Doença mental",
+    "items": [
+     "Total: isento",
+     "Parcial: 1/3 a 2/3",
+     "Vicariante"
+    ]
+   },
+   {
+    "label": "Menoridade",
+    "items": [
+     "Menor de 18",
+     "Critério biológico",
+     "Aplica-se o ECA"
+    ]
+   },
+   {
+    "label": "Emoção",
+    "items": [
+     "Não exclui",
+     "Pode atenuar",
+     "Pode privilegiar"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Embriaguez",
+    "items": [
+     "Voluntária: responde",
+     "Fortuita: isenta",
+     "Preordenada: agrava"
+    ]
+   },
+   {
+    "label": "Erro de proibição",
+    "items": [
+     "Inevitável: isento",
+     "Evitável: 1/6 a 1/3",
+     "Lei: inescusável"
+    ]
+   },
+   {
+    "label": "Coação moral",
+    "items": [
+     "Irresistível",
+     "Pune o coator",
+     "Resistível: atenua"
+    ]
+   },
+   {
+    "label": "Obediência",
+    "items": [
+     "Ordem legal aparente",
+     "Pune o superior",
+     "Direito público"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O semi-imputável tem a pena reduzida de um a dois terços.",
+    "comment": "**Certo.** Art. 26, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A embriaguez voluntária completa exclui a imputabilidade.",
+    "comment": "**Errado.** Não exclui (art. 28, II).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O erro de proibição evitável diminui a pena de um sexto a um terço.",
+    "comment": "**Certo.** Art. 21.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A menoridade penal adota o critério biopsicológico.",
+    "comment": "**Errado.** Critério biológico.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A coação moral irresistível exclui a culpabilidade do coagido.",
+    "comment": "**Certo.** Art. 22.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "A coação física irresistível exclui a",
+    "options": [
+     "culpabilidade.",
+     "ilicitude.",
+     "punibilidade.",
+     "conduta.",
+     "imputabilidade."
+    ],
+    "comment": "**Gabarito: D.** Ausência de vontade; a coação moral é que exclui a culpabilidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "B",
+    "text": "O desconhecimento da lei",
+    "options": [
+     "isenta de pena.",
+     "é inescusável, podendo funcionar como atenuante.",
+     "exclui o dolo.",
+     "exclui a ilicitude.",
+     "reduz a pena de metade."
+    ],
+    "comment": "**Gabarito: B.** Arts. 21 e 65, II.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "A embriaguez preordenada é",
+    "options": [
+     "causa de isenção de pena.",
+     "atenuante.",
+     "causa de redução de 1/3.",
+     "excludente de ilicitude.",
+     "agravante."
+    ],
+    "comment": "**Gabarito: E.** Art. 61, II, *l*.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "A",
+    "text": "Pelo sistema vicariante, ao semi-imputável aplica-se",
+    "options": [
+     "pena reduzida ou medida de segurança, mas não as duas.",
+     "pena e medida de segurança, cumulativamente.",
+     "apenas medida de segurança.",
+     "apenas multa.",
+     "isenção de pena."
+    ],
+    "comment": "**Gabarito: A.** Arts. 26, parágrafo único, e 98.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "A obediência hierárquica só exclui a culpabilidade do subordinado se a ordem",
+    "options": [
+     "for manifestamente ilegal.",
+     "for verbal.",
+     "não for manifestamente ilegal.",
+     "partir de qualquer pessoa.",
+     "for de natureza privada."
+    ],
+    "comment": "**Gabarito: C.** Art. 22.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 21, 22 e 26 a 28.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

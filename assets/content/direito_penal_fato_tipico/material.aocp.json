@@ -1,0 +1,322 @@
+{
+ "id": "dp-fato-tipico-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-03"
+ ],
+ "kind": "resumo",
+ "title": "Teoria do crime: fato típico",
+ "subtitle": "Direito Penal · Teoria geral do crime",
+ "minutes": 25,
+ "pdf": "direito_penal_fato_tipico.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Nexo causal**, **garantidor**, **dolo x culpa** e **erro de tipo**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Crime (analítico)",
+       "Fato **típico, ilícito e culpável**"
+      ],
+      [
+       "Fato típico",
+       "Conduta, resultado, **nexo**, tipicidade"
+      ],
+      [
+       "Contravenção",
+       "Prisão simples/multa; **sem tentativa**; limite **5 anos**"
+      ],
+      [
+       "Exclui a conduta",
+       "Coação **física**, reflexo, sonambulismo, hipnose"
+      ],
+      [
+       "Causalidade",
+       "*Conditio sine qua non* (art. 13)"
+      ],
+      [
+       "Superveniente por si só",
+       "**Rompe** o nexo (incêndio no hospital)"
+      ],
+      [
+       "Garantidor (§ 2º)",
+       "**Lei**, **assunção**, **ingerência**; devia **e podia** agir"
+      ],
+      [
+       "Dolo eventual",
+       "**Assume o risco**"
+      ],
+      [
+       "Culpa consciente",
+       "Prevê, mas **confia** que não ocorrerá"
+      ],
+      [
+       "Culposo",
+       "Só com **previsão expressa**; sem compensação; sem tentativa"
+      ],
+      [
+       "Preterdolo",
+       "Dolo + **culpa** no resultado agravador (art. 19)"
+      ],
+      [
+       "Erro de tipo",
+       "Inevitável: atípico; evitável: **culpa**"
+      ],
+      [
+       "Erro sobre a pessoa",
+       "Vale a vítima **pretendida**"
+      ],
+      [
+       "*Aberratio ictus*",
+       "Vítima pretendida; atinge as duas: **concurso formal**"
+      ],
+      [
+       "*Aberratio criminis*",
+       "Bem diverso: **culpa**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Crime: **típico, ilícito, culpável**.",
+      "Concausa superveniente **por si só**: rompe.",
+      "Garantidor: **lei, assunção, ingerência**.",
+      "Assumiu o risco: **dolo eventual**.",
+      "Confiou: **culpa consciente**.",
+      "Culposo: precisa de **lei expressa**.",
+      "Erro de tipo evitável: **culpa**.",
+      "Erro na pessoa: vítima **virtual**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "FATO TÍPICO",
+  "rootSub": "teoria do crime",
+  "left": [
+   {
+    "label": "Elementos",
+    "items": [
+     "Conduta",
+     "Resultado e nexo",
+     "Tipicidade"
+    ]
+   },
+   {
+    "label": "Nexo causal",
+    "items": [
+     "Conditio sine qua non",
+     "Por si só: rompe",
+     "Infecção: não rompe"
+    ]
+   },
+   {
+    "label": "Omissão imprópria",
+    "items": [
+     "Dever legal",
+     "Assumiu o cuidado",
+     "Criou o risco"
+    ]
+   },
+   {
+    "label": "Tipicidade",
+    "items": [
+     "Formal",
+     "Material",
+     "Conglobante"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Dolo",
+    "items": [
+     "Direto: quis",
+     "Eventual: assumiu",
+     "Teoria do assentimento"
+    ]
+   },
+   {
+    "label": "Culpa",
+    "items": [
+     "Imprudência",
+     "Negligência, imperícia",
+     "Só se prevista"
+    ]
+   },
+   {
+    "label": "Erro de tipo",
+    "items": [
+     "Inevitável: atípico",
+     "Evitável: culpa",
+     "Putativa: isenta"
+    ]
+   },
+   {
+    "label": "Erro acidental",
+    "items": [
+     "Pessoa: pretendida",
+     "Ictus: formal",
+     "Criminis: culpa"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O fato típico é composto por conduta, resultado, nexo causal e tipicidade.",
+    "comment": "**Certo.** Teoria do crime.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A causa superveniente relativamente independente que por si só produz o resultado não exclui a imputação.",
+    "comment": "**Errado.** Exclui (art. 13, § 1º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Tem o dever de agir quem assumiu a responsabilidade de impedir o resultado.",
+    "comment": "**Certo.** Art. 13, § 2º, *b*.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Age com culpa consciente quem prevê o resultado e assume o risco de produzi-lo.",
+    "comment": "**Errado.** Isso é dolo eventual.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O crime culposo depende de previsão legal expressa.",
+    "comment": "**Certo.** Art. 18, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "O Código Penal adota, como regra, quanto à relação de causalidade, a teoria da",
+    "options": [
+     "causalidade adequada.",
+     "imputação objetiva.",
+     "equivalência dos antecedentes.",
+     "relevância.",
+     "causa eficiente."
+    ],
+    "comment": "**Gabarito: C.** Art. 13, *caput*.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Age com dolo eventual o agente que",
+    "options": [
+     "assume o risco de produzir o resultado.",
+     "quer o resultado.",
+     "não prevê o resultado previsível.",
+     "prevê e acredita que não ocorrerá.",
+     "age por imperícia."
+    ],
+    "comment": "**Gabarito: A.** Art. 18, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "No crime preterdoloso, há",
+    "options": [
+     "culpa no antecedente e dolo no consequente.",
+     "dolo em ambos.",
+     "culpa em ambos.",
+     "apenas dolo eventual.",
+     "dolo no antecedente e culpa no consequente."
+    ],
+    "comment": "**Gabarito: E.** Art. 19.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "O erro de tipo evitável",
+    "options": [
+     "isenta de pena.",
+     "exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.",
+     "reduz a pena de 1/6 a 1/3.",
+     "é irrelevante.",
+     "exclui a culpabilidade."
+    ],
+    "comment": "**Gabarito: B.** Art. 20.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Na *aberratio ictus* em que também é atingida a pessoa que o agente pretendia ofender, aplica-se a regra do",
+    "options": [
+     "concurso material.",
+     "crime continuado.",
+     "crime único.",
+     "concurso formal.",
+     "crime impossível."
+    ],
+    "comment": "**Gabarito: D.** Art. 73.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 13, 18 a 20, 73 e 74; LCP, art. 4º.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

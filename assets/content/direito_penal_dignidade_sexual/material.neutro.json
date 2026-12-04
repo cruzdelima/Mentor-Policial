@@ -1,0 +1,259 @@
+{
+ "id": "dp-sexual-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-12"
+ ],
+ "kind": "resumo",
+ "title": "Crimes contra a dignidade sexual",
+ "subtitle": "Direito Penal · Parte Especial",
+ "minutes": 20,
+ "pdf": "direito_penal_dignidade_sexual.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Distinções** entre os tipos e as **penas novas** dos crimes contra vulnerável."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Pena e ponto-chave"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Estupro",
+       "Violência ou grave ameaça: **6 a 10**; vítima 14 a 18 ou lesão grave: **8 a 12**; morte: **12 a 30**"
+      ],
+      [
+       "Tipo misto",
+       "Conjunção **e** ato libidinoso, mesmo contexto: crime **único**"
+      ],
+      [
+       "Violação mediante fraude",
+       "**2 a 6**"
+      ],
+      [
+       "Importunação (215-A)",
+       "**Sem anuência**, sem violência: **1 a 5**"
+      ],
+      [
+       "Assédio (216-A)",
+       "**Superior hierárquico**: detenção **1 a 2**"
+      ],
+      [
+       "Registro da intimidade",
+       "Detenção **6 meses a 1 ano**; montagem também"
+      ],
+      [
+       "Estupro de vulnerável",
+       "**< 14** ou sem resistência: **10 a 18**; lesão grave **12 a 24**; morte **20 a 40**"
+      ],
+      [
+       "Presunção",
+       "**Absoluta** (§ 4º-A, Lei 15.353/2026; Súm. **593**)"
+      ],
+      [
+       "Arts. 218 a 218-B",
+       "**6 a 14**; **5 a 12**; **7 a 16** (Lei 15.280/2025)"
+      ],
+      [
+       "Divulgação (218-C)",
+       "**4 a 10**; vingança ou relação íntima: **+1/3 a 2/3**"
+      ],
+      [
+       "Ação penal",
+       "**Pública incondicionada** (art. 225)"
+      ],
+      [
+       "Aumentos",
+       "Concurso: **+1/4**; autoridade/parente: **+ metade**; coletivo ou corretivo: **+1/3 a 2/3**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Estupro: **crime comum**.",
+      "Sem violência e sem anuência: **importunação**.",
+      "Assédio: precisa de **hierarquia**.",
+      "Vulnerável: **10 a 18** anos de pena.",
+      "Consentimento do menor de 14: **irrelevante**.",
+      "Ação: **incondicionada**.",
+      "Concurso de pessoas: **+1/4**.",
+      "Gravidez: **+ metade a 2/3**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "DIGNIDADE SEXUAL",
+  "rootSub": "arts. 213 a 234-C",
+  "left": [
+   {
+    "label": "Estupro",
+    "items": [
+     "Violência ou ameaça",
+     "6 a 10 anos",
+     "Crime comum"
+    ]
+   },
+   {
+    "label": "Sem violência",
+    "items": [
+     "Fraude: 2 a 6",
+     "Importunação: 1 a 5",
+     "Sem anuência"
+    ]
+   },
+   {
+    "label": "Assédio",
+    "items": [
+     "Superior hierárquico",
+     "Detenção 1 a 2",
+     "Menor de 18: + 1/3"
+    ]
+   },
+   {
+    "label": "Intimidade",
+    "items": [
+     "Registro: 216-B",
+     "Divulgação: 4 a 10",
+     "Vingança: aumenta"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Vulnerável",
+    "items": [
+     "Menor de 14",
+     "Sem resistência",
+     "10 a 18 anos"
+    ]
+   },
+   {
+    "label": "Presunção",
+    "items": [
+     "Absoluta",
+     "Consentimento: nada",
+     "Súmula 593"
+    ]
+   },
+   {
+    "label": "Ação penal",
+    "items": [
+     "Incondicionada",
+     "Lei 13.718/2018",
+     "Segredo de justiça"
+    ]
+   },
+   {
+    "label": "Aumentos",
+    "items": [
+     "Concurso: + 1/4",
+     "Parente: + metade",
+     "Coletivo: 1/3 a 2/3"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O estupro admite homem ou mulher como sujeito ativo ou passivo.",
+    "comment": "**Certo.** Crime comum."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A importunação sexual pressupõe violência ou grave ameaça.",
+    "comment": "**Errado.** Pressupõe ausência de anuência; com violência, é estupro."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Desde a Lei 15.280/2025, o estupro de vulnerável é punido com reclusão de dez a dezoito anos e multa.",
+    "comment": "**Certo.** Art. 217-A."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O consentimento do menor de 14 anos afasta o estupro de vulnerável se ele tiver experiência sexual anterior.",
+    "comment": "**Errado.** Súmula 593 do STJ; art. 217-A, § 5º."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Os crimes contra a liberdade sexual são de ação penal pública incondicionada.",
+    "comment": "**Certo.** Art. 225."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O assédio sexual dispensa relação de hierarquia ou ascendência.",
+    "comment": "**Errado.** É elementar do art. 216-A."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A pena do estupro é aumentada de um quarto se cometido em concurso de duas ou mais pessoas.",
+    "comment": "**Certo.** Art. 226, I."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A divulgação de cena de nudez sem consentimento é punida com detenção de seis meses a um ano.",
+    "comment": "**Errado.** Reclusão de 4 a 10 anos e multa (art. 218-C, Lei 15.280/2025)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Pratica estupro de vulnerável quem mantém relação sexual com pessoa embriagada que não pode oferecer resistência.",
+    "comment": "**Certo.** Art. 217-A, § 1º."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O estupro de vítima de 16 anos é punido com a pena do estupro de vulnerável.",
+    "comment": "**Errado.** É estupro qualificado (art. 213, § 1º): 8 a 12 anos."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CP, arts. 213 a 234-C; Leis 13.718/2018, 15.280/2025 e 15.353/2026; Súmula 593 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

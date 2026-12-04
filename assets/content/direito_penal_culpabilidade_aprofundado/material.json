@@ -1,0 +1,403 @@
+{
+ "id": "dp-culpabilidade-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-05"
+ ],
+ "kind": "aprofundado",
+ "title": "Culpabilidade e imputabilidade",
+ "subtitle": "Direito Penal · Teoria geral do crime",
+ "minutes": 85,
+ "pdf": "direito_penal_culpabilidade_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra o **critério biopsicológico** (art. 26) x o **biológico** (menoridade), a diferença entre **inimputável** (isento, medida de segurança) e **semi-imputável** (pena reduzida de **1/3 a 2/3**), a **embriaguez voluntária**, que **não** exclui a imputabilidade, o **erro de proibição** (inevitável isenta, evitável reduz de **1/6 a 1/3**) e a **coação moral irresistível**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Culpabilidade"
+    },
+    {
+     "t": "p",
+     "text": "Culpabilidade é o **juízo de reprovação** que recai sobre o autor do fato típico e ilícito. O CP adota a **teoria normativa pura** (finalista): dolo e culpa estão no **tipo**, e a culpabilidade tem **três elementos**:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Elemento",
+      "Causas de exclusão (dirimentes)"
+     ],
+     "widths": [
+      0.35,
+      0.65
+     ],
+     "rows": [
+      [
+       "**Imputabilidade**",
+       "Doença mental ou desenvolvimento mental incompleto ou retardado (art. 26); **menoridade** (art. 27); **embriaguez completa** fortuita ou por força maior (art. 28, § 1º)"
+      ],
+      [
+       "**Potencial consciência da ilicitude**",
+       "**Erro de proibição inevitável** (art. 21)"
+      ],
+      [
+       "**Exigibilidade de conduta diversa**",
+       "**Coação moral irresistível** e **obediência hierárquica** a ordem não manifestamente ilegal (art. 22); causas supralegais"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "As dirimentes **isentam de pena** (\"é isento de pena\"). As excludentes de ilicitude dizem \"**não há crime**\". Essa diferença de redação ajuda a identificar a natureza da causa nas questões."
+    },
+    {
+     "t": "h2",
+     "text": "2. Imputabilidade"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situação",
+      "Critério",
+      "Consequência"
+     ],
+     "widths": [
+      0.3,
+      0.2,
+      0.5
+     ],
+     "rows": [
+      [
+       "**Doença mental ou desenvolvimento mental incompleto ou retardado** com **inteira incapacidade** de entender o caráter ilícito ou de se determinar (art. 26)",
+       "**Biopsicológico**",
+       "**Isento de pena** (inimputável): absolvição **imprópria** com **medida de segurança**"
+      ],
+      [
+       "**Perturbação da saúde mental** ou desenvolvimento incompleto com capacidade **apenas reduzida** (art. 26, parágrafo único)",
+       "**Biopsicológico**",
+       "**Semi-imputável**: há crime, a pena é **reduzida de um a dois terços** ou substituída por **medida de segurança** (art. 98) — sistema **vicariante**"
+      ],
+      [
+       "**Menor de 18 anos** (art. 27; CF, art. 228)",
+       "**Biológico**",
+       "**Inimputável**, sujeito ao **ECA** (ato infracional); basta a idade, ainda que plenamente capaz de entender"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A imputabilidade é aferida **no momento da conduta** (teoria da atividade).",
+      "O **sistema vicariante** (adotado desde 1984) proíbe aplicar **pena e medida de segurança** ao mesmo tempo: aplica-se uma **ou** outra.",
+      "Quem completa 18 anos **no dia** do fato já é imputável (considera-se o dia do aniversário, independentemente da hora)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Emoção, paixão e embriaguez (art. 28)"
+    },
+    {
+     "t": "p",
+     "text": "**Não excluem** a imputabilidade: a **emoção ou a paixão** (podem, porém, atenuar a pena ou gerar privilégio) e a **embriaguez voluntária ou culposa**, pelo álcool ou substância de efeitos análogos."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Embriaguez",
+      "Efeito"
+     ],
+     "widths": [
+      0.36,
+      0.64
+     ],
+     "rows": [
+      [
+       "**Voluntária ou culposa** (completa ou incompleta)",
+       "**Não** exclui a imputabilidade: aplica-se a teoria da ***actio libera in causa*** (a liberdade é aferida no momento em que o agente se embriagou)"
+      ],
+      [
+       "**Preordenada** (bebe para tomar coragem e cometer o crime)",
+       "**Agravante** (art. 61, II, *l*)"
+      ],
+      [
+       "**Completa, fortuita ou por força maior**",
+       "**Isenta de pena** se o agente era **inteiramente incapaz** de entender ou de se determinar (§ 1º)"
+      ],
+      [
+       "**Incompleta, fortuita ou por força maior**",
+       "Pena **reduzida de um a dois terços** (§ 2º)"
+      ],
+      [
+       "**Patológica** (doença: alcoolismo crônico)",
+       "Tratada como **doença mental**: aplica-se o **art. 26**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Erro de proibição (art. 21)"
+    },
+    {
+     "t": "p",
+     "text": "O **desconhecimento da lei é inescusável** (funciona apenas como **atenuante**, art. 65, II). Coisa diferente é o **erro sobre a ilicitude do fato**: o agente conhece a lei, mas acredita, por erro, que **sua conduta é permitida**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Consequência"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Inevitável** (escusável)",
+       "**Isenta de pena** (exclui a potencial consciência da ilicitude)"
+      ],
+      [
+       "**Evitável** (inescusável)",
+       "**Diminui a pena de um sexto a um terço**. É evitável quando era **possível**, nas circunstâncias, ter ou atingir essa consciência (parágrafo único)"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Erro de tipo (art. 20)",
+      "Erro de proibição (art. 21)"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "O agente **não sabe o que faz** (erra sobre a realidade)",
+       "O agente **sabe o que faz**, mas acha que é **permitido**"
+      ],
+      [
+       "Inevitável: exclui **dolo e culpa**",
+       "Inevitável: **isenta de pena**"
+      ],
+      [
+       "Evitável: pune por **culpa**",
+       "Evitável: reduz de **1/6 a 1/3**"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Na **descriminante putativa por erro de proibição** (erro **indireto**), o agente conhece a situação de fato, mas erra sobre os **limites** ou a **existência** de uma causa de justificação (ex.: acha que pode matar quem o caluniou). Aplica-se o art. 21."
+    },
+    {
+     "t": "h2",
+     "text": "5. Exigibilidade de conduta diversa (art. 22)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Causa",
+      "Quem responde"
+     ],
+     "widths": [
+      0.36,
+      0.64
+     ],
+     "rows": [
+      [
+       "**Coação moral irresistível** (grave ameaça)",
+       "Só o **coator** (autoria mediata). Se a coação for **resistível**, o coagido responde, com **atenuante** (art. 65, III, *c*)"
+      ],
+      [
+       "**Obediência hierárquica** a ordem **não manifestamente ilegal** de superior",
+       "Só o **autor da ordem**. Exige relação de **direito público**. Se a ordem for **manifestamente ilegal**, ambos respondem (o subordinado com atenuante)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: coação física x coação moral",
+     "text": "A **coação física** irresistível elimina a **vontade**, logo exclui a **conduta** (fato atípico). A **coação moral** irresistível mantém a conduta, mas torna **inexigível** outra: exclui a **culpabilidade**."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Culpabilidade: **imputabilidade**, **potencial consciência** da ilicitude, **exigibilidade** de conduta diversa.",
+      "Art. 26: critério **biopsicológico**; menoridade: **biológico**.",
+      "Semi-imputável: reduz **1/3 a 2/3** ou medida de segurança (**vicariante**).",
+      "Embriaguez **voluntária**: **não** isenta (*actio libera in causa*); **fortuita completa**: isenta.",
+      "Erro de proibição: inevitável **isenta**; evitável reduz **1/6 a 1/3**.",
+      "Coação **moral** irresistível e ordem **não manifestamente ilegal**: só o coator ou o superior responde."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Pela teoria normativa pura, a culpabilidade é composta de imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa.",
+    "comment": "**Certo.** Finalismo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Para a imputabilidade por doença mental, o CP adota o critério puramente biológico.",
+    "comment": "**Errado.** Adota o biopsicológico (art. 26).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Os menores de 18 anos são penalmente inimputáveis, ficando sujeitos às normas da legislação especial.",
+    "comment": "**Certo.** Art. 27; CF, art. 228.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O semi-imputável é isento de pena.",
+    "comment": "**Errado.** Responde, com pena reduzida de um a dois terços ou medida de segurança (art. 26, parágrafo único, e art. 98).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Pelo sistema vicariante, não se aplicam cumulativamente pena e medida de segurança ao semi-imputável.",
+    "comment": "**Certo.** Reforma de 1984.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A emoção e a paixão excluem a imputabilidade penal.",
+    "comment": "**Errado.** Não excluem (art. 28, I).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A embriaguez voluntária, ainda que completa, não exclui a imputabilidade penal.",
+    "comment": "**Certo.** Art. 28, II; *actio libera in causa*.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A embriaguez culposa completa isenta o agente de pena.",
+    "comment": "**Errado.** Só a fortuita ou por força maior isenta (art. 28, § 1º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "É isento de pena o agente que, por embriaguez completa proveniente de caso fortuito, era inteiramente incapaz de entender o caráter ilícito do fato.",
+    "comment": "**Certo.** Art. 28, § 1º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A embriaguez incompleta proveniente de força maior isenta de pena.",
+    "comment": "**Errado.** Reduz de um a dois terços (art. 28, § 2º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "O desconhecimento da lei é inescusável.",
+    "comment": "**Certo.** Art. 21, primeira parte.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "O erro sobre a ilicitude do fato, se evitável, isenta de pena.",
+    "comment": "**Errado.** Se evitável, diminui a pena de um sexto a um terço (art. 21).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "O erro de proibição inevitável exclui a potencial consciência da ilicitude.",
+    "comment": "**Certo.** Isenta de pena.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "No erro de proibição, o agente se equivoca sobre a realidade fática, não sabendo o que faz.",
+    "comment": "**Errado.** Isso é erro de tipo; no de proibição, ele sabe o que faz, mas crê ser lícito.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Na coação moral irresistível, só é punível o autor da coação.",
+    "comment": "**Certo.** Art. 22.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "A coação moral irresistível exclui a conduta, tornando o fato atípico.",
+    "comment": "**Errado.** Exclui a culpabilidade; a coação física exclui a conduta.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Se o fato é cometido em estrita obediência a ordem não manifestamente ilegal de superior hierárquico, só é punível o autor da ordem.",
+    "comment": "**Certo.** Art. 22.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "A obediência hierárquica pode ser alegada nas relações de emprego privado.",
+    "comment": "**Errado.** Exige relação de direito público.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A embriaguez preordenada é circunstância agravante.",
+    "comment": "**Certo.** Art. 61, II, *l*.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "A imputabilidade penal deve ser verificada no momento do resultado.",
+    "comment": "**Errado.** No momento da ação ou omissão (art. 26 e teoria da atividade).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 21, 22, 26 a 28, 61, 65 e 98; CF, art. 228.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

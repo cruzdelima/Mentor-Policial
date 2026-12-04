@@ -1,0 +1,468 @@
+{
+ "id": "dp-fe-publica-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-13"
+ ],
+ "kind": "aprofundado",
+ "title": "Crimes contra a fé pública",
+ "subtitle": "Direito Penal · Parte Especial",
+ "minutes": 90,
+ "pdf": "direito_penal_fe_publica_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra a diferença entre **falsidade material** (a **forma** do documento é falsa) e **ideológica** (a forma é verdadeira, o **conteúdo** é falso), os **documentos equiparados a público** (art. 297, § 2º), o **uso de documento falso** (mesma pena da falsificação) e as súmulas sobre **falsificação grosseira**, **falsa identidade** e **absorção pelo estelionato**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Moeda falsa (arts. 289 a 292)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Figura",
+      "Pena e conteúdo"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Moeda falsa** (art. 289)",
+       "Falsificar, fabricando ou alterando, moeda metálica ou papel-moeda de curso legal no país ou no estrangeiro: reclusão de **3 a 12 anos** e multa. Na mesma pena incorre quem **importa, exporta, adquire, vende, guarda** ou introduz na circulação moeda falsa (§ 1º)"
+      ],
+      [
+       "**Forma privilegiada** (§ 2º)",
+       "Quem recebe **de boa-fé** e, **depois de conhecer** a falsidade, a restitui à circulação: detenção de **6 meses a 2 anos**"
+      ],
+      [
+       "**Funcionário ou diretor de banco** (§ 3º)",
+       "Fabrica ou autoriza emissão irregular: reclusão de **3 a 15 anos**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A falsificação deve ser **apta a enganar** o homem médio. Se for **grosseira**, pode configurar **estelionato**, de competência da **Justiça estadual** (**Súmula 73 do STJ**).",
+      "A **moeda falsa** é crime **federal** (fé pública da União), e **não** admite o princípio da **insignificância**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Falsidade material de documento"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Conduta",
+      "Pena"
+     ],
+     "widths": [
+      0.24,
+      0.48,
+      0.28
+     ],
+     "rows": [
+      [
+       "**Falsificação de documento público** (art. 297)",
+       "**Falsificar**, no todo ou em parte, documento público, ou **alterar** documento público verdadeiro",
+       "Reclusão de **2 a 6 anos** e multa; **+1/6** se funcionário público que se prevalece do cargo"
+      ],
+      [
+       "**Falsificação de documento particular** (art. 298)",
+       "Falsificar ou alterar documento particular verdadeiro. Equipara-se a documento particular o **cartão de crédito ou débito**",
+       "Reclusão de **1 a 5 anos** e multa"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Documentos públicos por equiparação (art. 297, § 2º)",
+     "text": "Para fins penais, equiparam-se a documento público: o emanado de **entidade paraestatal**, o **título ao portador ou transmissível por endosso** (cheque, nota promissória), as **ações de sociedade comercial**, os **livros mercantis** e o **testamento particular**. Também responde pelo art. 297 quem insere dados falsos em documentos da **Previdência Social** (CTPS, folha de pagamento) (§§ 3º e 4º)."
+    },
+    {
+     "t": "p",
+     "text": "O **cheque**, portanto, é documento **público por equiparação** (art. 297), e não particular; já o **cartão de crédito** é **particular** por equiparação (art. 298, parágrafo único)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Falsidade ideológica (art. 299)"
+    },
+    {
+     "t": "p",
+     "text": "**Omitir**, em documento público ou particular, declaração que dele devia constar, ou nele **inserir ou fazer inserir declaração falsa** ou diversa da que devia ser escrita, com o fim de **prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante**. Pena: reclusão de **1 a 5 anos** e multa (documento **público**) ou de **1 a 3 anos** e multa (documento **particular**)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Falsidade material",
+      "Falsidade ideológica"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "A **forma** do documento é falsa (contrafação ou alteração)",
+       "A forma é **verdadeira**; o **conteúdo** (a ideia) é falso"
+      ],
+      [
+       "Pode ser constatada por **perícia** grafotécnica",
+       "Em regra, não se prova por perícia, mas por outros meios"
+      ],
+      [
+       "Ex.: fabricar uma CNH",
+       "Ex.: declarar endereço falso para obter documento verdadeiro"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**+1/6** se o agente é **funcionário público** e comete o crime prevalecendo-se do cargo, ou se a falsificação é de **assentamento de registro civil** (art. 299, parágrafo único).",
+      "**Falso reconhecimento de firma** (art. 300) e **certidão ou atestado ideologicamente falso** (art. 301, detenção de **2 meses a 1 ano**) são figuras específicas.",
+      "**Falsidade de atestado médico** (art. 302): o **médico** que dá atestado falso, detenção de **1 mês a 1 ano**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Uso de documento falso e falsa identidade"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Pena e pontos-chave"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Uso de documento falso** (art. 304)",
+       "Fazer uso de qualquer dos papéis falsificados ou alterados dos arts. 297 a 302: **mesma pena** cominada à falsificação ou alteração. Se o próprio falsificador usa o documento, responde **só pela falsificação** (o uso é *post factum* impunível)"
+      ],
+      [
+       "**Supressão de documento** (art. 305)",
+       "Destruir, suprimir ou ocultar documento verdadeiro de que não podia dispor: **2 a 6 anos** (público) ou **1 a 5** (particular)"
+      ],
+      [
+       "**Falsa identidade** (art. 307)",
+       "Atribuir-se ou atribuir a terceiro **falsa identidade** para obter vantagem ou causar dano: detenção de **3 meses a 1 ano**, ou multa, se o fato não constitui crime mais grave (**subsidiário**)"
+      ],
+      [
+       "**Uso de documento de identidade alheio** (art. 308)",
+       "Usar como próprio passaporte, título de eleitor ou documento de identidade **alheio** (ou cedê-lo): detenção de **4 meses a 2 anos** e multa"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "É **típica** a conduta de atribuir-se falsa identidade perante a **autoridade policial**, **ainda que em autodefesa** (**Súmula 522 do STJ**).",
+      "Compete à Justiça **Federal** julgar o uso de documento falso quando apresentado a órgão federal; a competência se define pela **entidade ou órgão ao qual o documento foi apresentado**, não importando a qualificação do órgão expedidor (**Súmula 546 do STJ**).",
+      "Quando o falso se **exaure no estelionato**, sem mais potencialidade lesiva, é por este **absorvido** (**Súmula 17 do STJ**).",
+      "O crime de uso de documento falso é **formal**: consuma-se com a **apresentação** do documento, ainda que exigida pela autoridade (ex.: CNH falsa apresentada em blitz)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Sinal identificador de veículo e certames"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Pena e pontos-chave"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Adulteração de sinal identificador de veículo** (art. 311, Lei 14.562/2023)",
+       "Adulterar, remarcar ou suprimir número de **chassi**, monobloco, motor, **placa** ou qualquer sinal identificador de veículo automotor, elétrico, híbrido, **reboque**, semirreboque ou componente: reclusão de **3 a 6 anos** e multa; **+1/3** se no exercício da função pública. Também responde quem **licencia** veículo adulterado, **possui** ferramentas para adulteração ou **adquire, transporta ou usa** veículo que **devia saber** adulterado; no exercício de atividade **comercial**: **4 a 8 anos**"
+      ],
+      [
+       "**Fraudes em certames de interesse público** (art. 311-A)",
+       "Utilizar ou divulgar indevidamente **conteúdo sigiloso** de concurso público, avaliação, vestibular ou exame: reclusão de **1 a 4 anos** e multa; **2 a 6** se há dano à administração; **+1/3** se cometido por funcionário público"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Trocar a placa do veículo por outra, ou colar **fita isolante** alterando seus caracteres, configura o art. 311, segundo o STJ."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Questões de pena trocam **um número**: estude as penas **atualizadas** (furto 1 a 6, roubo 6 a 10, latrocínio 24 a 30, feminicídio 20 a 40, estupro de vulnerável 10 a 18) e desconfie de alternativas com as penas antigas.",
+      "Nos crimes contra a administração, ache o **verbo**: exigir (concussão), solicitar ou receber (corrupção passiva), oferecer (corrupção ativa), sentimento pessoal (prevaricação).",
+      "Nas frações, decore os pares: tentativa e arrependimento posterior **1/3 a 2/3**; formal **1/6 a 1/2**; continuado **1/6 a 2/3**; erro de proibição evitável **1/6 a 1/3**.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Moeda falsa: **3 a 12**; recebida de boa-fé e repassada: **privilegiada**; grosseira: **estelionato** (Súm. 73).",
+      "Material: **forma** falsa; ideológica: **conteúdo** falso.",
+      "Cheque e testamento particular: documento **público** por equiparação; cartão: **particular**.",
+      "Uso de documento falso: **mesma pena** da falsificação; o falsificador que usa responde **só** pelo falso.",
+      "Falsa identidade perante a polícia em autodefesa: **crime** (Súm. 522).",
+      "Falso exaurido no estelionato: **absorvido** (Súm. 17).",
+      "Adulterar placa ou chassi: **3 a 6 anos**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Quem, tendo recebido de boa-fé moeda falsa, a restitui à circulação depois de conhecer a falsidade, responde pela forma privilegiada do crime.",
+    "comment": "**Certo.** Art. 289, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A utilização de papel-moeda grosseiramente falsificado configura crime de moeda falsa, de competência da Justiça Federal.",
+    "comment": "**Errado.** Pode configurar estelionato, de competência da Justiça estadual (Súmula 73 do STJ).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Equipara-se a documento público, para fins penais, o título ao portador ou transmissível por endosso.",
+    "comment": "**Certo.** Art. 297, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O cartão de crédito é equiparado a documento público.",
+    "comment": "**Errado.** É equiparado a documento particular (art. 298, parágrafo único).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na falsidade ideológica, o documento é formalmente verdadeiro, mas seu conteúdo é falso.",
+    "comment": "**Certo.** Art. 299.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A falsidade ideológica em documento particular tem a mesma pena que em documento público.",
+    "comment": "**Errado.** Público: 1 a 5 anos; particular: 1 a 3 anos (art. 299).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O funcionário público que pratica falsidade ideológica prevalecendo-se do cargo tem a pena aumentada de um sexto.",
+    "comment": "**Certo.** Art. 299, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O crime de uso de documento falso tem pena própria, inferior à da falsificação.",
+    "comment": "**Errado.** Aplica-se a pena cominada à falsificação ou alteração (art. 304).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O agente que falsifica o documento e depois o usa responde apenas pela falsificação.",
+    "comment": "**Certo.** O uso é *post factum* impunível.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Não configura crime a conduta de atribuir-se falsa identidade perante a autoridade policial para ocultar maus antecedentes, por ser exercício de autodefesa.",
+    "comment": "**Errado.** É típica (Súmula 522 do STJ).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "Quem, tendo recebido de boa-fé, como verdadeira, moeda falsa, a restitui à circulação depois de conhecer a falsidade,",
+    "options": [
+     "não pratica crime.",
+     "pratica a forma privilegiada do crime de moeda falsa.",
+     "pratica estelionato.",
+     "responde com a pena do caput.",
+     "pratica receptação."
+    ],
+    "comment": "**Gabarito: B.** Art. 289, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "Segundo a Súmula 73 do STJ, a utilização de papel-moeda grosseiramente falsificado configura, em tese, o crime de",
+    "options": [
+     "moeda falsa, de competência federal.",
+     "falsidade ideológica.",
+     "uso de documento falso.",
+     "contrabando.",
+     "estelionato, da competência da Justiça estadual."
+    ],
+    "comment": "**Gabarito: E.** Súmula 73 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "Para os efeitos penais, equipara-se a documento público",
+    "options": [
+     "o testamento particular.",
+     "o cartão de crédito.",
+     "o contrato particular.",
+     "a carta pessoal.",
+     "o recibo particular."
+    ],
+    "comment": "**Gabarito: A.** Art. 297, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "C",
+    "text": "Na falsidade ideológica,",
+    "options": [
+     "a forma do documento é falsificada.",
+     "o documento é necessariamente público.",
+     "o documento é formalmente verdadeiro, mas o conteúdo é falso.",
+     "a perícia é sempre indispensável.",
+     "não há crime se o documento for particular."
+    ],
+    "comment": "**Gabarito: C.** Art. 299.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "O cartão de crédito ou débito é, para fins penais,",
+    "options": [
+     "documento público.",
+     "título ao portador.",
+     "moeda.",
+     "equiparado a documento particular.",
+     "papel público."
+    ],
+    "comment": "**Gabarito: D.** Art. 298, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "O crime de uso de documento falso é punido com",
+    "options": [
+     "a pena cominada à falsificação ou à alteração.",
+     "metade da pena da falsificação.",
+     "detenção de 1 a 6 meses.",
+     "multa, apenas.",
+     "pena autônoma de 1 a 3 anos."
+    ],
+    "comment": "**Gabarito: A.** Art. 304.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "E",
+    "text": "Segundo a Súmula 522 do STJ, a conduta de atribuir-se falsa identidade perante autoridade policial",
+    "options": [
+     "é atípica.",
+     "é exercício de autodefesa.",
+     "é contravenção.",
+     "configura falsidade ideológica.",
+     "é típica, ainda que em situação de alegada autodefesa."
+    ],
+    "comment": "**Gabarito: E.** Súmula 522 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "B",
+    "text": "Quando o falso se exaure no estelionato, sem mais potencialidade lesiva,",
+    "options": [
+     "há concurso material.",
+     "é por este absorvido.",
+     "há concurso formal.",
+     "o agente responde só pelo falso.",
+     "há crime continuado."
+    ],
+    "comment": "**Gabarito: B.** Súmula 17 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "C",
+    "text": "Adulterar ou remarcar número de chassi ou qualquer sinal identificador de veículo automotor é crime punido com",
+    "options": [
+     "detenção de 1 a 3 anos.",
+     "reclusão de 1 a 4 anos.",
+     "reclusão de 3 a 6 anos e multa.",
+     "reclusão de 4 a 10 anos.",
+     "multa."
+    ],
+    "comment": "**Gabarito: C.** Art. 311.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "Segundo a Súmula 546 do STJ, a competência para processar e julgar o crime de uso de documento falso é firmada em razão",
+    "options": [
+     "do órgão expedidor.",
+     "do domicílio do réu.",
+     "do local da falsificação.",
+     "da entidade ou órgão ao qual foi apresentado o documento público.",
+     "da natureza do documento."
+    ],
+    "comment": "**Gabarito: D.** Súmula 546 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 289 a 311-A, com a Lei 14.562/2023; Súmulas 17, 73, 522 e 546 do STJ.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "id": "dp-concurso-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-07"
+ ],
+ "kind": "aprofundado",
+ "title": "Concurso de pessoas",
+ "subtitle": "Direito Penal · Teoria geral do crime",
+ "minutes": 80,
+ "pdf": "direito_penal_concurso_pessoas_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra os **quatro requisitos** do concurso, a **teoria monista** e suas **exceções** (aborto, corrupção, falso testemunho), a **autoria mediata**, a **participação de menor importância** (redução de **1/6 a 1/3**), a **cooperação dolosamente distinta** (art. 29, § 2º) e a **comunicação das elementares** (art. 30)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Requisitos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Requisito",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Pluralidade de agentes e de condutas**",
+       "Duas ou mais pessoas, cada uma com sua conduta"
+      ],
+      [
+       "**Relevância causal**",
+       "Cada conduta deve **contribuir** para o resultado"
+      ],
+      [
+       "**Liame subjetivo**",
+       "**Vontade de participar** da obra comum. **Não** se exige **ajuste prévio** (acordo): basta a adesão consciente, ainda que o outro não saiba. Sem liame, há **autoria colateral**"
+      ],
+      [
+       "**Identidade de infração**",
+       "Todos respondem, em regra, pelo **mesmo crime**"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "**Autoria colateral**: duas pessoas, **sem saber uma da outra**, atiram na mesma vítima. Cada uma responde pelo que causou; se não se sabe qual tiro matou (**autoria incerta**), ambas respondem por **tentativa**."
+    },
+    {
+     "t": "h2",
+     "text": "2. Teorias sobre o concurso"
+    },
+    {
+     "t": "p",
+     "text": "O CP adota a **teoria monista** (unitária): quem, de qualquer modo, concorre para o crime **incide nas penas a este cominadas, na medida de sua culpabilidade** (art. 29). Há, porém, **exceções pluralistas**, em que cada concorrente responde por um crime diferente:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Exceção pluralista",
+      "Crimes"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "**Aborto**",
+       "A gestante que consente (art. 124) x quem provoca com consentimento (art. 126)"
+      ],
+      [
+       "**Corrupção**",
+       "Corrupção **passiva** do funcionário (art. 317) x corrupção **ativa** do particular (art. 333)"
+      ],
+      [
+       "**Falso testemunho**",
+       "A testemunha (art. 342) x quem a suborna (art. 343)"
+      ],
+      [
+       "**Facilitação de contrabando**",
+       "Funcionário (art. 318) x contrabandista (art. 334-A)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Quanto à punição do partícipe, prevalece a teoria da **acessoriedade limitada**: para punir o partícipe, basta que o autor pratique fato **típico e ilícito** (não precisa ser culpável)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Autoria"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Conceito",
+      "Ideia"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Teoria restritiva** (objetivo-formal)",
+       "Autor é quem **realiza o verbo** do tipo; os demais são partícipes"
+      ],
+      [
+       "**Domínio do fato** (Welzel/Roxin)",
+       "Autor é quem tem o **controle final** sobre o fato (decide se, como e quando): inclui o **mandante** e o **chefe** da organização. Complementa a restritiva; é aplicada pelos tribunais"
+      ],
+      [
+       "**Coautoria**",
+       "Divisão de tarefas, com **domínio funcional** do fato: todos são autores (o motorista que dá fuga no roubo planejado)"
+      ],
+      [
+       "**Autoria mediata**",
+       "O agente usa **outra pessoa como instrumento**: inimputável, quem age em **erro** provocado (art. 20, § 2º), sob **coação moral irresistível** ou **obediência hierárquica** (art. 22). Em regra, não há concurso: só o autor mediato responde"
+      ],
+      [
+       "**Autor intelectual**",
+       "Planeja; pela teoria do domínio do fato, é **autor**. Tem **agravante** quem organiza ou dirige a atividade dos demais (art. 62, I)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: crimes de mão própria",
+     "text": "Os crimes **de mão própria** (falso testemunho) **não admitem coautoria nem autoria mediata**, mas admitem **participação** (o advogado que instiga a testemunha a mentir responde como partícipe, segundo o STF). Já os crimes **próprios** (peculato) **admitem** coautoria com o particular que conhece a condição de funcionário."
+    },
+    {
+     "t": "h2",
+     "text": "4. Participação"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Formas**: **moral** (induzir: fazer nascer a ideia; instigar: reforçar a ideia existente) e **material** (auxiliar: emprestar a arma, vigiar).",
+      "A participação deve ser **anterior ou concomitante** à execução. O auxílio prometido **antes** e prestado depois (ex.: esconder o produto) é participação; se não houve ajuste anterior, pode ser **favorecimento** (arts. 348 e 349).",
+      "**Participação de menor importância** (art. 29, § 1º): a pena pode ser **diminuída de um sexto a um terço**. Não se aplica ao **coautor**.",
+      "**Participação por omissão**: só responde quem tinha o **dever jurídico** de impedir o resultado (garantidor); a mera **conivência** não é punível."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Cooperação dolosamente distinta (art. 29, § 2º)",
+     "text": "Se algum concorrente quis participar de **crime menos grave**, aplica-se-lhe a pena **deste**; essa pena será **aumentada até metade** se o resultado mais grave era **previsível**. Ex.: combinaram um furto e o comparsa, sozinho, usou violência e matou: o que só quis o furto responde por furto, com aumento se a morte era previsível."
+    },
+    {
+     "t": "h2",
+     "text": "5. Comunicabilidade e casos de impunibilidade"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Art. 30",
+      "Comunica-se ao coautor ou partícipe?"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "**Circunstâncias objetivas** (meio, modo, tempo, lugar)",
+       "**Sim**, se ele as **conhecia**"
+      ],
+      [
+       "**Circunstâncias e condições de caráter pessoal** (motivo, reincidência)",
+       "**Não**"
+      ],
+      [
+       "**Elementares** do crime, ainda que pessoais (ser funcionário público no peculato)",
+       "**Sim**, se ele **sabia** da condição"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O particular que ajuda o funcionário a desviar dinheiro **sabendo** dessa condição responde por **peculato**.",
+      "No **infanticídio**, a condição de \"mãe sob influência do estado puerperal\" é **elementar** e se comunica a quem a auxilia (posição majoritária).",
+      "No **feminicídio**, as circunstâncias pessoais elementares do § 1º do art. 121-A **comunicam-se** ao coautor ou partícipe (art. 121-A, § 3º).",
+      "**Art. 31**: o **ajuste**, a **determinação ou instigação** e o **auxílio** **não são puníveis** se o crime **não chega, pelo menos, a ser tentado**, salvo disposição expressa em contrário (ex.: associação criminosa)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Liame subjetivo **dispensa** acordo prévio; sem liame, **autoria colateral**.",
+      "Teoria **monista**, com exceções **pluralistas** (aborto, corrupção, falso testemunho).",
+      "Partícipe: acessoriedade **limitada** (fato típico e ilícito).",
+      "Autoria **mediata**: usa um **instrumento** (inimputável, coagido, induzido em erro).",
+      "Menor importância: **1/6 a 1/3**, só para **partícipe**.",
+      "Quis crime menos grave: responde por **ele**, aumentado **até metade** se o mais grave era previsível.",
+      "Elementares pessoais **comunicam-se** se conhecidas; circunstâncias pessoais, **não**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua culpabilidade.",
+    "comment": "**Certo.** Art. 29.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O liame subjetivo no concurso de pessoas exige prévio ajuste entre os agentes.",
+    "comment": "**Errado.** Basta a adesão consciente à conduta alheia.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na autoria colateral, não há liame subjetivo entre os agentes.",
+    "comment": "**Certo.** Doutrina.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O Código Penal adota exclusivamente a teoria pluralista quanto ao concurso de pessoas.",
+    "comment": "**Errado.** Adota a monista, com exceções pluralistas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A corrupção passiva e a corrupção ativa são exemplos de exceção pluralista à teoria monista.",
+    "comment": "**Certo.** Arts. 317 e 333.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Pela acessoriedade limitada, o partícipe só é punido se o autor for culpável.",
+    "comment": "**Errado.** Basta que o fato principal seja típico e ilícito.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Pela teoria do domínio do fato, o mandante que controla a execução do crime é autor.",
+    "comment": "**Certo.** Domínio do fato.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Na autoria mediata, o executor imputável que age sob coação moral irresistível responde como coautor.",
+    "comment": "**Errado.** Só o coator responde (art. 22).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Se a participação for de menor importância, a pena pode ser diminuída de um sexto a um terço.",
+    "comment": "**Certo.** Art. 29, § 1º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A causa de diminuição da participação de menor importância aplica-se também ao coautor.",
+    "comment": "**Errado.** Só ao partícipe.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Se algum dos concorrentes quis participar de crime menos grave, ser-lhe-á aplicada a pena deste, aumentada até metade se previsível o resultado mais grave.",
+    "comment": "**Certo.** Art. 29, § 2º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "As circunstâncias e condições de caráter pessoal comunicam-se sempre aos demais concorrentes.",
+    "comment": "**Errado.** Não se comunicam, salvo quando elementares (art. 30).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "O particular que, sabendo da condição de funcionário público do comparsa, o auxilia a subtrair bem da administração responde por peculato.",
+    "comment": "**Certo.** Art. 30: elementar comunicável.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "O ajuste e a instigação são puníveis ainda que o crime não chegue a ser tentado.",
+    "comment": "**Errado.** Não são puníveis, salvo disposição expressa (art. 31).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Os crimes de mão própria não admitem coautoria, mas admitem participação.",
+    "comment": "**Certo.** Doutrina e STF.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "O crime de peculato, por ser próprio, não admite a participação de particular.",
+    "comment": "**Errado.** Admite, se o particular conhece a condição do funcionário.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "No feminicídio, as circunstâncias pessoais elementares comunicam-se ao coautor ou partícipe.",
+    "comment": "**Certo.** Art. 121-A, § 3º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "A mera conivência, sem dever jurídico de agir, configura participação por omissão.",
+    "comment": "**Errado.** Só o garantidor responde por omissão.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A pena é agravada em relação ao agente que promove ou organiza a cooperação no crime ou dirige a atividade dos demais.",
+    "comment": "**Certo.** Art. 62, I.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Na autoria colateral incerta, em que não se sabe qual dos agentes causou a morte, ambos respondem por homicídio consumado.",
+    "comment": "**Errado.** Ambos respondem por tentativa.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CP, arts. 20, 22, 29 a 31, 62, 121-A, § 3º, 124, 126, 317, 333, 342 e 343.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

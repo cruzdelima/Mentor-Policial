@@ -1,0 +1,275 @@
+{
+ "id": "dp-penas-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-08"
+ ],
+ "kind": "resumo",
+ "title": "Penas: espécies, aplicação e efeitos",
+ "subtitle": "Direito Penal · Das penas",
+ "minutes": 25,
+ "pdf": "direito_penal_penas.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Os **números**: anos, frações e prazos."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Regimes",
+       "**> 8** fechado; **> 4 a 8** semiaberto; **até 4** aberto"
+      ],
+      [
+       "Gravidade abstrata",
+       "Não justifica regime pior (Súm. **718** STF, **440** STJ)"
+      ],
+      [
+       "Restritiva (art. 44)",
+       "**Até 4 anos** sem violência, ou **culposo**; sem reincidência dolosa"
+      ],
+      [
+       "Violência doméstica",
+       "**Sem** substituição (Súm. **588** STJ)"
+      ],
+      [
+       "Serviço à comunidade",
+       "Pena **> 6 meses**"
+      ],
+      [
+       "Multa",
+       "**10 a 360** dias-multa; **1/30 a 5** salários"
+      ],
+      [
+       "Trifásico",
+       "Art. 59; agravantes/atenuantes; aumentos/diminuições"
+      ],
+      [
+       "Atenuante",
+       "Não abaixo do mínimo (Súm. **231** STJ)"
+      ],
+      [
+       "Reincidência",
+       "Depurador de **5 anos**; não: militar próprio e político"
+      ],
+      [
+       "Formal / continuado",
+       "**1/6 a 1/2** / **1/6 a 2/3** (violento: até o triplo)"
+      ],
+      [
+       "Limite",
+       "**40 anos**; benefícios pela pena total (Súm. **715** STF)"
+      ],
+      [
+       "Sursis",
+       "Pena **até 2 anos**, prova **2 a 4**; etário: até 4, prova 4 a 6"
+      ],
+      [
+       "Livramento",
+       "Pena **≥ 2 anos**: **1/3**, **1/2** ou **2/3**"
+      ],
+      [
+       "Perda do cargo",
+       "**≥ 1 ano** (dever funcional) ou **> 4 anos**; em regra não automática"
+      ],
+      [
+       "Reabilitação",
+       "**2 anos** após a extinção"
+      ],
+      [
+       "Medida de segurança",
+       "Mínimo **1 a 3** anos; teto: pena máxima (Súm. **527** STJ)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Regimes: **8** e **4**.",
+      "Restritiva: **4 anos**, sem violência.",
+      "Atenuante **não** fura o mínimo.",
+      "Formal: até **metade**; continuado: até **2/3**.",
+      "Limite: **40 anos**.",
+      "Sursis: **2 anos** de pena.",
+      "Livramento: **1/3, 1/2, 2/3**.",
+      "Reabilitação: **2 anos**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PENAS",
+  "rootSub": "arts. 32 a 99",
+  "left": [
+   {
+    "label": "Regimes",
+    "items": [
+     "Mais de 8: fechado",
+     "4 a 8: semiaberto",
+     "Até 4: aberto"
+    ]
+   },
+   {
+    "label": "Restritivas",
+    "items": [
+     "Até 4 anos",
+     "Sem violência",
+     "Ou crime culposo"
+    ]
+   },
+   {
+    "label": "Multa",
+    "items": [
+     "10 a 360 dias",
+     "1/30 a 5 salários",
+     "Juízo da execução"
+    ]
+   },
+   {
+    "label": "Dosimetria",
+    "items": [
+     "Pena-base: art. 59",
+     "Agrava e atenua",
+     "Aumenta e diminui"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Concurso",
+    "items": [
+     "Material: soma",
+     "Formal: 1/6 a 1/2",
+     "Continuado: 1/6 a 2/3"
+    ]
+   },
+   {
+    "label": "Limites",
+    "items": [
+     "40 anos",
+     "Súmula 715 STF",
+     "Nova unificação"
+    ]
+   },
+   {
+    "label": "Benefícios",
+    "items": [
+     "Sursis: até 2 anos",
+     "Livramento: 1/3",
+     "Reabilitação: 2 anos"
+    ]
+   },
+   {
+    "label": "Efeitos",
+    "items": [
+     "Indenizar",
+     "Perda do cargo",
+     "Medida de segurança"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O condenado não reincidente a pena superior a quatro anos e não excedente a oito pode iniciar o cumprimento no regime semiaberto.",
+    "comment": "**Certo.** Art. 33, § 2º, *b*."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A substituição por restritiva de direitos cabe em crime doloso com violência à pessoa, se a pena for inferior a quatro anos.",
+    "comment": "**Errado.** Exige crime sem violência ou grave ameaça (art. 44, I)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A atenuante não pode reduzir a pena abaixo do mínimo legal.",
+    "comment": "**Certo.** Súmula 231 do STJ."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "No concurso formal próprio, as penas são somadas.",
+    "comment": "**Errado.** Aplica-se a mais grave, aumentada de 1/6 até metade (art. 70)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O cumprimento das penas privativas de liberdade não pode exceder 40 anos.",
+    "comment": "**Certo.** Art. 75."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O sursis simples aplica-se a penas de até quatro anos.",
+    "comment": "**Errado.** Até 2 anos; o etário ou humanitário, até 4 (art. 77)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O livramento condicional exige pena igual ou superior a dois anos.",
+    "comment": "**Certo.** Art. 83."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A reabilitação só pode ser requerida cinco anos após a extinção da pena.",
+    "comment": "**Errado.** Dois anos (art. 94)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A duração da medida de segurança não pode ultrapassar o máximo da pena abstratamente cominada.",
+    "comment": "**Certo.** Súmula 527 do STJ."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Os crimes militares próprios geram reincidência para os crimes comuns.",
+    "comment": "**Errado.** Não são considerados (art. 64, II)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CP, arts. 32 a 99; súmulas do STF e do STJ citadas.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

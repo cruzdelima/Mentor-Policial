@@ -1,0 +1,258 @@
+{
+ "id": "dp-concurso-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-07"
+ ],
+ "kind": "resumo",
+ "title": "Concurso de pessoas",
+ "subtitle": "Direito Penal · Teoria geral do crime",
+ "minutes": 20,
+ "pdf": "direito_penal_concurso_pessoas.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Monismo**, **autoria mediata** e os **§§ do art. 29**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Requisitos",
+       "Pluralidade, relevância causal, **liame**, identidade de crime"
+      ],
+      [
+       "Liame subjetivo",
+       "**Sem** necessidade de acordo prévio"
+      ],
+      [
+       "Autoria colateral",
+       "Sem liame; incerta: **tentativa** para ambos"
+      ],
+      [
+       "Teoria",
+       "**Monista** (art. 29); exceções: aborto, corrupção, falso testemunho"
+      ],
+      [
+       "Partícipe",
+       "Acessoriedade **limitada**: fato típico e ilícito"
+      ],
+      [
+       "Domínio do fato",
+       "Autor: quem **controla** o fato (mandante)"
+      ],
+      [
+       "Autoria mediata",
+       "Usa **instrumento**: inimputável, coagido, em erro"
+      ],
+      [
+       "Menor importância",
+       "Reduz **1/6 a 1/3**; só partícipe"
+      ],
+      [
+       "Cooperação distinta",
+       "Pena do crime **menos grave**; + **até metade** se previsível"
+      ],
+      [
+       "Art. 30",
+       "Pessoais **não** se comunicam, salvo **elementares**"
+      ],
+      [
+       "Art. 31",
+       "Ajuste, instigação, auxílio: impunes se **não houver tentativa**"
+      ],
+      [
+       "Mão própria",
+       "Sem coautoria; **com** participação"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Liame: **sem** acordo prévio.",
+      "Monismo, com exceções **pluralistas**.",
+      "Partícipe: fato **típico e ilícito**.",
+      "Mandante: **autor** (domínio do fato).",
+      "Menor importância: **1/6 a 1/3**.",
+      "Quis menos: responde pelo **menos grave**.",
+      "Elementar pessoal: **comunica** se sabida.",
+      "Sem tentativa: **sem** punição do partícipe."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CONCURSO DE PESSOAS",
+  "rootSub": "arts. 29 a 31",
+  "left": [
+   {
+    "label": "Requisitos",
+    "items": [
+     "Pluralidade",
+     "Relevância causal",
+     "Liame subjetivo"
+    ]
+   },
+   {
+    "label": "Teorias",
+    "items": [
+     "Monista: regra",
+     "Exceção pluralista",
+     "Acessoriedade limit."
+    ]
+   },
+   {
+    "label": "Autoria",
+    "items": [
+     "Executa o verbo",
+     "Domínio do fato",
+     "Coautoria funcional"
+    ]
+   },
+   {
+    "label": "Autoria mediata",
+    "items": [
+     "Inimputável",
+     "Coagido",
+     "Induzido em erro"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Participação",
+    "items": [
+     "Induzir, instigar",
+     "Auxiliar",
+     "Menor: 1/6 a 1/3"
+    ]
+   },
+   {
+    "label": "Cooperação distinta",
+    "items": [
+     "Quis crime menor",
+     "Pena do menor",
+     "Previsível: + metade"
+    ]
+   },
+   {
+    "label": "Comunicabilidade",
+    "items": [
+     "Objetiva: sim",
+     "Pessoal: não",
+     "Elementar: sim"
+    ]
+   },
+   {
+    "label": "Art. 31",
+    "items": [
+     "Ajuste e auxílio",
+     "Sem tentativa",
+     "Não punível"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O CP adota, em regra, a teoria monista quanto ao concurso de pessoas.",
+    "comment": "**Certo.** Art. 29."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O concurso de pessoas exige ajuste prévio entre os agentes.",
+    "comment": "**Errado.** Basta o liame subjetivo."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A participação de menor importância pode reduzir a pena de um sexto a um terço.",
+    "comment": "**Certo.** Art. 29, § 1º."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Na cooperação dolosamente distinta, o agente responde pelo crime mais grave praticado pelo comparsa.",
+    "comment": "**Errado.** Responde pelo menos grave que quis (art. 29, § 2º)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "As elementares de caráter pessoal comunicam-se ao partícipe que delas tinha conhecimento.",
+    "comment": "**Certo.** Art. 30."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O instigador é punido mesmo que o crime não chegue a ser tentado.",
+    "comment": "**Errado.** Art. 31."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na autoria mediata, o autor se vale de outra pessoa como instrumento.",
+    "comment": "**Certo.** Doutrina."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Os crimes de mão própria admitem coautoria.",
+    "comment": "**Errado.** Admitem apenas participação."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Pela teoria da acessoriedade limitada, basta que a conduta do autor seja típica e ilícita para punir o partícipe.",
+    "comment": "**Certo.** Doutrina majoritária."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O motivo do crime, circunstância pessoal, comunica-se a todos os concorrentes.",
+    "comment": "**Errado.** Não se comunica (art. 30)."
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 29 a 31.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

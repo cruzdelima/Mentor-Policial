@@ -1,0 +1,310 @@
+{
+ "id": "dp-iter-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-06"
+ ],
+ "kind": "resumo",
+ "title": "Iter criminis: tentativa, desistência e arrependimento",
+ "subtitle": "Direito Penal · Teoria geral do crime",
+ "minutes": 20,
+ "pdf": "direito_penal_iter.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Frações** e a diferença entre **desistência**, **arrependimento** e **tentativa**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Fases",
+       "Cogitação, preparação, execução, consumação (exaurimento)"
+      ],
+      [
+       "Preparação",
+       "Em regra **impune**"
+      ],
+      [
+       "Tentativa",
+       "Reduz **1/3 a 2/3**; mais perto, **menos** redução"
+      ],
+      [
+       "Sem tentativa",
+       "Culposo, preterdoloso, contravenção, omissivo próprio, habitual"
+      ],
+      [
+       "Desistência",
+       "Para a execução: responde pelo **já praticado**"
+      ],
+      [
+       "Arrependimento eficaz",
+       "Termina e **impede** o resultado: idem"
+      ],
+      [
+       "Arrependimento posterior",
+       "Sem violência; repara **até o recebimento** da denúncia: reduz **1/3 a 2/3**"
+      ],
+      [
+       "Crime impossível",
+       "Meio ou objeto **absolutamente** inidôneo: não se pune"
+      ],
+      [
+       "Súm. 567 STJ",
+       "Vigilância eletrônica **não** torna o furto impossível"
+      ],
+      [
+       "Súm. 145 STF",
+       "Flagrante **preparado**: não há crime"
+      ],
+      [
+       "Súm. 582 STJ",
+       "Roubo: consuma com a **inversão da posse**"
+      ],
+      [
+       "Súm. 610 STF",
+       "Morte consumada sem subtração: latrocínio **consumado**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Tentativa: **1/3 a 2/3**.",
+      "\"Posso, mas não quero\": **desistência**.",
+      "\"Quero, mas não posso\": **tentativa**.",
+      "Arrependimento posterior: **até a denúncia**.",
+      "Sem violência ou grave ameaça.",
+      "Crime impossível: **absoluto**.",
+      "Vigilância eletrônica: há **furto**.",
+      "Flagrante preparado: **sem crime**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ITER CRIMINIS",
+  "rootSub": "arts. 14 a 17",
+  "left": [
+   {
+    "label": "Fases",
+    "items": [
+     "Cogitação: impune",
+     "Preparação: impune",
+     "Execução: punível"
+    ]
+   },
+   {
+    "label": "Consumação",
+    "items": [
+     "Todos os elementos",
+     "Roubo: inverte posse",
+     "Latrocínio: morte"
+    ]
+   },
+   {
+    "label": "Tentativa",
+    "items": [
+     "Alheia à vontade",
+     "Reduz 1/3 a 2/3",
+     "Branca ou cruenta"
+    ]
+   },
+   {
+    "label": "Sem tentativa",
+    "items": [
+     "Culposo",
+     "Contravenção",
+     "Omissivo próprio"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Desistência",
+    "items": [
+     "Para no meio",
+     "Posso, não quero",
+     "Atos praticados"
+    ]
+   },
+   {
+    "label": "Arrep. eficaz",
+    "items": [
+     "Termina a execução",
+     "Impede o resultado",
+     "Atos praticados"
+    ]
+   },
+   {
+    "label": "Arrep. posterior",
+    "items": [
+     "Sem violência",
+     "Até a denúncia",
+     "Reduz 1/3 a 2/3"
+    ]
+   },
+   {
+    "label": "Crime impossível",
+    "items": [
+     "Meio ineficaz",
+     "Objeto impróprio",
+     "Flagrante preparado"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A tentativa é punida com a pena do consumado reduzida de um a dois terços.",
+    "comment": "**Certo.** Art. 14, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na desistência voluntária, o agente responde por tentativa.",
+    "comment": "**Errado.** Responde pelos atos já praticados.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O arrependimento posterior só se aplica a crimes cometidos sem violência ou grave ameaça à pessoa.",
+    "comment": "**Certo.** Art. 16.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O arrependimento posterior admite reparação até a sentença.",
+    "comment": "**Errado.** Até o recebimento da denúncia ou queixa.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Não se pune a tentativa quando o meio empregado é absolutamente ineficaz.",
+    "comment": "**Certo.** Art. 17.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "Os atos preparatórios, em regra,",
+    "options": [
+     "são punidos como tentativa.",
+     "são punidos com metade da pena.",
+     "não são puníveis.",
+     "configuram crime consumado.",
+     "são contravenções."
+    ],
+    "comment": "**Gabarito: C.** Salvo crime autônomo ou previsão expressa.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "A fórmula de Frank \"posso, mas não quero\" caracteriza",
+    "options": [
+     "a tentativa.",
+     "o crime impossível.",
+     "o arrependimento posterior.",
+     "o flagrante preparado.",
+     "a desistência voluntária."
+    ],
+    "comment": "**Gabarito: E.** Na tentativa, \"quero, mas não posso\".",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "O roubo consuma-se, segundo a Súmula 582 do STJ,",
+    "options": [
+     "com a inversão da posse do bem, mediante violência ou grave ameaça, ainda que por breve tempo.",
+     "com a posse mansa e pacífica.",
+     "com a saída da vigilância da vítima.",
+     "com a venda do bem.",
+     "com a lesão à vítima."
+    ],
+    "comment": "**Gabarito: A.** Súmula 582 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "D",
+    "text": "Quanto ao crime impossível, o CP adota a teoria",
+    "options": [
+     "subjetiva.",
+     "sintomática.",
+     "objetiva pura.",
+     "objetiva temperada.",
+     "da impressão."
+    ],
+    "comment": "**Gabarito: D.** Exige ineficácia ou impropriedade absolutas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "NÃO admite tentativa",
+    "options": [
+     "o furto.",
+     "a contravenção penal.",
+     "o estelionato.",
+     "o homicídio doloso.",
+     "o estupro."
+    ],
+    "comment": "**Gabarito: B.** LCP, art. 4º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 14 a 17; Súmulas 145 e 610 do STF; Súmulas 567 e 582 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

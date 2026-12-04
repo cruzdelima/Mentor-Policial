@@ -1,0 +1,326 @@
+{
+ "id": "dp-penas-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-08"
+ ],
+ "kind": "resumo",
+ "title": "Penas: espécies, aplicação e efeitos",
+ "subtitle": "Direito Penal · Das penas",
+ "minutes": 25,
+ "pdf": "direito_penal_penas.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Os **números**: anos, frações e prazos."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Regimes",
+       "**> 8** fechado; **> 4 a 8** semiaberto; **até 4** aberto"
+      ],
+      [
+       "Gravidade abstrata",
+       "Não justifica regime pior (Súm. **718** STF, **440** STJ)"
+      ],
+      [
+       "Restritiva (art. 44)",
+       "**Até 4 anos** sem violência, ou **culposo**; sem reincidência dolosa"
+      ],
+      [
+       "Violência doméstica",
+       "**Sem** substituição (Súm. **588** STJ)"
+      ],
+      [
+       "Serviço à comunidade",
+       "Pena **> 6 meses**"
+      ],
+      [
+       "Multa",
+       "**10 a 360** dias-multa; **1/30 a 5** salários"
+      ],
+      [
+       "Trifásico",
+       "Art. 59; agravantes/atenuantes; aumentos/diminuições"
+      ],
+      [
+       "Atenuante",
+       "Não abaixo do mínimo (Súm. **231** STJ)"
+      ],
+      [
+       "Reincidência",
+       "Depurador de **5 anos**; não: militar próprio e político"
+      ],
+      [
+       "Formal / continuado",
+       "**1/6 a 1/2** / **1/6 a 2/3** (violento: até o triplo)"
+      ],
+      [
+       "Limite",
+       "**40 anos**; benefícios pela pena total (Súm. **715** STF)"
+      ],
+      [
+       "Sursis",
+       "Pena **até 2 anos**, prova **2 a 4**; etário: até 4, prova 4 a 6"
+      ],
+      [
+       "Livramento",
+       "Pena **≥ 2 anos**: **1/3**, **1/2** ou **2/3**"
+      ],
+      [
+       "Perda do cargo",
+       "**≥ 1 ano** (dever funcional) ou **> 4 anos**; em regra não automática"
+      ],
+      [
+       "Reabilitação",
+       "**2 anos** após a extinção"
+      ],
+      [
+       "Medida de segurança",
+       "Mínimo **1 a 3** anos; teto: pena máxima (Súm. **527** STJ)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Regimes: **8** e **4**.",
+      "Restritiva: **4 anos**, sem violência.",
+      "Atenuante **não** fura o mínimo.",
+      "Formal: até **metade**; continuado: até **2/3**.",
+      "Limite: **40 anos**.",
+      "Sursis: **2 anos** de pena.",
+      "Livramento: **1/3, 1/2, 2/3**.",
+      "Reabilitação: **2 anos**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PENAS",
+  "rootSub": "arts. 32 a 99",
+  "left": [
+   {
+    "label": "Regimes",
+    "items": [
+     "Mais de 8: fechado",
+     "4 a 8: semiaberto",
+     "Até 4: aberto"
+    ]
+   },
+   {
+    "label": "Restritivas",
+    "items": [
+     "Até 4 anos",
+     "Sem violência",
+     "Ou crime culposo"
+    ]
+   },
+   {
+    "label": "Multa",
+    "items": [
+     "10 a 360 dias",
+     "1/30 a 5 salários",
+     "Juízo da execução"
+    ]
+   },
+   {
+    "label": "Dosimetria",
+    "items": [
+     "Pena-base: art. 59",
+     "Agrava e atenua",
+     "Aumenta e diminui"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Concurso",
+    "items": [
+     "Material: soma",
+     "Formal: 1/6 a 1/2",
+     "Continuado: 1/6 a 2/3"
+    ]
+   },
+   {
+    "label": "Limites",
+    "items": [
+     "40 anos",
+     "Súmula 715 STF",
+     "Nova unificação"
+    ]
+   },
+   {
+    "label": "Benefícios",
+    "items": [
+     "Sursis: até 2 anos",
+     "Livramento: 1/3",
+     "Reabilitação: 2 anos"
+    ]
+   },
+   {
+    "label": "Efeitos",
+    "items": [
+     "Indenizar",
+     "Perda do cargo",
+     "Medida de segurança"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O condenado não reincidente a pena superior a quatro anos e não excedente a oito pode iniciar o cumprimento no regime semiaberto.",
+    "comment": "**Certo.** Art. 33, § 2º, *b*.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A substituição por restritiva de direitos cabe em crime doloso com violência à pessoa, se a pena for inferior a quatro anos.",
+    "comment": "**Errado.** Exige crime sem violência ou grave ameaça (art. 44, I).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A atenuante não pode reduzir a pena abaixo do mínimo legal.",
+    "comment": "**Certo.** Súmula 231 do STJ.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "No concurso formal próprio, as penas são somadas.",
+    "comment": "**Errado.** Aplica-se a mais grave, aumentada de 1/6 até metade (art. 70).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O cumprimento das penas privativas de liberdade não pode exceder 40 anos.",
+    "comment": "**Certo.** Art. 75.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "O condenado a pena superior a 8 anos deverá começar a cumpri-la em regime",
+    "options": [
+     "fechado.",
+     "semiaberto.",
+     "aberto.",
+     "domiciliar.",
+     "especial."
+    ],
+    "comment": "**Gabarito: A.** Art. 33, § 2º, *a*.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "No crime continuado, aplica-se a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, aumentada, em qualquer caso, de",
+    "options": [
+     "1/6 até metade.",
+     "1/3 até metade.",
+     "até o dobro.",
+     "1/6 a 2/3.",
+     "1/4."
+    ],
+    "comment": "**Gabarito: D.** Art. 71.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "A reabilitação poderá ser requerida decorridos",
+    "options": [
+     "5 anos da extinção da pena.",
+     "1 ano da sentença.",
+     "2 anos do dia em que for extinta, de qualquer modo, a pena ou terminar sua execução.",
+     "10 anos do trânsito.",
+     "3 anos da prisão."
+    ],
+    "comment": "**Gabarito: C.** Art. 94.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Segundo a Súmula 588 do STJ, nos crimes contra a mulher com violência ou grave ameaça no ambiente doméstico,",
+    "options": [
+     "cabe a substituição por restritiva de direitos.",
+     "é impossível a substituição da pena privativa de liberdade por restritiva de direitos.",
+     "aplica-se a transação penal.",
+     "cabe sursis processual.",
+     "a pena é sempre de multa."
+    ],
+    "comment": "**Gabarito: B.** Súmula 588 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "E",
+    "text": "Segundo a Súmula 715 do STF, a pena unificada para atender ao limite do art. 75 do CP",
+    "options": [
+     "é considerada para a progressão de regime.",
+     "é considerada para o livramento condicional.",
+     "substitui a pena total para todos os efeitos.",
+     "é de 30 anos.",
+     "não é considerada para a concessão de outros benefícios, como o livramento condicional ou o regime mais favorável."
+    ],
+    "comment": "**Gabarito: E.** Súmula 715 do STF.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 32 a 99; súmulas do STF e do STJ citadas.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "id": "dp-principios-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-01"
+ ],
+ "kind": "resumo",
+ "title": "Princípios do Direito Penal",
+ "subtitle": "Direito Penal · Fundamentos",
+ "minutes": 20,
+ "pdf": "direito_penal_principios.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Legalidade**, **insignificância** e as **vedações** de pena da CF."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Princípio",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Reserva legal",
+       "Só **lei** federal; **MP não** cria crime"
+      ],
+      [
+       "Anterioridade",
+       "Lei **anterior**; retroage só para **beneficiar**"
+      ],
+      [
+       "Taxatividade",
+       "Tipo **claro e preciso**"
+      ],
+      [
+       "Analogia",
+       "Só ***in bonam partem***"
+      ],
+      [
+       "Lei penal em branco",
+       "Homogênea (lei) ou heterogênea (ato infralegal); é **válida**"
+      ],
+      [
+       "Intervenção mínima",
+       "*Ultima ratio*: **subsidiariedade** e **fragmentariedade**"
+      ],
+      [
+       "Insignificância",
+       "Exclui **tipicidade material**; 4 vetores do STF"
+      ],
+      [
+       "Sem insignificância",
+       "Adm. pública (**Súm. 599**), violência doméstica (**Súm. 589**), violência ou grave ameaça"
+      ],
+      [
+       "Descaminho",
+       "Insignificância até **R$ 20 mil**"
+      ],
+      [
+       "Lesividade",
+       "Sem punir autolesão, pensamento, modo de ser"
+      ],
+      [
+       "Culpabilidade",
+       "Sem **responsabilidade objetiva**"
+      ],
+      [
+       "Pessoalidade",
+       "Pena não passa do condenado; reparação passa **até a herança**"
+      ],
+      [
+       "Humanidade",
+       "Sem morte (salvo **guerra declarada**), perpétua, forçados, banimento, cruéis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**MP** não cria crime.",
+      "Analogia: só **a favor**.",
+      "Insignificância: **tipicidade material**.",
+      "Adm. pública: **sem** bagatela (exceto descaminho).",
+      "Violência doméstica: **sem** bagatela.",
+      "Pequeno valor **≠** insignificante.",
+      "Pena **não** passa do condenado.",
+      "Morte: só em **guerra declarada**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PRINCÍPIOS",
+  "rootSub": "Direito Penal",
+  "left": [
+   {
+    "label": "Legalidade",
+    "items": [
+     "Reserva legal",
+     "Anterioridade",
+     "Taxatividade"
+    ]
+   },
+   {
+    "label": "Analogia",
+    "items": [
+     "Só a favor do réu",
+     "Interpretação extensiva",
+     "Lei em branco válida"
+    ]
+   },
+   {
+    "label": "Intervenção mínima",
+    "items": [
+     "Ultima ratio",
+     "Subsidiariedade",
+     "Fragmentariedade"
+    ]
+   },
+   {
+    "label": "Insignificância",
+    "items": [
+     "Tipicidade material",
+     "4 vetores do STF",
+     "Descaminho: R$ 20 mil"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Sem bagatela",
+    "items": [
+     "Adm. pública: 599",
+     "Doméstica: 589",
+     "Violência ou ameaça"
+    ]
+   },
+   {
+    "label": "Lesividade",
+    "items": [
+     "Bem alheio",
+     "Sem autolesão",
+     "Sem direito do autor"
+    ]
+   },
+   {
+    "label": "Culpabilidade",
+    "items": [
+     "Dolo ou culpa",
+     "Sem resp. objetiva",
+     "Limita a pena"
+    ]
+   },
+   {
+    "label": "Penas vedadas",
+    "items": [
+     "Morte (salvo guerra)",
+     "Perpétua, banimento",
+     "Forçados, cruéis"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Somente lei em sentido estrito pode definir crimes e cominar penas.",
+    "comment": "**Certo.** CF, art. 5º, XXXIX.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A medida provisória pode tratar de direito penal em caso de urgência.",
+    "comment": "**Errado.** CF, art. 62, § 1º, I, *b*.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O princípio da insignificância afasta a tipicidade material da conduta.",
+    "comment": "**Certo.** Doutrina e jurisprudência do STF.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O princípio da insignificância aplica-se a crime de lesão corporal praticado contra mulher no âmbito doméstico.",
+    "comment": "**Errado.** Súmula 589 do STJ.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A analogia *in malam partem* é vedada no Direito Penal.",
+    "comment": "**Certo.** Legalidade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "O princípio da insignificância exclui a",
+    "options": [
+     "culpabilidade.",
+     "tipicidade material.",
+     "ilicitude.",
+     "punibilidade.",
+     "imputabilidade."
+    ],
+    "comment": "**Gabarito: B.** A conduta é formalmente típica, mas sem lesão relevante.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "Conforme a Súmula 589 do STJ, é inaplicável o princípio da insignificância nos crimes",
+    "options": [
+     "contra o patrimônio.",
+     "tributários.",
+     "ambientais.",
+     "praticados contra a mulher no âmbito das relações domésticas.",
+     "culposos."
+    ],
+    "comment": "**Gabarito: D.** Súmula 589 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "A lei penal só retroage",
+    "options": [
+     "para beneficiar o réu.",
+     "nos crimes hediondos.",
+     "por decisão do STF.",
+     "nos crimes permanentes.",
+     "quando for lei temporária."
+    ],
+    "comment": "**Gabarito: A.** CF, art. 5º, XL.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "NÃO é pena vedada pela Constituição:",
+    "options": [
+     "a de caráter perpétuo.",
+     "a de trabalhos forçados.",
+     "a de banimento.",
+     "a cruel.",
+     "a de perda de bens."
+    ],
+    "comment": "**Gabarito: E.** A perda de bens é pena admitida (CF, art. 5º, XLVI, *b*).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "Pelo princípio da subsidiariedade, o Direito Penal",
+    "options": [
+     "deve ser o primeiro ramo a atuar.",
+     "protege todos os bens jurídicos.",
+     "só atua quando os demais ramos do direito forem insuficientes.",
+     "pune os pensamentos.",
+     "admite analogia contra o réu."
+    ],
+    "comment": "**Gabarito: C.** Intervenção mínima: *ultima ratio*.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CF, art. 5º; CP, art. 1º; Súmulas 502, 589 e 599 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

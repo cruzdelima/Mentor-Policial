@@ -1,0 +1,466 @@
+{
+ "id": "dp-lei-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-02"
+ ],
+ "kind": "aprofundado",
+ "title": "Aplicação da lei penal no tempo e no espaço",
+ "subtitle": "Direito Penal · Lei penal",
+ "minutes": 95,
+ "pdf": "direito_penal_lei_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Assunto de **regras exatas**. A banca cobra a **retroatividade da lei benéfica** (até depois do trânsito em julgado), a **Súmula 711 do STF** (crime continuado e permanente), o mnemônico **LUTA** (Lugar: Ubiquidade; Tempo: Atividade), os casos de **extraterritorialidade incondicionada** e os critérios do **conflito aparente de normas**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Lei penal no tempo (arts. 2º e 3º)"
+    },
+    {
+     "t": "p",
+     "text": "Regra: aplica-se a lei vigente ao tempo do fato (*tempus regit actum*). A exceção é a **extra-atividade da lei mais benéfica**, que **retroage** (alcança fatos anteriores) e é **ultra-ativa** (continua regendo fatos praticados sob sua vigência, mesmo revogada)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situação",
+      "Efeito"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "***Abolitio criminis***",
+       "Lei nova deixa de considerar o fato crime: **cessam a execução e os efeitos penais** da sentença, **mesmo transitada em julgado**. Os **efeitos civis** (ex.: dever de indenizar) **permanecem** (art. 2º; art. 107, III)"
+      ],
+      [
+       "***Novatio legis in mellius***",
+       "Lei nova de qualquer modo **favorável**: **retroage**, inclusive após o trânsito em julgado (art. 2º, parágrafo único)"
+      ],
+      [
+       "***Novatio legis in pejus***",
+       "Lei nova mais **grave**: **não retroage**"
+      ],
+      [
+       "***Novatio legis* incriminadora**",
+       "Cria crime: só alcança fatos **posteriores**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Após o trânsito em julgado, compete ao **juízo da execução** aplicar a lei mais benigna (**Súmula 611 do STF**).",
+      "A lei penal mais grave aplica-se ao **crime continuado** ou ao **crime permanente**, se sua vigência for **anterior à cessação** da continuidade ou da permanência (**Súmula 711 do STF**).",
+      "**Combinação de leis**: o STJ **não admite** juntar as partes favoráveis de duas leis para criar uma terceira (**Súmula 501 do STJ**, sobre a Lei de Drogas): aplica-se **integralmente** a mais benéfica.",
+      "**Continuidade normativo-típica**: se a lei nova revoga o artigo, mas a conduta **continua crime** em outro dispositivo, **não há** *abolitio* (ex.: o antigo atentado violento ao pudor, absorvido pelo estupro)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Leis excepcionais e temporárias (art. 3º)"
+    },
+    {
+     "t": "p",
+     "text": "A **lei temporária** tem prazo de vigência prefixado; a **excepcional** vigora durante situação anormal (guerra, calamidade). Ambas são **ultra-ativas** e **autorrevogáveis**: aplicam-se aos fatos praticados durante sua vigência, **embora decorrido o período** ou cessada a situação. Sem isso, bastaria ao agente retardar o processo para escapar da punição."
+    },
+    {
+     "t": "h2",
+     "text": "3. Tempo e lugar do crime"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Questão",
+      "Teoria do CP",
+      "Regra"
+     ],
+     "widths": [
+      0.2,
+      0.22,
+      0.58
+     ],
+     "rows": [
+      [
+       "**Tempo** (art. 4º)",
+       "**Atividade**",
+       "Considera-se praticado o crime no momento da **ação ou omissão**, **ainda que outro seja o momento do resultado**. Por isso, a imputabilidade é aferida no momento da conduta"
+      ],
+      [
+       "**Lugar** (art. 6º)",
+       "**Ubiquidade** (mista)",
+       "Considera-se praticado o crime tanto no lugar da **ação ou omissão** (no todo ou em parte) quanto no lugar onde se **produziu ou deveria produzir-se o resultado**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Mnemônico LUTA",
+     "text": "**L**ugar: **U**biquidade. **T**empo: **A**tividade. A ubiquidade resolve os **crimes a distância** (conduta em um país, resultado em outro). Atenção: para a **competência** interna, o CPP adota, em regra, o lugar da **consumação** (CPP, art. 70)."
+    },
+    {
+     "t": "h2",
+     "text": "4. Lei penal no espaço (arts. 5º a 9º)"
+    },
+    {
+     "t": "h3",
+     "text": "Territorialidade (art. 5º)"
+    },
+    {
+     "t": "p",
+     "text": "Aplica-se a lei brasileira ao crime cometido **no território nacional**, sem prejuízo de tratados (territorialidade **temperada**). Consideram-se extensão do território: as **embarcações e aeronaves públicas** ou a serviço do governo, **onde quer que estejam**; e as **privadas brasileiras** em **alto-mar** ou no espaço aéreo correspondente. Também se aplica aos crimes a bordo de embarcações e aeronaves **estrangeiras privadas** que estejam em **território brasileiro** (porto, mar territorial, espaço aéreo)."
+    },
+    {
+     "t": "h3",
+     "text": "Extraterritorialidade (art. 7º)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Crimes",
+      "Condições"
+     ],
+     "widths": [
+      0.2,
+      0.47,
+      0.33
+     ],
+     "rows": [
+      [
+       "**Incondicionada** (I)",
+       "Contra a **vida ou a liberdade do Presidente**; contra o **patrimônio ou a fé pública** da União, DF, Estados, Municípios, empresas públicas, sociedades de economia mista, autarquias e fundações; contra a **administração pública**, por quem está a seu serviço; **genocídio**, quando o agente for brasileiro ou domiciliado no Brasil",
+       "**Nenhuma**: pune-se **ainda que absolvido ou condenado no estrangeiro** (§ 1º)"
+      ],
+      [
+       "**Condicionada** (II)",
+       "Crimes que o Brasil se obrigou a reprimir por **tratado**; praticados por **brasileiro**; praticados em **aeronaves ou embarcações brasileiras privadas** no estrangeiro, quando lá não forem julgados",
+       "Cumulativas (§ 2º): **entrar** no território; ser o fato punível **também no país** onde foi praticado; estar entre os crimes que admitem **extradição**; **não** ter sido absolvido nem cumprido pena no estrangeiro; **não** estar extinta a punibilidade"
+      ],
+      [
+       "**Hipercondicionada** (§ 3º)",
+       "Crime de **estrangeiro contra brasileiro** fora do Brasil",
+       "As do § 2º e mais: **não** ter sido pedida ou ter sido negada a **extradição**; haver **requisição do Ministro da Justiça**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Pena cumprida no estrangeiro** (art. 8º): **atenua** a pena imposta no Brasil pelo mesmo crime, quando **diversas**, ou nela é **computada**, quando **idênticas** (evita o *bis in idem*).",
+      "**Sentença estrangeira** (art. 9º): pode ser **homologada** (pelo STJ) para obrigar à **reparação do dano** e para sujeitar a **medida de segurança**.",
+      "**Contagem de prazo penal** (art. 10): **inclui-se o dia do começo**; contam-se dias, meses e anos pelo calendário comum. Desprezam-se as frações de dia e de moeda (art. 11)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Conflito aparente de normas"
+    },
+    {
+     "t": "p",
+     "text": "Ocorre quando um **único fato** parece se enquadrar em **várias normas**, mas só uma se aplica. Os critérios são:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Critério",
+      "Ideia",
+      "Exemplo"
+     ],
+     "widths": [
+      0.2,
+      0.42,
+      0.38
+     ],
+     "rows": [
+      [
+       "**Especialidade**",
+       "A norma **especial** (que tem todos os elementos da geral e mais algum) prevalece",
+       "Infanticídio prevalece sobre homicídio"
+      ],
+      [
+       "**Subsidiariedade**",
+       "A norma **primária** (mais grave) prevalece sobre a **subsidiária**; pode ser **expressa** (\"se o fato não constitui crime mais grave\") ou tácita",
+       "Perigo para a vida (art. 132) cede ao homicídio tentado"
+      ],
+      [
+       "**Consunção (absorção)**",
+       "O crime-meio ou o ato menos grave é **absorvido** pelo crime-fim",
+       "Falso que se exaure no estelionato é absorvido (**Súmula 17 do STJ**)"
+      ],
+      [
+       "**Alternatividade**",
+       "Nos tipos **mistos alternativos**, praticar vários verbos no mesmo contexto é **um só crime**",
+       "Importar, guardar e vender a mesma droga: um tráfico"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Questões de pena trocam **um número**: estude as penas **atualizadas** (furto 1 a 6, roubo 6 a 10, latrocínio 24 a 30, feminicídio 20 a 40, estupro de vulnerável 10 a 18) e desconfie de alternativas com as penas antigas.",
+      "Nos crimes contra a administração, ache o **verbo**: exigir (concussão), solicitar ou receber (corrupção passiva), oferecer (corrupção ativa), sentimento pessoal (prevaricação).",
+      "Nas frações, decore os pares: tentativa e arrependimento posterior **1/3 a 2/3**; formal **1/6 a 1/2**; continuado **1/6 a 2/3**; erro de proibição evitável **1/6 a 1/3**.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "*Abolitio criminis* e lei benéfica **retroagem** mesmo após o **trânsito em julgado**; efeitos **civis** ficam.",
+      "**Súmula 711 do STF**: continuado e permanente recebem a lei mais grave vigente antes da cessação.",
+      "Leis **temporárias e excepcionais**: **ultra-ativas**.",
+      "**LUTA**: lugar pela **ubiquidade**, tempo pela **atividade**.",
+      "Extraterritorialidade **incondicionada**: pune **mesmo** com absolvição ou condenação no exterior.",
+      "Prazo penal: **inclui** o dia do começo."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A lei posterior que deixa de considerar o fato crime faz cessar a execução e os efeitos penais da sentença condenatória, ainda que transitada em julgado.",
+    "comment": "**Certo.** Art. 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A *abolitio criminis* extingue também os efeitos civis da sentença condenatória, como a obrigação de reparar o dano.",
+    "comment": "**Errado.** Só cessam os efeitos penais.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, mesmo que decididos por sentença transitada em julgado.",
+    "comment": "**Certo.** Art. 2º, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Após o trânsito em julgado, a aplicação da lei penal mais benigna é de competência exclusiva do tribunal que proferiu a condenação.",
+    "comment": "**Errado.** Compete ao juízo da execução (Súmula 611 do STF).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A lei penal mais grave aplica-se ao crime permanente se sua vigência for anterior à cessação da permanência.",
+    "comment": "**Certo.** Súmula 711 do STF.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A lei temporária deixa de ser aplicada aos fatos praticados durante sua vigência assim que decorrido o período de duração.",
+    "comment": "**Errado.** É ultra-ativa (art. 3º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Quanto ao tempo do crime, o Código Penal adota a teoria da atividade.",
+    "comment": "**Certo.** Art. 4º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Quanto ao lugar do crime, o Código Penal adota a teoria do resultado.",
+    "comment": "**Errado.** Adota a ubiquidade (art. 6º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "As aeronaves públicas brasileiras são consideradas extensão do território nacional onde quer que se encontrem.",
+    "comment": "**Certo.** Art. 5º, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Aplica-se a lei brasileira ao crime cometido a bordo de embarcação privada estrangeira que esteja em alto-mar.",
+    "comment": "**Errado.** A lei brasileira alcança embarcações estrangeiras privadas em território nacional (porto ou mar territorial), não em alto-mar (art. 5º, § 2º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "A *abolitio criminis*",
+    "options": [
+     "só alcança fatos posteriores à lei nova.",
+     "extingue os efeitos civis da sentença.",
+     "faz cessar a execução e os efeitos penais da sentença condenatória, ainda que transitada em julgado.",
+     "depende de revisão criminal.",
+     "não se aplica após o trânsito em julgado."
+    ],
+    "comment": "**Gabarito: C.** Art. 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "Transitada em julgado a sentença condenatória, a aplicação de lei mais benigna compete",
+    "options": [
+     "ao STF.",
+     "ao tribunal que proferiu o acórdão.",
+     "ao juiz que sentenciou.",
+     "ao Ministério Público.",
+     "ao juízo das execuções."
+    ],
+    "comment": "**Gabarito: E.** Súmula 611 do STF.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "Segundo a Súmula 711 do STF, a lei penal mais grave aplica-se ao crime continuado ou ao permanente se a sua vigência é",
+    "options": [
+     "anterior à cessação da continuidade ou da permanência.",
+     "posterior à cessação da permanência.",
+     "anterior ao início da conduta, apenas.",
+     "anterior ao recebimento da denúncia.",
+     "anterior à sentença."
+    ],
+    "comment": "**Gabarito: A.** Súmula 711 do STF.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "Quanto ao tempo do crime, o Código Penal adotou a teoria da",
+    "options": [
+     "ubiquidade.",
+     "atividade.",
+     "consumação.",
+     "resultado.",
+     "mista."
+    ],
+    "comment": "**Gabarito: B.** Art. 4º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "Quanto ao lugar do crime, o Código Penal adotou a teoria",
+    "options": [
+     "da atividade.",
+     "do resultado.",
+     "da consumação.",
+     "da ubiquidade.",
+     "do domicílio."
+    ],
+    "comment": "**Gabarito: D.** Art. 6º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "C",
+    "text": "Está sujeito à lei brasileira, embora cometido no estrangeiro, independentemente de qualquer condição, o crime",
+    "options": [
+     "praticado por brasileiro.",
+     "que o Brasil se obrigou a reprimir por tratado.",
+     "contra a vida ou a liberdade do Presidente da República.",
+     "praticado em aeronave brasileira privada.",
+     "praticado por estrangeiro contra brasileiro."
+    ],
+    "comment": "**Gabarito: C.** Art. 7º, I, *a*.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "E",
+    "text": "As leis excepcionais e temporárias",
+    "options": [
+     "só se aplicam a fatos futuros.",
+     "perdem a eficácia em relação aos fatos passados quando revogadas.",
+     "dependem de lei posterior para serem aplicadas.",
+     "só valem se mais benéficas.",
+     "aplicam-se ao fato praticado durante sua vigência, embora decorrido o período de sua duração."
+    ],
+    "comment": "**Gabarito: E.** Art. 3º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "No cômputo do prazo penal,",
+    "options": [
+     "inclui-se o dia do começo.",
+     "exclui-se o dia do começo.",
+     "contam-se apenas dias úteis.",
+     "despreza-se o mês do começo.",
+     "aplica-se o CPP."
+    ],
+    "comment": "**Gabarito: A.** Art. 10.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "D",
+    "text": "A absorção do falso pelo estelionato, quando aquele se exaure neste, é exemplo do princípio da",
+    "options": [
+     "especialidade.",
+     "subsidiariedade.",
+     "alternatividade.",
+     "consunção.",
+     "legalidade."
+    ],
+    "comment": "**Gabarito: D.** Súmula 17 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "B",
+    "text": "NÃO é condição para a aplicação da lei brasileira aos crimes sujeitos à extraterritorialidade condicionada:",
+    "options": [
+     "entrar o agente no território nacional.",
+     "ter o agente sido condenado no estrangeiro.",
+     "ser o fato punível também no país em que foi praticado.",
+     "estar o crime entre aqueles pelos quais a lei brasileira autoriza a extradição.",
+     "não estar extinta a punibilidade."
+    ],
+    "comment": "**Gabarito: B.** Ao contrário: exige-se que o agente não tenha sido absolvido nem cumprido pena no estrangeiro (art. 7º, § 2º).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 1º a 12; CF, art. 5º, XL; CPP, art. 70; Súmulas 611 e 711 do STF; Súmulas 17 e 501 do STJ.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

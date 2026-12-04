@@ -3704,6 +3704,538 @@
    ]
   },
   {
+   "id": "dp-lei-02",
+   "folder": "direito_penal_lei_aprofundado",
+   "title": "Aplicação da lei penal no tempo e no espaço",
+   "subtitle": "Direito Penal · Lei penal",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-02"
+   ],
+   "kind": "aprofundado",
+   "minutes": 95,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-lei-01",
+   "folder": "direito_penal_lei",
+   "title": "Aplicação da lei penal no tempo e no espaço",
+   "subtitle": "Direito Penal · Lei penal",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-02"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-fato-tipico-02",
+   "folder": "direito_penal_fato_tipico_aprofundado",
+   "title": "Teoria do crime: fato típico",
+   "subtitle": "Direito Penal · Teoria geral do crime",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-03"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-fato-tipico-01",
+   "folder": "direito_penal_fato_tipico",
+   "title": "Teoria do crime: fato típico",
+   "subtitle": "Direito Penal · Teoria geral do crime",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-03"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-iter-02",
+   "folder": "direito_penal_iter_aprofundado",
+   "title": "Iter criminis: tentativa, desistência e arrependimento",
+   "subtitle": "Direito Penal · Teoria geral do crime",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-06"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-iter-01",
+   "folder": "direito_penal_iter",
+   "title": "Iter criminis: tentativa, desistência e arrependimento",
+   "subtitle": "Direito Penal · Teoria geral do crime",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-06"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-ilicitude-02",
+   "folder": "direito_penal_ilicitude_aprofundado",
+   "title": "Ilicitude e excludentes",
+   "subtitle": "Direito Penal · Teoria geral do crime",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-04"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-ilicitude-01",
+   "folder": "direito_penal_ilicitude",
+   "title": "Ilicitude e excludentes",
+   "subtitle": "Direito Penal · Teoria geral do crime",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-04"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-culpabilidade-02",
+   "folder": "direito_penal_culpabilidade_aprofundado",
+   "title": "Culpabilidade e imputabilidade",
+   "subtitle": "Direito Penal · Teoria geral do crime",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-05"
+   ],
+   "kind": "aprofundado",
+   "minutes": 85,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-culpabilidade-01",
+   "folder": "direito_penal_culpabilidade",
+   "title": "Culpabilidade e imputabilidade",
+   "subtitle": "Direito Penal · Teoria geral do crime",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-05"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-concurso-02",
+   "folder": "direito_penal_concurso_pessoas_aprofundado",
+   "title": "Concurso de pessoas",
+   "subtitle": "Direito Penal · Teoria geral do crime",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-07"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-concurso-01",
+   "folder": "direito_penal_concurso_pessoas",
+   "title": "Concurso de pessoas",
+   "subtitle": "Direito Penal · Teoria geral do crime",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-07"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-penas-02",
+   "folder": "direito_penal_penas_aprofundado",
+   "title": "Penas: espécies, aplicação e efeitos",
+   "subtitle": "Direito Penal · Das penas",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-08"
+   ],
+   "kind": "aprofundado",
+   "minutes": 130,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-penas-01",
+   "folder": "direito_penal_penas",
+   "title": "Penas: espécies, aplicação e efeitos",
+   "subtitle": "Direito Penal · Das penas",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-08"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-extincao-02",
+   "folder": "direito_penal_extincao_aprofundado",
+   "title": "Extinção da punibilidade e prescrição",
+   "subtitle": "Direito Penal · Punibilidade",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-09"
+   ],
+   "kind": "aprofundado",
+   "minutes": 85,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-extincao-01",
+   "folder": "direito_penal_extincao",
+   "title": "Extinção da punibilidade e prescrição",
+   "subtitle": "Direito Penal · Punibilidade",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-09"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-pessoa-02",
+   "folder": "direito_penal_pessoa_aprofundado",
+   "title": "Crimes contra a pessoa",
+   "subtitle": "Direito Penal · Parte Especial",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-10"
+   ],
+   "kind": "aprofundado",
+   "minutes": 140,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-pessoa-01",
+   "folder": "direito_penal_pessoa",
+   "title": "Crimes contra a pessoa",
+   "subtitle": "Direito Penal · Parte Especial",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-10"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-patrimonio-02",
+   "folder": "direito_penal_patrimonio_aprofundado",
+   "title": "Crimes contra o patrimônio",
+   "subtitle": "Direito Penal · Parte Especial",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-11"
+   ],
+   "kind": "aprofundado",
+   "minutes": 140,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-patrimonio-01",
+   "folder": "direito_penal_patrimonio",
+   "title": "Crimes contra o patrimônio",
+   "subtitle": "Direito Penal · Parte Especial",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-11"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-sexual-02",
+   "folder": "direito_penal_dignidade_sexual_aprofundado",
+   "title": "Crimes contra a dignidade sexual",
+   "subtitle": "Direito Penal · Parte Especial",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-12"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-sexual-01",
+   "folder": "direito_penal_dignidade_sexual",
+   "title": "Crimes contra a dignidade sexual",
+   "subtitle": "Direito Penal · Parte Especial",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-12"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-fe-publica-02",
+   "folder": "direito_penal_fe_publica_aprofundado",
+   "title": "Crimes contra a fé pública",
+   "subtitle": "Direito Penal · Parte Especial",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-13"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-fe-publica-01",
+   "folder": "direito_penal_fe_publica",
+   "title": "Crimes contra a fé pública",
+   "subtitle": "Direito Penal · Parte Especial",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-13"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-adm-publica-02",
+   "folder": "direito_penal_adm_publica_aprofundado",
+   "title": "Crimes contra a Administração Pública",
+   "subtitle": "Direito Penal · Parte Especial",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-14"
+   ],
+   "kind": "aprofundado",
+   "minutes": 130,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-adm-publica-01",
+   "folder": "direito_penal_adm_publica",
+   "title": "Crimes contra a Administração Pública",
+   "subtitle": "Direito Penal · Parte Especial",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-14"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-principios-02",
+   "folder": "direito_penal_principios_aprofundado",
+   "title": "Princípios do Direito Penal",
+   "subtitle": "Direito Penal · Fundamentos",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-01"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dp-principios-01",
+   "folder": "direito_penal_principios",
+   "title": "Princípios do Direito Penal",
+   "subtitle": "Direito Penal · Fundamentos",
+   "subjectId": "DP",
+   "topicIds": [
+    "DP-01"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
    "id": "rlm-proposicoes-02",
    "folder": "raciocinio_proposicoes_aprofundado",
    "title": "Proposições e conectivos lógicos",

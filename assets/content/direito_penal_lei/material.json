@@ -1,0 +1,262 @@
+{
+ "id": "dp-lei-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-02"
+ ],
+ "kind": "resumo",
+ "title": "Aplicação da lei penal no tempo e no espaço",
+ "subtitle": "Direito Penal · Lei penal",
+ "minutes": 20,
+ "pdf": "direito_penal_lei.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Retroatividade**, **LUTA** e as hipóteses do **art. 7º**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "*Abolitio criminis*",
+       "Cessa execução e efeitos **penais**; efeitos **civis** ficam"
+      ],
+      [
+       "Lei benéfica",
+       "**Retroage**, até após o trânsito; aplica o **juiz da execução** (Súm. 611 STF)"
+      ],
+      [
+       "Lei mais grave",
+       "Não retroage; mas vale no **continuado/permanente** (Súm. 711 STF)"
+      ],
+      [
+       "Combinação de leis",
+       "**Vedada** (Súm. 501 STJ)"
+      ],
+      [
+       "Temporária/excepcional",
+       "**Ultra-ativas**"
+      ],
+      [
+       "Tempo (art. 4º)",
+       "**Atividade**"
+      ],
+      [
+       "Lugar (art. 6º)",
+       "**Ubiquidade**"
+      ],
+      [
+       "Território",
+       "Navio/avião **público** onde estiver; **privado** em alto-mar"
+      ],
+      [
+       "Incondicionada",
+       "Presidente, patrimônio público, adm. pública, genocídio"
+      ],
+      [
+       "Condicionada",
+       "Tratado, brasileiro, navio/avião privado: condições **cumulativas**"
+      ],
+      [
+       "Estrangeiro x brasileiro",
+       "+ requisição do **Ministro da Justiça**"
+      ],
+      [
+       "Prazo penal",
+       "**Inclui** o dia do começo"
+      ],
+      [
+       "Conflito aparente",
+       "Especialidade, subsidiariedade, consunção, alternatividade"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Lei boa **volta**; lei ruim **não**.",
+      "*Abolitio*: civil **fica**.",
+      "Súm. **711**: continuado e permanente.",
+      "Temporária: **ultra-ativa**.",
+      "**LUTA**.",
+      "Incondicionada: pune **mesmo absolvido** fora.",
+      "Prazo penal **inclui** o 1º dia.",
+      "Falso no estelionato: **absorvido**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI PENAL",
+  "rootSub": "tempo e espaço",
+  "left": [
+   {
+    "label": "No tempo",
+    "items": [
+     "Benéfica retroage",
+     "Grave não retroage",
+     "Juiz da execução"
+    ]
+   },
+   {
+    "label": "Abolitio",
+    "items": [
+     "Cessa a execução",
+     "Efeito penal some",
+     "Civil permanece"
+    ]
+   },
+   {
+    "label": "Súmulas",
+    "items": [
+     "711: permanente",
+     "611: execução",
+     "501: sem combinação"
+    ]
+   },
+   {
+    "label": "Temporárias",
+    "items": [
+     "Prazo ou situação",
+     "Ultra-ativas",
+     "Autorrevogáveis"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "LUTA",
+    "items": [
+     "Lugar: ubiquidade",
+     "Tempo: atividade",
+     "Crime a distância"
+    ]
+   },
+   {
+    "label": "Território",
+    "items": [
+     "Público: onde estiver",
+     "Privado: alto-mar",
+     "Estrangeiro no porto"
+    ]
+   },
+   {
+    "label": "Extraterritorial",
+    "items": [
+     "Incondicionada",
+     "Condicionada",
+     "Ministro da Justiça"
+    ]
+   },
+   {
+    "label": "Conflito",
+    "items": [
+     "Especialidade",
+     "Subsidiariedade",
+     "Consunção"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A lei penal benéfica retroage mesmo após o trânsito em julgado da sentença condenatória.",
+    "comment": "**Certo.** Art. 2º, parágrafo único."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A *abolitio criminis* afasta a obrigação civil de reparar o dano.",
+    "comment": "**Errado.** Os efeitos civis permanecem."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O Código Penal adota a teoria da ubiquidade quanto ao lugar do crime.",
+    "comment": "**Certo.** Art. 6º."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Quanto ao tempo do crime, o CP considera o momento do resultado.",
+    "comment": "**Errado.** Teoria da atividade (art. 4º)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "As leis temporárias aplicam-se aos fatos praticados durante sua vigência, mesmo após o término do prazo.",
+    "comment": "**Certo.** Art. 3º."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A lei mais grave nunca se aplica ao crime permanente iniciado sob a lei anterior.",
+    "comment": "**Errado.** Aplica-se se vigente antes da cessação da permanência (Súmula 711 do STF)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O crime contra a administração pública praticado por quem está a seu serviço, no estrangeiro, sujeita-se à extraterritorialidade incondicionada.",
+    "comment": "**Certo.** Art. 7º, I, *c*."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "No prazo penal, exclui-se o dia do começo.",
+    "comment": "**Errado.** Inclui-se (art. 10)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A embarcação privada brasileira em alto-mar é considerada extensão do território nacional.",
+    "comment": "**Certo.** Art. 5º, § 1º."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O STJ admite a combinação das partes benéficas de leis sucessivas.",
+    "comment": "**Errado.** Súmula 501 do STJ."
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 1º a 12; Súmulas 611 e 711 do STF; Súmulas 17 e 501 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

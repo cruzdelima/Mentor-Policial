@@ -1,0 +1,310 @@
+{
+ "id": "dp-sexual-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-12"
+ ],
+ "kind": "resumo",
+ "title": "Crimes contra a dignidade sexual",
+ "subtitle": "Direito Penal · Parte Especial",
+ "minutes": 20,
+ "pdf": "direito_penal_dignidade_sexual.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Distinções** entre os tipos e as **penas novas** dos crimes contra vulnerável."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Pena e ponto-chave"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Estupro",
+       "Violência ou grave ameaça: **6 a 10**; vítima 14 a 18 ou lesão grave: **8 a 12**; morte: **12 a 30**"
+      ],
+      [
+       "Tipo misto",
+       "Conjunção **e** ato libidinoso, mesmo contexto: crime **único**"
+      ],
+      [
+       "Violação mediante fraude",
+       "**2 a 6**"
+      ],
+      [
+       "Importunação (215-A)",
+       "**Sem anuência**, sem violência: **1 a 5**"
+      ],
+      [
+       "Assédio (216-A)",
+       "**Superior hierárquico**: detenção **1 a 2**"
+      ],
+      [
+       "Registro da intimidade",
+       "Detenção **6 meses a 1 ano**; montagem também"
+      ],
+      [
+       "Estupro de vulnerável",
+       "**< 14** ou sem resistência: **10 a 18**; lesão grave **12 a 24**; morte **20 a 40**"
+      ],
+      [
+       "Presunção",
+       "**Absoluta** (§ 4º-A, Lei 15.353/2026; Súm. **593**)"
+      ],
+      [
+       "Arts. 218 a 218-B",
+       "**6 a 14**; **5 a 12**; **7 a 16** (Lei 15.280/2025)"
+      ],
+      [
+       "Divulgação (218-C)",
+       "**4 a 10**; vingança ou relação íntima: **+1/3 a 2/3**"
+      ],
+      [
+       "Ação penal",
+       "**Pública incondicionada** (art. 225)"
+      ],
+      [
+       "Aumentos",
+       "Concurso: **+1/4**; autoridade/parente: **+ metade**; coletivo ou corretivo: **+1/3 a 2/3**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Estupro: **crime comum**.",
+      "Sem violência e sem anuência: **importunação**.",
+      "Assédio: precisa de **hierarquia**.",
+      "Vulnerável: **10 a 18** anos de pena.",
+      "Consentimento do menor de 14: **irrelevante**.",
+      "Ação: **incondicionada**.",
+      "Concurso de pessoas: **+1/4**.",
+      "Gravidez: **+ metade a 2/3**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "DIGNIDADE SEXUAL",
+  "rootSub": "arts. 213 a 234-C",
+  "left": [
+   {
+    "label": "Estupro",
+    "items": [
+     "Violência ou ameaça",
+     "6 a 10 anos",
+     "Crime comum"
+    ]
+   },
+   {
+    "label": "Sem violência",
+    "items": [
+     "Fraude: 2 a 6",
+     "Importunação: 1 a 5",
+     "Sem anuência"
+    ]
+   },
+   {
+    "label": "Assédio",
+    "items": [
+     "Superior hierárquico",
+     "Detenção 1 a 2",
+     "Menor de 18: + 1/3"
+    ]
+   },
+   {
+    "label": "Intimidade",
+    "items": [
+     "Registro: 216-B",
+     "Divulgação: 4 a 10",
+     "Vingança: aumenta"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Vulnerável",
+    "items": [
+     "Menor de 14",
+     "Sem resistência",
+     "10 a 18 anos"
+    ]
+   },
+   {
+    "label": "Presunção",
+    "items": [
+     "Absoluta",
+     "Consentimento: nada",
+     "Súmula 593"
+    ]
+   },
+   {
+    "label": "Ação penal",
+    "items": [
+     "Incondicionada",
+     "Lei 13.718/2018",
+     "Segredo de justiça"
+    ]
+   },
+   {
+    "label": "Aumentos",
+    "items": [
+     "Concurso: + 1/4",
+     "Parente: + metade",
+     "Coletivo: 1/3 a 2/3"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O estupro admite homem ou mulher como sujeito ativo ou passivo.",
+    "comment": "**Certo.** Crime comum.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A importunação sexual pressupõe violência ou grave ameaça.",
+    "comment": "**Errado.** Pressupõe ausência de anuência; com violência, é estupro.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Desde a Lei 15.280/2025, o estupro de vulnerável é punido com reclusão de dez a dezoito anos e multa.",
+    "comment": "**Certo.** Art. 217-A.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O consentimento do menor de 14 anos afasta o estupro de vulnerável se ele tiver experiência sexual anterior.",
+    "comment": "**Errado.** Súmula 593 do STJ; art. 217-A, § 5º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Os crimes contra a liberdade sexual são de ação penal pública incondicionada.",
+    "comment": "**Certo.** Art. 225.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "E",
+    "text": "O estupro de vítima maior de 14 e menor de 18 anos é punido com",
+    "options": [
+     "a pena do caput.",
+     "reclusão de 10 a 18 anos.",
+     "detenção de 1 a 2 anos.",
+     "reclusão de 2 a 6 anos.",
+     "reclusão de 8 a 12 anos."
+    ],
+    "comment": "**Gabarito: E.** Art. 213, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "A prática de conjunção carnal e de outro ato libidinoso contra a mesma vítima, no mesmo contexto, configura",
+    "options": [
+     "crime único de estupro.",
+     "concurso material.",
+     "concurso formal.",
+     "crime continuado.",
+     "dois crimes autônomos."
+    ],
+    "comment": "**Gabarito: A.** Tipo misto alternativo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "Segundo a Súmula 593 do STJ, o estupro de vulnerável se configura com a conjunção carnal ou prática de ato libidinoso com menor de 14 anos,",
+    "options": [
+     "salvo consentimento.",
+     "salvo experiência sexual anterior.",
+     "sendo irrelevante o eventual consentimento da vítima, sua experiência sexual anterior ou a existência de relacionamento amoroso.",
+     "apenas se houver violência.",
+     "apenas se a vítima tiver menos de 12 anos."
+    ],
+    "comment": "**Gabarito: C.** Súmula 593 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "A pena dos crimes contra a dignidade sexual é aumentada de metade a 2/3 se",
+    "options": [
+     "houver concurso de pessoas.",
+     "do crime resultar gravidez.",
+     "a vítima for maior de 60.",
+     "o agente for reincidente.",
+     "o crime for praticado à noite."
+    ],
+    "comment": "**Gabarito: B.** Art. 234-A, III.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A violação sexual mediante fraude é punida com reclusão de",
+    "options": [
+     "6 a 10 anos.",
+     "1 a 5 anos.",
+     "8 a 12 anos.",
+     "2 a 6 anos.",
+     "10 a 18 anos."
+    ],
+    "comment": "**Gabarito: D.** Art. 215.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 213 a 234-C; Leis 13.718/2018, 15.280/2025 e 15.353/2026; Súmula 593 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

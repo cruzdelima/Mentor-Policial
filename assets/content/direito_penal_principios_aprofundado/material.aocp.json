@@ -1,0 +1,494 @@
+{
+ "id": "dp-principios-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-01"
+ ],
+ "kind": "aprofundado",
+ "title": "Princípios do Direito Penal",
+ "subtitle": "Direito Penal · Fundamentos",
+ "minutes": 80,
+ "pdf": "direito_penal_principios_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Os princípios aparecem em questões de **todos** os assuntos de Direito Penal. A banca cobra os **desdobramentos da legalidade** (reserva legal, anterioridade, taxatividade), os **quatro vetores da insignificância** fixados pelo STF e as **súmulas que afastam** a insignificância (administração pública e violência doméstica)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Legalidade (CF, art. 5º, XXXIX; CP, art. 1º)"
+    },
+    {
+     "t": "p",
+     "text": "**Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.** A legalidade se desdobra em quatro garantias:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Desdobramento",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Reserva legal**",
+       "Só **lei em sentido estrito** (lei ordinária ou complementar federal) cria crime e comina pena. **Medida provisória não** pode tratar de direito penal (CF, art. 62, § 1º, I, *b*); a União legisla privativamente sobre direito penal (CF, art. 22, I)"
+      ],
+      [
+       "**Anterioridade**",
+       "A lei deve ser **anterior** ao fato. A lei penal **não retroage**, **salvo para beneficiar** o réu (CF, art. 5º, XL)"
+      ],
+      [
+       "**Taxatividade**",
+       "A lei deve ser **clara e precisa** (*lex certa*): tipos vagos violam a legalidade"
+      ],
+      [
+       "**Proibição da analogia *in malam partem***",
+       "A analogia só é admitida **a favor** do réu (*in bonam partem*); a **interpretação extensiva** é coisa diferente e pode ser usada"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "Lei penal em branco"
+    },
+    {
+     "t": "p",
+     "text": "É a norma cujo preceito precisa ser **completado por outra norma**. Na **homogênea** (em sentido amplo), o complemento vem de **lei** da mesma instância (ex.: o crime de casamento com impedimento, completado pelo Código Civil). Na **heterogênea** (em sentido estrito), o complemento vem de **ato infralegal** (ex.: a lista de drogas da **Portaria SVS/MS 344/1998**, que completa a Lei 11.343/2006). Não viola a legalidade, porque o **núcleo** da conduta está na lei."
+    },
+    {
+     "t": "note",
+     "text": "Na lei penal em branco **ao avesso** (invertida), o que falta é a **pena**, e o complemento só pode vir de **lei**."
+    },
+    {
+     "t": "h2",
+     "text": "2. Intervenção mínima"
+    },
+    {
+     "t": "p",
+     "text": "O Direito Penal é a ***ultima ratio***: só deve intervir quando os outros ramos do direito forem insuficientes para proteger o bem jurídico."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Corolário",
+      "Ideia"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Subsidiariedade**",
+       "O Direito Penal atua por **último**, quando os demais ramos **falham** (critério voltado ao legislador e ao aplicador)"
+      ],
+      [
+       "**Fragmentariedade**",
+       "O Direito Penal protege só **fragmentos**: os bens **mais importantes** contra os ataques **mais graves**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Insignificância (bagatela)"
+    },
+    {
+     "t": "p",
+     "text": "Exclui a **tipicidade material**: a conduta é formalmente típica, mas a lesão ao bem jurídico é **ínfima**. O STF exige **quatro vetores** cumulativos (HC 84.412):"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Mínima ofensividade** da conduta.",
+      "**Nenhuma periculosidade social** da ação.",
+      "**Reduzido grau de reprovabilidade** do comportamento.",
+      "**Inexpressividade da lesão** jurídica provocada."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situação",
+      "Entendimento dos tribunais superiores"
+     ],
+     "widths": [
+      0.36,
+      0.64
+     ],
+     "rows": [
+      [
+       "Crimes contra a **administração pública**",
+       "**Não** se aplica (**Súmula 599 do STJ**). Exceção admitida pelo STJ: o **descaminho**"
+      ],
+      [
+       "**Descaminho** e crimes tributários federais",
+       "Aplica-se até **R$ 20 mil** de tributo devido (STJ, Tema 157, com base nas portarias da Fazenda)"
+      ],
+      [
+       "Crimes e contravenções contra a **mulher** no âmbito doméstico",
+       "**Não** se aplica (**Súmula 589 do STJ**)"
+      ],
+      [
+       "Crimes com **violência ou grave ameaça** (ex.: roubo)",
+       "**Não** se aplica"
+      ],
+      [
+       "**Reincidência**",
+       "Em regra afasta, mas pode ser admitida no caso concreto, conforme as circunstâncias"
+      ],
+      [
+       "**Moeda falsa** e **tráfico de drogas**",
+       "**Não** se aplica (bens jurídicos coletivos: fé pública e saúde pública)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: insignificância x furto privilegiado",
+     "text": "**Pequeno valor** (até um salário mínimo, para o STJ) não é o mesmo que valor **insignificante**. O pequeno valor leva ao **furto privilegiado** (art. 155, § 2º), que **reduz** a pena; a insignificância **exclui** o crime."
+    },
+    {
+     "t": "h2",
+     "text": "4. Lesividade, culpabilidade e outros princípios"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Princípio",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Lesividade (ofensividade)**",
+       "Só há crime se houver **lesão ou perigo de lesão** a bem jurídico **alheio**. Não se pune a **autolesão**, os **pensamentos**, o modo de ser (**direito penal do autor**) nem condutas que não excedam o âmbito do próprio autor"
+      ],
+      [
+       "**Culpabilidade**",
+       "Não há pena sem **dolo ou culpa** (veda a **responsabilidade penal objetiva**); a pena é limitada pela reprovabilidade do agente"
+      ],
+      [
+       "**Adequação social**",
+       "Condutas **socialmente aceitas** não devem ser consideradas típicas. Mas o STJ **não** aplica esse princípio à venda de **CD ou DVD pirata** (**Súmula 502 do STJ**)"
+      ],
+      [
+       "***Ne bis in idem***",
+       "Ninguém pode ser punido **duas vezes** pelo mesmo fato; a mesma circunstância não pode ser usada duas vezes na dosimetria"
+      ],
+      [
+       "**Alteridade**",
+       "Pune-se a conduta que atinge bem de **terceiro**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Princípios relacionados à pena"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Princípio",
+      "Conteúdo (CF, art. 5º)"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Pessoalidade (intranscendência)**",
+       "**Nenhuma pena passará da pessoa do condenado**; a obrigação de reparar o dano e a **perda de bens** podem ser estendidas aos sucessores, **até o limite do patrimônio transferido** (XLV)"
+      ],
+      [
+       "**Individualização**",
+       "A lei regula a individualização da pena (XLVI), nas fases **legislativa**, **judicial** (dosimetria) e **executória**"
+      ],
+      [
+       "**Proporcionalidade**",
+       "A pena deve ser proporcional à gravidade do fato; proíbe o **excesso** e a **proteção deficiente**"
+      ],
+      [
+       "**Humanidade**",
+       "**Não haverá penas**: de **morte** (salvo guerra declarada), de caráter **perpétuo**, de **trabalhos forçados**, de **banimento** e **cruéis** (XLVII)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Crimes inafiançáveis e imprescritíveis",
+     "text": "**Imprescritíveis e inafiançáveis**: **racismo** e **ação de grupos armados** contra a ordem constitucional e o Estado Democrático. **Inafiançáveis e insuscetíveis de graça ou anistia**: **tortura**, **tráfico** de drogas, **terrorismo** e crimes **hediondos** (CF, art. 5º, XLII a XLIV)."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Questões de pena trocam **um número**: estude as penas **atualizadas** (furto 1 a 6, roubo 6 a 10, latrocínio 24 a 30, feminicídio 20 a 40, estupro de vulnerável 10 a 18) e desconfie de alternativas com as penas antigas.",
+      "Nos crimes contra a administração, ache o **verbo**: exigir (concussão), solicitar ou receber (corrupção passiva), oferecer (corrupção ativa), sentimento pessoal (prevaricação).",
+      "Nas frações, decore os pares: tentativa e arrependimento posterior **1/3 a 2/3**; formal **1/6 a 1/2**; continuado **1/6 a 2/3**; erro de proibição evitável **1/6 a 1/3**.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Medida provisória** não cria crime nem pena.",
+      "**Analogia** só *in bonam partem*.",
+      "Insignificância: **quatro vetores**; não vale na **administração pública** (Súm. 599) nem na **violência doméstica** (Súm. 589).",
+      "Descaminho: insignificância até **R$ 20 mil**.",
+      "Pena **não passa** da pessoa do condenado; a reparação do dano passa, **até o limite da herança**.",
+      "Vedadas: morte (**salvo guerra declarada**), perpétua, trabalhos forçados, banimento, cruéis."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Pelo princípio da reserva legal, apenas lei em sentido estrito pode definir crimes e cominar penas.",
+    "comment": "**Certo.** CF, art. 5º, XXXIX; CP, art. 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Medida provisória pode criar tipo penal, desde que convertida em lei no prazo constitucional.",
+    "comment": "**Errado.** É vedada a edição de MP sobre direito penal (CF, art. 62, § 1º, I, *b*).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A analogia em matéria penal só é admitida em favor do réu.",
+    "comment": "**Certo.** Proibição da analogia *in malam partem*.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A lei penal em branco heterogênea viola o princípio da legalidade, por isso não é admitida no ordenamento brasileiro.",
+    "comment": "**Errado.** É admitida: o núcleo da conduta está na lei; o complemento infralegal só detalha (ex.: Lei de Drogas).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Pelo caráter fragmentário, o Direito Penal tutela apenas os bens jurídicos mais relevantes contra as ofensas mais graves.",
+    "comment": "**Certo.** Fragmentariedade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O princípio da subsidiariedade determina que o Direito Penal seja o primeiro instrumento de controle social a ser acionado.",
+    "comment": "**Errado.** Ele é a *ultima ratio*: atua quando os demais ramos falham.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Para o STF, a aplicação do princípio da insignificância exige mínima ofensividade, nenhuma periculosidade social, reduzido grau de reprovabilidade e inexpressividade da lesão.",
+    "comment": "**Certo.** STF, HC 84.412.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O princípio da insignificância aplica-se aos crimes contra a administração pública quando o prejuízo for inferior a um salário mínimo.",
+    "comment": "**Errado.** Súmula 599 do STJ.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "É inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas.",
+    "comment": "**Certo.** Súmula 589 do STJ.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O princípio da insignificância exclui a culpabilidade do agente.",
+    "comment": "**Errado.** Exclui a tipicidade material.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "Segundo a Constituição Federal, pode tratar de direito penal",
+    "options": [
+     "a medida provisória, em caso de urgência.",
+     "o decreto do Presidente da República.",
+     "a lei federal.",
+     "a lei estadual, em matéria local.",
+     "a resolução do Senado."
+    ],
+    "comment": "**Gabarito: C.** CF, arts. 22, I, e 62, § 1º, I, *b*.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "Para o STF, a aplicação do princípio da insignificância exige, entre outros vetores,",
+    "options": [
+     "a mínima ofensividade da conduta.",
+     "a primariedade do agente.",
+     "a reparação do dano.",
+     "o valor inferior a um salário mínimo.",
+     "a confissão do agente."
+    ],
+    "comment": "**Gabarito: A.** STF, HC 84.412: mínima ofensividade, nenhuma periculosidade social, reduzido grau de reprovabilidade e inexpressividade da lesão.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "De acordo com a Súmula 599 do STJ, o princípio da insignificância é inaplicável",
+    "options": [
+     "ao furto simples.",
+     "ao descaminho.",
+     "às contravenções penais.",
+     "aos crimes culposos.",
+     "aos crimes contra a administração pública."
+    ],
+    "comment": "**Gabarito: E.** Súmula 599 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "O princípio segundo o qual o Direito Penal só deve proteger os bens jurídicos mais importantes contra os ataques mais graves denomina-se",
+    "options": [
+     "legalidade.",
+     "fragmentariedade.",
+     "pessoalidade.",
+     "taxatividade.",
+     "humanidade."
+    ],
+    "comment": "**Gabarito: B.** Corolário da intervenção mínima.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "A lei penal cujo preceito é completado por portaria do Ministério da Saúde, como ocorre na Lei de Drogas, é chamada de",
+    "options": [
+     "lei penal incompleta ao avesso.",
+     "lei penal em branco homogênea.",
+     "lei temporária.",
+     "lei penal em branco heterogênea.",
+     "lei excepcional."
+    ],
+    "comment": "**Gabarito: D.** O complemento vem de norma infralegal.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "A Constituição Federal admite a pena de morte",
+    "options": [
+     "em caso de guerra declarada.",
+     "nos crimes hediondos.",
+     "no terrorismo.",
+     "em nenhuma hipótese.",
+     "nos crimes militares em tempo de paz."
+    ],
+    "comment": "**Gabarito: A.** CF, art. 5º, XLVII, *a*.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "Segundo o princípio da pessoalidade da pena,",
+    "options": [
+     "a pena pode ser transferida aos herdeiros.",
+     "a multa passa aos sucessores sem limite.",
+     "nenhuma pena passará da pessoa do condenado.",
+     "a reparação do dano extingue-se com a morte.",
+     "a pena pode ser cumprida por terceiro."
+    ],
+    "comment": "**Gabarito: C.** CF, art. 5º, XLV.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "Sobre a analogia no Direito Penal, assinale a alternativa correta.",
+    "options": [
+     "É admitida em qualquer caso.",
+     "É vedada em qualquer caso.",
+     "Só é admitida para criar agravantes.",
+     "Equivale à interpretação extensiva.",
+     "Só é admitida em favor do réu."
+    ],
+    "comment": "**Gabarito: E.** Proibição da analogia *in malam partem*.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "D",
+    "text": "O princípio que veda a responsabilidade penal objetiva é o da",
+    "options": [
+     "intervenção mínima.",
+     "adequação social.",
+     "alteridade.",
+     "culpabilidade.",
+     "insignificância."
+    ],
+    "comment": "**Gabarito: D.** Não há pena sem dolo ou culpa.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "B",
+    "text": "São crimes inafiançáveis e imprescritíveis, segundo a Constituição,",
+    "options": [
+     "a tortura e o tráfico de drogas.",
+     "o racismo e a ação de grupos armados contra a ordem constitucional e o Estado Democrático.",
+     "os crimes hediondos.",
+     "o terrorismo e a tortura.",
+     "o homicídio qualificado e o latrocínio."
+    ],
+    "comment": "**Gabarito: B.** CF, art. 5º, XLII e XLIV.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CF, arts. 5º, XXXIX a XLVII, 22, I, e 62, § 1º; CP, arts. 1º a 3º; STF, HC 84.412; Súmulas 502, 589 e 599 do STJ; STJ, Tema 157.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "id": "dp-ilicitude-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-04"
+ ],
+ "kind": "aprofundado",
+ "title": "Ilicitude e excludentes",
+ "subtitle": "Direito Penal · Teoria geral do crime",
+ "minutes": 90,
+ "pdf": "direito_penal_ilicitude_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Assunto essencial para o **policial**. A banca cobra os **requisitos** de cada excludente, a diferença entre **estado de necessidade** (perigo) e **legítima defesa** (agressão), quem **não pode** alegar estado de necessidade (quem tem o **dever legal** de enfrentar o perigo), o **parágrafo único do art. 25** (agente de segurança e refém) e a punição do **excesso**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Ilicitude"
+    },
+    {
+     "t": "p",
+     "text": "Ilicitude (antijuridicidade) é a **contrariedade** do fato típico ao ordenamento jurídico. Pela teoria da ***ratio cognoscendi*** (indiciária), adotada pela doutrina majoritária, todo fato típico é **presumidamente ilícito**, salvo se presente uma **causa de justificação**. O art. 23 prevê quatro excludentes legais: **estado de necessidade**, **legítima defesa**, **estrito cumprimento de dever legal** e **exercício regular de direito**."
+    },
+    {
+     "t": "h2",
+     "text": "2. Estado de necessidade (art. 24)"
+    },
+    {
+     "t": "p",
+     "text": "Age em estado de necessidade quem pratica o fato para **salvar de perigo atual**, que **não provocou por sua vontade** nem podia de outro modo evitar, **direito próprio ou alheio**, cujo sacrifício, nas circunstâncias, **não era razoável exigir-se**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Requisito",
+      "Observação"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Perigo atual**",
+       "Pode decorrer de fato da natureza, de animal ou de conduta humana; o texto fala em **atual** (a doutrina estende ao iminente)"
+      ],
+      [
+       "**Não provocado voluntariamente**",
+       "Quem causou o perigo **dolosamente** não pode alegar a excludente"
+      ],
+      [
+       "**Inevitabilidade**",
+       "O sacrifício do bem deve ser o **único** meio (se dava para fugir, deve fugir)"
+      ],
+      [
+       "**Inexigibilidade do sacrifício**",
+       "O CP adota a teoria **unitária**: o estado de necessidade é sempre **justificante**. Se era razoável exigir o sacrifício, há crime, mas a pena pode ser **reduzida de um a dois terços** (§ 2º)"
+      ],
+      [
+       "**Ausência do dever legal**",
+       "Não pode alegar quem tinha o **dever legal de enfrentar o perigo** (bombeiro, policial) (§ 1º)"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "O estado de necessidade pode ser **próprio** ou de **terceiro**, **defensivo** (atinge o causador do perigo) ou **agressivo** (atinge terceiro inocente, que poderá ser indenizado no cível)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Legítima defesa (art. 25)"
+    },
+    {
+     "t": "p",
+     "text": "Entende-se em legítima defesa quem, usando **moderadamente** dos **meios necessários**, repele **injusta agressão**, **atual ou iminente**, a **direito seu ou de outrem**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Requisito",
+      "Observação"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Agressão injusta**",
+       "Conduta **humana** contrária ao direito (ataque de animal gera estado de necessidade, salvo se o animal for **instigado** por alguém)"
+      ],
+      [
+       "**Atual ou iminente**",
+       "Não cabe contra agressão **passada** (vingança) nem **futura** e incerta"
+      ],
+      [
+       "**Direito próprio ou alheio**",
+       "Qualquer bem jurídico (vida, patrimônio, honra)"
+      ],
+      [
+       "**Meios necessários**",
+       "O **menos lesivo** dos meios disponíveis e eficazes"
+      ],
+      [
+       "**Moderação**",
+       "Uso na medida **suficiente** para repelir a agressão"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Parágrafo único do art. 25 (Lei 13.964/2019)",
+     "text": "Observados os requisitos do *caput*, considera-se também em legítima defesa o **agente de segurança pública** que repele agressão ou **risco de agressão** a **vítima mantida refém** durante a prática de crimes. É uma **explicitação**: os requisitos do *caput* continuam exigidos."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situação",
+      "Admite legítima defesa?"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "**Legítima defesa recíproca** (real contra real)",
+       "**Não**: uma das agressões é necessariamente justa"
+      ],
+      [
+       "**Legítima defesa sucessiva** (contra o **excesso** do agressor inicial)",
+       "**Sim**"
+      ],
+      [
+       "**Real contra putativa**",
+       "**Sim**: a agressão putativa é injusta para quem a sofre"
+      ],
+      [
+       "**Contra inimputável** (louco, criança)",
+       "**Sim**, embora a doutrina recomende cautela (*commodus discessus*)"
+      ],
+      [
+       "**Contra estado de necessidade** alheio",
+       "**Não**: o ato de quem está em estado de necessidade é lícito"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Estrito cumprimento do dever legal e exercício regular de direito"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Estrito cumprimento do dever legal**: o agente público que cumpre um dever imposto por **lei** (em sentido amplo), **dentro dos limites** (ex.: o policial que prende em flagrante, o oficial de justiça que arromba a porta com ordem judicial). Fora dos limites, há **excesso**.",
+      "**Exercício regular de direito**: quem exerce um direito previsto no ordenamento (prisão em flagrante feita por **particular**, intervenção médica, **lesões em esportes** dentro das regras, correção moderada pelos pais).",
+      "**Ofendículos** (cacos de vidro no muro, cerca elétrica): para a doutrina majoritária, são **exercício regular de direito** quando instalados e **legítima defesa preordenada** quando funcionam. Devem ser **visíveis** e proporcionais."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Consentimento do ofendido e excesso"
+    },
+    {
+     "t": "p",
+     "text": "O **consentimento do ofendido** é causa **supralegal** de exclusão da ilicitude, desde que: o bem seja **disponível** (patrimônio, por exemplo; a **vida não** é); o ofendido seja **capaz** de consentir; o consentimento seja **anterior ou concomitante** à conduta e **livre**. Quando o dissenso integra o tipo (violação de domicílio, estupro), o consentimento **exclui a própria tipicidade**."
+    },
+    {
+     "t": "h3",
+     "text": "Excesso (art. 23, parágrafo único)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Consequência"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Excesso doloso**",
+       "O agente **responde** pelo excesso a título de **dolo**"
+      ],
+      [
+       "**Excesso culposo**",
+       "Responde pelo excesso a título de **culpa**, se houver previsão do crime culposo"
+      ],
+      [
+       "**Excesso exculpante** (supralegal)",
+       "Decorre de **medo, surpresa ou perturbação** que torna **inexigível** outra conduta: exclui a **culpabilidade**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: o excesso vale para todas as excludentes",
+     "text": "O parágrafo único do art. 23 diz que **em qualquer das hipóteses** (estado de necessidade, legítima defesa, dever legal e exercício de direito) o agente responde pelo excesso **doloso ou culposo**."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Questões de pena trocam **um número**: estude as penas **atualizadas** (furto 1 a 6, roubo 6 a 10, latrocínio 24 a 30, feminicídio 20 a 40, estupro de vulnerável 10 a 18) e desconfie de alternativas com as penas antigas.",
+      "Nos crimes contra a administração, ache o **verbo**: exigir (concussão), solicitar ou receber (corrupção passiva), oferecer (corrupção ativa), sentimento pessoal (prevaricação).",
+      "Nas frações, decore os pares: tentativa e arrependimento posterior **1/3 a 2/3**; formal **1/6 a 1/2**; continuado **1/6 a 2/3**; erro de proibição evitável **1/6 a 1/3**.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Estado de necessidade: **perigo atual**; legítima defesa: **agressão injusta atual ou iminente**.",
+      "Quem tem **dever legal** de enfrentar o perigo **não** alega estado de necessidade.",
+      "Sacrifício exigível: crime, com redução de **1/3 a 2/3**.",
+      "Legítima defesa: **meios necessários** usados **moderadamente**.",
+      "**Não** há legítima defesa recíproca; **há** sucessiva.",
+      "Agente de segurança e **refém**: legítima defesa, **com** os requisitos do *caput*.",
+      "Consentimento: **supralegal**, só para bens **disponíveis**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Não há crime quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito.",
+    "comment": "**Certo.** Art. 23.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo.",
+    "comment": "**Errado.** Não pode (art. 24, § 1º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Embora seja razoável exigir-se o sacrifício do direito ameaçado, a pena poderá ser reduzida de um a dois terços.",
+    "comment": "**Certo.** Art. 24, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O agente que provocou dolosamente a situação de perigo pode invocar o estado de necessidade.",
+    "comment": "**Errado.** O perigo não pode ter sido provocado por sua vontade (art. 24).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A legítima defesa exige agressão injusta, atual ou iminente.",
+    "comment": "**Certo.** Art. 25.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "É possível a legítima defesa contra agressão já cessada, desde que o agredido reaja logo em seguida.",
+    "comment": "**Errado.** Agressão passada não autoriza legítima defesa (vingança).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes, observados os requisitos do *caput* do art. 25.",
+    "comment": "**Certo.** Art. 25, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O parágrafo único do art. 25 dispensa o agente de segurança pública dos requisitos da moderação e dos meios necessários.",
+    "comment": "**Errado.** Exige a observância dos requisitos do *caput*.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "É possível a legítima defesa sucessiva, contra o excesso do agressor inicial.",
+    "comment": "**Certo.** Doutrina.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Admite-se a legítima defesa real recíproca.",
+    "comment": "**Errado.** Uma das agressões é necessariamente justa.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "D",
+    "text": "NÃO é causa de exclusão da ilicitude prevista no art. 23 do CP:",
+    "options": [
+     "estado de necessidade.",
+     "legítima defesa.",
+     "estrito cumprimento de dever legal.",
+     "coação moral irresistível.",
+     "exercício regular de direito."
+    ],
+    "comment": "**Gabarito: D.** A coação moral exclui a culpabilidade (art. 22).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "Não pode alegar estado de necessidade quem",
+    "options": [
+     "tinha o dever legal de enfrentar o perigo.",
+     "agiu para salvar direito alheio.",
+     "não provocou o perigo.",
+     "não podia evitar o perigo de outro modo.",
+     "é funcionário público."
+    ],
+    "comment": "**Gabarito: A.** Art. 24, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "C",
+    "text": "Embora seja razoável exigir-se o sacrifício do direito ameaçado, a pena poderá ser",
+    "options": [
+     "extinta.",
+     "aumentada de 1/3.",
+     "reduzida de um a dois terços.",
+     "substituída por multa.",
+     "reduzida de metade."
+    ],
+    "comment": "**Gabarito: C.** Art. 24, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "A legítima defesa pressupõe",
+    "options": [
+     "perigo atual decorrente de fato da natureza.",
+     "agressão passada.",
+     "agressão futura e incerta.",
+     "provocação da vítima.",
+     "injusta agressão, atual ou iminente, a direito próprio ou alheio."
+    ],
+    "comment": "**Gabarito: E.** Art. 25.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "B",
+    "text": "O parágrafo único do art. 25 do CP considera em legítima defesa",
+    "options": [
+     "qualquer pessoa que reaja a assalto.",
+     "o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes, observados os requisitos do caput.",
+     "o policial em qualquer confronto armado.",
+     "o agente de segurança, dispensada a moderação.",
+     "o particular que prende em flagrante."
+    ],
+    "comment": "**Gabarito: B.** Art. 25, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "D",
+    "text": "O particular que efetua a prisão em flagrante de um criminoso age em",
+    "options": [
+     "estrito cumprimento do dever legal.",
+     "legítima defesa de terceiro.",
+     "estado de necessidade.",
+     "exercício regular de direito.",
+     "obediência hierárquica."
+    ],
+    "comment": "**Gabarito: D.** CPP, art. 301: qualquer do povo poderá prender.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "Quanto ao excesso nas excludentes de ilicitude, o CP estabelece que o agente",
+    "options": [
+     "responderá pelo excesso doloso ou culposo em qualquer das hipóteses do art. 23.",
+     "só responde pelo excesso na legítima defesa.",
+     "nunca responde pelo excesso.",
+     "responde apenas pelo excesso doloso.",
+     "responde com pena reduzida de metade."
+    ],
+    "comment": "**Gabarito: A.** Art. 23, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "É admitida pela doutrina a legítima defesa",
+    "options": [
+     "recíproca (real contra real).",
+     "contra agressão passada.",
+     "contra quem age em estado de necessidade.",
+     "contra quem age em legítima defesa real.",
+     "sucessiva, contra o excesso do agressor inicial."
+    ],
+    "comment": "**Gabarito: E.** Legítima defesa sucessiva.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "C",
+    "text": "O consentimento do ofendido, como causa supralegal de exclusão da ilicitude, exige",
+    "options": [
+     "que o bem seja indisponível.",
+     "que o consentimento seja posterior ao fato.",
+     "bem jurídico disponível e ofendido capaz.",
+     "autorização judicial.",
+     "que a vítima seja menor."
+    ],
+    "comment": "**Gabarito: C.** Doutrina.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "B",
+    "text": "Diante do ataque espontâneo de um cão bravo, sem instigação de ninguém, quem mata o animal age em",
+    "options": [
+     "legítima defesa.",
+     "estado de necessidade.",
+     "exercício regular de direito.",
+     "estrito cumprimento do dever legal.",
+     "legítima defesa putativa."
+    ],
+    "comment": "**Gabarito: B.** Agressão injusta é conduta humana; o ataque espontâneo gera perigo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 23 a 25, com a redação da Lei 13.964/2019.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

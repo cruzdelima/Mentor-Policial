@@ -1,0 +1,314 @@
+{
+ "id": "dp-ilicitude-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-04"
+ ],
+ "kind": "resumo",
+ "title": "Ilicitude e excludentes",
+ "subtitle": "Direito Penal · Teoria geral do crime",
+ "minutes": 20,
+ "pdf": "direito_penal_ilicitude.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Requisitos** de cada excludente e o **excesso**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Excludentes (art. 23)",
+       "Necessidade, legítima defesa, dever legal, exercício de direito"
+      ],
+      [
+       "Estado de necessidade",
+       "**Perigo atual** não provocado, inevitável, sacrifício inexigível"
+      ],
+      [
+       "Dever de enfrentar",
+       "Bombeiro, policial: **não** alegam (§ 1º)"
+      ],
+      [
+       "Sacrifício exigível",
+       "Crime; reduz **1/3 a 2/3** (§ 2º)"
+      ],
+      [
+       "Legítima defesa",
+       "**Agressão injusta atual ou iminente**; meios necessários, moderação"
+      ],
+      [
+       "Refém (p. ú.)",
+       "Agente de segurança; **com** os requisitos do *caput*"
+      ],
+      [
+       "Recíproca",
+       "**Não** existe"
+      ],
+      [
+       "Sucessiva",
+       "**Existe** (contra o excesso)"
+      ],
+      [
+       "Animal",
+       "Espontâneo: **necessidade**; instigado: legítima defesa"
+      ],
+      [
+       "Dever legal",
+       "Agente público **nos limites** da lei"
+      ],
+      [
+       "Direito",
+       "Particular prende em flagrante; esporte; ofendículos"
+      ],
+      [
+       "Consentimento",
+       "**Supralegal**; bem **disponível**, agente capaz"
+      ],
+      [
+       "Excesso",
+       "Em **qualquer** excludente: doloso ou culposo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Perigo: **necessidade**; agressão: **legítima defesa**.",
+      "Quem deve enfrentar o perigo **não** alega necessidade.",
+      "Legítima defesa: **atual ou iminente**.",
+      "Refém: precisa dos **requisitos do caput**.",
+      "Recíproca **não**; sucessiva **sim**.",
+      "Particular que prende: **exercício de direito**.",
+      "Vida: **indisponível**.",
+      "Excesso: **sempre** punível."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "EXCLUDENTES",
+  "rootSub": "ilicitude",
+  "left": [
+   {
+    "label": "Necessidade",
+    "items": [
+     "Perigo atual",
+     "Não provocado",
+     "Sacrifício inexigível"
+    ]
+   },
+   {
+    "label": "Limites",
+    "items": [
+     "Dever de enfrentar",
+     "Exigível: reduz pena",
+     "Teoria unitária"
+    ]
+   },
+   {
+    "label": "Legítima defesa",
+    "items": [
+     "Agressão injusta",
+     "Atual ou iminente",
+     "Meio moderado"
+    ]
+   },
+   {
+    "label": "Espécies",
+    "items": [
+     "Recíproca: não",
+     "Sucessiva: sim",
+     "Refém: p. único"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Dever legal",
+    "items": [
+     "Agente público",
+     "Dentro da lei",
+     "Prisão em flagrante"
+    ]
+   },
+   {
+    "label": "Exercício de direito",
+    "items": [
+     "Particular prende",
+     "Esportes",
+     "Ofendículos"
+    ]
+   },
+   {
+    "label": "Consentimento",
+    "items": [
+     "Supralegal",
+     "Bem disponível",
+     "Vítima capaz"
+    ]
+   },
+   {
+    "label": "Excesso",
+    "items": [
+     "Doloso",
+     "Culposo",
+     "Exculpante"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O bombeiro que tem o dever legal de enfrentar o perigo não pode alegar estado de necessidade.",
+    "comment": "**Certo.** Art. 24, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A legítima defesa pode ser invocada contra agressão futura e incerta.",
+    "comment": "**Errado.** Exige agressão atual ou iminente.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O agente responderá pelo excesso doloso ou culposo em qualquer das excludentes de ilicitude.",
+    "comment": "**Certo.** Art. 23, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O particular que efetua prisão em flagrante age em estrito cumprimento de dever legal.",
+    "comment": "**Errado.** Exercício regular de direito.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O consentimento do ofendido é causa supralegal de exclusão da ilicitude.",
+    "comment": "**Certo.** Doutrina.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "E",
+    "text": "O estado de necessidade exige",
+    "options": [
+     "agressão humana injusta.",
+     "perigo futuro.",
+     "perigo provocado pelo agente.",
+     "dever legal de enfrentar o perigo.",
+     "perigo atual, não provocado por sua vontade e inevitável."
+    ],
+    "comment": "**Gabarito: E.** Art. 24.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Na legítima defesa, o agente deve usar",
+    "options": [
+     "moderadamente os meios necessários.",
+     "qualquer meio disponível.",
+     "sempre o meio mais lesivo.",
+     "apenas arma de fogo.",
+     "força desproporcional, se for policial."
+    ],
+    "comment": "**Gabarito: A.** Art. 25.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "O policial que, dentro dos limites legais, cumpre mandado de prisão age em",
+    "options": [
+     "legítima defesa.",
+     "exercício regular de direito.",
+     "estrito cumprimento do dever legal.",
+     "estado de necessidade.",
+     "obediência hierárquica."
+    ],
+    "comment": "**Gabarito: C.** Art. 23, III.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "D",
+    "text": "NÃO é admitida pela doutrina a legítima defesa",
+    "options": [
+     "de terceiro.",
+     "contra inimputável.",
+     "sucessiva.",
+     "real contra putativa.",
+     "real recíproca."
+    ],
+    "comment": "**Gabarito: D.** Uma das agressões é necessariamente justa.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "O excesso nas causas de exclusão da ilicitude",
+    "options": [
+     "é sempre impunível.",
+     "é punível a título de dolo ou culpa.",
+     "só é punível na legítima defesa.",
+     "converte o fato em contravenção.",
+     "extingue a punibilidade."
+    ],
+    "comment": "**Gabarito: B.** Art. 23, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 23 a 25.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

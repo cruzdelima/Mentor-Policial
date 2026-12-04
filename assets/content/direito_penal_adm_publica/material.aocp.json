@@ -1,0 +1,318 @@
+{
+ "id": "dp-adm-publica-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-14"
+ ],
+ "kind": "resumo",
+ "title": "Crimes contra a Administração Pública",
+ "subtitle": "Direito Penal · Parte Especial",
+ "minutes": 25,
+ "pdf": "direito_penal_adm_publica.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Os **verbos** que separam os crimes e o **peculato culposo**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Ponto-chave"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Funcionário (327)",
+       "Transitório ou **sem remuneração**; equiparado; comissão: **+1/3**"
+      ],
+      [
+       "Peculato",
+       "**Apropriar/desviar** (posse) ou **subtrair** (facilidade): **2 a 12**"
+      ],
+      [
+       "Peculato culposo",
+       "Reparação **antes** da sentença irrecorrível: **extingue**; depois: **reduz metade**"
+      ],
+      [
+       "Concussão",
+       "**Exigir**: **2 a 12**; formal"
+      ],
+      [
+       "Corrupção passiva",
+       "**Solicitar, receber, aceitar**: **2 a 12**"
+      ],
+      [
+       "Privilegiada",
+       "Cede a **pedido**: detenção **3 meses a 1 ano**"
+      ],
+      [
+       "Prevaricação",
+       "**Sentimento pessoal**: detenção **3 meses a 1 ano**"
+      ],
+      [
+       "Resistência",
+       "Violência ou ameaça contra ato **legal**; não executado: **1 a 3**"
+      ],
+      [
+       "Desobediência / desacato",
+       "Ordem legal sem violência / **ofensa** ao funcionário"
+      ],
+      [
+       "Corrupção ativa",
+       "**Oferecer ou prometer**: **2 a 12**"
+      ],
+      [
+       "Descaminho / contrabando",
+       "Imposto de mercadoria **permitida** / mercadoria **proibida**"
+      ],
+      [
+       "Medida protetiva (338-A)",
+       "Descumprir: reclusão **2 a 5**"
+      ],
+      [
+       "Falso testemunho",
+       "**2 a 4**; retratação antes da sentença: **impune**"
+      ],
+      [
+       "Súm. 599 STJ",
+       "**Sem** insignificância (salvo descaminho)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Exigir**: concussão.",
+      "**Solicitar**: corrupção passiva.",
+      "**Oferecer**: corrupção ativa.",
+      "Sentimento pessoal: **prevaricação**.",
+      "Peculato culposo: reparar **antes** extingue.",
+      "Resistência: ato **legal**.",
+      "Desacato: **continua** crime.",
+      "Sem bagatela: **Súm. 599**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ADMINISTRAÇÃO PÚBLICA",
+  "rootSub": "arts. 312 a 359",
+  "left": [
+   {
+    "label": "Funcionário",
+    "items": [
+     "Sem remuneração",
+     "Equiparado",
+     "Comissão: + 1/3"
+    ]
+   },
+   {
+    "label": "Peculato",
+    "items": [
+     "Apropriar, desviar",
+     "Subtrair: furto",
+     "Culposo: reparar"
+    ]
+   },
+   {
+    "label": "Concussão",
+    "items": [
+     "Exigir",
+     "Formal",
+     "2 a 12 anos"
+    ]
+   },
+   {
+    "label": "Corrupção passiva",
+    "items": [
+     "Solicitar, receber",
+     "Aceitar promessa",
+     "Pedido: privilegiada"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Prevaricação",
+    "items": [
+     "Sentimento pessoal",
+     "Ato de ofício",
+     "319-A: celular"
+    ]
+   },
+   {
+    "label": "Particular",
+    "items": [
+     "Resistência",
+     "Desobediência",
+     "Desacato"
+    ]
+   },
+   {
+    "label": "Ativa e aduana",
+    "items": [
+     "Oferecer ou prometer",
+     "Descaminho: imposto",
+     "Contrabando: proibida"
+    ]
+   },
+   {
+    "label": "Justiça",
+    "items": [
+     "Medida protetiva",
+     "Falso testemunho",
+     "Favorecimento"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Exigir vantagem indevida em razão da função configura concussão.",
+    "comment": "**Certo.** Art. 316.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Aceitar promessa de vantagem indevida em razão da função configura concussão.",
+    "comment": "**Errado.** Configura corrupção passiva (art. 317).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade.",
+    "comment": "**Certo.** Art. 312, § 3º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O estagiário de órgão público não é considerado funcionário público para fins penais.",
+    "comment": "**Errado.** É, pois exerce função pública, ainda que transitória (art. 327).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na prevaricação, o agente atua para satisfazer interesse ou sentimento pessoal.",
+    "comment": "**Certo.** Art. 319.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "A pena dos crimes praticados por funcionário público é aumentada de 1/3 quando ele",
+    "options": [
+     "é servidor efetivo.",
+     "atua em concurso.",
+     "ocupa cargo em comissão ou função de direção ou assessoramento.",
+     "é reincidente.",
+     "age à noite."
+    ],
+    "comment": "**Gabarito: C.** Art. 327, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "O particular que oferece vantagem indevida a funcionário público para determiná-lo a omitir ato de ofício pratica",
+    "options": [
+     "concussão.",
+     "corrupção passiva.",
+     "tráfico de influência.",
+     "advocacia administrativa.",
+     "corrupção ativa."
+    ],
+    "comment": "**Gabarito: E.** Art. 333.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "O funcionário que, sem ter a posse do bem, o subtrai valendo-se da facilidade que lhe proporciona a qualidade de funcionário pratica",
+    "options": [
+     "peculato-furto.",
+     "furto qualificado.",
+     "peculato-apropriação.",
+     "concussão.",
+     "apropriação indébita."
+    ],
+    "comment": "**Gabarito: A.** Art. 312, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "D",
+    "text": "Importar mercadoria proibida configura",
+    "options": [
+     "descaminho.",
+     "receptação.",
+     "sonegação.",
+     "contrabando.",
+     "facilitação de descaminho."
+    ],
+    "comment": "**Gabarito: D.** Art. 334-A.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "No favorecimento pessoal, é isento de pena quem presta o auxílio sendo",
+    "options": [
+     "amigo íntimo do criminoso.",
+     "ascendente, descendente, cônjuge ou irmão do criminoso.",
+     "funcionário público.",
+     "advogado do criminoso.",
+     "empregador do criminoso."
+    ],
+    "comment": "**Gabarito: B.** Art. 348, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 312 a 359; Súmula 599 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

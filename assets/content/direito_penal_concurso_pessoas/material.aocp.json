@@ -1,0 +1,310 @@
+{
+ "id": "dp-concurso-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-07"
+ ],
+ "kind": "resumo",
+ "title": "Concurso de pessoas",
+ "subtitle": "Direito Penal · Teoria geral do crime",
+ "minutes": 20,
+ "pdf": "direito_penal_concurso_pessoas.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Monismo**, **autoria mediata** e os **§§ do art. 29**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Requisitos",
+       "Pluralidade, relevância causal, **liame**, identidade de crime"
+      ],
+      [
+       "Liame subjetivo",
+       "**Sem** necessidade de acordo prévio"
+      ],
+      [
+       "Autoria colateral",
+       "Sem liame; incerta: **tentativa** para ambos"
+      ],
+      [
+       "Teoria",
+       "**Monista** (art. 29); exceções: aborto, corrupção, falso testemunho"
+      ],
+      [
+       "Partícipe",
+       "Acessoriedade **limitada**: fato típico e ilícito"
+      ],
+      [
+       "Domínio do fato",
+       "Autor: quem **controla** o fato (mandante)"
+      ],
+      [
+       "Autoria mediata",
+       "Usa **instrumento**: inimputável, coagido, em erro"
+      ],
+      [
+       "Menor importância",
+       "Reduz **1/6 a 1/3**; só partícipe"
+      ],
+      [
+       "Cooperação distinta",
+       "Pena do crime **menos grave**; + **até metade** se previsível"
+      ],
+      [
+       "Art. 30",
+       "Pessoais **não** se comunicam, salvo **elementares**"
+      ],
+      [
+       "Art. 31",
+       "Ajuste, instigação, auxílio: impunes se **não houver tentativa**"
+      ],
+      [
+       "Mão própria",
+       "Sem coautoria; **com** participação"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Liame: **sem** acordo prévio.",
+      "Monismo, com exceções **pluralistas**.",
+      "Partícipe: fato **típico e ilícito**.",
+      "Mandante: **autor** (domínio do fato).",
+      "Menor importância: **1/6 a 1/3**.",
+      "Quis menos: responde pelo **menos grave**.",
+      "Elementar pessoal: **comunica** se sabida.",
+      "Sem tentativa: **sem** punição do partícipe."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CONCURSO DE PESSOAS",
+  "rootSub": "arts. 29 a 31",
+  "left": [
+   {
+    "label": "Requisitos",
+    "items": [
+     "Pluralidade",
+     "Relevância causal",
+     "Liame subjetivo"
+    ]
+   },
+   {
+    "label": "Teorias",
+    "items": [
+     "Monista: regra",
+     "Exceção pluralista",
+     "Acessoriedade limit."
+    ]
+   },
+   {
+    "label": "Autoria",
+    "items": [
+     "Executa o verbo",
+     "Domínio do fato",
+     "Coautoria funcional"
+    ]
+   },
+   {
+    "label": "Autoria mediata",
+    "items": [
+     "Inimputável",
+     "Coagido",
+     "Induzido em erro"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Participação",
+    "items": [
+     "Induzir, instigar",
+     "Auxiliar",
+     "Menor: 1/6 a 1/3"
+    ]
+   },
+   {
+    "label": "Cooperação distinta",
+    "items": [
+     "Quis crime menor",
+     "Pena do menor",
+     "Previsível: + metade"
+    ]
+   },
+   {
+    "label": "Comunicabilidade",
+    "items": [
+     "Objetiva: sim",
+     "Pessoal: não",
+     "Elementar: sim"
+    ]
+   },
+   {
+    "label": "Art. 31",
+    "items": [
+     "Ajuste e auxílio",
+     "Sem tentativa",
+     "Não punível"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O CP adota, em regra, a teoria monista quanto ao concurso de pessoas.",
+    "comment": "**Certo.** Art. 29.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O concurso de pessoas exige ajuste prévio entre os agentes.",
+    "comment": "**Errado.** Basta o liame subjetivo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A participação de menor importância pode reduzir a pena de um sexto a um terço.",
+    "comment": "**Certo.** Art. 29, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Na cooperação dolosamente distinta, o agente responde pelo crime mais grave praticado pelo comparsa.",
+    "comment": "**Errado.** Responde pelo menos grave que quis (art. 29, § 2º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "As elementares de caráter pessoal comunicam-se ao partícipe que delas tinha conhecimento.",
+    "comment": "**Certo.** Art. 30.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "Na autoria colateral,",
+    "options": [
+     "há ajuste prévio.",
+     "não há liame subjetivo entre os agentes.",
+     "todos respondem pelo mesmo crime consumado.",
+     "há coautoria.",
+     "há participação."
+    ],
+    "comment": "**Gabarito: B.** Doutrina.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "Pela acessoriedade limitada, para punir o partícipe basta que o fato principal seja",
+    "options": [
+     "culpável.",
+     "punível.",
+     "consumado.",
+     "doloso e culpável.",
+     "típico e ilícito."
+    ],
+    "comment": "**Gabarito: E.** Doutrina majoritária.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "O particular que auxilia funcionário público a desviar verba, sabendo dessa condição, responde por",
+    "options": [
+     "peculato.",
+     "furto.",
+     "receptação.",
+     "favorecimento real.",
+     "estelionato."
+    ],
+    "comment": "**Gabarito: A.** Art. 30: elementar comunicável.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "C",
+    "text": "Pela teoria do domínio do fato, é autor",
+    "options": [
+     "apenas quem executa o verbo do tipo.",
+     "qualquer partícipe.",
+     "quem tem o controle final do fato, como o mandante.",
+     "quem auxilia materialmente.",
+     "quem instiga."
+    ],
+    "comment": "**Gabarito: C.** Domínio do fato.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A causa de diminuição da participação de menor importância aplica-se",
+    "options": [
+     "ao coautor.",
+     "ao autor mediato.",
+     "a todos os concorrentes.",
+     "apenas ao partícipe.",
+     "ao mandante."
+    ],
+    "comment": "**Gabarito: D.** Art. 29, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 29 a 31.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

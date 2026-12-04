@@ -1,0 +1,546 @@
+{
+ "id": "dp-adm-publica-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-14"
+ ],
+ "kind": "aprofundado",
+ "title": "Crimes contra a Administração Pública",
+ "subtitle": "Direito Penal · Parte Especial",
+ "minutes": 130,
+ "pdf": "direito_penal_adm_publica_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É o assunto da Parte Especial que **mais interessa ao policial**. A banca cobra o **conceito amplo de funcionário público** (art. 327), as **diferenças entre peculato, concussão e corrupção** (subtrair x exigir x solicitar), o **peculato culposo** (reparação **antes** da sentença extingue a punibilidade), a distinção entre **resistência, desobediência e desacato** e a **Súmula 599 do STJ** (sem insignificância)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Funcionário público para fins penais (art. 327)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Considera-se funcionário público quem, **embora transitoriamente ou sem remuneração**, exerce **cargo, emprego ou função pública**: inclui o mesário, o jurado, o estagiário e o servidor temporário.",
+      "**Equipara-se** a funcionário público quem exerce cargo, emprego ou função em **entidade paraestatal** e quem trabalha para **empresa prestadora de serviço contratada ou conveniada** para a execução de **atividade típica** da administração (§ 1º).",
+      "A pena é **aumentada de 1/3** quando o autor ocupa **cargo em comissão** ou **função de direção ou assessoramento** em órgão da administração direta, sociedade de economia mista, empresa pública ou fundação (§ 2º).",
+      "Nos crimes contra a administração, a **progressão de regime** depende da **reparação do dano** (art. 33, § 4º), e **não** se aplica a **insignificância** (**Súmula 599 do STJ**)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Peculato, concussão e figuras afins"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Conduta",
+      "Pena"
+     ],
+     "widths": [
+      0.2,
+      0.55,
+      0.25
+     ],
+     "rows": [
+      [
+       "**Peculato-apropriação e desvio** (art. 312)",
+       "**Apropriar-se** o funcionário de dinheiro, valor ou bem móvel de que tem a **posse em razão do cargo**, ou **desviá-lo** em proveito próprio ou alheio",
+       "Reclusão de **2 a 12 anos** e multa"
+      ],
+      [
+       "**Peculato-furto** (§ 1º)",
+       "Não tem a posse, mas **subtrai** ou concorre para a subtração, **valendo-se da facilidade** do cargo",
+       "Mesma pena"
+      ],
+      [
+       "**Peculato culposo** (§ 2º)",
+       "Concorre **culposamente** para o crime de outrem",
+       "Detenção de **3 meses a 1 ano**"
+      ],
+      [
+       "**Peculato mediante erro de outrem** (art. 313)",
+       "Apropria-se de dinheiro que recebeu **por erro de outrem** (peculato-estelionato)",
+       "Reclusão de **1 a 4 anos**"
+      ],
+      [
+       "**Inserção de dados falsos** (art. 313-A)",
+       "Funcionário **autorizado** insere dados falsos em **sistema informatizado**",
+       "Reclusão de **2 a 12 anos**"
+      ],
+      [
+       "**Concussão** (art. 316)",
+       "**Exigir**, para si ou para outrem, direta ou indiretamente, ainda que fora da função, **vantagem indevida**, em razão dela",
+       "Reclusão de **2 a 12 anos** e multa"
+      ],
+      [
+       "**Excesso de exação** (§ 1º)",
+       "Exigir **tributo ou contribuição** que sabe indevido, ou cobrar o devido por meio **vexatório**",
+       "Reclusão de **3 a 8 anos**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Peculato culposo: reparação do dano (art. 312, § 3º)",
+     "text": "No peculato **culposo**, a reparação do dano **antes da sentença irrecorrível** **extingue a punibilidade**; se **posterior**, **reduz de metade** a pena imposta. A regra **não** vale para o peculato doloso (nele, cabe o arrependimento posterior do art. 16, se presentes os requisitos)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O **peculato de uso** (usar o bem e devolvê-lo) é, em regra, **atípico** para o funcionário comum, salvo uso de **dinheiro** ou quando a lei especial o prevê (prefeitos, Decreto-Lei 201/1967).",
+      "A **concussão** é crime **formal**: consuma-se com a **exigência**, ainda que a vantagem não seja entregue (o recebimento é exaurimento).",
+      "**Violação de sigilo funcional** (art. 325): revelar fato que deve permanecer em segredo: detenção de **6 meses a 2 anos**, ou multa; com dano à administração, reclusão de **2 a 6 anos**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Corrupção, prevaricação e outros crimes funcionais"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Conduta",
+      "Pena"
+     ],
+     "widths": [
+      0.2,
+      0.55,
+      0.25
+     ],
+     "rows": [
+      [
+       "**Corrupção passiva** (art. 317)",
+       "**Solicitar ou receber**, para si ou para outrem, vantagem indevida, ou **aceitar promessa** de tal vantagem, em razão da função",
+       "Reclusão de **2 a 12 anos** e multa; **+1/3** se o funcionário retarda, deixa de praticar ou pratica o ato com infração de dever"
+      ],
+      [
+       "**Corrupção passiva privilegiada** (§ 2º)",
+       "Pratica, deixa de praticar ou retarda ato com infração de dever, **cedendo a pedido ou influência** de outrem (sem vantagem)",
+       "Detenção de **3 meses a 1 ano**, ou multa"
+      ],
+      [
+       "**Prevaricação** (art. 319)",
+       "Retardar, deixar de praticar ou praticar ato de ofício contra a lei, para satisfazer **interesse ou sentimento pessoal**",
+       "Detenção de **3 meses a 1 ano** e multa"
+      ],
+      [
+       "**Prevaricação imprópria** (art. 319-A)",
+       "Diretor de penitenciária ou agente que deixa de **vedar o acesso do preso a celular**",
+       "Detenção de **3 meses a 1 ano**"
+      ],
+      [
+       "**Condescendência criminosa** (art. 320)",
+       "Deixar, por **indulgência**, de responsabilizar subordinado ou de levar o fato ao conhecimento da autoridade",
+       "Detenção de **15 dias a 1 mês**, ou multa"
+      ],
+      [
+       "**Advocacia administrativa** (art. 321)",
+       "**Patrocinar** interesse privado perante a administração, valendo-se da qualidade de funcionário",
+       "Detenção de **1 a 3 meses**, ou multa"
+      ],
+      [
+       "**Facilitação de contrabando ou descaminho** (art. 318)",
+       "Facilitar, com infração de dever funcional",
+       "Reclusão de **3 a 8 anos**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: exigir, solicitar, aceitar",
+     "text": "**Exigir** (impor, intimidar) é **concussão**. **Solicitar, receber ou aceitar promessa** é **corrupção passiva**. Satisfazer **sentimento pessoal**, sem vantagem, é **prevaricação**; ceder a **pedido** de outrem é **corrupção passiva privilegiada**. Corrupção passiva e ativa são crimes **formais** e **independentes**: um pode existir sem o outro."
+    },
+    {
+     "t": "h2",
+     "text": "4. Crimes praticados por particular contra a administração"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Conduta",
+      "Pena"
+     ],
+     "widths": [
+      0.2,
+      0.55,
+      0.25
+     ],
+     "rows": [
+      [
+       "**Usurpação de função pública** (art. 328)",
+       "Usurpar o exercício de função pública",
+       "Detenção de **3 meses a 2 anos**; com vantagem, reclusão de **2 a 5**"
+      ],
+      [
+       "**Resistência** (art. 329)",
+       "**Opor-se** à execução de ato **legal**, mediante **violência ou ameaça** a funcionário competente ou a quem o auxilia",
+       "Detenção de **2 meses a 2 anos**; se o ato **não se executa**, reclusão de **1 a 3 anos**; mais a pena da violência"
+      ],
+      [
+       "**Desobediência** (art. 330)",
+       "Desobedecer a **ordem legal** de funcionário público (**sem** violência ou ameaça)",
+       "Detenção de **15 dias a 6 meses** e multa"
+      ],
+      [
+       "**Desacato** (art. 331)",
+       "**Desacatar** funcionário público **no exercício** da função **ou em razão dela** (ofensa, humilhação)",
+       "Detenção de **6 meses a 2 anos**, ou multa"
+      ],
+      [
+       "**Tráfico de influência** (art. 332)",
+       "Solicitar ou obter vantagem a pretexto de **influir em ato** de funcionário",
+       "Reclusão de **2 a 5 anos**; **+ metade** se alega que a vantagem também se destina ao funcionário"
+      ],
+      [
+       "**Corrupção ativa** (art. 333)",
+       "**Oferecer ou prometer** vantagem indevida a funcionário para determiná-lo a praticar, omitir ou retardar ato de ofício",
+       "Reclusão de **2 a 12 anos** e multa; **+1/3** se o ato é retardado, omitido ou praticado com infração de dever"
+      ],
+      [
+       "**Descaminho** (art. 334)",
+       "Iludir, no todo ou em parte, o pagamento de **imposto** devido pela entrada ou saída de mercadoria **permitida**",
+       "Reclusão de **1 a 4 anos**; em **dobro** por transporte aéreo, marítimo ou fluvial"
+      ],
+      [
+       "**Contrabando** (art. 334-A)",
+       "Importar ou exportar mercadoria **proibida**",
+       "Reclusão de **2 a 5 anos**; em dobro nas mesmas hipóteses"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O STF (ADPF 496) e o STJ confirmaram que o **desacato** é compatível com a Constituição e com a Convenção Americana: **continua sendo crime**.",
+      "Ao **descaminho** aplica-se a insignificância até **R$ 20 mil** (exceção à Súmula 599); ao **contrabando**, em regra, **não**.",
+      "Não há corrupção ativa se o particular apenas **cede à exigência** do funcionário: nesse caso, há **concussão** do funcionário e o particular é vítima."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Crimes contra a administração da justiça"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Pena e pontos-chave"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Descumprimento de medidas protetivas** (art. 338-A)",
+       "Descumprir decisão judicial que defere **medidas protetivas de urgência**: reclusão de **2 a 5 anos** e multa (incluído no CP em 2025)"
+      ],
+      [
+       "**Denunciação caluniosa** (art. 339)",
+       "Dar causa à instauração de inquérito, processo, investigação ou ação de improbidade contra alguém, **imputando-lhe crime** de que o sabe **inocente**: reclusão de **2 a 8 anos**; **+1/6** se usa anonimato ou nome suposto; **metade** se a imputação é de contravenção"
+      ],
+      [
+       "**Comunicação falsa de crime** (art. 340)",
+       "Provocar a ação da autoridade comunicando crime que **sabe não ter ocorrido** (sem apontar autor): detenção de **1 a 6 meses**, ou multa"
+      ],
+      [
+       "**Autoacusação falsa** (art. 341)",
+       "Acusar-se de crime **inexistente ou praticado por outrem**: detenção de **3 meses a 2 anos**, ou multa"
+      ],
+      [
+       "**Falso testemunho ou falsa perícia** (art. 342)",
+       "Reclusão de **2 a 4 anos**; o fato **deixa de ser punível** se, **antes da sentença** no processo em que ocorreu, o agente **se retrata** ou declara a verdade"
+      ],
+      [
+       "**Coação no curso do processo** (art. 344)",
+       "Reclusão de **1 a 4 anos**; **+1/3 até metade** se o processo envolver crime contra a dignidade sexual"
+      ],
+      [
+       "**Exercício arbitrário das próprias razões** (art. 345)",
+       "Fazer justiça pelas próprias mãos: detenção de **15 dias a 1 mês**; **sem violência**, só se procede mediante **queixa**"
+      ],
+      [
+       "**Favorecimento pessoal** (art. 348)",
+       "Auxiliar **autor de crime** a subtrair-se à ação da autoridade: detenção de **1 a 6 meses**; **isento** de pena o **ascendente, descendente, cônjuge ou irmão** do criminoso"
+      ],
+      [
+       "**Favorecimento real** (art. 349)",
+       "Prestar auxílio para tornar seguro o **proveito** do crime (fora dos casos de coautoria e receptação)"
+      ],
+      [
+       "**Fuga de pessoa presa** (art. 351)",
+       "Promover ou facilitar a fuga: detenção de **6 meses a 2 anos**; **2 a 6** (reclusão) com arma, por mais de uma pessoa ou com arrombamento; **evasão mediante violência** do próprio preso (art. 352): detenção de **3 meses a 1 ano**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Questões de pena trocam **um número**: estude as penas **atualizadas** (furto 1 a 6, roubo 6 a 10, latrocínio 24 a 30, feminicídio 20 a 40, estupro de vulnerável 10 a 18) e desconfie de alternativas com as penas antigas.",
+      "Nos crimes contra a administração, ache o **verbo**: exigir (concussão), solicitar ou receber (corrupção passiva), oferecer (corrupção ativa), sentimento pessoal (prevaricação).",
+      "Nas frações, decore os pares: tentativa e arrependimento posterior **1/3 a 2/3**; formal **1/6 a 1/2**; continuado **1/6 a 2/3**; erro de proibição evitável **1/6 a 1/3**.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Funcionário público: **transitório ou sem remuneração** também; cargo em comissão: **+1/3**.",
+      "Peculato **culposo**: reparação **antes** da sentença irrecorrível **extingue**; depois, **reduz de metade**.",
+      "**Exigir**: concussão; **solicitar/receber/aceitar**: corrupção passiva; **sentimento pessoal**: prevaricação.",
+      "Resistência: **violência ou ameaça** contra ato **legal**; desobediência: **sem** violência; desacato: **ofensa**.",
+      "Descaminho: **imposto** de mercadoria permitida; contrabando: mercadoria **proibida**.",
+      "Falso testemunho: **retratação antes da sentença** extingue a punibilidade.",
+      "Sem **insignificância** nos crimes contra a administração (Súm. 599), **salvo** o descaminho."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Considera-se funcionário público, para os efeitos penais, quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública.",
+    "comment": "**Certo.** Art. 327.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O empregado de empresa contratada para executar atividade típica da administração pública não se equipara a funcionário público.",
+    "comment": "**Errado.** Equipara-se (art. 327, § 1º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A pena dos crimes funcionais é aumentada de um terço quando o autor ocupa cargo em comissão.",
+    "comment": "**Certo.** Art. 327, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "No peculato doloso, a reparação do dano antes da sentença irrecorrível extingue a punibilidade.",
+    "comment": "**Errado.** Isso vale só para o peculato culposo (art. 312, § 3º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "No peculato culposo, a reparação do dano posterior à sentença irrecorrível reduz de metade a pena imposta.",
+    "comment": "**Certo.** Art. 312, § 3º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O funcionário que, sem ter a posse do bem, o subtrai valendo-se da facilidade do cargo pratica furto qualificado.",
+    "comment": "**Errado.** Pratica peculato-furto (art. 312, § 1º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A concussão consuma-se com a simples exigência da vantagem indevida.",
+    "comment": "**Certo.** Crime formal.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Solicitar vantagem indevida em razão da função configura concussão.",
+    "comment": "**Errado.** Solicitar é corrupção passiva; exigir é concussão.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Pratica prevaricação o funcionário que deixa de praticar ato de ofício para satisfazer sentimento pessoal.",
+    "comment": "**Certo.** Art. 319.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A corrupção passiva privilegiada pressupõe o recebimento de vantagem indevida.",
+    "comment": "**Errado.** Pressupõe ceder a pedido ou influência de outrem (art. 317, § 2º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "E",
+    "text": "Para os efeitos penais, considera-se funcionário público",
+    "options": [
+     "apenas o servidor efetivo.",
+     "apenas quem recebe remuneração.",
+     "apenas o ocupante de cargo em comissão.",
+     "apenas o servidor estável.",
+     "quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública."
+    ],
+    "comment": "**Gabarito: E.** Art. 327.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "No peculato culposo, a reparação do dano, se precede à sentença irrecorrível,",
+    "options": [
+     "extingue a punibilidade.",
+     "reduz a pena de metade.",
+     "é atenuante.",
+     "reduz a pena de 1/3 a 2/3.",
+     "é irrelevante."
+    ],
+    "comment": "**Gabarito: A.** Art. 312, § 3º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "C",
+    "text": "O funcionário público que exige, para si, em razão da função, vantagem indevida pratica",
+    "options": [
+     "corrupção passiva.",
+     "prevaricação.",
+     "concussão.",
+     "advocacia administrativa.",
+     "peculato."
+    ],
+    "comment": "**Gabarito: C.** Art. 316.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "O funcionário que solicita vantagem indevida em razão da função pratica",
+    "options": [
+     "concussão.",
+     "corrupção passiva.",
+     "corrupção ativa.",
+     "tráfico de influência.",
+     "excesso de exação."
+    ],
+    "comment": "**Gabarito: B.** Art. 317.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "Retardar ou deixar de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal configura",
+    "options": [
+     "corrupção passiva privilegiada.",
+     "condescendência criminosa.",
+     "advocacia administrativa.",
+     "prevaricação.",
+     "concussão."
+    ],
+    "comment": "**Gabarito: D.** Art. 319.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "E",
+    "text": "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo, configura",
+    "options": [
+     "desobediência.",
+     "desacato.",
+     "coação no curso do processo.",
+     "usurpação de função.",
+     "resistência."
+    ],
+    "comment": "**Gabarito: E.** Art. 329.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "Segundo a Súmula 599 do STJ, nos crimes contra a administração pública,",
+    "options": [
+     "é inaplicável o princípio da insignificância.",
+     "aplica-se a insignificância até um salário mínimo.",
+     "a ação penal é privada.",
+     "não há crime culposo.",
+     "a reparação do dano extingue sempre a punibilidade."
+    ],
+    "comment": "**Gabarito: A.** Súmula 599 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "C",
+    "text": "Iludir, no todo ou em parte, o pagamento de direito ou imposto devido pela entrada, saída ou consumo de mercadoria permitida configura",
+    "options": [
+     "contrabando.",
+     "sonegação fiscal.",
+     "descaminho.",
+     "receptação.",
+     "facilitação de contrabando."
+    ],
+    "comment": "**Gabarito: C.** Art. 334.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "Descumprir decisão judicial que defere medidas protetivas de urgência configura crime atualmente previsto",
+    "options": [
+     "apenas na Lei Maria da Penha, com pena de detenção.",
+     "no Código Penal (art. 338-A), com pena de reclusão de 2 a 5 anos e multa.",
+     "como contravenção penal.",
+     "como desobediência (art. 330).",
+     "como infração administrativa."
+    ],
+    "comment": "**Gabarito: B.** Art. 338-A.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "No crime de falso testemunho, o fato deixa de ser punível se o agente se retrata ou declara a verdade",
+    "options": [
+     "a qualquer tempo.",
+     "até o trânsito em julgado.",
+     "até o recebimento da denúncia.",
+     "antes da sentença no processo em que ocorreu o ilícito.",
+     "antes do inquérito."
+    ],
+    "comment": "**Gabarito: D.** Art. 342, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 312 a 359; CP, art. 33, § 4º; Súmula 599 do STJ; STF, ADPF 496; Decreto-Lei 201/1967.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

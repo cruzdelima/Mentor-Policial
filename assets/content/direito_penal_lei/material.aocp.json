@@ -1,0 +1,314 @@
+{
+ "id": "dp-lei-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-02"
+ ],
+ "kind": "resumo",
+ "title": "Aplicação da lei penal no tempo e no espaço",
+ "subtitle": "Direito Penal · Lei penal",
+ "minutes": 20,
+ "pdf": "direito_penal_lei.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Retroatividade**, **LUTA** e as hipóteses do **art. 7º**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "*Abolitio criminis*",
+       "Cessa execução e efeitos **penais**; efeitos **civis** ficam"
+      ],
+      [
+       "Lei benéfica",
+       "**Retroage**, até após o trânsito; aplica o **juiz da execução** (Súm. 611 STF)"
+      ],
+      [
+       "Lei mais grave",
+       "Não retroage; mas vale no **continuado/permanente** (Súm. 711 STF)"
+      ],
+      [
+       "Combinação de leis",
+       "**Vedada** (Súm. 501 STJ)"
+      ],
+      [
+       "Temporária/excepcional",
+       "**Ultra-ativas**"
+      ],
+      [
+       "Tempo (art. 4º)",
+       "**Atividade**"
+      ],
+      [
+       "Lugar (art. 6º)",
+       "**Ubiquidade**"
+      ],
+      [
+       "Território",
+       "Navio/avião **público** onde estiver; **privado** em alto-mar"
+      ],
+      [
+       "Incondicionada",
+       "Presidente, patrimônio público, adm. pública, genocídio"
+      ],
+      [
+       "Condicionada",
+       "Tratado, brasileiro, navio/avião privado: condições **cumulativas**"
+      ],
+      [
+       "Estrangeiro x brasileiro",
+       "+ requisição do **Ministro da Justiça**"
+      ],
+      [
+       "Prazo penal",
+       "**Inclui** o dia do começo"
+      ],
+      [
+       "Conflito aparente",
+       "Especialidade, subsidiariedade, consunção, alternatividade"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Lei boa **volta**; lei ruim **não**.",
+      "*Abolitio*: civil **fica**.",
+      "Súm. **711**: continuado e permanente.",
+      "Temporária: **ultra-ativa**.",
+      "**LUTA**.",
+      "Incondicionada: pune **mesmo absolvido** fora.",
+      "Prazo penal **inclui** o 1º dia.",
+      "Falso no estelionato: **absorvido**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI PENAL",
+  "rootSub": "tempo e espaço",
+  "left": [
+   {
+    "label": "No tempo",
+    "items": [
+     "Benéfica retroage",
+     "Grave não retroage",
+     "Juiz da execução"
+    ]
+   },
+   {
+    "label": "Abolitio",
+    "items": [
+     "Cessa a execução",
+     "Efeito penal some",
+     "Civil permanece"
+    ]
+   },
+   {
+    "label": "Súmulas",
+    "items": [
+     "711: permanente",
+     "611: execução",
+     "501: sem combinação"
+    ]
+   },
+   {
+    "label": "Temporárias",
+    "items": [
+     "Prazo ou situação",
+     "Ultra-ativas",
+     "Autorrevogáveis"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "LUTA",
+    "items": [
+     "Lugar: ubiquidade",
+     "Tempo: atividade",
+     "Crime a distância"
+    ]
+   },
+   {
+    "label": "Território",
+    "items": [
+     "Público: onde estiver",
+     "Privado: alto-mar",
+     "Estrangeiro no porto"
+    ]
+   },
+   {
+    "label": "Extraterritorial",
+    "items": [
+     "Incondicionada",
+     "Condicionada",
+     "Ministro da Justiça"
+    ]
+   },
+   {
+    "label": "Conflito",
+    "items": [
+     "Especialidade",
+     "Subsidiariedade",
+     "Consunção"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A lei penal benéfica retroage mesmo após o trânsito em julgado da sentença condenatória.",
+    "comment": "**Certo.** Art. 2º, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A *abolitio criminis* afasta a obrigação civil de reparar o dano.",
+    "comment": "**Errado.** Os efeitos civis permanecem.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O Código Penal adota a teoria da ubiquidade quanto ao lugar do crime.",
+    "comment": "**Certo.** Art. 6º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Quanto ao tempo do crime, o CP considera o momento do resultado.",
+    "comment": "**Errado.** Teoria da atividade (art. 4º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "As leis temporárias aplicam-se aos fatos praticados durante sua vigência, mesmo após o término do prazo.",
+    "comment": "**Certo.** Art. 3º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "A lei posterior que, de qualquer modo, favorecer o agente",
+    "options": [
+     "aplica-se aos fatos anteriores, ainda que decididos por sentença transitada em julgado.",
+     "só se aplica a fatos futuros.",
+     "depende de revisão criminal.",
+     "não alcança condenações definitivas.",
+     "só se aplica a crimes culposos."
+    ],
+    "comment": "**Gabarito: A.** Art. 2º, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "C",
+    "text": "O mnemônico LUTA indica que o CP adota, quanto ao lugar e ao tempo do crime, respectivamente, as teorias da",
+    "options": [
+     "atividade e ubiquidade.",
+     "ubiquidade e resultado.",
+     "ubiquidade e atividade.",
+     "resultado e atividade.",
+     "atividade e resultado."
+    ],
+    "comment": "**Gabarito: C.** Arts. 4º e 6º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "Consideram-se extensão do território nacional",
+    "options": [
+     "as embaixadas brasileiras.",
+     "as embarcações privadas brasileiras em mar territorial estrangeiro.",
+     "as aeronaves estrangeiras privadas em alto-mar.",
+     "os navios estrangeiros públicos em porto brasileiro.",
+     "as embarcações e aeronaves públicas brasileiras, onde quer que se encontrem."
+    ],
+    "comment": "**Gabarito: E.** Art. 5º, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Segundo a Súmula 501 do STJ, em relação à Lei de Drogas, é",
+    "options": [
+     "admitida a combinação de leis.",
+     "vedada a combinação de leis, aplicando-se integralmente a mais favorável.",
+     "obrigatória a aplicação da lei mais recente.",
+     "aplicável a lei mais grave.",
+     "vedada a retroatividade."
+    ],
+    "comment": "**Gabarito: B.** Súmula 501 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "No conflito aparente de normas, prevalece a norma que contém todos os elementos da outra e mais alguns, por força do princípio da",
+    "options": [
+     "consunção.",
+     "subsidiariedade.",
+     "alternatividade.",
+     "especialidade.",
+     "anterioridade."
+    ],
+    "comment": "**Gabarito: D.** Especialidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 1º a 12; Súmulas 611 e 711 do STF; Súmulas 17 e 501 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

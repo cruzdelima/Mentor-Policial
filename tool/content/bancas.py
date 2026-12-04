@@ -145,6 +145,14 @@ AOCP_INTRO = {
             "cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, "
             "e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: "
             "esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."),
+    'DP': ("Sua banca: Instituto AOCP",
+           "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP "
+           "cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, "
+           "estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos "
+           "parecidos (concussão x corrupção, erro de tipo x erro de proibição)."),
+}
+
+AOCP_HOW = {
 }
 
 AOCP_HOW = {
@@ -155,6 +163,13 @@ AOCP_HOW = {
             "Desconfie de alternativas que aplicam ao CPM institutos do CP comum que ele **não tem**: ação privada exclusiva, perdão do "
             "ofendido, Lei 9.099/1995 e insignificância para drogas.",
             "Sem desconto por erro: elimine o que souber e marque a mais provável."],
+    'DP': ["Questões de pena trocam **um número**: estude as penas **atualizadas** (furto 1 a 6, roubo 6 a 10, latrocínio 24 a 30, feminicídio 20 a "
+           "40, estupro de vulnerável 10 a 18) e desconfie de alternativas com as penas antigas.",
+           "Nos crimes contra a administração, ache o **verbo**: exigir (concussão), solicitar ou receber (corrupção passiva), oferecer (corrupção "
+           "ativa), sentimento pessoal (prevaricação).",
+           "Nas frações, decore os pares: tentativa e arrependimento posterior **1/3 a 2/3**; formal **1/6 a 1/2**; continuado **1/6 a 2/3**; erro de "
+           "proibição evitável **1/6 a 1/3**.",
+           "Sem desconto por erro: elimine o que souber e marque a mais provável."],
     'DPPM': ["Monte uma tabela de **prazos** e revise antes da prova: IPM (20 preso, 40 + 20 solto), detenção (30 + 20), denúncia (5 e 15), "
              "nota de culpa (24 h), instrução (50 e 90), alegações (8), RESE (3), apelação e embargos (5).",
              "Nas questões de **competência**, pergunte: o réu é **civil** (justiça comum) ou **militar estadual**? A vítima é **civil**? O crime é "

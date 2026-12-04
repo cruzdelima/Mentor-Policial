@@ -1,0 +1,509 @@
+{
+ "id": "dp-iter-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-06"
+ ],
+ "kind": "aprofundado",
+ "title": "Iter criminis: tentativa, desistência e arrependimento",
+ "subtitle": "Direito Penal · Teoria geral do crime",
+ "minutes": 80,
+ "pdf": "direito_penal_iter_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra as **frações** (tentativa: **1/3 a 2/3**; arrependimento posterior: **1/3 a 2/3**), a diferença entre **desistência voluntária** (o agente **para** a execução) e **arrependimento eficaz** (ele **termina** a execução e **impede** o resultado), os **requisitos do arrependimento posterior** e os crimes que **não admitem tentativa**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Iter criminis"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Fase",
+      "Punível?"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**Cogitação**",
+       "**Nunca** (o pensamento não é punido)"
+      ],
+      [
+       "**Preparação** (atos preparatórios)",
+       "Em regra, **não**. Exceção: quando o próprio ato preparatório é crime autônomo (associação criminosa, petrechos de falsificação) ou a lei pune expressamente (terrorismo, Lei 13.260/2016, art. 5º)"
+      ],
+      [
+       "**Execução**",
+       "**Sim**: inicia-se a punibilidade, ao menos como tentativa"
+      ],
+      [
+       "**Consumação**",
+       "Reúnem-se **todos os elementos** da definição legal (art. 14, I)"
+      ],
+      [
+       "**Exaurimento**",
+       "Fato posterior à consumação (ex.: receber o resgate na extorsão mediante sequestro); pode influir na pena"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Para separar preparação de execução, a doutrina majoritária usa a teoria **objetivo-formal**: começa a execução quando o agente inicia a realização do **verbo** do tipo, com complementos da teoria objetivo-material."
+    },
+    {
+     "t": "h2",
+     "text": "2. Consumação"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Momento consumativo"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Material**",
+       "Com o **resultado** naturalístico"
+      ],
+      [
+       "**Formal**",
+       "Com a **conduta**, ainda que o resultado não ocorra (extorsão: **Súmula 96 do STJ**)"
+      ],
+      [
+       "**Furto e roubo**",
+       "Com a **inversão da posse**, ainda que por breve tempo e com **perseguição imediata**, **dispensada** a posse mansa e pacífica (teoria da *amotio*: **Súmula 582 do STJ** para o roubo; mesma orientação para o furto, Tema 934)"
+      ],
+      [
+       "**Latrocínio**",
+       "Há latrocínio **consumado** quando o homicídio se consuma, **ainda que** não se realize a subtração (**Súmula 610 do STF**)"
+      ],
+      [
+       "**Permanente**",
+       "A consumação se **prolonga** enquanto durar a permanência"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Tentativa (art. 14, II)"
+    },
+    {
+     "t": "p",
+     "text": "Há tentativa quando, **iniciada a execução**, o crime **não se consuma** por **circunstâncias alheias à vontade do agente**. Salvo disposição em contrário, pune-se com a pena do crime consumado **diminuída de um a dois terços** (parágrafo único)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A fração varia **inversamente** ao percurso do *iter*: quanto **mais perto** da consumação, **menor** a redução.",
+      "**Tentativa branca** (incruenta): o golpe **não atinge** a vítima; **cruenta**: atinge.",
+      "**Tentativa perfeita** (acabada, crime falho): o agente **esgota** os atos executórios; **imperfeita** (inacabada): é interrompido no meio.",
+      "Exceção à redução: **crimes de atentado** (empreendimento), em que a tentativa tem a **mesma pena** do consumado (ex.: evasão mediante violência, art. 352)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Não admitem tentativa",
+      "Motivo"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "**Culposos**",
+       "Não há vontade dirigida ao resultado (salvo culpa imprópria)"
+      ],
+      [
+       "**Preterdolosos**",
+       "O resultado agravador é culposo"
+      ],
+      [
+       "**Contravenções**",
+       "Tentativa **não é punível** (LCP, art. 4º)"
+      ],
+      [
+       "**Omissivos próprios**",
+       "Ou o agente se omite (consuma) ou age"
+      ],
+      [
+       "**Unissubsistentes**",
+       "Ato único, sem fracionamento"
+      ],
+      [
+       "**Habituais**",
+       "Exigem reiteração"
+      ],
+      [
+       "**De atentado**",
+       "A tentativa já é o crime consumado"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Desistência voluntária, arrependimento eficaz e posterior"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Instituto",
+      "Conceito",
+      "Consequência"
+     ],
+     "widths": [
+      0.22,
+      0.43,
+      0.35
+     ],
+     "rows": [
+      [
+       "**Desistência voluntária** (art. 15)",
+       "O agente **voluntariamente desiste** de prosseguir na execução, podendo continuar",
+       "Responde só pelos **atos já praticados** (tentativa abandonada; \"ponte de ouro\")"
+      ],
+      [
+       "**Arrependimento eficaz** (art. 15)",
+       "O agente **esgota** a execução, mas **impede** que o resultado se produza",
+       "Responde só pelos **atos já praticados**"
+      ],
+      [
+       "**Arrependimento posterior** (art. 16)",
+       "Nos crimes **sem violência ou grave ameaça à pessoa**, o agente **repara o dano ou restitui a coisa**, **voluntariamente**, até o **recebimento da denúncia ou queixa**",
+       "**Reduz** a pena de **um a dois terços** (\"ponte de prata\")"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Ponto-chave: voluntária não é espontânea",
+     "text": "Basta que a desistência seja **voluntária** (sem coação), ainda que não seja **espontânea** (a ideia pode ter vindo de terceiro). Fórmula de Frank: **\"posso, mas não quero\"** é desistência; **\"quero, mas não posso\"** é tentativa."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Se o arrependimento for **ineficaz** (o resultado ocorre), o agente responde pelo crime **consumado**, com atenuante (art. 65, III, *b*).",
+      "Reparação **após** o recebimento da denúncia e antes do julgamento: apenas **atenuante** (art. 65, III, *b*).",
+      "No **peculato culposo**, a reparação antes da sentença irrecorrível **extingue a punibilidade** (art. 312, § 3º): regra especial."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Crime impossível (art. 17)"
+    },
+    {
+     "t": "p",
+     "text": "**Não se pune a tentativa** quando, por **ineficácia absoluta do meio** ou por **absoluta impropriedade do objeto**, é **impossível** consumar-se o crime (tentativa inidônea). O CP adota a teoria **objetiva temperada**: se a ineficácia ou a impropriedade forem apenas **relativas**, há tentativa punível."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Exemplo",
+      "Classificação"
+     ],
+     "widths": [
+      0.55,
+      0.45
+     ],
+     "rows": [
+      [
+       "Atirar com arma **desmuniciada** ou de brinquedo para matar",
+       "Meio **absolutamente** ineficaz: crime impossível"
+      ],
+      [
+       "\"Matar\" pessoa **já morta**; aborto em mulher **não grávida**",
+       "Objeto **absolutamente** impróprio: crime impossível"
+      ],
+      [
+       "Arma que **falha** uma vez, mas estava municiada",
+       "Ineficácia **relativa**: tentativa"
+      ],
+      [
+       "Furto em loja com **vigilância eletrônica** ou seguranças",
+       "**Não** torna o crime impossível (**Súmula 567 do STJ**)"
+      ],
+      [
+       "**Flagrante preparado** pela polícia",
+       "Crime impossível (**Súmula 145 do STF**)"
+      ],
+      [
+       "**Flagrante esperado** (a polícia apenas aguarda)",
+       "Flagrante **válido**: há crime"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Questões de pena trocam **um número**: estude as penas **atualizadas** (furto 1 a 6, roubo 6 a 10, latrocínio 24 a 30, feminicídio 20 a 40, estupro de vulnerável 10 a 18) e desconfie de alternativas com as penas antigas.",
+      "Nos crimes contra a administração, ache o **verbo**: exigir (concussão), solicitar ou receber (corrupção passiva), oferecer (corrupção ativa), sentimento pessoal (prevaricação).",
+      "Nas frações, decore os pares: tentativa e arrependimento posterior **1/3 a 2/3**; formal **1/6 a 1/2**; continuado **1/6 a 2/3**; erro de proibição evitável **1/6 a 1/3**.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Tentativa: reduz **1/3 a 2/3**; mais perto da consumação, **menor** a redução.",
+      "Não admitem tentativa: **culposos, preterdolosos, contravenções, omissivos próprios, unissubsistentes, habituais**.",
+      "Desistência e arrependimento **eficaz**: responde pelos **atos praticados**.",
+      "Arrependimento **posterior**: sem violência, **até o recebimento** da denúncia, **voluntário**: reduz **1/3 a 2/3**.",
+      "Crime impossível: ineficácia ou impropriedade **absolutas**.",
+      "Vigilância eletrônica **não** torna o furto impossível; flagrante **preparado**, sim."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Os atos preparatórios, em regra, não são puníveis.",
+    "comment": "**Certo.** Salvo quando constituem crime autônomo ou a lei os pune expressamente.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Salvo disposição em contrário, pune-se a tentativa com a pena do crime consumado diminuída de um sexto a um terço.",
+    "comment": "**Errado.** De um a dois terços (art. 14, parágrafo único).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na fixação da redução pela tentativa, quanto mais próximo da consumação chegou o agente, menor deve ser a diminuição.",
+    "comment": "**Certo.** Critério do *iter* percorrido.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Os crimes culposos admitem tentativa como regra.",
+    "comment": "**Errado.** Não admitem, salvo a culpa imprópria.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Não é punível a tentativa de contravenção.",
+    "comment": "**Certo.** LCP, art. 4º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Na desistência voluntária, o agente responde pela tentativa do crime que pretendia praticar.",
+    "comment": "**Errado.** Responde só pelos atos já praticados (art. 15).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "No arrependimento eficaz, o agente esgota os atos executórios e impede a produção do resultado.",
+    "comment": "**Certo.** Art. 15.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Para a desistência voluntária, exige-se que a decisão seja espontânea, não podendo ser sugerida por terceiro.",
+    "comment": "**Errado.** Basta que seja voluntária.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O arrependimento posterior exige crime cometido sem violência ou grave ameaça à pessoa, com reparação do dano ou restituição da coisa até o recebimento da denúncia ou queixa.",
+    "comment": "**Certo.** Art. 16.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "No arrependimento posterior, a reparação do dano pode ocorrer até a sentença de primeiro grau.",
+    "comment": "**Errado.** Até o recebimento da denúncia ou queixa (art. 16).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "Salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado,",
+    "options": [
+     "diminuída de um sexto a um terço.",
+     "diminuída de um a dois terços.",
+     "diminuída de metade.",
+     "sem redução.",
+     "diminuída de dois terços, sempre."
+    ],
+    "comment": "**Gabarito: B.** Art. 14, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "NÃO admite tentativa o crime",
+    "options": [
+     "material doloso.",
+     "plurissubsistente.",
+     "de roubo.",
+     "de homicídio.",
+     "culposo."
+    ],
+    "comment": "**Gabarito: E.** Não há vontade dirigida ao resultado.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "O agente que, voluntariamente, desiste de prosseguir na execução",
+    "options": [
+     "só responde pelos atos já praticados.",
+     "responde por tentativa.",
+     "é isento de qualquer pena.",
+     "responde pelo crime consumado com atenuante.",
+     "tem a pena reduzida de 1/3 a 2/3."
+    ],
+    "comment": "**Gabarito: A.** Art. 15.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "D",
+    "text": "No arrependimento eficaz, o agente",
+    "options": [
+     "desiste antes de iniciar a execução.",
+     "repara o dano após a denúncia.",
+     "é surpreendido pela polícia.",
+     "esgota os atos executórios e impede que o resultado se produza.",
+     "responde pelo crime consumado."
+    ],
+    "comment": "**Gabarito: D.** Art. 15.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "O arrependimento posterior exige, entre outros requisitos,",
+    "options": [
+     "crime com violência à pessoa.",
+     "reparação até a sentença.",
+     "reparação do dano ou restituição da coisa, por ato voluntário, até o recebimento da denúncia ou queixa.",
+     "confissão do agente.",
+     "primariedade."
+    ],
+    "comment": "**Gabarito: C.** Art. 16.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "E",
+    "text": "O arrependimento posterior",
+    "options": [
+     "extingue a punibilidade.",
+     "exclui a tipicidade.",
+     "é atenuante genérica.",
+     "reduz a pena de 1/6 a 1/3.",
+     "reduz a pena de um a dois terços."
+    ],
+    "comment": "**Gabarito: E.** Art. 16.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "B",
+    "text": "Não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime. Trata-se do(a)",
+    "options": [
+     "desistência voluntária.",
+     "crime impossível.",
+     "arrependimento eficaz.",
+     "crime putativo por erro de tipo.",
+     "tentativa branca."
+    ],
+    "comment": "**Gabarito: B.** Art. 17.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "Segundo a Súmula 567 do STJ, o sistema de vigilância realizado por monitoramento eletrônico ou por segurança no interior de estabelecimento comercial",
+    "options": [
+     "por si só, não torna impossível a configuração do crime de furto.",
+     "torna o furto impossível.",
+     "afasta a tipicidade.",
+     "transforma o furto em tentativa obrigatoriamente.",
+     "converte o furto em contravenção."
+    ],
+    "comment": "**Gabarito: A.** Súmula 567 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "D",
+    "text": "Segundo a Súmula 610 do STF, há crime de latrocínio consumado quando",
+    "options": [
+     "a subtração se consuma e o homicídio é tentado.",
+     "ambos são tentados.",
+     "não há morte.",
+     "o homicídio se consuma, ainda que não se realize a subtração.",
+     "a vítima sofre lesão grave."
+    ],
+    "comment": "**Gabarito: D.** Súmula 610 do STF.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "C",
+    "text": "Não há crime quando a preparação do flagrante pela polícia torna impossível a sua consumação. Essa é a orientação da",
+    "options": [
+     "Súmula 582 do STJ.",
+     "Súmula 567 do STJ.",
+     "Súmula 145 do STF.",
+     "Súmula 711 do STF.",
+     "Súmula 17 do STJ."
+    ],
+    "comment": "**Gabarito: C.** Súmula 145 do STF.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 14 a 17, 65 e 312, § 3º; LCP, art. 4º; Súmulas 145 e 610 do STF; Súmulas 96, 567 e 582 do STJ.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

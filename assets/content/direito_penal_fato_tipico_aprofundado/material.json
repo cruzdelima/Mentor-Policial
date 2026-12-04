@@ -1,0 +1,474 @@
+{
+ "id": "dp-fato-tipico-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-03"
+ ],
+ "kind": "aprofundado",
+ "title": "Teoria do crime: fato típico",
+ "subtitle": "Direito Penal · Teoria geral do crime",
+ "minutes": 120,
+ "pdf": "direito_penal_fato_tipico_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É a base de toda a teoria do crime. A banca cobra o **conceito analítico** (fato típico, ilícito e culpável), a **causa superveniente relativamente independente** (art. 13, § 1º), os **garantidores** da omissão imprópria (art. 13, § 2º), a diferença entre **dolo eventual e culpa consciente** e as espécies de **erro de tipo**, inclusive *aberratio ictus* e *aberratio criminis*."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceito de crime e classificações"
+    },
+    {
+     "t": "p",
+     "text": "Pelo **conceito analítico** (teoria **tripartida**, majoritária), crime é o **fato típico, ilícito e culpável**. O **fato típico** tem quatro elementos: **conduta**, **resultado**, **nexo causal** e **tipicidade**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Crime",
+      "Contravenção penal"
+     ],
+     "widths": [
+      0.2,
+      0.4,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Pena** (LICP, art. 1º)",
+       "**Reclusão ou detenção**, isolada, alternativa ou cumulativamente com multa",
+       "**Prisão simples** ou **multa**, ou ambas"
+      ],
+      [
+       "**Tentativa**",
+       "Punível",
+       "**Não** é punível (LCP, art. 4º)"
+      ],
+      [
+       "**Extraterritorialidade**",
+       "Admite (CP, art. 7º)",
+       "**Não** admite (LCP, art. 2º)"
+      ],
+      [
+       "**Limite de cumprimento**",
+       "**40 anos**",
+       "**5 anos** (LCP, art. 10)"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Classificação",
+      "Conceito"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Material / formal / mera conduta**",
+       "Material: exige o **resultado naturalístico** (homicídio). Formal: o resultado é **possível, mas dispensável** (extorsão, **Súmula 96 do STJ**). Mera conduta: **não há** resultado naturalístico (violação de domicílio)"
+      ],
+      [
+       "**Dano / perigo**",
+       "Dano: exige **lesão** ao bem. Perigo **concreto**: exige prova do perigo. Perigo **abstrato**: o perigo é **presumido** pela lei"
+      ],
+      [
+       "**Comum / próprio / de mão própria**",
+       "Comum: **qualquer pessoa**. Próprio: exige **qualidade especial**, mas admite coautoria (peculato). De mão própria: só o agente pode executar **pessoalmente** (falso testemunho), admitindo participação"
+      ],
+      [
+       "**Instantâneo / permanente**",
+       "Permanente: a consumação **se prolonga** no tempo (sequestro); o flagrante é possível enquanto durar"
+      ],
+      [
+       "**Unissubsistente / plurissubsistente**",
+       "Uni: conduta em **um só ato** (não admite tentativa). Pluri: vários atos"
+      ],
+      [
+       "**Habitual**",
+       "Exige **reiteração** de atos (curandeirismo); não admite tentativa"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Conduta, resultado e nexo causal"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Conduta** é a ação ou omissão **humana**, **voluntária** e consciente, dirigida a uma finalidade (teoria **finalista**, adotada pelo CP). Excluem a conduta: **coação física irresistível**, **movimentos reflexos**, **sonambulismo** e **hipnose**.",
+      "**Resultado naturalístico** é a modificação no mundo exterior; **resultado jurídico (normativo)** é a lesão ou o perigo ao bem jurídico (todo crime tem)."
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "Relação de causalidade (art. 13)"
+    },
+    {
+     "t": "p",
+     "text": "O CP adota a **teoria da equivalência dos antecedentes** (*conditio sine qua non*): é **causa** toda ação ou omissão sem a qual o resultado não teria ocorrido. Para limitar o regresso infinito, exige-se dolo ou culpa e aplica-se a **imputação objetiva** (criação de risco proibido)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Concausa",
+      "Efeito"
+     ],
+     "widths": [
+      0.36,
+      0.64
+     ],
+     "rows": [
+      [
+       "**Absolutamente independente** (preexistente, concomitante ou superveniente)",
+       "**Rompe** o nexo: o agente responde só pelos atos praticados (em regra, tentativa)"
+      ],
+      [
+       "**Relativamente independente preexistente ou concomitante**",
+       "**Não** rompe o nexo: o agente responde pelo resultado (ex.: vítima hemofílica)"
+      ],
+      [
+       "**Relativamente independente superveniente que, por si só, produziu o resultado** (§ 1º)",
+       "**Rompe** o nexo: o agente responde pelos atos anteriores (ex.: ferido morre no **incêndio** do hospital)"
+      ],
+      [
+       "**Superveniente que não produz o resultado por si só**",
+       "**Não** rompe (ex.: **infecção** hospitalar ou erro médico na linha de desdobramento)"
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "Omissão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Omissão própria**: o tipo descreve um **não fazer** (omissão de socorro, art. 135). Crime de **mera conduta**, não admite tentativa.",
+      "**Omissão imprópria (comissiva por omissão)**: o agente tinha o **dever jurídico de agir** e responde pelo **resultado** (art. 13, § 2º). O dever cabe a quem: **a)** tenha por **lei** obrigação de cuidado, proteção ou vigilância (pais, policiais); **b)** de outra forma **assumiu** a responsabilidade de impedir o resultado (babá, salva-vidas contratado); **c)** com seu **comportamento anterior** criou o risco (ingerência).",
+      "A omissão só é penalmente relevante se o omitente **devia e podia** agir."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Tipicidade"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Formal**",
+       "Ajuste da conduta ao **modelo legal** (subsunção)"
+      ],
+      [
+       "**Material**",
+       "**Lesão ou perigo relevante** ao bem jurídico (a insignificância a exclui)"
+      ],
+      [
+       "**Conglobante** (Zaffaroni)",
+       "Tipicidade material + **antinormatividade**: a conduta não pode ser **determinada ou fomentada** pelo próprio ordenamento"
+      ],
+      [
+       "**Adequação direta ou indireta**",
+       "Indireta: exige **norma de extensão** (tentativa, art. 14, II; participação, art. 29; omissão imprópria, art. 13, § 2º)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Dolo, culpa e preterdolo (arts. 18 e 19)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Elemento",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**Dolo direto**",
+       "O agente **quis** o resultado (teoria da **vontade**)"
+      ],
+      [
+       "**Dolo eventual**",
+       "O agente **assumiu o risco** de produzi-lo (teoria do **assentimento**): \"dane-se\""
+      ],
+      [
+       "**Culpa**",
+       "Resultado causado por **imprudência** (agir com precipitação), **negligência** (omitir cautela) ou **imperícia** (falta de aptidão técnica). Exige **previsibilidade objetiva**; o crime culposo **só existe se houver previsão expressa** (art. 18, parágrafo único)"
+      ],
+      [
+       "**Culpa consciente**",
+       "O agente **prevê** o resultado, mas **acredita sinceramente** que ele não ocorrerá: \"vai dar tudo certo\""
+      ],
+      [
+       "**Culpa inconsciente**",
+       "O resultado era previsível, mas o agente **não o previu**"
+      ],
+      [
+       "**Preterdolo** (art. 19)",
+       "**Dolo no antecedente e culpa no consequente** (lesão corporal seguida de morte). O agente só responde pelo resultado agravador se o causou **ao menos culposamente**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Não há compensação de culpas** no Direito Penal: a culpa da vítima pode, no máximo, influir na dosimetria.",
+      "Crimes culposos **não admitem tentativa** (salvo na **culpa imprópria**, decorrente de descriminante putativa por erro evitável)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Erro de tipo (art. 20) e crimes aberrantes"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Consequência"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Erro de tipo essencial inevitável** (escusável)",
+       "Exclui o **dolo e a culpa**: fato atípico"
+      ],
+      [
+       "**Erro de tipo essencial evitável** (inescusável)",
+       "Exclui o **dolo**, mas permite a punição por **culpa**, se prevista em lei"
+      ],
+      [
+       "**Descriminante putativa** (§ 1º)",
+       "Erro sobre situação de fato que, se existisse, tornaria a ação legítima (legítima defesa putativa): **isenta de pena** se justificado; se derivado de culpa, pune-se a título de **culpa** (culpa imprópria)"
+      ],
+      [
+       "**Erro determinado por terceiro** (§ 2º)",
+       "Responde pelo crime **o terceiro** que determinou o erro"
+      ],
+      [
+       "**Erro sobre a pessoa** (§ 3º)",
+       "**Não isenta**: consideram-se as qualidades da **vítima pretendida**, não as da atingida"
+      ],
+      [
+       "**Erro na execução** (*aberratio ictus*, art. 73)",
+       "Por **acidente ou erro no uso dos meios**, atinge pessoa diversa: responde como se tivesse atingido a **pretendida**; se atinge **também** a pretendida, aplica-se o **concurso formal**"
+      ],
+      [
+       "**Resultado diverso** (*aberratio criminis*, art. 74)",
+       "Atinge **bem jurídico diverso** do pretendido: responde por **culpa**, se previsto; se ocorre também o resultado pretendido, **concurso formal**"
+      ],
+      [
+       "**Erro sobre o objeto**",
+       "Irrelevante: responde pelo crime (furta açúcar pensando ser sal)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: erro sobre a pessoa x erro na execução",
+     "text": "No **erro sobre a pessoa**, o agente **confunde** a vítima (pensa que é o pai e mata um estranho). No **erro na execução**, ele mira a vítima certa, mas **erra o golpe** e atinge outra. Nos dois, consideram-se as **qualidades da vítima pretendida**."
+    },
+    {
+     "t": "note",
+     "text": "**Crime putativo** é o contrário do erro de tipo: o agente **pensa** cometer crime que **não existe** (por erro de proibição às avessas, por erro de tipo às avessas ou por obra do agente provocador, **Súmula 145 do STF**). É fato atípico."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Crime: **fato típico, ilícito e culpável**; fato típico: **conduta, resultado, nexo e tipicidade**.",
+      "Causa superveniente relativamente independente que **por si só** produz o resultado **rompe** o nexo.",
+      "Garantidor: **lei**, **assunção** da responsabilidade ou **ingerência**.",
+      "Dolo eventual: **assume o risco**; culpa consciente: **acredita** que não ocorrerá.",
+      "Culposo: **só** com previsão legal; **sem** compensação de culpas.",
+      "Erro de tipo evitável: pune por **culpa**; erro sobre a pessoa: vítima **pretendida**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Segundo a concepção tripartida, crime é fato típico, ilícito e culpável.",
+    "comment": "**Certo.** Conceito analítico majoritário.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A contravenção penal é punida com reclusão ou detenção, e a tentativa de contravenção é punível.",
+    "comment": "**Errado.** Contravenção: prisão simples ou multa; a tentativa não é punível (LCP, art. 4º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O Código Penal adota, como regra, a teoria da equivalência dos antecedentes causais.",
+    "comment": "**Certo.** Art. 13, *caput*.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A superveniência de causa relativamente independente que, por si só, produziu o resultado não exclui a imputação.",
+    "comment": "**Errado.** Exclui a imputação do resultado; o agente responde pelos atos anteriores (art. 13, § 1º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Responde pelo resultado o agente que, com seu comportamento anterior, criou o risco de sua ocorrência e podia agir para evitá-lo.",
+    "comment": "**Certo.** Art. 13, § 2º, *c*.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A omissão é penalmente relevante sempre que o omitente devia agir, ainda que não pudesse fazê-lo.",
+    "comment": "**Errado.** Exige-se o dever e a possibilidade de agir (art. 13, § 2º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Os movimentos reflexos e a coação física irresistível excluem a conduta.",
+    "comment": "**Certo.** Ausência de voluntariedade.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O crime de extorsão é material e consuma-se com a obtenção da vantagem indevida.",
+    "comment": "**Errado.** É formal (Súmula 96 do STJ).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "No dolo eventual, o agente assume o risco de produzir o resultado.",
+    "comment": "**Certo.** Art. 18, I, parte final.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Na culpa consciente, o agente prevê o resultado e aceita que ele ocorra.",
+    "comment": "**Errado.** Ele prevê, mas acredita sinceramente que não ocorrerá; aceitar é dolo eventual.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime senão quando o pratica dolosamente.",
+    "comment": "**Certo.** Art. 18, parágrafo único.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "No Direito Penal, a culpa concorrente da vítima compensa a culpa do agente e exclui o crime.",
+    "comment": "**Errado.** Não há compensação de culpas.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado ao menos culposamente.",
+    "comment": "**Certo.** Art. 19.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "O erro de tipo inevitável exclui apenas o dolo, permitindo a punição por culpa.",
+    "comment": "**Errado.** O inevitável exclui dolo e culpa; o evitável permite a culpa.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "No erro sobre a pessoa, consideram-se as condições ou qualidades da vítima que o agente pretendia atingir.",
+    "comment": "**Certo.** Art. 20, § 3º.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Responde pelo crime o agente que age em erro determinado por terceiro, e não quem o provocou.",
+    "comment": "**Errado.** Responde o terceiro que determina o erro (art. 20, § 2º).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "No erro na execução em que também é atingida a pessoa pretendida, aplica-se a regra do concurso formal.",
+    "comment": "**Certo.** Art. 73, parte final.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "Na *aberratio criminis*, o agente responde dolosamente pelo resultado diverso do pretendido.",
+    "comment": "**Errado.** Responde por culpa, se previsto como crime culposo (art. 74).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "O crime de falso testemunho é de mão própria, mas admite participação.",
+    "comment": "**Certo.** Classificação doutrinária e jurisprudência do STF/STJ.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "O crime omissivo próprio admite tentativa.",
+    "comment": "**Errado.** É de mera conduta e unissubsistente; não admite tentativa.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 13, 18 a 20, 73 e 74; Decreto-Lei 3.914/1941, art. 1º; LCP (Decreto-Lei 3.688/1941), arts. 2º, 4º e 10; Súmulas 145 do STF e 96 do STJ.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

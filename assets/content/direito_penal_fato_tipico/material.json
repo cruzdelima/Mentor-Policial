@@ -1,0 +1,270 @@
+{
+ "id": "dp-fato-tipico-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-03"
+ ],
+ "kind": "resumo",
+ "title": "Teoria do crime: fato típico",
+ "subtitle": "Direito Penal · Teoria geral do crime",
+ "minutes": 25,
+ "pdf": "direito_penal_fato_tipico.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Nexo causal**, **garantidor**, **dolo x culpa** e **erro de tipo**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Crime (analítico)",
+       "Fato **típico, ilícito e culpável**"
+      ],
+      [
+       "Fato típico",
+       "Conduta, resultado, **nexo**, tipicidade"
+      ],
+      [
+       "Contravenção",
+       "Prisão simples/multa; **sem tentativa**; limite **5 anos**"
+      ],
+      [
+       "Exclui a conduta",
+       "Coação **física**, reflexo, sonambulismo, hipnose"
+      ],
+      [
+       "Causalidade",
+       "*Conditio sine qua non* (art. 13)"
+      ],
+      [
+       "Superveniente por si só",
+       "**Rompe** o nexo (incêndio no hospital)"
+      ],
+      [
+       "Garantidor (§ 2º)",
+       "**Lei**, **assunção**, **ingerência**; devia **e podia** agir"
+      ],
+      [
+       "Dolo eventual",
+       "**Assume o risco**"
+      ],
+      [
+       "Culpa consciente",
+       "Prevê, mas **confia** que não ocorrerá"
+      ],
+      [
+       "Culposo",
+       "Só com **previsão expressa**; sem compensação; sem tentativa"
+      ],
+      [
+       "Preterdolo",
+       "Dolo + **culpa** no resultado agravador (art. 19)"
+      ],
+      [
+       "Erro de tipo",
+       "Inevitável: atípico; evitável: **culpa**"
+      ],
+      [
+       "Erro sobre a pessoa",
+       "Vale a vítima **pretendida**"
+      ],
+      [
+       "*Aberratio ictus*",
+       "Vítima pretendida; atinge as duas: **concurso formal**"
+      ],
+      [
+       "*Aberratio criminis*",
+       "Bem diverso: **culpa**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Crime: **típico, ilícito, culpável**.",
+      "Concausa superveniente **por si só**: rompe.",
+      "Garantidor: **lei, assunção, ingerência**.",
+      "Assumiu o risco: **dolo eventual**.",
+      "Confiou: **culpa consciente**.",
+      "Culposo: precisa de **lei expressa**.",
+      "Erro de tipo evitável: **culpa**.",
+      "Erro na pessoa: vítima **virtual**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "FATO TÍPICO",
+  "rootSub": "teoria do crime",
+  "left": [
+   {
+    "label": "Elementos",
+    "items": [
+     "Conduta",
+     "Resultado e nexo",
+     "Tipicidade"
+    ]
+   },
+   {
+    "label": "Nexo causal",
+    "items": [
+     "Conditio sine qua non",
+     "Por si só: rompe",
+     "Infecção: não rompe"
+    ]
+   },
+   {
+    "label": "Omissão imprópria",
+    "items": [
+     "Dever legal",
+     "Assumiu o cuidado",
+     "Criou o risco"
+    ]
+   },
+   {
+    "label": "Tipicidade",
+    "items": [
+     "Formal",
+     "Material",
+     "Conglobante"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Dolo",
+    "items": [
+     "Direto: quis",
+     "Eventual: assumiu",
+     "Teoria do assentimento"
+    ]
+   },
+   {
+    "label": "Culpa",
+    "items": [
+     "Imprudência",
+     "Negligência, imperícia",
+     "Só se prevista"
+    ]
+   },
+   {
+    "label": "Erro de tipo",
+    "items": [
+     "Inevitável: atípico",
+     "Evitável: culpa",
+     "Putativa: isenta"
+    ]
+   },
+   {
+    "label": "Erro acidental",
+    "items": [
+     "Pessoa: pretendida",
+     "Ictus: formal",
+     "Criminis: culpa"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O fato típico é composto por conduta, resultado, nexo causal e tipicidade.",
+    "comment": "**Certo.** Teoria do crime."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A causa superveniente relativamente independente que por si só produz o resultado não exclui a imputação.",
+    "comment": "**Errado.** Exclui (art. 13, § 1º)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Tem o dever de agir quem assumiu a responsabilidade de impedir o resultado.",
+    "comment": "**Certo.** Art. 13, § 2º, *b*."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Age com culpa consciente quem prevê o resultado e assume o risco de produzi-lo.",
+    "comment": "**Errado.** Isso é dolo eventual."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O crime culposo depende de previsão legal expressa.",
+    "comment": "**Certo.** Art. 18, parágrafo único."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O erro de tipo evitável isenta o agente de pena.",
+    "comment": "**Errado.** Exclui o dolo e permite a punição por culpa (art. 20)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na *aberratio ictus*, o agente responde como se tivesse atingido a pessoa que pretendia.",
+    "comment": "**Certo.** Art. 73."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A tentativa de contravenção penal é punida com redução de um a dois terços.",
+    "comment": "**Errado.** Não é punível (LCP, art. 4º)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "No crime preterdoloso, há dolo na conduta antecedente e culpa no resultado agravador.",
+    "comment": "**Certo.** Art. 19."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A coação moral irresistível exclui a conduta.",
+    "comment": "**Errado.** Exclui a culpabilidade; a coação física é que exclui a conduta."
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 13, 18 a 20, 73 e 74; LCP, art. 4º.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

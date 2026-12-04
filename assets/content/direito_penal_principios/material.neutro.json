@@ -1,0 +1,263 @@
+{
+ "id": "dp-principios-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-01"
+ ],
+ "kind": "resumo",
+ "title": "Princípios do Direito Penal",
+ "subtitle": "Direito Penal · Fundamentos",
+ "minutes": 20,
+ "pdf": "direito_penal_principios.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Legalidade**, **insignificância** e as **vedações** de pena da CF."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Princípio",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Reserva legal",
+       "Só **lei** federal; **MP não** cria crime"
+      ],
+      [
+       "Anterioridade",
+       "Lei **anterior**; retroage só para **beneficiar**"
+      ],
+      [
+       "Taxatividade",
+       "Tipo **claro e preciso**"
+      ],
+      [
+       "Analogia",
+       "Só ***in bonam partem***"
+      ],
+      [
+       "Lei penal em branco",
+       "Homogênea (lei) ou heterogênea (ato infralegal); é **válida**"
+      ],
+      [
+       "Intervenção mínima",
+       "*Ultima ratio*: **subsidiariedade** e **fragmentariedade**"
+      ],
+      [
+       "Insignificância",
+       "Exclui **tipicidade material**; 4 vetores do STF"
+      ],
+      [
+       "Sem insignificância",
+       "Adm. pública (**Súm. 599**), violência doméstica (**Súm. 589**), violência ou grave ameaça"
+      ],
+      [
+       "Descaminho",
+       "Insignificância até **R$ 20 mil**"
+      ],
+      [
+       "Lesividade",
+       "Sem punir autolesão, pensamento, modo de ser"
+      ],
+      [
+       "Culpabilidade",
+       "Sem **responsabilidade objetiva**"
+      ],
+      [
+       "Pessoalidade",
+       "Pena não passa do condenado; reparação passa **até a herança**"
+      ],
+      [
+       "Humanidade",
+       "Sem morte (salvo **guerra declarada**), perpétua, forçados, banimento, cruéis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**MP** não cria crime.",
+      "Analogia: só **a favor**.",
+      "Insignificância: **tipicidade material**.",
+      "Adm. pública: **sem** bagatela (exceto descaminho).",
+      "Violência doméstica: **sem** bagatela.",
+      "Pequeno valor **≠** insignificante.",
+      "Pena **não** passa do condenado.",
+      "Morte: só em **guerra declarada**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PRINCÍPIOS",
+  "rootSub": "Direito Penal",
+  "left": [
+   {
+    "label": "Legalidade",
+    "items": [
+     "Reserva legal",
+     "Anterioridade",
+     "Taxatividade"
+    ]
+   },
+   {
+    "label": "Analogia",
+    "items": [
+     "Só a favor do réu",
+     "Interpretação extensiva",
+     "Lei em branco válida"
+    ]
+   },
+   {
+    "label": "Intervenção mínima",
+    "items": [
+     "Ultima ratio",
+     "Subsidiariedade",
+     "Fragmentariedade"
+    ]
+   },
+   {
+    "label": "Insignificância",
+    "items": [
+     "Tipicidade material",
+     "4 vetores do STF",
+     "Descaminho: R$ 20 mil"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Sem bagatela",
+    "items": [
+     "Adm. pública: 599",
+     "Doméstica: 589",
+     "Violência ou ameaça"
+    ]
+   },
+   {
+    "label": "Lesividade",
+    "items": [
+     "Bem alheio",
+     "Sem autolesão",
+     "Sem direito do autor"
+    ]
+   },
+   {
+    "label": "Culpabilidade",
+    "items": [
+     "Dolo ou culpa",
+     "Sem resp. objetiva",
+     "Limita a pena"
+    ]
+   },
+   {
+    "label": "Penas vedadas",
+    "items": [
+     "Morte (salvo guerra)",
+     "Perpétua, banimento",
+     "Forçados, cruéis"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Somente lei em sentido estrito pode definir crimes e cominar penas.",
+    "comment": "**Certo.** CF, art. 5º, XXXIX."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A medida provisória pode tratar de direito penal em caso de urgência.",
+    "comment": "**Errado.** CF, art. 62, § 1º, I, *b*."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O princípio da insignificância afasta a tipicidade material da conduta.",
+    "comment": "**Certo.** Doutrina e jurisprudência do STF."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O princípio da insignificância aplica-se a crime de lesão corporal praticado contra mulher no âmbito doméstico.",
+    "comment": "**Errado.** Súmula 589 do STJ."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A analogia *in malam partem* é vedada no Direito Penal.",
+    "comment": "**Certo.** Legalidade."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O STJ admite a insignificância em qualquer crime contra a administração pública.",
+    "comment": "**Errado.** Súmula 599 do STJ (com a exceção do descaminho)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Nenhuma pena passará da pessoa do condenado.",
+    "comment": "**Certo.** CF, art. 5º, XLV."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A pena de caráter perpétuo é admitida em caso de guerra declarada.",
+    "comment": "**Errado.** Só a pena de morte é ressalvada para a guerra declarada (CF, art. 5º, XLVII)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Pela fragmentariedade, o Direito Penal protege apenas os bens jurídicos mais importantes.",
+    "comment": "**Certo.** Intervenção mínima."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A lei penal em branco é inconstitucional por ofensa à reserva legal.",
+    "comment": "**Errado.** É válida, pois o núcleo da conduta está na lei."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CF, art. 5º; CP, art. 1º; Súmulas 502, 589 e 599 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

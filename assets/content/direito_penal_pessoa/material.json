@@ -1,0 +1,262 @@
+{
+ "id": "dp-pessoa-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-10"
+ ],
+ "kind": "resumo",
+ "title": "Crimes contra a pessoa",
+ "subtitle": "Direito Penal · Parte Especial",
+ "minutes": 25,
+ "pdf": "direito_penal_pessoa.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Penas atualizadas** e as **distinções** entre os tipos."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Pena e ponto-chave"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Homicídio",
+       "Simples **6 a 20**; qualificado **12 a 30**; culposo **1 a 3**"
+      ],
+      [
+       "Novas qualificadoras",
+       "Agentes de segurança e justiça (VII), arma restrita, **< 14 anos**, **escola**"
+      ],
+      [
+       "Feminicídio (121-A)",
+       "**20 a 40**; crime **autônomo**; hediondo"
+      ],
+      [
+       "Vicaricídio (121-B)",
+       "Mata parente ou dependente **da mulher** para atingi-la: **20 a 40**"
+      ],
+      [
+       "Infanticídio",
+       "Mãe, **estado puerperal**: **2 a 6** (detenção)"
+      ],
+      [
+       "Aborto legal",
+       "**Médico**: necessário ou estupro (com consentimento)"
+      ],
+      [
+       "Lesão grave",
+       "**> 30 dias**, perigo de vida, debilidade, aceleração do parto: **1 a 5**"
+      ],
+      [
+       "Lesão gravíssima",
+       "Permanente, incurável, perda, deformidade, **aborto**: **2 a 8**"
+      ],
+      [
+       "Lesão doméstica/mulher",
+       "**2 a 5** (reclusão); ação incondicionada (Súm. **542**)"
+      ],
+      [
+       "Maus-tratos / abandono",
+       "Reclusão **2 a 5** (Lei 15.163/2025)"
+      ],
+      [
+       "Honra",
+       "Calúnia: **crime**; difamação: **fato**; injúria: **qualidade**"
+      ],
+      [
+       "Contra a mulher",
+       "Honra: **dobro**; ameaça: **dobro** e **incondicionada**"
+      ],
+      [
+       "Perseguição / psicológica",
+       "**6 meses a 2 anos**; IA na 147-B: **+ metade**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Feminicídio: **autônomo**, 20 a 40.",
+      "Vicaricídio: atinge a mulher **por meio** de outro.",
+      "Privilegiado + qualificadora **objetiva**: possível.",
+      "Lesão **aborto**: gravíssima.",
+      "Lesão doméstica: **incondicionada**.",
+      "Injúria: **sem** exceção da verdade.",
+      "Injúria racial: **Lei 7.716**.",
+      "Maus-tratos: **2 a 5**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CRIMES CONTRA A PESSOA",
+  "rootSub": "arts. 121 a 154-B",
+  "left": [
+   {
+    "label": "Homicídio",
+    "items": [
+     "Simples: 6 a 20",
+     "Qualificado: 12 a 30",
+     "Culposo: 1 a 3"
+    ]
+   },
+   {
+    "label": "Feminicídio",
+    "items": [
+     "Autônomo: 20 a 40",
+     "Razão de gênero",
+     "Hediondo"
+    ]
+   },
+   {
+    "label": "Vida",
+    "items": [
+     "Infanticídio",
+     "Aborto: 124 a 128",
+     "Vicaricídio"
+    ]
+   },
+   {
+    "label": "Lesão",
+    "items": [
+     "Grave: 1 a 5",
+     "Gravíssima: 2 a 8",
+     "Doméstica: 2 a 5"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Periclitação",
+    "items": [
+     "Omissão de socorro",
+     "Maus-tratos: 2 a 5",
+     "Abandono: 2 a 5"
+    ]
+   },
+   {
+    "label": "Honra",
+    "items": [
+     "Calúnia: crime",
+     "Difamação: fato",
+     "Injúria: qualidade"
+    ]
+   },
+   {
+    "label": "Ação na honra",
+    "items": [
+     "Regra: privada",
+     "Funcionário: 714",
+     "Mulher: dobro"
+    ]
+   },
+   {
+    "label": "Liberdade",
+    "items": [
+     "Ameaça",
+     "Perseguição",
+     "Violência psicológica"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O feminicídio é crime autônomo punido com reclusão de vinte a quarenta anos.",
+    "comment": "**Certo.** Art. 121-A."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O homicídio simples é punido com reclusão de doze a trinta anos.",
+    "comment": "**Errado.** 6 a 20 anos; 12 a 30 é o qualificado."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A lesão corporal que resulta deformidade permanente é gravíssima.",
+    "comment": "**Certo.** Art. 129, § 2º, IV."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A lesão corporal leve contra a mulher no âmbito doméstico depende de representação.",
+    "comment": "**Errado.** É incondicionada (Súmula 542 do STJ)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na calúnia, imputa-se falsamente fato definido como crime.",
+    "comment": "**Certo.** Art. 138."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A injúria racial continua prevista no § 3º do art. 140 do CP.",
+    "comment": "**Errado.** Passou para a Lei 7.716/1989 (art. 2º-A)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O infanticídio é crime próprio da mãe sob influência do estado puerperal.",
+    "comment": "**Certo.** Art. 123."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O crime de maus-tratos é punido com detenção de dois meses a um ano.",
+    "comment": "**Errado.** Reclusão de 2 a 5 anos (Lei 15.163/2025)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A pena da ameaça é aplicada em dobro quando cometida contra a mulher por razões da condição do sexo feminino.",
+    "comment": "**Certo.** Art. 147, § 1º."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O homicídio qualificado-privilegiado é hediondo.",
+    "comment": "**Errado.** Prevalece que não é hediondo."
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 121 a 154-B; Súmula 542 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

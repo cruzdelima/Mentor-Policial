@@ -1,0 +1,258 @@
+{
+ "id": "dp-fe-publica-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-13"
+ ],
+ "kind": "resumo",
+ "title": "Crimes contra a fé pública",
+ "subtitle": "Direito Penal · Parte Especial",
+ "minutes": 20,
+ "pdf": "direito_penal_fe_publica.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Material x ideológica**, equiparações e **súmulas**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Pena e ponto-chave"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Moeda falsa",
+       "**3 a 12**; boa-fé e repasse: detenção **6 meses a 2 anos**"
+      ],
+      [
+       "Falsificação grosseira",
+       "**Estelionato**, Justiça estadual (Súm. **73**)"
+      ],
+      [
+       "Documento público",
+       "**2 a 6**; funcionário: **+1/6**"
+      ],
+      [
+       "Equiparados a público",
+       "Paraestatal, **cheque**/título, ações, livros mercantis, **testamento particular**"
+      ],
+      [
+       "Documento particular",
+       "**1 a 5**; **cartão** de crédito/débito equiparado"
+      ],
+      [
+       "Falsidade ideológica",
+       "Conteúdo falso: **1 a 5** (público) / **1 a 3** (particular)"
+      ],
+      [
+       "Uso de documento falso",
+       "**Mesma pena** da falsificação; falsificador que usa: só o falso"
+      ],
+      [
+       "Falsa identidade",
+       "Detenção **3 meses a 1 ano**; perante a polícia: **crime** (Súm. **522**)"
+      ],
+      [
+       "Absorção",
+       "Falso exaurido no estelionato (Súm. **17**)"
+      ],
+      [
+       "Competência",
+       "Órgão a que foi **apresentado** (Súm. **546**)"
+      ],
+      [
+       "Sinal de veículo (311)",
+       "Placa, chassi: **3 a 6**; comercial: **4 a 8**"
+      ],
+      [
+       "Certames (311-A)",
+       "**1 a 4**; com dano: **2 a 6**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Material: **forma**; ideológica: **conteúdo**.",
+      "Cheque: **público** por equiparação.",
+      "Cartão: **particular** por equiparação.",
+      "Uso: **mesma pena** do falso.",
+      "Falsa identidade na delegacia: **crime**.",
+      "Moeda grosseira: **estelionato**.",
+      "Falso no estelionato: **absorvido**.",
+      "Placa adulterada: **art. 311**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "FÉ PÚBLICA",
+  "rootSub": "arts. 289 a 311-A",
+  "left": [
+   {
+    "label": "Moeda falsa",
+    "items": [
+     "3 a 12 anos",
+     "Boa-fé: privilegiada",
+     "Grosseira: Súm. 73"
+    ]
+   },
+   {
+    "label": "Doc. público",
+    "items": [
+     "2 a 6 anos",
+     "Cheque equiparado",
+     "Testamento particular"
+    ]
+   },
+   {
+    "label": "Doc. particular",
+    "items": [
+     "1 a 5 anos",
+     "Cartão equiparado",
+     "Forma falsa"
+    ]
+   },
+   {
+    "label": "Ideológica",
+    "items": [
+     "Conteúdo falso",
+     "Público: 1 a 5",
+     "Particular: 1 a 3"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Uso",
+    "items": [
+     "Pena do falso",
+     "Autor do falso: só ele",
+     "Formal"
+    ]
+   },
+   {
+    "label": "Identidade",
+    "items": [
+     "Falsa: subsidiária",
+     "Súmula 522",
+     "Doc. alheio: 308"
+    ]
+   },
+   {
+    "label": "Súmulas STJ",
+    "items": [
+     "17: absorção",
+     "73: grosseira",
+     "546: competência"
+    ]
+   },
+   {
+    "label": "Outros",
+    "items": [
+     "Placa, chassi: 311",
+     "3 a 6 anos",
+     "Certames: 311-A"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O cheque é equiparado a documento público para fins penais.",
+    "comment": "**Certo.** Art. 297, § 2º."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na falsidade ideológica, a forma do documento é falsificada.",
+    "comment": "**Errado.** A forma é verdadeira; o conteúdo é falso."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O uso de documento falso tem a mesma pena da falsificação.",
+    "comment": "**Certo.** Art. 304."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Atribuir-se falsa identidade perante a polícia para esconder antecedentes é fato atípico.",
+    "comment": "**Errado.** Súmula 522 do STJ."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A falsificação grosseira de moeda pode configurar estelionato, de competência da Justiça estadual.",
+    "comment": "**Certo.** Súmula 73 do STJ."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O cartão de crédito é equiparado a documento público.",
+    "comment": "**Errado.** A documento particular (art. 298, parágrafo único)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Adulterar o chassi de veículo é crime punido com reclusão de três a seis anos e multa.",
+    "comment": "**Certo.** Art. 311."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O falsificador que usa o documento que falsificou responde pelos dois crimes.",
+    "comment": "**Errado.** Responde só pela falsificação."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O falso que se exaure no estelionato é por este absorvido.",
+    "comment": "**Certo.** Súmula 17 do STJ."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A moeda falsa admite o princípio da insignificância.",
+    "comment": "**Errado.** Não admite: o bem jurídico é a fé pública."
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 289 a 311-A; Súmulas 17, 73, 522 e 546 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

@@ -1,0 +1,567 @@
+{
+ "id": "dp-pessoa-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-10"
+ ],
+ "kind": "aprofundado",
+ "title": "Crimes contra a pessoa",
+ "subtitle": "Direito Penal · Parte Especial",
+ "minutes": 140,
+ "pdf": "direito_penal_pessoa_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Assunto **muito alterado** entre 2024 e 2026: o **feminicídio** virou crime autônomo (art. 121-A, **20 a 40 anos**), surgiu o **vicaricídio** (art. 121-B), o homicídio ganhou novas qualificadoras (agentes de segurança e do sistema de justiça, **instituição de ensino**) e os **maus-tratos** e o **abandono de incapaz** passaram a ter pena de **reclusão de 2 a 5 anos**. Estude pelo texto **atual**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Direito Penal, o AOCP cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos parecidos (concussão x corrupção, erro de tipo x erro de proibição)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Crimes contra a vida"
+    },
+    {
+     "t": "h3",
+     "text": "Homicídio (art. 121)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Figura",
+      "Pena e conteúdo"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Simples**",
+       "Reclusão de **6 a 20 anos**"
+      ],
+      [
+       "**Privilegiado** (§ 1º)",
+       "**Relevante valor social ou moral**, ou **violenta emoção, logo em seguida a injusta provocação** da vítima: redução de **1/6 a 1/3**"
+      ],
+      [
+       "**Qualificado** (§ 2º)",
+       "Reclusão de **12 a 30 anos**: **I** torpe (paga ou promessa); **II** fútil; **III** veneno, fogo, explosivo, asfixia, tortura, meio insidioso, cruel ou de perigo comum; **IV** traição, emboscada, dissimulação ou recurso que dificulte a defesa; **V** para assegurar outro crime; **VII** contra **agentes de segurança** e do sistema prisional, e contra membros do **Judiciário, MP, Defensoria, Advocacia Pública** e **oficiais de justiça**, em razão da função, ou seus parentes; **VIII** arma de fogo de **uso restrito ou proibido**; **IX** contra **menor de 14 anos**; **X** nas **dependências de instituição de ensino**"
+      ],
+      [
+       "**Organização ultraviolenta** (§ 2º-D)",
+       "Homicídio doloso por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia, no contexto da Lei 15.358/2026: **20 a 40 anos**"
+      ],
+      [
+       "**Culposo** (§ 3º)",
+       "Detenção de **1 a 3 anos**; aumento de **1/3** por inobservância de regra técnica, omissão de socorro ou fuga (§ 4º)"
+      ],
+      [
+       "**Perdão judicial** (§ 5º)",
+       "No **culposo**, se as consequências atingirem o próprio agente de forma tão grave que a pena se torne **desnecessária**"
+      ],
+      [
+       "**Aumentos**",
+       "Doloso: **+1/3** se vítima **menor de 14 ou maior de 60** (§ 4º); **+1/3 até metade** por **milícia** ou **grupo de extermínio** (§ 6º)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Homicídio qualificado-privilegiado**: é possível, desde que a qualificadora seja **objetiva** (meio ou modo, incisos III e IV); não se compatibiliza com as **subjetivas** (motivo). Prevalece que **não é hediondo**.",
+      "São **hediondos** o homicídio **qualificado**, o praticado em atividade típica de **grupo de extermínio**, o **feminicídio** e o **vicaricídio** (Lei 8.072/1990, art. 1º)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Feminicídio e vicaricídio: crimes autônomos",
+     "text": "**Feminicídio** (art. 121-A, Lei 14.994/2024): **matar mulher por razões da condição do sexo feminino** (violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher). Pena de **20 a 40 anos**, aumentada de **1/3 até metade** se praticado na gestação ou nos 3 meses após o parto, contra menor de 14, maior de 60 ou pessoa com deficiência, na presença de descendente ou ascendente da vítima, em **descumprimento de medida protetiva** ou com meio cruel, emboscada ou arma de uso restrito. As elementares pessoais **comunicam-se** aos coautores. **Vicaricídio** (art. 121-B, Lei 15.384/2026): **matar descendente, ascendente, dependente, enteado ou pessoa sob guarda da mulher** para causar-lhe **sofrimento, punição ou controle**, no contexto de violência doméstica: **20 a 40 anos**."
+    },
+    {
+     "t": "h3",
+     "text": "Outros crimes contra a vida"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Pena e pontos-chave"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Induzimento, instigação ou auxílio ao suicídio ou à automutilação** (art. 122)",
+       "Reclusão de **6 meses a 2 anos**; se resulta lesão grave, **1 a 3 anos**; se resulta **morte**, **2 a 6 anos**. Pena **duplicada** por motivo egoístico, torpe ou fútil ou vítima menor ou com capacidade reduzida; **até o dobro** se pela internet ou transmitido ao vivo; em **dobro** para o líder ou administrador de grupo virtual. Vítima **menor de 14** ou sem discernimento: responde por **lesão gravíssima** ou **homicídio**"
+      ],
+      [
+       "**Infanticídio** (art. 123)",
+       "**Mãe** que mata o **próprio filho**, **sob a influência do estado puerperal**, **durante o parto ou logo após**: detenção de **2 a 6 anos**. Crime **próprio**; a elementar comunica-se ao partícipe"
+      ],
+      [
+       "**Aborto** (arts. 124 a 127)",
+       "Provocado pela gestante ou com seu consentimento: detenção de **1 a 3 anos**; provocado **por terceiro sem consentimento**: reclusão de **3 a 10 anos**; **com** consentimento: reclusão de **1 a 4 anos** (pena do art. 125 se a gestante for menor de 14, alienada ou o consentimento for obtido por fraude, ameaça ou violência)"
+      ],
+      [
+       "**Aborto legal** (art. 128)",
+       "Praticado **por médico**: **necessário** (não há outro meio de salvar a vida da gestante) ou **sentimental** (gravidez resultante de **estupro**, com consentimento). O STF também afasta o crime no feto **anencéfalo** (ADPF 54)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Lesão corporal (art. 129)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Resultado",
+      "Pena"
+     ],
+     "widths": [
+      0.2,
+      0.52,
+      0.28
+     ],
+     "rows": [
+      [
+       "**Leve**",
+       "Ofensa à integridade corporal ou à saúde",
+       "Detenção de **3 meses a 1 ano**"
+      ],
+      [
+       "**Grave** (§ 1º)",
+       "Incapacidade para as ocupações habituais **por mais de 30 dias**; **perigo de vida**; **debilidade permanente** de membro, sentido ou função; **aceleração do parto**",
+       "Reclusão de **1 a 5 anos**"
+      ],
+      [
+       "**Gravíssima** (§ 2º)",
+       "Incapacidade **permanente** para o trabalho; **enfermidade incurável**; **perda ou inutilização** de membro, sentido ou função; **deformidade permanente**; **aborto**",
+       "Reclusão de **2 a 8 anos**"
+      ],
+      [
+       "**Seguida de morte** (§ 3º)",
+       "Morte **culposa** (preterdolo)",
+       "Reclusão de **4 a 12 anos**"
+      ],
+      [
+       "**Culposa** (§ 6º)",
+       "",
+       "Detenção de **2 meses a 1 ano**"
+      ],
+      [
+       "**Doméstica** (§ 9º)",
+       "Contra ascendente, descendente, irmão, cônjuge, companheiro ou quem conviva com o agente",
+       "Reclusão de **2 a 5 anos**"
+      ],
+      [
+       "**Contra a mulher** (§ 13)",
+       "Por razões da condição do sexo feminino",
+       "Reclusão de **2 a 5 anos**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A lesão **leve** e a **culposa** dependem de **representação** (Lei 9.099/1995, art. 88), **mas** a lesão contra a mulher em violência doméstica é de ação pública **incondicionada** (**Súmula 542 do STJ**), e a Lei 9.099 não se aplica (Lei 11.340/2006, art. 41; **Súmula 536 do STJ**).",
+      "Aumento de **1/3 a 2/3** se a lesão dolosa for contra **agentes de segurança** ou do sistema de justiça, em razão da função, ou nas dependências de **instituição de ensino** (§ 12).",
+      "Na hipótese de **organização ultraviolenta**, a lesão grave passa a ter pena de **20 a 40 anos** (§ 3º-A)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Periclitação da vida e da saúde e rixa"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Pena e pontos-chave"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Abandono de incapaz** (art. 133)",
+       "Reclusão de **2 a 5 anos** (Lei 15.163/2025); com lesão grave, **3 a 7**; com morte, **8 a 14**"
+      ],
+      [
+       "**Omissão de socorro** (art. 135)",
+       "Detenção de **1 a 6 meses**, ou multa; aumentada de **metade** se resulta lesão grave e **triplicada** se resulta morte. Crime **omissivo próprio**"
+      ],
+      [
+       "**Maus-tratos** (art. 136)",
+       "Reclusão de **2 a 5 anos** (Lei 15.163/2025); com lesão grave, **3 a 7**; com morte, **8 a 14**; **+1/3** se a vítima for **menor de 14**"
+      ],
+      [
+       "**Rixa** (art. 137)",
+       "Detenção de **15 dias a 2 meses**, ou multa; se ocorre **morte ou lesão grave**, todos os rixosos respondem por **rixa qualificada** (**6 meses a 2 anos**), além de quem causou o resultado responder por ele"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Crimes contra a honra (arts. 138 a 145)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Conduta",
+      "Pena"
+     ],
+     "widths": [
+      0.16,
+      0.56,
+      0.28
+     ],
+     "rows": [
+      [
+       "**Calúnia**",
+       "Imputar **falsamente fato definido como crime**. Admite **exceção da verdade** (com exceções) e é punível contra os **mortos**",
+       "Detenção de **6 meses a 2 anos** e multa"
+      ],
+      [
+       "**Difamação**",
+       "Imputar **fato ofensivo à reputação** (verdadeiro ou falso). Exceção da verdade só se o ofendido é **funcionário público** e a ofensa é relativa às funções",
+       "Detenção de **3 meses a 1 ano** e multa"
+      ],
+      [
+       "**Injúria**",
+       "Ofender a **dignidade ou o decoro** (atribuir **qualidade negativa**). Sem exceção da verdade. O juiz pode deixar de aplicar a pena na **provocação** ou **retorsão** imediata",
+       "Detenção de **1 a 6 meses**, ou multa"
+      ],
+      [
+       "**Injúria qualificada** (§ 3º)",
+       "Com elementos de **religião** ou condição de **pessoa idosa ou com deficiência**",
+       "Reclusão de **1 a 3 anos** e multa"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A injúria com elementos de **raça, cor, etnia ou procedência nacional** (injúria racial) saiu do CP e virou crime da **Lei 7.716/1989** (art. 2º-A, Lei 14.532/2023), imprescritível e inafiançável.",
+      "Aumentos (art. 141): **+1/3** contra o Presidente, chefe de governo estrangeiro, funcionário público em razão das funções, na presença de várias pessoas, ou contra maior de 60 ou pessoa com deficiência; **dobro** se mediante paga; **triplo** se nas **redes sociais**; **dobro** se contra a **mulher** por razões de gênero (§ 3º, Lei 14.994/2024).",
+      "**Ação penal** (art. 145): em regra **privada**; **pública incondicionada** na injúria real com lesão; **requisição do Ministro da Justiça** contra o Presidente; **representação** contra funcionário público em razão das funções (ou queixa, à escolha: **Súmula 714 do STF**) e na injúria qualificada do § 3º."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Crimes contra a liberdade individual"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Pena e pontos-chave"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Constrangimento ilegal** (art. 146)",
+       "Detenção de **3 meses a 1 ano**, ou multa; penas **cumuladas e em dobro** com mais de três pessoas ou armas"
+      ],
+      [
+       "**Intimidação sistemática** (art. 146-A, *bullying*)",
+       "**Multa**, se não constituir crime mais grave; **virtual** (*cyberbullying*): reclusão de **2 a 4 anos** e multa"
+      ],
+      [
+       "**Ameaça** (art. 147)",
+       "Detenção de **1 a 6 meses**, ou multa; **dobro** contra a **mulher** por razões de gênero. Ação **condicionada à representação**, **salvo** na ameaça contra a mulher (incondicionada)"
+      ],
+      [
+       "**Perseguição** (art. 147-A, *stalking*)",
+       "Reclusão de **6 meses a 2 anos** e multa; **+metade** contra criança, adolescente, idoso, **mulher**, em concurso de pessoas ou com arma. Ação **condicionada à representação**"
+      ],
+      [
+       "**Violência psicológica contra a mulher** (art. 147-B)",
+       "Reclusão de **6 meses a 2 anos** e multa, se não constituir crime mais grave; **+metade** se usada **inteligência artificial** para alterar imagem ou voz da vítima"
+      ],
+      [
+       "**Sequestro e cárcere privado** (art. 148)",
+       "Reclusão de **1 a 3 anos**; **2 a 5** se contra ascendente, descendente, cônjuge, maior de 60, menor de 18, por mais de **15 dias**, ou com fins libidinosos; **2 a 8** se há grave sofrimento"
+      ],
+      [
+       "**Redução a condição análoga à de escravo** (art. 149)",
+       "Reclusão de **2 a 8 anos** e multa, além da pena da violência"
+      ],
+      [
+       "**Violação de domicílio** (art. 150)",
+       "Detenção de **1 a 3 meses**, ou multa; crime de **mera conduta**. Não há crime ao entrar **de dia** para prisão ou diligência legal, ou **a qualquer hora** em **flagrante**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Questões de pena trocam **um número**: estude as penas **atualizadas** (furto 1 a 6, roubo 6 a 10, latrocínio 24 a 30, feminicídio 20 a 40, estupro de vulnerável 10 a 18) e desconfie de alternativas com as penas antigas.",
+      "Nos crimes contra a administração, ache o **verbo**: exigir (concussão), solicitar ou receber (corrupção passiva), oferecer (corrupção ativa), sentimento pessoal (prevaricação).",
+      "Nas frações, decore os pares: tentativa e arrependimento posterior **1/3 a 2/3**; formal **1/6 a 1/2**; continuado **1/6 a 2/3**; erro de proibição evitável **1/6 a 1/3**.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Homicídio: simples **6 a 20**; qualificado **12 a 30**; **feminicídio** e **vicaricídio**: **20 a 40**.",
+      "Qualificado-privilegiado: só com qualificadora **objetiva**; não é hediondo.",
+      "Infanticídio: **mãe**, **estado puerperal**, durante ou logo após o parto.",
+      "Lesão grave: **mais de 30 dias**, perigo de vida, debilidade, aceleração do parto; gravíssima: **permanente**, perda, deformidade, aborto.",
+      "Calúnia: **crime**; difamação: **fato**; injúria: **qualidade**.",
+      "Maus-tratos e abandono de incapaz: **2 a 5 anos** de reclusão.",
+      "Ameaça contra a mulher: **dobro** e ação **incondicionada**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O homicídio qualificado é punido com reclusão de doze a trinta anos.",
+    "comment": "**Certo.** Art. 121, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Desde a Lei 14.994/2024, o feminicídio é qualificadora do homicídio, com pena de doze a trinta anos.",
+    "comment": "**Errado.** Tornou-se crime autônomo (art. 121-A), com pena de 20 a 40 anos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Qualifica o homicídio o fato de ser praticado nas dependências de instituição de ensino.",
+    "comment": "**Certo.** Art. 121, § 2º, X (Lei 15.159/2025).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O homicídio privilegiado é compatível com qualquer qualificadora, inclusive o motivo torpe.",
+    "comment": "**Errado.** Só com qualificadoras objetivas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "No homicídio culposo, o juiz pode deixar de aplicar a pena se as consequências da infração atingirem o próprio agente de forma tão grave que a sanção se torne desnecessária.",
+    "comment": "**Certo.** Art. 121, § 5º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O vicaricídio consiste em matar a própria mulher na presença dos filhos.",
+    "comment": "**Errado.** É matar descendente, ascendente, dependente, enteado ou pessoa sob guarda da mulher para causar-lhe sofrimento, punição ou controle (art. 121-B).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O infanticídio exige que a mãe mate o próprio filho sob a influência do estado puerperal, durante o parto ou logo após.",
+    "comment": "**Certo.** Art. 123.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O aborto praticado por médico em gravidez resultante de estupro exige autorização judicial.",
+    "comment": "**Errado.** Exige consentimento da gestante (art. 128, II).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A lesão corporal que resulta incapacidade para as ocupações habituais por mais de trinta dias é grave.",
+    "comment": "**Certo.** Art. 129, § 1º, I.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A lesão corporal que resulta aborto é classificada como grave.",
+    "comment": "**Errado.** É gravíssima (art. 129, § 2º, V).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "A pena do homicídio qualificado é de reclusão de",
+    "options": [
+     "6 a 20 anos.",
+     "12 a 30 anos.",
+     "20 a 40 anos.",
+     "8 a 15 anos.",
+     "10 a 18 anos."
+    ],
+    "comment": "**Gabarito: B.** Art. 121, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "Após a Lei 14.994/2024, o feminicídio",
+    "options": [
+     "é qualificadora do homicídio, com pena de 12 a 30 anos.",
+     "é causa de aumento do homicídio simples.",
+     "deixou de ser hediondo.",
+     "é punido com detenção.",
+     "é crime autônomo, punido com reclusão de 20 a 40 anos."
+    ],
+    "comment": "**Gabarito: E.** Art. 121-A.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "Qualifica o homicídio, segundo o CP atualizado,",
+    "options": [
+     "o crime praticado nas dependências de instituição de ensino.",
+     "o crime praticado por motivo de relevante valor moral.",
+     "a violenta emoção logo após injusta provocação.",
+     "o crime culposo com omissão de socorro.",
+     "a vítima maior de 60 anos."
+    ],
+    "comment": "**Gabarito: A.** Art. 121, § 2º, X (Lei 15.159/2025).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "D",
+    "text": "O vicaricídio, introduzido pela Lei 15.384/2026, consiste em",
+    "options": [
+     "matar a mulher na presença dos filhos.",
+     "induzir a mulher ao suicídio.",
+     "matar o companheiro da vítima.",
+     "matar descendente, ascendente, dependente, enteado ou pessoa sob guarda da mulher, para causar-lhe sofrimento, punição ou controle, no contexto de violência doméstica.",
+     "matar mulher por menosprezo à condição de mulher."
+    ],
+    "comment": "**Gabarito: D.** Art. 121-B.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "Matar o próprio filho, sob a influência do estado puerperal, durante o parto ou logo após, configura",
+    "options": [
+     "homicídio qualificado.",
+     "aborto.",
+     "infanticídio.",
+     "homicídio privilegiado.",
+     "lesão corporal seguida de morte."
+    ],
+    "comment": "**Gabarito: C.** Art. 123.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "E",
+    "text": "É classificada como lesão corporal gravíssima a que resulta",
+    "options": [
+     "incapacidade para as ocupações habituais por mais de 30 dias.",
+     "perigo de vida.",
+     "debilidade permanente de membro.",
+     "aceleração do parto.",
+     "aborto."
+    ],
+    "comment": "**Gabarito: E.** Art. 129, § 2º, V.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "B",
+    "text": "Nos crimes de maus-tratos e de abandono de incapaz, após a Lei 15.163/2025, a pena da figura simples é de",
+    "options": [
+     "detenção de 2 meses a 1 ano.",
+     "reclusão de 2 a 5 anos.",
+     "reclusão de 1 a 4 anos.",
+     "detenção de 6 meses a 3 anos.",
+     "reclusão de 4 a 8 anos."
+    ],
+    "comment": "**Gabarito: B.** Arts. 133 e 136.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "Imputar falsamente a alguém fato definido como crime configura",
+    "options": [
+     "calúnia.",
+     "difamação.",
+     "injúria.",
+     "denunciação caluniosa, sempre.",
+     "falsa identidade."
+    ],
+    "comment": "**Gabarito: A.** Art. 138.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "D",
+    "text": "A ameaça praticada contra a mulher por razões da condição do sexo feminino",
+    "options": [
+     "depende de representação.",
+     "é de ação privada.",
+     "tem a pena reduzida.",
+     "tem a pena aplicada em dobro e é de ação penal pública incondicionada.",
+     "é contravenção."
+    ],
+    "comment": "**Gabarito: D.** Art. 147, §§ 1º e 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "C",
+    "text": "Segundo a Súmula 542 do STJ, a ação penal relativa ao crime de lesão corporal resultante de violência doméstica contra a mulher é",
+    "options": [
+     "privada.",
+     "pública condicionada à representação.",
+     "pública incondicionada.",
+     "pública condicionada à requisição.",
+     "privada subsidiária."
+    ],
+    "comment": "**Gabarito: C.** Súmula 542 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 121 a 154-B, com as Leis 14.532/2023, 14.811/2024, 14.994/2024, 15.134/2025, 15.159/2025, 15.163/2025, 15.358/2026 e 15.384/2026; Lei 8.072/1990; Lei 9.099/1995, art. 88; STF, ADPF 54; Súmula 714 do STF; Súmulas 536 e 542 do STJ.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

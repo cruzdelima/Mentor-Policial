@@ -1,0 +1,258 @@
+{
+ "id": "dp-iter-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-06"
+ ],
+ "kind": "resumo",
+ "title": "Iter criminis: tentativa, desistência e arrependimento",
+ "subtitle": "Direito Penal · Teoria geral do crime",
+ "minutes": 20,
+ "pdf": "direito_penal_iter.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Frações** e a diferença entre **desistência**, **arrependimento** e **tentativa**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Fases",
+       "Cogitação, preparação, execução, consumação (exaurimento)"
+      ],
+      [
+       "Preparação",
+       "Em regra **impune**"
+      ],
+      [
+       "Tentativa",
+       "Reduz **1/3 a 2/3**; mais perto, **menos** redução"
+      ],
+      [
+       "Sem tentativa",
+       "Culposo, preterdoloso, contravenção, omissivo próprio, habitual"
+      ],
+      [
+       "Desistência",
+       "Para a execução: responde pelo **já praticado**"
+      ],
+      [
+       "Arrependimento eficaz",
+       "Termina e **impede** o resultado: idem"
+      ],
+      [
+       "Arrependimento posterior",
+       "Sem violência; repara **até o recebimento** da denúncia: reduz **1/3 a 2/3**"
+      ],
+      [
+       "Crime impossível",
+       "Meio ou objeto **absolutamente** inidôneo: não se pune"
+      ],
+      [
+       "Súm. 567 STJ",
+       "Vigilância eletrônica **não** torna o furto impossível"
+      ],
+      [
+       "Súm. 145 STF",
+       "Flagrante **preparado**: não há crime"
+      ],
+      [
+       "Súm. 582 STJ",
+       "Roubo: consuma com a **inversão da posse**"
+      ],
+      [
+       "Súm. 610 STF",
+       "Morte consumada sem subtração: latrocínio **consumado**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Tentativa: **1/3 a 2/3**.",
+      "\"Posso, mas não quero\": **desistência**.",
+      "\"Quero, mas não posso\": **tentativa**.",
+      "Arrependimento posterior: **até a denúncia**.",
+      "Sem violência ou grave ameaça.",
+      "Crime impossível: **absoluto**.",
+      "Vigilância eletrônica: há **furto**.",
+      "Flagrante preparado: **sem crime**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ITER CRIMINIS",
+  "rootSub": "arts. 14 a 17",
+  "left": [
+   {
+    "label": "Fases",
+    "items": [
+     "Cogitação: impune",
+     "Preparação: impune",
+     "Execução: punível"
+    ]
+   },
+   {
+    "label": "Consumação",
+    "items": [
+     "Todos os elementos",
+     "Roubo: inverte posse",
+     "Latrocínio: morte"
+    ]
+   },
+   {
+    "label": "Tentativa",
+    "items": [
+     "Alheia à vontade",
+     "Reduz 1/3 a 2/3",
+     "Branca ou cruenta"
+    ]
+   },
+   {
+    "label": "Sem tentativa",
+    "items": [
+     "Culposo",
+     "Contravenção",
+     "Omissivo próprio"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Desistência",
+    "items": [
+     "Para no meio",
+     "Posso, não quero",
+     "Atos praticados"
+    ]
+   },
+   {
+    "label": "Arrep. eficaz",
+    "items": [
+     "Termina a execução",
+     "Impede o resultado",
+     "Atos praticados"
+    ]
+   },
+   {
+    "label": "Arrep. posterior",
+    "items": [
+     "Sem violência",
+     "Até a denúncia",
+     "Reduz 1/3 a 2/3"
+    ]
+   },
+   {
+    "label": "Crime impossível",
+    "items": [
+     "Meio ineficaz",
+     "Objeto impróprio",
+     "Flagrante preparado"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A tentativa é punida com a pena do consumado reduzida de um a dois terços.",
+    "comment": "**Certo.** Art. 14, parágrafo único."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na desistência voluntária, o agente responde por tentativa.",
+    "comment": "**Errado.** Responde pelos atos já praticados."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O arrependimento posterior só se aplica a crimes cometidos sem violência ou grave ameaça à pessoa.",
+    "comment": "**Certo.** Art. 16."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O arrependimento posterior admite reparação até a sentença.",
+    "comment": "**Errado.** Até o recebimento da denúncia ou queixa."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Não se pune a tentativa quando o meio empregado é absolutamente ineficaz.",
+    "comment": "**Certo.** Art. 17."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A vigilância eletrônica torna impossível o crime de furto.",
+    "comment": "**Errado.** Súmula 567 do STJ."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O crime preterdoloso não admite tentativa.",
+    "comment": "**Certo.** O resultado agravador é culposo."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O arrependimento eficaz ocorre quando o agente interrompe a execução antes de esgotá-la.",
+    "comment": "**Errado.** Isso é desistência voluntária."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O roubo consuma-se com a inversão da posse, ainda que haja perseguição imediata.",
+    "comment": "**Certo.** Súmula 582 do STJ."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "No flagrante esperado, o crime é impossível.",
+    "comment": "**Errado.** É válido; o preparado é que gera crime impossível."
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 14 a 17; Súmulas 145 e 610 do STF; Súmulas 567 e 582 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

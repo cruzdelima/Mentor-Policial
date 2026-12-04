@@ -1,0 +1,262 @@
+{
+ "id": "dp-extincao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-09"
+ ],
+ "kind": "resumo",
+ "title": "Extinção da punibilidade e prescrição",
+ "subtitle": "Direito Penal · Punibilidade",
+ "minutes": 20,
+ "pdf": "direito_penal_extincao.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Rol do art. 107** e a **tabela** da prescrição."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Art. 107",
+       "Morte, anistia/graça/indulto, *abolitio*, prescrição/decadência/perempção, renúncia/perdão, retratação, perdão judicial"
+      ],
+      [
+       "Anistia x indulto",
+       "Anistia: **lei**, apaga o fato; graça/indulto: **Presidente**, só a pena"
+      ],
+      [
+       "Decadência",
+       "**6 meses** da ciência da autoria; violência doméstica: **12 meses**"
+      ],
+      [
+       "Representação",
+       "**Irretratável** após a denúncia"
+      ],
+      [
+       "Renúncia",
+       "**Antes** da queixa; unilateral"
+      ],
+      [
+       "Perdão",
+       "**Depois** da queixa; **bilateral**; aproveita a todos"
+      ],
+      [
+       "Retratação",
+       "Calúnia e difamação; **não** injúria"
+      ],
+      [
+       "Perdão judicial",
+       "Declaratório (Súm. **18** STJ); não gera reincidência"
+      ],
+      [
+       "Art. 109",
+       "**>12: 20**; **>8: 16**; **>4: 12**; **>2: 8**; **1 a 2: 4**; **<1: 3**"
+      ],
+      [
+       "Multa isolada",
+       "**2 anos**"
+      ],
+      [
+       "Metade",
+       "**< 21** no fato ou **> 70** na sentença (salvo violência sexual contra mulher)"
+      ],
+      [
+       "Interrompem",
+       "**Recebimento** da denúncia, pronúncia, sentença condenatória, início da pena, reincidência"
+      ],
+      [
+       "Súmulas",
+       "**438**: sem prescrição virtual; **220**: reincidência não afeta a punitiva"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Anistia: **fato**; indulto: **pena**.",
+      "Decadência: **6 meses** (mulher: **12**).",
+      "Renúncia **antes**; perdão **depois**.",
+      "Perdão precisa ser **aceito**.",
+      "Injúria: **sem** retratação.",
+      "Tabela: **20, 16, 12, 8, 4, 3**.",
+      "**Recebimento** interrompe.",
+      "Prescrição **virtual**: não existe."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PUNIBILIDADE",
+  "rootSub": "extinção e prescrição",
+  "left": [
+   {
+    "label": "Art. 107",
+    "items": [
+     "Morte do agente",
+     "Anistia, graça, indulto",
+     "Abolitio criminis"
+    ]
+   },
+   {
+    "label": "Ação privada",
+    "items": [
+     "Renúncia: antes",
+     "Perdão: bilateral",
+     "Perempção"
+    ]
+   },
+   {
+    "label": "Decadência",
+    "items": [
+     "6 meses da autoria",
+     "Mulher: 12 meses",
+     "Não se interrompe"
+    ]
+   },
+   {
+    "label": "Retratação",
+    "items": [
+     "Calúnia",
+     "Difamação",
+     "Injúria: não"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Tabela",
+    "items": [
+     "Mais de 12: 20",
+     "Mais de 4: 12",
+     "Menos de 1: 3"
+    ]
+   },
+   {
+    "label": "Redução",
+    "items": [
+     "Menor de 21",
+     "Maior de 70",
+     "Exceto viol. sexual"
+    ]
+   },
+   {
+    "label": "Interrupção",
+    "items": [
+     "Recebe a denúncia",
+     "Pronúncia",
+     "Sentença condenatória"
+    ]
+   },
+   {
+    "label": "Súmulas",
+    "items": [
+     "18: perdão judicial",
+     "220: reincidência",
+     "438: sem virtual"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A anistia extingue os efeitos penais do fato e é concedida por lei.",
+    "comment": "**Certo.** CF, art. 48, VIII."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O perdão do ofendido produz efeitos independentemente de aceitação.",
+    "comment": "**Errado.** É bilateral (art. 106)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A retratação não é admitida no crime de injúria.",
+    "comment": "**Certo.** Art. 143."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A decadência do direito de queixa ocorre em seis meses contados da data do fato.",
+    "comment": "**Errado.** Do conhecimento da autoria (art. 103)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na violência doméstica e familiar contra a mulher, a decadência ocorre em doze meses.",
+    "comment": "**Certo.** Art. 103, parágrafo único."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A pena máxima de dois anos gera prazo prescricional de três anos.",
+    "comment": "**Errado.** De 1 a 2 anos: 4 anos (art. 109, V)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O recebimento da denúncia interrompe a prescrição.",
+    "comment": "**Certo.** Art. 117, I."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A reincidência aumenta o prazo da prescrição da pretensão punitiva.",
+    "comment": "**Errado.** Súmula 220 do STJ."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "É inadmissível a prescrição em perspectiva, baseada em pena hipotética.",
+    "comment": "**Certo.** Súmula 438 do STJ."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A sentença que concede perdão judicial gera reincidência.",
+    "comment": "**Errado.** Art. 120 e Súmula 18 do STJ."
+   }
+  ]
+ },
+ "sources": [
+  "CP, arts. 100 a 120; Súmulas 18, 220 e 438 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

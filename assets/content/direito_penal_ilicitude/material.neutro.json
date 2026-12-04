@@ -1,0 +1,263 @@
+{
+ "id": "dp-ilicitude-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DP",
+ "topicIds": [
+  "DP-04"
+ ],
+ "kind": "resumo",
+ "title": "Ilicitude e excludentes",
+ "subtitle": "Direito Penal · Teoria geral do crime",
+ "minutes": 20,
+ "pdf": "direito_penal_ilicitude.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Requisitos** de cada excludente e o **excesso**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Excludentes (art. 23)",
+       "Necessidade, legítima defesa, dever legal, exercício de direito"
+      ],
+      [
+       "Estado de necessidade",
+       "**Perigo atual** não provocado, inevitável, sacrifício inexigível"
+      ],
+      [
+       "Dever de enfrentar",
+       "Bombeiro, policial: **não** alegam (§ 1º)"
+      ],
+      [
+       "Sacrifício exigível",
+       "Crime; reduz **1/3 a 2/3** (§ 2º)"
+      ],
+      [
+       "Legítima defesa",
+       "**Agressão injusta atual ou iminente**; meios necessários, moderação"
+      ],
+      [
+       "Refém (p. ú.)",
+       "Agente de segurança; **com** os requisitos do *caput*"
+      ],
+      [
+       "Recíproca",
+       "**Não** existe"
+      ],
+      [
+       "Sucessiva",
+       "**Existe** (contra o excesso)"
+      ],
+      [
+       "Animal",
+       "Espontâneo: **necessidade**; instigado: legítima defesa"
+      ],
+      [
+       "Dever legal",
+       "Agente público **nos limites** da lei"
+      ],
+      [
+       "Direito",
+       "Particular prende em flagrante; esporte; ofendículos"
+      ],
+      [
+       "Consentimento",
+       "**Supralegal**; bem **disponível**, agente capaz"
+      ],
+      [
+       "Excesso",
+       "Em **qualquer** excludente: doloso ou culposo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Perigo: **necessidade**; agressão: **legítima defesa**.",
+      "Quem deve enfrentar o perigo **não** alega necessidade.",
+      "Legítima defesa: **atual ou iminente**.",
+      "Refém: precisa dos **requisitos do caput**.",
+      "Recíproca **não**; sucessiva **sim**.",
+      "Particular que prende: **exercício de direito**.",
+      "Vida: **indisponível**.",
+      "Excesso: **sempre** punível."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "EXCLUDENTES",
+  "rootSub": "ilicitude",
+  "left": [
+   {
+    "label": "Necessidade",
+    "items": [
+     "Perigo atual",
+     "Não provocado",
+     "Sacrifício inexigível"
+    ]
+   },
+   {
+    "label": "Limites",
+    "items": [
+     "Dever de enfrentar",
+     "Exigível: reduz pena",
+     "Teoria unitária"
+    ]
+   },
+   {
+    "label": "Legítima defesa",
+    "items": [
+     "Agressão injusta",
+     "Atual ou iminente",
+     "Meio moderado"
+    ]
+   },
+   {
+    "label": "Espécies",
+    "items": [
+     "Recíproca: não",
+     "Sucessiva: sim",
+     "Refém: p. único"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Dever legal",
+    "items": [
+     "Agente público",
+     "Dentro da lei",
+     "Prisão em flagrante"
+    ]
+   },
+   {
+    "label": "Exercício de direito",
+    "items": [
+     "Particular prende",
+     "Esportes",
+     "Ofendículos"
+    ]
+   },
+   {
+    "label": "Consentimento",
+    "items": [
+     "Supralegal",
+     "Bem disponível",
+     "Vítima capaz"
+    ]
+   },
+   {
+    "label": "Excesso",
+    "items": [
+     "Doloso",
+     "Culposo",
+     "Exculpante"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O bombeiro que tem o dever legal de enfrentar o perigo não pode alegar estado de necessidade.",
+    "comment": "**Certo.** Art. 24, § 1º."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A legítima defesa pode ser invocada contra agressão futura e incerta.",
+    "comment": "**Errado.** Exige agressão atual ou iminente."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O agente responderá pelo excesso doloso ou culposo em qualquer das excludentes de ilicitude.",
+    "comment": "**Certo.** Art. 23, parágrafo único."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O particular que efetua prisão em flagrante age em estrito cumprimento de dever legal.",
+    "comment": "**Errado.** Exercício regular de direito."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O consentimento do ofendido é causa supralegal de exclusão da ilicitude.",
+    "comment": "**Certo.** Doutrina."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A legítima defesa recíproca é admitida pelo CP.",
+    "comment": "**Errado.** Não é possível."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A legítima defesa exige o uso moderado dos meios necessários.",
+    "comment": "**Certo.** Art. 25."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O estado de necessidade pressupõe agressão humana injusta.",
+    "comment": "**Errado.** Pressupõe perigo atual, de qualquer origem."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Se era razoável exigir o sacrifício do direito, a pena pode ser reduzida de um a dois terços.",
+    "comment": "**Certo.** Art. 24, § 2º."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O parágrafo único do art. 25 criou espécie autônoma de legítima defesa que dispensa a moderação.",
+    "comment": "**Errado.** Exige os requisitos do *caput*."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CP, arts. 23 a 25.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}
