@@ -178,6 +178,9 @@ MODULES = [
     'fis_eletricidade_aprof', 'fis_eletricidade_resumo',
     # Conhecimentos Gerais e Ética (PRF).
     'ger_etica_aprof', 'ger_etica_resumo',
+    'ger_geopolitica_aprof', 'ger_geopolitica_resumo',
+    'ger_ingles_aprof', 'ger_ingles_resumo',
+    'ger_espanhol_aprof', 'ger_espanhol_resumo',
 ]
 
 PROJ = sys.argv[1] if len(sys.argv) > 1 else os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -720,7 +723,7 @@ def check(C):
 
 
 if __name__ == '__main__':
-    index = {'version': '2026.12.6', 'materials': []}
+    index = {'version': '2026.12.7', 'materials': []}
     for name in MODULES:
         C = importlib.import_module(name)
         m = C.MATERIAL

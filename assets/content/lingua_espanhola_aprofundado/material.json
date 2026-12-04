@@ -1,0 +1,441 @@
+{
+ "id": "ger-espanhol-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "GER",
+ "topicIds": [
+  "GER-03"
+ ],
+ "kind": "aprofundado",
+ "title": "Língua estrangeira: espanhol (interpretação)",
+ "subtitle": "Conhecimentos Gerais e Ética · Língua estrangeira",
+ "minutes": 100,
+ "pdf": "lingua_espanhola_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "O espanhol parece fácil para o brasileiro, e é aí que mora o perigo: a banca explora os **falsos amigos** (heterossemânticos) e os **conectores** que mudam o sentido (**sin embargo**, **aunque**, **sino**, **todavía**). Os itens vêm **em português**, sobre um texto curto de jornal ou relatório. Leia com atenção ao **detalhe**: um “todavía” mal traduzido derruba o item."
+    },
+    {
+     "t": "h2",
+     "text": "1. Estratégias de leitura"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Leia **os itens antes** do texto e localize as passagens citadas.",
+      "Não traduza palavra por palavra: entenda a **ideia** de cada período e confira os detalhes que o item cobra.",
+      "Desconfie das palavras **parecidas** com o português: muitas mudam de sentido.",
+      "Julgue **pelo texto**: o item pode ser verdadeiro no mundo real e errado segundo o que está escrito."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Heterossemânticos (falsos amigos)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espanhol",
+      "Significa",
+      "Não significa"
+     ],
+     "widths": [
+      0.22,
+      0.38,
+      0.4
+     ],
+     "rows": [
+      [
+       "**embarazada**",
+       "grávida",
+       "embaraçada (avergonzada)"
+      ],
+      [
+       "**oficina**",
+       "escritório",
+       "oficina mecânica (**taller**)"
+      ],
+      [
+       "**apellido**",
+       "sobrenome",
+       "apelido (**apodo**)"
+      ],
+      [
+       "**exquisito**",
+       "delicioso, requintado",
+       "esquisito (**raro**, extraño)"
+      ],
+      [
+       "**rato**",
+       "momento, pouco tempo",
+       "rato (**ratón**)"
+      ],
+      [
+       "**largo**",
+       "comprido",
+       "largo (**ancho**)"
+      ],
+      [
+       "**todavía**",
+       "ainda",
+       "todavia (sin embargo)"
+      ],
+      [
+       "**cena**",
+       "jantar",
+       "cena (escena)"
+      ],
+      [
+       "**polvo**",
+       "pó, poeira",
+       "polvo (**pulpo**)"
+      ],
+      [
+       "**borrar**",
+       "apagar",
+       "borrar (manchar)"
+      ],
+      [
+       "**brincar**",
+       "pular, saltar",
+       "brincar (**jugar**)"
+      ],
+      [
+       "**contestar**",
+       "responder",
+       "contestar (**impugnar**)"
+      ],
+      [
+       "**propina**",
+       "gorjeta",
+       "propina, suborno (**soborno**, coima)"
+      ],
+      [
+       "**presunto**",
+       "suposto",
+       "presunto (**jamón**)"
+      ],
+      [
+       "**salada**",
+       "salgada",
+       "salada (**ensalada**)"
+      ],
+      [
+       "**vaso**",
+       "copo",
+       "vaso de flores (**florero**, maceta)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Gênero e acento"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Heterogenéricos** (gênero diferente do português): **el** puente, **el** viaje, **el** árbol, **el** color, **el** dolor, **el** origen, **el** equipo; **la** leche, **la** sal, **la** nariz, **la** sangre, **la** señal, **la** costumbre.",
+      "Palavras terminadas em **-aje** são masculinas (el garaje, el mensaje) e as em **-umbre** são femininas (la cumbre, la legumbre).",
+      "**Heterotônicos** (sílaba tônica diferente): po-li-**cí**-a, de-mo-**cra**-cia, ni-**vel**, al-co-**hol**, o-**cé**-a-no, ce-**re**-bro, ré-gi-men."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Artigos, contrações, pronomes e apócope"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Artigo neutro lo**: acompanha adjetivo ou advérbio e dá ideia abstrata: **lo importante** = o importante; **lo que** = o que.",
+      "**Contrações**: só existem **al** (a + el) e **del** (de + el). Não há contração com outros artigos ou preposições (en el, de la).",
+      "**Usted / ustedes**: tratamento formal; o verbo vai na **3ª pessoa** (¿Usted tiene documentos?). **Vosotros** é usado na Espanha.",
+      "**Muy** antes de adjetivo e advérbio (muy rápido); **mucho** antes de substantivo e verbo (mucho tráfico; corre mucho), e diante de mejor, peor, mayor, menor, más, menos (mucho mayor).",
+      "**Apócope**: bueno → **buen** conductor; malo → **mal**; primero → **primer** día; tercero → **tercer**; grande → **gran** problema; alguno → **algún**; ninguno → **ningún**.",
+      "**Se impersonal e passiva reflexa**: se venden coches = vendem-se carros; se prohíbe estacionar = é proibido estacionar."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Verbos e conectores"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Forma",
+      "Uso"
+     ],
+     "widths": [
+      0.36,
+      0.64
+     ],
+     "rows": [
+      [
+       "**Pretérito perfecto simple** (habló)",
+       "Ação concluída num tempo passado terminado (ayer, en 2020)"
+      ],
+      [
+       "**Pretérito perfecto compuesto** (ha hablado)",
+       "Passado com **relação com o presente** (este año, hoy, últimamente)"
+      ],
+      [
+       "**Pretérito imperfecto** (hablaba)",
+       "Ação habitual ou em curso no passado"
+      ],
+      [
+       "**Condicional** (podría)",
+       "Hipótese: podría evitarse = poderia ser evitado"
+      ],
+      [
+       "**Imperfecto de subjuntivo** (respetaran)",
+       "Hipótese com **si**: si respetaran = se respeitassem"
+      ],
+      [
+       "**Ir a + infinitivo**",
+       "Futuro próximo (voy a multar)"
+      ],
+      [
+       "**Acabar de + infinitivo**",
+       "Ação recém-concluída (acaba de salir = acabou de sair)"
+      ],
+      [
+       "**Volver a + infinitivo**",
+       "Repetição (volvió a beber = bebeu de novo)"
+      ],
+      [
+       "**Soler + infinitivo**",
+       "Hábito (suele ser = costuma ser)"
+      ],
+      [
+       "**Seguir + gerundio**",
+       "Continuidade (siguen circulando = continuam circulando)"
+      ],
+      [
+       "**Hace falta / hay que**",
+       "Necessidade (é preciso)"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ideia",
+      "Conectores"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "**Oposição**",
+       "**sin embargo** (no entanto), **pero** (mas), **no obstante**, **en cambio**, **mientras que** (ao passo que)"
+      ],
+      [
+       "**Concessão**",
+       "**aunque** (embora, ainda que), **a pesar de** (apesar de), **si bien**"
+      ],
+      [
+       "**Correção após negação**",
+       "**sino** (mas sim): no es caro, **sino** barato. Não confundir com **si no** (se não)"
+      ],
+      [
+       "**Causa**",
+       "**porque**, **ya que**, **pues**, **puesto que**, **como** (no início)"
+      ],
+      [
+       "**Conclusão**",
+       "**por lo tanto**, **por eso**, **así que**, **por consiguiente**"
+      ],
+      [
+       "**Adição e explicação**",
+       "**además** (além disso), **incluso** (até, inclusive), **es decir** / **o sea** (ou seja)"
+      ],
+      [
+       "**Tempo**",
+       "**todavía** e **aún** (ainda), **ya** (já), **luego** (depois), **mientras** (enquanto)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: todavía e sino",
+     "text": "**Todavía** é **ainda**, nunca “todavia” (que em espanhol é sin embargo). **Sino** aparece depois de uma negação e significa **mas sim**; **si no** é condição (se não)."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Compreensão**: o item parafraseia o texto; confira quem, quanto, sempre ou às vezes.",
+      "**Substituição**: sin embargo por no obstante (sim); aunque por a pesar de que (sim); por lo tanto por sin embargo (não).",
+      "**Falsos amigos**: embarazada, oficina, apellido, exquisito, rato, largo, todavía.",
+      "**Gramática a serviço do sentido**: artigo neutro lo, contrações al e del, apócope, perífrases (soler, seguir, volver a, acabar de)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A palavra embarazada significa grávida.",
+    "comment": "**Certo.** Heterossemântico; envergonhada é avergonzada.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A palavra oficina designa, em espanhol, a oficina mecânica.",
+    "comment": "**Errado.** Oficina é escritório; oficina mecânica é taller.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O vocábulo apellido corresponde, em português, a sobrenome.",
+    "comment": "**Certo.** Apelido é apodo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O adjetivo exquisito tem, em espanhol, sentido pejorativo de estranho.",
+    "comment": "**Errado.** Significa delicioso, requintado.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Em espanhol, as únicas contrações obrigatórias entre preposição e artigo são al e del.",
+    "comment": "**Certo.** A + el e de + el.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A palavra rato designa o animal roedor.",
+    "comment": "**Errado.** Rato é momento; o roedor é ratón.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O conector aunque pode introduzir ideia de concessão, equivalente a embora.",
+    "comment": "**Certo.** Aunque = embora, ainda que.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A locução por lo tanto expressa oposição.",
+    "comment": "**Errado.** Expressa conclusão (portanto).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "As palavras el puente e la leche são heterogenéricas em relação ao português.",
+    "comment": "**Certo.** Em português, a ponte e o leite.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O adjetivo largo significa, em espanhol, amplo, de grande largura.",
+    "comment": "**Errado.** Significa comprido; largo em português é ancho.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "De acordo com o texto 1, a maioria dos sinistros poderia ser evitada se os condutores respeitassem os limites de velocidade e não dirigissem depois de beber.",
+    "comment": "**Certo.** Paráfrase fiel do segundo período.",
+    "context": "**Texto 1**\nCada año, miles de personas pierden la vida en las carreteras de América Latina. Según las autoridades, la mayoría de los siniestros podría evitarse si los conductores respetaran los límites de velocidad y no manejaran después de beber. Sin embargo, los especialistas advierten que las multas, por sí solas, no bastan. Hace falta invertir en educación vial desde la escuela, mejorar la señalización y ampliar el transporte público.\nEn los últimos meses, la policía ha intensificado los controles nocturnos en las rutas nacionales. Aunque algunos conductores se quejan de las demoras, la mayoría reconoce que los operativos han reducido el número de accidentes graves. Todavía queda mucho por hacer, pero los primeros resultados son alentadores.\n*Texto inédito, escrito para o Taticum.*",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "No texto 1, a expressão Sin embargo poderia ser traduzida por sem dúvida, pois reforça a ideia anterior.",
+    "comment": "**Errado.** Sin embargo marca oposição: no entanto.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Infere-se do texto 1 que, para os especialistas, as multas são insuficientes quando adotadas isoladamente.",
+    "comment": "**Certo.** “las multas, por sí solas, no bastan”.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "No texto 1, o vocábulo Todavía tem o sentido de contudo.",
+    "comment": "**Errado.** Todavía significa ainda.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "No texto 1, a forma verbal ha intensificado está no pretérito perfecto compuesto e indica ação passada relacionada ao presente.",
+    "comment": "**Certo.** Reforçada por en los últimos meses.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "De acordo com o texto 2, o preço do capacete costuma ser um obstáculo para os trabalhadores de entrega.",
+    "comment": "**Certo.** “el precio suele ser un obstáculo para los trabajadores de reparto”.",
+    "context": "**Texto 2**\nEl uso del casco reduce de manera significativa el riesgo de muerte en accidentes de moto. A pesar de ello, muchos motociclistas siguen circulando sin protección, sobre todo en trayectos cortos y en ciudades pequeñas. En algunos países, los gobiernos han lanzado programas para distribuir cascos a bajo costo, ya que el precio suele ser un obstáculo para los trabajadores de reparto. Los expertos insisten en que lo más importante no es solo llevar el casco, sino abrocharlo correctamente.\n*Texto inédito, escrito para o Taticum.*",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "E",
+    "text": "No texto 2, a expressão A pesar de ello estabelece relação de causa com a frase anterior.",
+    "comment": "**Errado.** Estabelece concessão: apesar disso.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "C",
+    "text": "No texto 2, em lo más importante, lo é artigo neutro, equivalente a o em o mais importante.",
+    "comment": "**Certo.** Artigo neutro com adjetivo.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "E",
+    "text": "No texto 2, em no es solo llevar el casco, sino abrocharlo, a palavra sino poderia ser substituída por si no sem alteração de sentido.",
+    "comment": "**Errado.** Sino significa mas sim; si no é condição.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "No texto 2, a expressão siguen circulando indica que os motociclistas deixaram de circular sem proteção.",
+    "comment": "**Errado.** Seguir + gerúndio indica continuidade: continuam circulando.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "Gramática e leitura instrumental em língua espanhola; textos e itens inéditos, escritos para o Taticum.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "ger-espanhol-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "GER",
+ "topicIds": [
+  "GER-03"
+ ],
+ "kind": "resumo",
+ "title": "Língua estrangeira: espanhol (interpretação)",
+ "subtitle": "Conhecimentos Gerais e Ética · Língua estrangeira",
+ "minutes": 25,
+ "pdf": "lingua_espanhola.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Compreensão**, **falsos amigos** e **conectores**, com itens em português."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.28,
+      0.72
+     ],
+     "rows": [
+      [
+       "**Falsos amigos**",
+       "embarazada (grávida); oficina (escritório); taller (oficina); apellido (sobrenome); exquisito (delicioso); rato (momento); largo (comprido); todavía (ainda); pelo (cabelo); cena (jantar); polvo (pó); propina (gorjeta)"
+      ],
+      [
+       "**Gênero**",
+       "el puente, el viaje, el árbol, el color; la leche, la sal, la nariz, la sangre"
+      ],
+      [
+       "**Acento**",
+       "policía, democracia, nivel, alcohol, océano"
+      ],
+      [
+       "**Artigo neutro**",
+       "**lo** + adjetivo: lo importante = o importante"
+      ],
+      [
+       "**Contrações**",
+       "só **al** e **del**"
+      ],
+      [
+       "**Muy / mucho**",
+       "muy + adjetivo ou advérbio; mucho + substantivo ou verbo"
+      ],
+      [
+       "**Perífrases**",
+       "soler (costumar); seguir + gerúndio (continuar); volver a (de novo); acabar de (acabou de)"
+      ],
+      [
+       "**Oposição**",
+       "sin embargo, no obstante, pero, en cambio"
+      ],
+      [
+       "**Concessão**",
+       "aunque, a pesar de, si bien"
+      ],
+      [
+       "**Sino**",
+       "após negação: **mas sim**; si no = se não"
+      ],
+      [
+       "**Conclusão**",
+       "por lo tanto, por eso, así que"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Embarazada = **grávida**.",
+      "Oficina = **escritório**.",
+      "Rato = **momento**.",
+      "Todavía = **ainda**.",
+      "Sin embargo = **no entanto**.",
+      "Aunque = **embora**.",
+      "Sino = **mas sim**.",
+      "Só **al** e **del**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ESPANHOL",
+  "rootSub": "Interpretação",
+  "left": [
+   {
+    "label": "Falsos amigos",
+    "items": [
+     "Embarazada: grávida",
+     "Oficina: escritório",
+     "Rato: momento"
+    ]
+   },
+   {
+    "label": "Mais falsos",
+    "items": [
+     "Largo: comprido",
+     "Apellido: sobrenome",
+     "Exquisito: delicioso"
+    ]
+   },
+   {
+    "label": "Gênero",
+    "items": [
+     "El puente",
+     "La leche",
+     "El viaje"
+    ]
+   },
+   {
+    "label": "Artigos",
+    "items": [
+     "Lo neutro",
+     "Al e del",
+     "Apócope: buen"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Verbos",
+    "items": [
+     "Ha hablado",
+     "Si respetaran",
+     "Podría"
+    ]
+   },
+   {
+    "label": "Perífrases",
+    "items": [
+     "Soler: costumar",
+     "Seguir: continuar",
+     "Volver a: de novo"
+    ]
+   },
+   {
+    "label": "Conectores",
+    "items": [
+     "Sin embargo",
+     "Aunque",
+     "Por lo tanto"
+    ]
+   },
+   {
+    "label": "Armadilhas",
+    "items": [
+     "Todavía: ainda",
+     "Sino: mas sim",
+     "Si no: se não"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "De acordo com o texto, a droga estava escondida em um caminhão que transportava soja.",
+    "comment": "**Certo.** “escondidas en un camión que transportaba soja”.",
+    "context": "**Texto**\nAgentes de la policía decomisaron más de dos toneladas de cocaína escondidas en un camión que transportaba soja. El conductor, que había sido detenido en un control de rutina, dijo que no sabía nada de la droga. Sin embargo, los investigadores encontraron en su teléfono mensajes que indicarían que había recibido dinero por el traslado. El caso todavía está bajo investigación.\n*Texto inédito, escrito para o Taticum.*"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Segundo o texto, o motorista admitiu que sabia da existência da droga.",
+    "comment": "**Errado.** Ele disse que no sabía nada."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "No texto, Sin embargo introduz ideia que se opõe à declaração do motorista.",
+    "comment": "**Certo.** Oposição: no entanto."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "No texto, o vocábulo todavía indica que o caso já foi encerrado.",
+    "comment": "**Errado.** Todavía = ainda: o caso ainda está sob investigação."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A forma verbal decomisaron pode ser traduzida por apreenderam.",
+    "comment": "**Certo.** Decomisar = apreender."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Em había sido detenido, a forma verbal está na voz ativa.",
+    "comment": "**Errado.** É voz passiva: tinha sido parado."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A palavra apellido significa sobrenome.",
+    "comment": "**Certo.** Heterossemântico."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A palavra polvo designa o animal marinho.",
+    "comment": "**Errado.** Polvo é pó; o animal é pulpo."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Na frase lo mejor es esperar, lo é artigo neutro.",
+    "comment": "**Certo.** Lo + adjetivo."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A perífrase volver a + infinitivo indica ação recém-concluída.",
+    "comment": "**Errado.** Indica repetição; ação recém-concluída é acabar de."
+   }
+  ]
+ },
+ "sources": [
+  "Leitura instrumental em língua espanhola; texto e itens inéditos, escritos para o Taticum.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

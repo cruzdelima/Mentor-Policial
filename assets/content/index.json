@@ -1,5 +1,5 @@
 {
- "version": "2026.12.6",
+ "version": "2026.12.7",
  "materials": [
   {
    "id": "lp-ortografia-02",
@@ -5492,6 +5492,114 @@
    ],
    "kind": "resumo",
    "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "ger-geopolitica-02",
+   "folder": "geopolitica_brasileira_aprofundado",
+   "title": "Geopolítica brasileira",
+   "subtitle": "Conhecimentos Gerais e Ética · Geopolítica",
+   "subjectId": "GER",
+   "topicIds": [
+    "GER-02"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "ger-geopolitica-01",
+   "folder": "geopolitica_brasileira",
+   "title": "Geopolítica brasileira",
+   "subtitle": "Conhecimentos Gerais e Ética · Geopolítica",
+   "subjectId": "GER",
+   "topicIds": [
+    "GER-02"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "ger-ingles-02",
+   "folder": "lingua_inglesa_aprofundado",
+   "title": "Língua estrangeira: inglês (interpretação)",
+   "subtitle": "Conhecimentos Gerais e Ética · Língua estrangeira",
+   "subjectId": "GER",
+   "topicIds": [
+    "GER-03"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "ger-ingles-01",
+   "folder": "lingua_inglesa",
+   "title": "Língua estrangeira: inglês (interpretação)",
+   "subtitle": "Conhecimentos Gerais e Ética · Língua estrangeira",
+   "subjectId": "GER",
+   "topicIds": [
+    "GER-03"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "ger-espanhol-02",
+   "folder": "lingua_espanhola_aprofundado",
+   "title": "Língua estrangeira: espanhol (interpretação)",
+   "subtitle": "Conhecimentos Gerais e Ética · Língua estrangeira",
+   "subjectId": "GER",
+   "topicIds": [
+    "GER-03"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "ger-espanhol-01",
+   "folder": "lingua_espanhola",
+   "title": "Língua estrangeira: espanhol (interpretação)",
+   "subtitle": "Conhecimentos Gerais e Ética · Língua estrangeira",
+   "subjectId": "GER",
+   "topicIds": [
+    "GER-03"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
    "questions": 10,
    "version": "0.1.0",
    "status": "Em revisão pelo autor",

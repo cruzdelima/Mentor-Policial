@@ -1,0 +1,256 @@
+{
+ "id": "ger-ingles-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "GER",
+ "topicIds": [
+  "GER-03"
+ ],
+ "kind": "resumo",
+ "title": "Língua estrangeira: inglês (interpretação)",
+ "subtitle": "Conhecimentos Gerais e Ética · Língua estrangeira",
+ "minutes": 25,
+ "pdf": "lingua_inglesa.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Compreensão** do texto, **conectivos**, **referência** e **falsos cognatos**, com itens em português."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.28,
+      0.72
+     ],
+     "rows": [
+      [
+       "**Leitura**",
+       "Leia os itens primeiro; skimming (ideia geral) e scanning (dado específico); julgue pelo **texto**, não pelo mundo"
+      ],
+      [
+       "**Falsos cognatos**",
+       "actually (na verdade); eventually (por fim); pretend (fingir); injury (lesão); policy (política); realize (perceber); attend (comparecer); prejudice (preconceito); sensible (sensato)"
+      ],
+      [
+       "**Grupo nominal**",
+       "Núcleo **no fim**: *police officers* = **policiais**; *driver's license* = habilitação do motorista"
+      ],
+      [
+       "**Present perfect**",
+       "has/have + particípio: passado ligado ao presente (since, for)"
+      ],
+      [
+       "**Voz passiva**",
+       "be + particípio; agente com **by**"
+      ],
+      [
+       "**Modais**",
+       "must (obrigação, dedução); may/might (possibilidade); should (conselho); can (capacidade)"
+      ],
+      [
+       "**Contraste**",
+       "however, nevertheless, but, yet, whereas"
+      ],
+      [
+       "**Concessão**",
+       "although, though, even though, despite"
+      ],
+      [
+       "**Conclusão**",
+       "therefore, thus, hence, so"
+      ],
+      [
+       "**Condição**",
+       "if; **unless** = a menos que"
+      ],
+      [
+       "**Phrasal verbs**",
+       "pull over (encostar); slow down (reduzir); run over (atropelar); carry out (realizar); find out (descobrir)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Itens **antes** do texto.",
+      "Actually = **na verdade**.",
+      "Injury = **lesão**.",
+      "Núcleo **no fim**.",
+      "However ≠ **therefore**.",
+      "Although = **even though**.",
+      "Unless = **a menos que**.",
+      "Must: **obrigação ou dedução**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INGLÊS",
+  "rootSub": "Interpretação",
+  "left": [
+   {
+    "label": "Leitura",
+    "items": [
+     "Itens primeiro",
+     "Skimming",
+     "Scanning"
+    ]
+   },
+   {
+    "label": "Falsos cognatos",
+    "items": [
+     "Actually: na verdade",
+     "Pretend: fingir",
+     "Injury: lesão"
+    ]
+   },
+   {
+    "label": "Grupo nominal",
+    "items": [
+     "Núcleo no fim",
+     "Genitivo 's",
+     "Ler da direita"
+    ]
+   },
+   {
+    "label": "Referência",
+    "items": [
+     "It, they",
+     "Who, which",
+     "Whose: cujo"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Verbos",
+    "items": [
+     "Present perfect",
+     "Voz passiva",
+     "Particípios"
+    ]
+   },
+   {
+    "label": "Modais",
+    "items": [
+     "Must: obrigação",
+     "May: possibilidade",
+     "Should: conselho"
+    ]
+   },
+   {
+    "label": "Conectivos",
+    "items": [
+     "However: contraste",
+     "Although: concessão",
+     "Therefore: conclusão"
+    ]
+   },
+   {
+    "label": "Phrasal verbs",
+    "items": [
+     "Pull over",
+     "Slow down",
+     "Run over"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "De acordo com o texto, a droga estava escondida em um caminhão que transportava soja.",
+    "comment": "**Certo.** “hidden in a truck that was carrying soybeans”.",
+    "context": "**Texto**\nOfficers seized more than two tons of cocaine hidden in a truck that was carrying soybeans. The driver, who had been stopped at a routine checkpoint, claimed he did not know about the drugs. Investigators, however, found messages on his phone suggesting that he had been paid to transport the load. The case is still under investigation.\n*Texto inédito, escrito para o Taticum.*"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Segundo o texto, o motorista confessou que sabia da existência da droga.",
+    "comment": "**Errado.** Ele alegou (claimed) que não sabia."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "No texto, o conectivo however introduz uma ideia que contrasta com a alegação do motorista.",
+    "comment": "**Certo.** Contraste com o que ele afirmou."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "No texto, o pronome who refere-se a officers.",
+    "comment": "**Errado.** Refere-se a The driver."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A forma verbal seized pode ser traduzida por apreenderam.",
+    "comment": "**Certo.** To seize = apreender."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "No texto, a expressão is still under investigation indica que o caso já foi encerrado.",
+    "comment": "**Errado.** Indica que ainda está sob investigação."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na frase had been paid, a forma verbal está na voz passiva.",
+    "comment": "**Certo.** Past perfect passivo: tinha sido pago."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A palavra eventually significa eventualmente.",
+    "comment": "**Errado.** Significa por fim, finalmente."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O conectivo nevertheless poderia substituir however no texto sem prejuízo do sentido.",
+    "comment": "**Certo.** Ambos marcam contraste."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Em police officers, o núcleo do grupo nominal é police.",
+    "comment": "**Errado.** O núcleo é officers."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Leitura instrumental em língua inglesa; texto e itens inéditos, escritos para o Taticum.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

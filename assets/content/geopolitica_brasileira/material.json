@@ -1,0 +1,254 @@
+{
+ "id": "ger-geopolitica-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "GER",
+ "topicIds": [
+  "GER-02"
+ ],
+ "kind": "resumo",
+ "title": "Geopolítica brasileira",
+ "subtitle": "Conhecimentos Gerais e Ética · Geopolítica",
+ "minutes": 30,
+ "pdf": "geopolitica_brasileira.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Conceitos** de território e região, **dados atuais** e a relação com **rodovias, fronteiras e ambiente**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Ponto-chave"
+     ],
+     "widths": [
+      0.28,
+      0.72
+     ],
+     "rows": [
+      [
+       "**Território**",
+       "Tordesilhas (1494); **Madri (1750)**, uti possidetis; Acre (1903); 10 vizinhos (não: **Chile e Equador**)"
+      ],
+      [
+       "**Fronteira e mar**",
+       "Faixa de fronteira **150 km**; mar territorial **12 milhas**; ZEE **200 milhas**"
+      ],
+      [
+       "**Regiões**",
+       "IBGE: 5, por **limites estaduais**; geoeconômicas: Amazônia, Nordeste, Centro-Sul (cortam estados); Amazônia Legal: **9 estados**"
+      ],
+      [
+       "**Economia**",
+       "Indústria concentrada no Sudeste e desconcentração; agronegócio no Cerrado; **MATOPIBA**; China maior parceiro"
+      ],
+      [
+       "**Censo 2022**",
+       "**203,1 milhões**; **87,4% urbana**; Norte e Nordeste menos urbanos; favelas: 8,1%"
+      ],
+      [
+       "**Rede urbana**",
+       "**São Paulo**: grande metrópole nacional; **Rio** e **Brasília**: metrópoles nacionais"
+      ],
+      [
+       "**Migrações**",
+       "Êxodo rural; nordestinos ao Sudeste; fronteira agrícola; **retorno**; pendular; venezuelanos por **Roraima**"
+      ],
+      [
+       "**Transportes**",
+       "Cerca de **65%** rodoviário; BR **0** radial, **1** longitudinal, **2** transversal, **3** diagonal, **4** ligação"
+      ],
+      [
+       "**Blocos**",
+       "Mercosul (1991; Bolívia plena; Venezuela suspensa); acordo com a **UE** em vigor provisório desde **maio de 2026**; BRICS com **11** membros"
+      ],
+      [
+       "**Ambiente**",
+       "Reserva Legal **80/35/20** na Amazônia Legal; 20% fora; SNUC: proteção integral x uso sustentável"
+      ],
+      [
+       "**Biomas**",
+       "Amazônia 49%; Cerrado 24%; Mata Atlântica 13% (**mais devastada**); Caatinga (**só no Brasil**); Pampa; Pantanal (**menor**)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Madri: **uti possidetis**.",
+      "Sem fronteira: **Chile e Equador**.",
+      "Faixa: **150 km**.",
+      "Urbana: **87,4%**.",
+      "Grande metrópole: **São Paulo**.",
+      "Cargas: **65%** rodovia.",
+      "BR-1xx: **norte–sul**.",
+      "China: **maior parceiro**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "GEOPOLÍTICA",
+  "rootSub": "Brasil",
+  "left": [
+   {
+    "label": "Território",
+    "items": [
+     "Madri: uti possidetis",
+     "Acre em 1903",
+     "Faixa de 150 km"
+    ]
+   },
+   {
+    "label": "Regiões",
+    "items": [
+     "IBGE: limites estaduais",
+     "Geoeconômicas: 3",
+     "Amazônia Legal: 9"
+    ]
+   },
+   {
+    "label": "População",
+    "items": [
+     "203,1 milhões",
+     "87,4% urbana",
+     "Envelhecimento"
+    ]
+   },
+   {
+    "label": "Migrações",
+    "items": [
+     "Êxodo rural",
+     "Retorno ao Nordeste",
+     "Venezuelanos: RR"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Cidades",
+    "items": [
+     "SP: grande metrópole",
+     "Rio e Brasília",
+     "Conurbação"
+    ]
+   },
+   {
+    "label": "Transportes",
+    "items": [
+     "65% rodoviário",
+     "BR-1: norte-sul",
+     "Arco Norte"
+    ]
+   },
+   {
+    "label": "Mundo",
+    "items": [
+     "China: 1º parceiro",
+     "Mercosul e UE",
+     "BRICS: 11"
+    ]
+   },
+   {
+    "label": "Ambiente",
+    "items": [
+     "Reserva: 80/35/20",
+     "Amazônia: 49%",
+     "Caatinga: só Brasil"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O Tratado de Petrópolis, de 1903, incorporou o Acre ao território brasileiro.",
+    "comment": "**Certo.** Acordo com a Bolívia."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A zona econômica exclusiva brasileira estende-se até 12 milhas náuticas da costa.",
+    "comment": "**Errado.** Vai até 200 milhas; 12 é o mar territorial."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "As regiões geoeconômicas do Brasil não respeitam os limites estaduais.",
+    "comment": "**Certo.** Seguem processos econômicos."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O Centro-Oeste é a região mais populosa do país, segundo o Censo 2022.",
+    "comment": "**Errado.** É o Sudeste; o Centro-Oeste é a menos populosa."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A migração pendular corresponde ao deslocamento diário entre o local de moradia e o de trabalho ou estudo.",
+    "comment": "**Certo.** Comum nas metrópoles."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "As rodovias federais com numeração iniciada por 0 são as transversais.",
+    "comment": "**Errado.** São as radiais (partem de Brasília)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O Pantanal é o bioma de menor extensão no Brasil.",
+    "comment": "**Certo.** Cerca de 2%."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O Mercosul foi criado pelo Tratado de Montevidéu, em 2001.",
+    "comment": "**Errado.** Tratado de Assunção, 1991."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O Cerrado é chamado de berço das águas por abrigar nascentes de importantes bacias hidrográficas.",
+    "comment": "**Certo.** Característica do bioma."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A Zona Franca de Manaus foi criada para concentrar a indústria no Sudeste.",
+    "comment": "**Errado.** Visava levar indústria à Amazônia."
+   }
+  ]
+ },
+ "sources": [
+  "IBGE; CF; Leis 8.617/1993, 9.985/2000 e 12.651/2012; PNL 2025.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}
