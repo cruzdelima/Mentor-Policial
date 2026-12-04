@@ -1,0 +1,251 @@
+{
+ "id": "fis-energia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "FIS-04"
+ ],
+ "kind": "resumo",
+ "title": "Trabalho, potência e energia",
+ "subtitle": "Física · Mecânica",
+ "minutes": 25,
+ "pdf": "fisica_energia.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Ec com v²**, **frenagem por energia**, **potência na subida** e **conservação**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Fórmula ou regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Trabalho**",
+       "**W = F·d·cos θ** (J, escalar); perpendicular: **zero**; atrito: **negativo**"
+      ],
+      [
+       "**Trabalho do peso**",
+       "**±m·g·h**, independe da trajetória (conservativo)"
+      ],
+      [
+       "**Potência**",
+       "**P = W/Δt = F·v** (W); 1 cv ≈ 735 W; **1 kWh = 3,6 × 10⁶ J**"
+      ],
+      [
+       "**Rendimento**",
+       "**η = P útil / P total**, sempre menor que 100%"
+      ],
+      [
+       "**Energia cinética**",
+       "**Ec = m·v²/2**: dobra v, **quadruplica** Ec"
+      ],
+      [
+       "**TEC**",
+       "**W total = ΔEc** (frenagem: F·d = Ec)"
+      ],
+      [
+       "**Potencial**",
+       "Gravitacional **m·g·h**; elástica **k·x²/2**"
+      ],
+      [
+       "**Conservação**",
+       "Sem atrito, **Ec + Ep constante**; **v = √(2gh)**, sem massa"
+      ],
+      [
+       "**Batida x queda**",
+       "72 km/h equivale a queda de **20 m**; 144 km/h, de **80 m**"
+      ],
+      [
+       "**Atrito**",
+       "W at = ΔEm: energia mecânica vira **calor**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Trabalho é **escalar**.",
+      "Normal no plano: **W = 0**.",
+      "Peso: **não** depende do caminho.",
+      "**P = F·v**.",
+      "kWh é **energia**.",
+      "Ec: **v²**.",
+      "**v = √(2gh)**.",
+      "72 km/h = queda de **20 m**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ENERGIA",
+  "rootSub": "Física · Mecânica",
+  "left": [
+   {
+    "label": "Trabalho",
+    "items": [
+     "W = F·d·cosseno",
+     "Escalar, em J",
+     "Perpendicular: zero"
+    ]
+   },
+   {
+    "label": "Forças",
+    "items": [
+     "Peso: conservativa",
+     "Atrito: dissipativa",
+     "Área do gráfico"
+    ]
+   },
+   {
+    "label": "Potência",
+    "items": [
+     "P = W/Δt",
+     "P = F·v",
+     "kWh = 3,6 MJ"
+    ]
+   },
+   {
+    "label": "Rendimento",
+    "items": [
+     "Útil / total",
+     "Menor que 100%",
+     "Perdas em calor"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Cinética",
+    "items": [
+     "m·v²/2",
+     "Dobra v: 4x",
+     "W total = ΔEc"
+    ]
+   },
+   {
+    "label": "Potencial",
+    "items": [
+     "m·g·h",
+     "k·x²/2",
+     "Nível de referência"
+    ]
+   },
+   {
+    "label": "Conservação",
+    "items": [
+     "Ec + Ep constante",
+     "v = √(2gh)",
+     "Sem massa"
+    ]
+   },
+   {
+    "label": "Rodovia",
+    "items": [
+     "Freio vira calor",
+     "72 km/h: 20 m",
+     "Freio motor"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A força centrípeta não realiza trabalho sobre um corpo em movimento circular uniforme.",
+    "comment": "**Certo.** É perpendicular ao deslocamento."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O quilowatt-hora é unidade de potência.",
+    "comment": "**Errado.** É unidade de energia."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Um corpo de 2 kg a 10 m/s tem energia cinética de 100 J.",
+    "comment": "**Certo.** 2 × 100 / 2 = 100 J."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Triplicando a velocidade de um carro, sua energia cinética triplica.",
+    "comment": "**Errado.** Fica 9 vezes maior."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Um motor de 10 kW realiza trabalho de 600 kJ em 1 minuto.",
+    "comment": "**Certo.** 10.000 × 60 = 600.000 J."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Um corpo de 50 kg elevado a 4 m ganha 2.000 J de energia cinética.",
+    "comment": "**Errado.** Ganha 2.000 J de energia potencial gravitacional."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Sem atrito, a velocidade final de um corpo que desce uma rampa depende apenas do desnível, e não da massa nem da forma da rampa.",
+    "comment": "**Certo.** v = √(2gh)."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Em uma frenagem, a energia cinética do veículo é destruída pelo atrito.",
+    "comment": "**Errado.** Ela se transforma, principalmente em calor."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Uma máquina que recebe 1.000 W e fornece 800 W úteis tem rendimento de 80%.",
+    "comment": "**Certo.** 800 / 1.000."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O trabalho realizado pelo peso de um corpo que sobe uma ladeira é positivo.",
+    "comment": "**Errado.** Na subida, o trabalho do peso é negativo."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Trabalho, potência e energia no ensino médio; g = 10 m/s².",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

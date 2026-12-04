@@ -140,6 +140,11 @@ AOCP_INTRO = {
              "Processual Penal Militar, o AOCP cobra a **letra do CPPM**: **prazos** (IPM em 20 e 40 dias, denúncia em 5 e 15, recursos em 3 e "
              "5), **quem pode** praticar cada ato (encarregado, juiz, Conselho, MP), os requisitos da **menagem** e da **preventiva** e a "
              "**competência** da Justiça Militar estadual (CF, art. 125). As alternativas erradas trocam **um número** ou **uma autoridade**."),
+    'FIS': ("Sua banca: Instituto AOCP",
+            "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Física, o AOCP "
+            "cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, "
+            "e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: "
+            "esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."),
 }
 
 AOCP_HOW = {
@@ -193,6 +198,10 @@ AOCP_HOW = {
            "expressões como “sempre”, “em qualquer caso” ou “exclusivamente”.",
            "No comando “assinale a alternativa **incorreta**”, julgue cada alternativa com C ou E: a resposta é a única E.",
            "Sem desconto por erro: elimine o que souber e marque a mais provável."],
+    'FIS': ["Converta as unidades **antes** da conta (km/h ÷ 3,6; gramas em kg; cm em m) e escreva a fórmula; só então olhe as alternativas.",
+            "Confira a **ordem de grandeza** do resultado: um carro não freia em 2 m a 100 km/h, nem um passageiro de 70 kg pesa 70 N.",
+            "Nos itens conceituais, procure a palavra que estraga a alternativa: “sempre”, “nunca”, “depende da massa”, “se anulam”.",
+            "Sem desconto por erro: elimine as alternativas absurdas e marque a mais provável."],
 }
 
 

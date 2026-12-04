@@ -1,0 +1,251 @@
+{
+ "id": "fis-momento-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "FIS-05"
+ ],
+ "kind": "resumo",
+ "title": "Quantidade de movimento, impulso e colisões",
+ "subtitle": "Física · Mecânica",
+ "minutes": 25,
+ "pdf": "fisica_momento.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Conservação de Q** em colisões, **teorema do impulso** (air bag) e **tipos de colisão**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Fórmula ou regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Quantidade de movimento**",
+       "**Q = m·v**, vetorial, kg·m/s"
+      ],
+      [
+       "**Impulso**",
+       "**I = F·Δt**, N·s; área do gráfico **F x t**"
+      ],
+      [
+       "**Teorema do impulso**",
+       "**I = ΔQ**: F·Δt = m·Δv"
+      ],
+      [
+       "**Cinto e air bag**",
+       "Mesmo ΔQ, **mais tempo**, **menos força** média"
+      ],
+      [
+       "**Conservação**",
+       "Sistema isolado: **Q antes = Q depois**"
+      ],
+      [
+       "**Recuo**",
+       "m projétil·v projétil = m arma·v arma"
+      ],
+      [
+       "**Restituição**",
+       "**e = afastamento / aproximação**"
+      ],
+      [
+       "**Elástica (e = 1)**",
+       "Conserva Q e **Ec**; massas iguais **trocam** de velocidade"
+      ],
+      [
+       "**Parcialmente elástica**",
+       "Conserva Q; perde parte da Ec"
+      ],
+      [
+       "**Perfeitamente inelástica (e = 0)**",
+       "Conserva Q; corpos **juntos**; maior perda de Ec"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Q é **vetorial**.",
+      "Impulso em **N·s**.",
+      "**I = ΔQ**.",
+      "Air bag: **mais tempo**.",
+      "Q **sempre** se conserva.",
+      "Ec: só na **elástica**.",
+      "Inelástica: **juntos**.",
+      "Massas iguais: **trocam**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "IMPULSO E COLISÕES",
+  "rootSub": "Física · Mecânica",
+  "left": [
+   {
+    "label": "Quantidade",
+    "items": [
+     "Q = m·v",
+     "Vetorial",
+     "kg·m/s"
+    ]
+   },
+   {
+    "label": "Impulso",
+    "items": [
+     "I = F·Δt",
+     "N·s",
+     "Área de F x t"
+    ]
+   },
+   {
+    "label": "Teorema",
+    "items": [
+     "I = ΔQ",
+     "Mais tempo",
+     "Menos força"
+    ]
+   },
+   {
+    "label": "Conservação",
+    "items": [
+     "Sistema isolado",
+     "Recuo de arma",
+     "Explosão"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Elástica",
+    "items": [
+     "e = 1",
+     "Conserva Ec",
+     "Trocam velocidade"
+    ]
+   },
+   {
+    "label": "Parcial",
+    "items": [
+     "0 < e < 1",
+     "Conserva Q",
+     "Perde Ec"
+    ]
+   },
+   {
+    "label": "Inelástica",
+    "items": [
+     "e = 0",
+     "Seguem juntos",
+     "Maior perda"
+    ]
+   },
+   {
+    "label": "Perícia",
+    "items": [
+     "Q antes = Q depois",
+     "Marca de frenagem",
+     "Velocidade de impacto"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Um caminhão de 10 t a 2 m/s tem a mesma quantidade de movimento que um carro de 1.000 kg a 20 m/s.",
+    "comment": "**Certo.** Ambos: 20.000 kg·m/s."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Quantidade de movimento e energia cinética são grandezas vetoriais.",
+    "comment": "**Errado.** Só a quantidade de movimento é vetorial."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O impulso pode ser medido em N·s ou em kg·m/s.",
+    "comment": "**Certo.** Unidades equivalentes."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O cinto de segurança reduz a força sobre o passageiro porque diminui o tempo de parada.",
+    "comment": "**Errado.** Ele aumenta o tempo de parada."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na explosão de um corpo inicialmente em repouso, a quantidade de movimento total dos fragmentos é nula.",
+    "comment": "**Certo.** Conservação."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Na colisão parcialmente elástica, a quantidade de movimento total diminui.",
+    "comment": "**Errado.** Q se conserva em qualquer colisão."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na colisão perfeitamente inelástica, os corpos seguem juntos após o choque.",
+    "comment": "**Certo.** e = 0."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O coeficiente de restituição de uma colisão elástica é igual a zero.",
+    "comment": "**Errado.** É igual a 1."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Um carro de 800 kg a 15 m/s choca-se com outro de 1.200 kg, parado, e seguem juntos a 6 m/s.",
+    "comment": "**Certo.** 12.000 / 2.000 = 6 m/s."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Uma força média de 1.000 N, durante 0,5 s, produz variação de quantidade de movimento de 2.000 kg·m/s.",
+    "comment": "**Errado.** I = 500 N·s."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Quantidade de movimento e colisões no ensino médio.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

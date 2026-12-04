@@ -1,0 +1,433 @@
+{
+ "id": "fis-newton-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "FIS-03"
+ ],
+ "kind": "aprofundado",
+ "title": "Leis de Newton e aplicações",
+ "subtitle": "Física · Mecânica",
+ "minutes": 110,
+ "pdf": "fisica_newton_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É o assunto que liga a Física à **segurança viária**: o cinto de segurança (inércia), o freio ABS (atrito estático), o reboque (tração no cabo). A banca cobra tanto **conceitos** (ação e reação, normal x peso) quanto **contas curtas** com **F = m·a**. Desenhe **todas as forças** de cada corpo antes de escrever qualquer equação."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Física, o AOCP cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."
+    },
+    {
+     "t": "h2",
+     "text": "1. As três leis de Newton"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Lei",
+      "Enunciado",
+      "Exemplo na rodovia"
+     ],
+     "widths": [
+      0.2,
+      0.42,
+      0.38
+     ],
+     "rows": [
+      [
+       "**1ª — Inércia**",
+       "Se a **resultante** das forças é **nula**, o corpo permanece em **repouso** ou em **MRU**",
+       "Na batida, o passageiro sem cinto **continua** em movimento e é lançado para a frente"
+      ],
+      [
+       "**2ª — Princípio fundamental**",
+       "**FR = m·a**: a resultante produz aceleração na **mesma direção e sentido**",
+       "Mesma força, massa maior: aceleração menor (o caminhão carregado demora mais para frear)"
+      ],
+      [
+       "**3ª — Ação e reação**",
+       "Forças de **mesma intensidade**, **mesma direção**, **sentidos opostos**, **mesma natureza**, aplicadas em **corpos diferentes**",
+       "O pneu empurra o asfalto para trás; o asfalto empurra o pneu para a frente"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Newton (N)** = kg·m/s²: a força que dá a 1 kg a aceleração de 1 m/s².",
+      "MRU **não** exige força: para manter velocidade constante, basta **equilibrar** as forças contrárias (atrito, resistência do ar).",
+      "Ação e reação **nunca se anulam**, porque atuam em **corpos diferentes**. Numa colisão entre carro e caminhão, as forças trocadas têm a **mesma intensidade**; o carro sofre mais porque tem **menos massa** (maior aceleração)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Forças do dia a dia"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Peso**: força com que a Terra atrai o corpo, **P = m·g**. **Massa** (kg) é escalar e não muda com o lugar; **peso** (N) depende de g. Um corpo de 70 kg pesa 700 N na Terra.",
+      "**Normal (N)**: força do apoio, **perpendicular** à superfície. **Não** é a reação do peso: a reação do peso é a força que o corpo faz sobre a **Terra**. A normal só é igual ao peso em casos particulares (apoio horizontal, sem aceleração vertical).",
+      "**Tração (T)**: força transmitida por fios, cabos e correntes; num fio ideal, é igual em todos os pontos.",
+      "**Força elástica (Lei de Hooke)**: **F = k·x**, com k (N/m) a constante da mola e x a deformação. Mola de k = 200 N/m deformada 10 cm (0,1 m) exerce **20 N**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Atrito"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Quando atua",
+      "Valor"
+     ],
+     "widths": [
+      0.2,
+      0.42,
+      0.38
+     ],
+     "rows": [
+      [
+       "**Estático**",
+       "Superfícies **sem** deslizamento relativo (pneu que rola sem derrapar)",
+       "Varia de zero até o máximo **μe·N**"
+      ],
+      [
+       "**Cinético (dinâmico)**",
+       "Superfícies **deslizando** uma sobre a outra (pneu travado arrastando)",
+       "Constante: **μc·N**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Em geral **μe > μc**: é mais difícil **iniciar** o deslizamento do que mantê-lo.",
+      "O atrito **não depende da área de contato** (no modelo do ensino médio); depende das superfícies (μ) e da **normal**.",
+      "**Frenagem só pelo atrito**: a desaceleração máxima é **a = μ·g**, e a distância de frenagem é **d = v² / (2·μ·g)**, **independentemente da massa**.",
+      "Exemplo: a 20 m/s, com rodas **travadas** (μc = 0,5): a = 5 m/s² e d = 400 / 10 = **40 m**. Com **ABS**, as rodas não travam e o carro aproveita o atrito **estático** (μe = 0,8): a = 8 m/s² e d = 400 / 16 = **25 m**, além de manter a **dirigibilidade**."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: o atrito é o vilão?",
+     "text": "Sem atrito o carro **não anda**: o pneu empurra o chão para trás e o atrito estático do chão empurra o carro **para a frente**. Também é o atrito que faz o carro **frear** e **fazer a curva**."
+    },
+    {
+     "t": "h2",
+     "text": "4. Sistemas de blocos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Blocos em contato ou ligados por fio**, puxados por F numa superfície sem atrito: a aceleração é a do conjunto, **a = F / (m1 + m2)**; a força entre eles (ou a tração) é a que acelera **só o bloco de trás**.",
+      "Exemplo do **reboque**: uma viatura (1.500 kg) reboca um carro (1.000 kg) com um cabo, e a força resultante sobre o conjunto é de **2.500 N**. Aceleração: 2.500 / 2.500 = **1 m/s²**; tração no cabo: 1.000 × 1 = **1.000 N**.",
+      "**Máquina de Atwood** (dois corpos pendurados numa polia ideal): **a = (m1 - m2)·g / (m1 + m2)**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Elevador e plano inclinado"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Elevador",
+      "Normal (o que a balança marca)"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Parado ou em **velocidade constante**",
+       "**N = m·g** (igual ao peso)"
+      ],
+      [
+       "**Subindo acelerado** ou **descendo freando** (a para cima)",
+       "**N = m·(g + a)**: peso aparente **maior**"
+      ],
+      [
+       "**Descendo acelerado** ou **subindo freando** (a para baixo)",
+       "**N = m·(g - a)**: peso aparente **menor**"
+      ],
+      [
+       "**Queda livre** (cabo rompido)",
+       "**N = 0**: “ausência de peso”"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Exemplo: pessoa de 70 kg num elevador que **sobe acelerando** a 2 m/s²: N = 70 × 12 = **840 N**.",
+      "**Plano inclinado** de ângulo θ: o peso se decompõe em **P·sen θ** (ao longo do plano, puxando para baixo) e **P·cos θ** (perpendicular, equilibrado pela **normal**: N = P·cos θ).",
+      "Sem atrito: **a = g·sen θ**, independentemente da massa. A 30°: a = 10 × 0,5 = **5 m/s²**.",
+      "Com atrito cinético, descendo: **a = g·(sen θ - μ·cos θ)**. O corpo fica parado se **tg θ ≤ μe**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Converta as unidades **antes** da conta (km/h ÷ 3,6; gramas em kg; cm em m) e escreva a fórmula; só então olhe as alternativas.",
+      "Confira a **ordem de grandeza** do resultado: um carro não freia em 2 m a 100 km/h, nem um passageiro de 70 kg pesa 70 N.",
+      "Nos itens conceituais, procure a palavra que estraga a alternativa: “sempre”, “nunca”, “depende da massa”, “se anulam”.",
+      "Sem desconto por erro: elimine as alternativas absurdas e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Inércia** explica o cinto e o air bag; MRU tem resultante **nula**.",
+      "**Ação e reação**: corpos diferentes, mesma intensidade, não se anulam; normal **não** é reação do peso.",
+      "**Atrito**: μe maior que μc; não depende da área; frenagem **d = v²/(2μg)**, sem massa; ABS usa o atrito **estático**.",
+      "**Blocos**: a = F / soma das massas; a tração acelera só o que está atrás.",
+      "**Elevador**: subindo acelerado, N = m(g + a); queda livre, N = 0.",
+      "**Plano inclinado**: a = g·sen θ sem atrito."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Pelo princípio da inércia, um corpo em movimento retilíneo uniforme está sujeito a uma força resultante nula.",
+    "comment": "**Certo.** 1ª lei de Newton.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Para manter um veículo em movimento retilíneo uniforme, é necessária uma força resultante constante no sentido do movimento.",
+    "comment": "**Errado.** Em MRU a resultante é nula; basta equilibrar as forças contrárias.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A massa de um corpo não depende do local em que ele se encontra, mas o seu peso depende da aceleração da gravidade local.",
+    "comment": "**Certo.** P = m·g.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A força normal que uma mesa exerce sobre um livro apoiado é a reação ao peso do livro.",
+    "comment": "**Errado.** A reação do peso é a força que o livro exerce sobre a Terra.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "As forças de ação e reação atuam em corpos diferentes e, por isso, não se anulam.",
+    "comment": "**Certo.** 3ª lei de Newton.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "No modelo usual, a força de atrito cinético entre duas superfícies aumenta com a área de contato entre elas.",
+    "comment": "**Errado.** Depende de μ e da normal, não da área.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Em geral, o coeficiente de atrito estático é maior que o cinético, razão pela qual é mais difícil iniciar o deslizamento de um corpo do que mantê-lo.",
+    "comment": "**Certo.** μe > μc.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Uma mola de constante elástica 200 N/m, deformada em 10 cm, exerce força de 2.000 N.",
+    "comment": "**Errado.** F = k·x = 200 × 0,1 = 20 N.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Em um plano inclinado sem atrito, a aceleração de um corpo que desliza é g·sen θ, qualquer que seja a sua massa.",
+    "comment": "**Certo.** a = g·sen θ.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O newton equivale a kg·m/s.",
+    "comment": "**Errado.** N = kg·m/s².",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "A",
+    "text": "Uma força resultante de 600 N atua sobre um veículo de 1.200 kg. A aceleração do veículo é de",
+    "options": [
+     "0,5 m/s².",
+     "2 m/s².",
+     "720 m/s².",
+     "5 m/s².",
+     "0,05 m/s²."
+    ],
+    "comment": "**Gabarito: A.** a = F/m = 600 / 1.200 = 0,5 m/s². A alternativa B inverte a razão.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "C",
+    "text": "Em uma colisão entre um caminhão e um carro, a força que o caminhão exerce sobre o carro, em comparação com a que o carro exerce sobre o caminhão, é",
+    "options": [
+     "maior, porque o caminhão tem maior massa.",
+     "menor, porque o carro é mais rápido.",
+     "de mesma intensidade e sentido oposto, aplicada em outro corpo.",
+     "nula, porque as duas forças se anulam.",
+     "de mesma intensidade e mesmo sentido."
+    ],
+    "comment": "**Gabarito: C.** 3ª lei: ação e reação têm mesma intensidade, mesma direção e sentidos opostos, em corpos diferentes; por isso não se anulam.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "D",
+    "text": "Um bloco de 5 kg é puxado sobre uma superfície horizontal por uma força horizontal de 30 N. O coeficiente de atrito cinético é 0,2. A aceleração do bloco é de",
+    "options": [
+     "6 m/s².",
+     "2 m/s².",
+     "8 m/s².",
+     "4 m/s².",
+     "10 m/s²."
+    ],
+    "comment": "**Gabarito: D.** Atrito: 0,2 × 50 = 10 N. Resultante: 30 - 10 = 20 N. a = 20 / 5 = 4 m/s². A alternativa A ignora o atrito.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "Um carro a 30 m/s freia com as rodas travadas em pista com coeficiente de atrito cinético de 0,6. A distância de frenagem é de",
+    "options": [
+     "150 m.",
+     "75 m.",
+     "45 m.",
+     "25 m.",
+     "90 m."
+    ],
+    "comment": "**Gabarito: B.** a = μg = 6 m/s²; d = 900 / 12 = 75 m.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "E",
+    "text": "Uma pessoa de 60 kg está sobre uma balança dentro de um elevador que desce com aceleração de 2 m/s². A balança indica",
+    "options": [
+     "600 N.",
+     "720 N.",
+     "120 N.",
+     "60 N.",
+     "480 N."
+    ],
+    "comment": "**Gabarito: E.** Descendo acelerado: N = m(g - a) = 60 × 8 = 480 N. A alternativa B soma a aceleração (caso de subida acelerada).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "Um corpo de 2 kg está pendurado em equilíbrio em uma mola de constante elástica 400 N/m. A deformação da mola é de",
+    "options": [
+     "5 cm.",
+     "0,5 cm.",
+     "20 cm.",
+     "50 cm.",
+     "8 cm."
+    ],
+    "comment": "**Gabarito: A.** k·x = m·g → 400·x = 20 → x = 0,05 m = 5 cm.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "Dois blocos, de 4 kg e 6 kg, ligados por um fio ideal, são puxados sobre uma superfície sem atrito por uma força de 50 N aplicada ao bloco de 6 kg. A tração no fio é de",
+    "options": [
+     "50 N.",
+     "30 N.",
+     "20 N.",
+     "25 N.",
+     "10 N."
+    ],
+    "comment": "**Gabarito: C.** a = 50 / 10 = 5 m/s². O fio acelera só o bloco de 4 kg: T = 4 × 5 = 20 N. A alternativa B é a força sobre o bloco de 6 kg.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "D",
+    "text": "Um bloco de 4 kg desliza, sem atrito, por um plano inclinado de 30° com a horizontal. Sua aceleração é de",
+    "options": [
+     "10 m/s².",
+     "8,7 m/s².",
+     "2,5 m/s².",
+     "5 m/s².",
+     "4 m/s²."
+    ],
+    "comment": "**Gabarito: D.** a = g·sen 30° = 10 × 0,5 = 5 m/s², independentemente da massa. A alternativa B usa o cosseno.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "E",
+    "text": "Quando um ônibus arranca bruscamente, os passageiros em pé são projetados para trás. Esse fenômeno é explicado",
+    "options": [
+     "pela 3ª lei de Newton.",
+     "pela força centrífuga.",
+     "pela lei da gravitação universal.",
+     "pela conservação da energia.",
+     "pela 1ª lei de Newton (princípio da inércia)."
+    ],
+    "comment": "**Gabarito: E.** Os passageiros tendem a manter o estado de repouso enquanto o ônibus acelera: inércia.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "B",
+    "text": "Em uma máquina de Atwood ideal, estão pendurados corpos de 3 kg e 2 kg. A aceleração do sistema é de",
+    "options": [
+     "10 m/s².",
+     "2 m/s².",
+     "5 m/s².",
+     "1 m/s².",
+     "4 m/s²."
+    ],
+    "comment": "**Gabarito: B.** a = (m1 - m2)·g / (m1 + m2) = 1 × 10 / 5 = 2 m/s².",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Dinâmica do ensino médio: leis de Newton, atrito, força elástica e aplicações; g = 10 m/s².",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

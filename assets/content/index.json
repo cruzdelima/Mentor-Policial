@@ -1,5 +1,5 @@
 {
- "version": "2026.12.4",
+ "version": "2026.12.5",
  "materials": [
   {
    "id": "lp-ortografia-02",
@@ -4629,6 +4629,194 @@
    "status": "Em revisão pelo autor",
    "variants": [
     "neutro"
+   ]
+  },
+  {
+   "id": "fis-cinematica-02",
+   "folder": "fisica_cinematica_aprofundado",
+   "title": "Cinemática escalar e vetorial",
+   "subtitle": "Física · Mecânica",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-01"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-cinematica-01",
+   "folder": "fisica_cinematica",
+   "title": "Cinemática escalar e vetorial",
+   "subtitle": "Física · Mecânica",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-01"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-circular-02",
+   "folder": "fisica_circular_aprofundado",
+   "title": "Movimento circular",
+   "subtitle": "Física · Mecânica",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-02"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "fis-circular-01",
+   "folder": "fisica_circular",
+   "title": "Movimento circular",
+   "subtitle": "Física · Mecânica",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-02"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "fis-newton-02",
+   "folder": "fisica_newton_aprofundado",
+   "title": "Leis de Newton e aplicações",
+   "subtitle": "Física · Mecânica",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-03"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-newton-01",
+   "folder": "fisica_newton",
+   "title": "Leis de Newton e aplicações",
+   "subtitle": "Física · Mecânica",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-03"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-energia-02",
+   "folder": "fisica_energia_aprofundado",
+   "title": "Trabalho, potência e energia",
+   "subtitle": "Física · Mecânica",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-04"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-energia-01",
+   "folder": "fisica_energia",
+   "title": "Trabalho, potência e energia",
+   "subtitle": "Física · Mecânica",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-04"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-momento-02",
+   "folder": "fisica_momento_aprofundado",
+   "title": "Quantidade de movimento, impulso e colisões",
+   "subtitle": "Física · Mecânica",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-05"
+   ],
+   "kind": "aprofundado",
+   "minutes": 95,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-momento-01",
+   "folder": "fisica_momento",
+   "title": "Quantidade de movimento, impulso e colisões",
+   "subtitle": "Física · Mecânica",
+   "subjectId": "FIS",
+   "topicIds": [
+    "FIS-05"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
    ]
   }
  ]

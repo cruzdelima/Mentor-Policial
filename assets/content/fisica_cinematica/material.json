@@ -1,0 +1,258 @@
+{
+ "id": "fis-cinematica-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "FIS-01"
+ ],
+ "kind": "resumo",
+ "title": "Cinemática escalar e vetorial",
+ "subtitle": "Física · Mecânica",
+ "minutes": 30,
+ "pdf": "fisica_cinematica.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Contas de **perseguição**, **frenagem** e **distância de parada**, leitura de **gráficos** e **queda livre**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Fórmula ou regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "**Conversão**",
+       "km/h **÷ 3,6** = m/s (72 km/h = 20 m/s; 108 km/h = 30 m/s)"
+      ],
+      [
+       "**Velocidade média**",
+       "**Δs / Δt**; trechos de mesma distância: 2·v1·v2 / (v1 + v2)"
+      ],
+      [
+       "**MU**",
+       "**s = s0 + v·t**; perseguição: velocidade **relativa**"
+      ],
+      [
+       "**MUV**",
+       "**v = v0 + a·t**; **s = s0 + v0·t + a·t²/2**"
+      ],
+      [
+       "**Torricelli**",
+       "**v² = v0² + 2·a·Δs**"
+      ],
+      [
+       "**Frenagem**",
+       "**d = v0² / (2a)**: dobrou a velocidade, **quadruplica** a distância"
+      ],
+      [
+       "**Distância de parada**",
+       "**v·tr** (reação, MU) **+ v² / (2a)** (frenagem)"
+      ],
+      [
+       "**Gráfico v x t**",
+       "Inclinação = **aceleração**; área = **deslocamento**"
+      ],
+      [
+       "**Queda livre**",
+       "**v = g·t**; **h = g·t²/2**; não depende da massa"
+      ],
+      [
+       "**Lançamento vertical**",
+       "Subida **v0/g**; altura **v0²/(2g)**; no topo v = 0 e a = g"
+      ],
+      [
+       "**Vetores**",
+       "Módulo, direção e sentido; perpendiculares: **Pitágoras**"
+      ],
+      [
+       "**Lançamentos**",
+       "Horizontal em **MU**; vertical em queda; alcance máximo a **45°**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "km/h **÷ 3,6**.",
+      "Média de trechos iguais: **não** é aritmética.",
+      "Perseguição: velocidade **relativa**.",
+      "Frenagem: **v²**.",
+      "Parada = **reação + frenagem**.",
+      "Área do v x t: **Δs**.",
+      "Queda: **não** depende da massa.",
+      "Tempo de queda: **só a altura**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CINEMÁTICA",
+  "rootSub": "Física · Mecânica",
+  "left": [
+   {
+    "label": "Conceitos",
+    "items": [
+     "Referencial",
+     "Deslocamento",
+     "km/h ÷ 3,6"
+    ]
+   },
+   {
+    "label": "MU",
+    "items": [
+     "s = s0 + vt",
+     "Aceleração nula",
+     "Velocidade relativa"
+    ]
+   },
+   {
+    "label": "MUV",
+    "items": [
+     "v = v0 + at",
+     "Torricelli",
+     "vm = (v0 + v)/2"
+    ]
+   },
+   {
+    "label": "Frenagem",
+    "items": [
+     "d = v²/2a",
+     "Dobra v: 4x d",
+     "Reação em MU"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Gráficos",
+    "items": [
+     "s x t: velocidade",
+     "v x t: área = Δs",
+     "a x t: área = Δv"
+    ]
+   },
+   {
+    "label": "Queda livre",
+    "items": [
+     "g = 10 m/s²",
+     "h = 5t²",
+     "Independe da massa"
+    ]
+   },
+   {
+    "label": "Vetores",
+    "items": [
+     "Módulo e direção",
+     "Sentido",
+     "Pitágoras"
+    ]
+   },
+   {
+    "label": "Lançamentos",
+    "items": [
+     "Horizontal: MU",
+     "Vertical: queda",
+     "Alcance máx.: 45°"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A velocidade de 72 km/h corresponde a 20 m/s.",
+    "comment": "**Certo.** 72 / 3,6 = 20."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No movimento uniforme, a aceleração é constante e diferente de zero.",
+    "comment": "**Errado.** No MU a aceleração é nula."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Um carro a 20 m/s, freando com desaceleração constante de 5 m/s², para em 40 m.",
+    "comment": "**Certo.** d = 400 / 10 = 40 m."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "No gráfico v x t, a inclinação da reta representa o deslocamento.",
+    "comment": "**Errado.** A inclinação é a aceleração; a área é o deslocamento."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "No ponto mais alto de um lançamento vertical, a velocidade é nula e a aceleração é igual à da gravidade.",
+    "comment": "**Certo.** No topo, v = 0 e a = g."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Duas viaturas a 25 m/s e 15 m/s, em sentidos opostos na mesma pista, aproximam-se uma da outra a 10 m/s.",
+    "comment": "**Errado.** Sentidos opostos: as velocidades se somam (40 m/s)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na frenagem com desaceleração constante, a velocidade média é a média aritmética entre as velocidades inicial e final.",
+    "comment": "**Certo.** No MUV, vm = (v0 + v) / 2."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Um corpo em queda livre, partindo do repouso, percorre 20 m no primeiro segundo.",
+    "comment": "**Errado.** h = 5 × 1² = 5 m."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "No lançamento horizontal, o tempo de queda depende apenas da altura de lançamento.",
+    "comment": "**Certo.** A vertical é queda livre."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Dois deslocamentos perpendiculares de 3 km e 4 km resultam em deslocamento de 7 km.",
+    "comment": "**Errado.** Pitágoras: 5 km."
+   }
+  ]
+ },
+ "sources": [
+  "Cinemática do ensino médio; g = 10 m/s².",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

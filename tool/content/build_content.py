@@ -153,6 +153,12 @@ MODULES = [
     'tran_processo_aprof', 'tran_processo_resumo',
     'tran_crimes_aprof', 'tran_crimes_resumo',
     'tran_resolucoes_aprof', 'tran_resolucoes_resumo',
+    # Física (PRF; FIS-01, 03, 04 e 05 também no CFO CBMPE).
+    'fis_cinematica_aprof', 'fis_cinematica_resumo',
+    'fis_circular_aprof', 'fis_circular_resumo',
+    'fis_newton_aprof', 'fis_newton_resumo',
+    'fis_energia_aprof', 'fis_energia_resumo',
+    'fis_momento_aprof', 'fis_momento_resumo',
 ]
 
 PROJ = sys.argv[1] if len(sys.argv) > 1 else os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -695,7 +701,7 @@ def check(C):
 
 
 if __name__ == '__main__':
-    index = {'version': '2026.12.4', 'materials': []}
+    index = {'version': '2026.12.5', 'materials': []}
     for name in MODULES:
         C = importlib.import_module(name)
         m = C.MATERIAL

@@ -1,0 +1,302 @@
+{
+ "id": "fis-energia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "FIS-04"
+ ],
+ "kind": "resumo",
+ "title": "Trabalho, potência e energia",
+ "subtitle": "Física · Mecânica",
+ "minutes": 25,
+ "pdf": "fisica_energia.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Ec com v²**, **frenagem por energia**, **potência na subida** e **conservação**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Física, o AOCP cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Fórmula ou regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Trabalho**",
+       "**W = F·d·cos θ** (J, escalar); perpendicular: **zero**; atrito: **negativo**"
+      ],
+      [
+       "**Trabalho do peso**",
+       "**±m·g·h**, independe da trajetória (conservativo)"
+      ],
+      [
+       "**Potência**",
+       "**P = W/Δt = F·v** (W); 1 cv ≈ 735 W; **1 kWh = 3,6 × 10⁶ J**"
+      ],
+      [
+       "**Rendimento**",
+       "**η = P útil / P total**, sempre menor que 100%"
+      ],
+      [
+       "**Energia cinética**",
+       "**Ec = m·v²/2**: dobra v, **quadruplica** Ec"
+      ],
+      [
+       "**TEC**",
+       "**W total = ΔEc** (frenagem: F·d = Ec)"
+      ],
+      [
+       "**Potencial**",
+       "Gravitacional **m·g·h**; elástica **k·x²/2**"
+      ],
+      [
+       "**Conservação**",
+       "Sem atrito, **Ec + Ep constante**; **v = √(2gh)**, sem massa"
+      ],
+      [
+       "**Batida x queda**",
+       "72 km/h equivale a queda de **20 m**; 144 km/h, de **80 m**"
+      ],
+      [
+       "**Atrito**",
+       "W at = ΔEm: energia mecânica vira **calor**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Trabalho é **escalar**.",
+      "Normal no plano: **W = 0**.",
+      "Peso: **não** depende do caminho.",
+      "**P = F·v**.",
+      "kWh é **energia**.",
+      "Ec: **v²**.",
+      "**v = √(2gh)**.",
+      "72 km/h = queda de **20 m**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ENERGIA",
+  "rootSub": "Física · Mecânica",
+  "left": [
+   {
+    "label": "Trabalho",
+    "items": [
+     "W = F·d·cosseno",
+     "Escalar, em J",
+     "Perpendicular: zero"
+    ]
+   },
+   {
+    "label": "Forças",
+    "items": [
+     "Peso: conservativa",
+     "Atrito: dissipativa",
+     "Área do gráfico"
+    ]
+   },
+   {
+    "label": "Potência",
+    "items": [
+     "P = W/Δt",
+     "P = F·v",
+     "kWh = 3,6 MJ"
+    ]
+   },
+   {
+    "label": "Rendimento",
+    "items": [
+     "Útil / total",
+     "Menor que 100%",
+     "Perdas em calor"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Cinética",
+    "items": [
+     "m·v²/2",
+     "Dobra v: 4x",
+     "W total = ΔEc"
+    ]
+   },
+   {
+    "label": "Potencial",
+    "items": [
+     "m·g·h",
+     "k·x²/2",
+     "Nível de referência"
+    ]
+   },
+   {
+    "label": "Conservação",
+    "items": [
+     "Ec + Ep constante",
+     "v = √(2gh)",
+     "Sem massa"
+    ]
+   },
+   {
+    "label": "Rodovia",
+    "items": [
+     "Freio vira calor",
+     "72 km/h: 20 m",
+     "Freio motor"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A força centrípeta não realiza trabalho sobre um corpo em movimento circular uniforme.",
+    "comment": "**Certo.** É perpendicular ao deslocamento.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O quilowatt-hora é unidade de potência.",
+    "comment": "**Errado.** É unidade de energia.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Um corpo de 2 kg a 10 m/s tem energia cinética de 100 J.",
+    "comment": "**Certo.** 2 × 100 / 2 = 100 J.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Triplicando a velocidade de um carro, sua energia cinética triplica.",
+    "comment": "**Errado.** Fica 9 vezes maior.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Um motor de 10 kW realiza trabalho de 600 kJ em 1 minuto.",
+    "comment": "**Certo.** 10.000 × 60 = 600.000 J.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "Uma força de 100 N desloca um corpo por 5 m, na mesma direção e sentido. O trabalho realizado é de",
+    "options": [
+     "20 J.",
+     "500 J.",
+     "105 J.",
+     "50 J.",
+     "0 J."
+    ],
+    "comment": "**Gabarito: B.** W = F·d = 100 × 5 = 500 J.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "Um corpo de 2 kg move-se a 3 m/s. Sua energia cinética é de",
+    "options": [
+     "6 J.",
+     "3 J.",
+     "18 J.",
+     "9 J.",
+     "12 J."
+    ],
+    "comment": "**Gabarito: D.** Ec = 2 × 9 / 2 = 9 J. A alternativa C esquece a divisão por 2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "Um corpo de 10 kg é elevado a 3 m de altura. Sua energia potencial gravitacional aumenta",
+    "options": [
+     "300 J.",
+     "30 J.",
+     "3 J.",
+     "3.000 J.",
+     "13 J."
+    ],
+    "comment": "**Gabarito: A.** Ep = m·g·h = 10 × 10 × 3 = 300 J.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "Uma máquina realiza trabalho de 600 J em 2 minutos. Sua potência média é de",
+    "options": [
+     "300 W.",
+     "1.200 W.",
+     "10 W.",
+     "50 W.",
+     "5 W."
+    ],
+    "comment": "**Gabarito: E.** P = 600 / 120 s = 5 W. A alternativa A usa o tempo em minutos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "Se a velocidade de um carro triplicar, sua energia cinética ficará multiplicada por",
+    "options": [
+     "3.",
+     "6.",
+     "9.",
+     "1,5.",
+     "27."
+    ],
+    "comment": "**Gabarito: C.** Ec é proporcional a v²: 3² = 9.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Trabalho, potência e energia no ensino médio; g = 10 m/s².",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

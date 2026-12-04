@@ -1,0 +1,370 @@
+{
+ "id": "fis-circular-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "FIS-02"
+ ],
+ "kind": "aprofundado",
+ "title": "Movimento circular",
+ "subtitle": "Física · Mecânica",
+ "minutes": 90,
+ "pdf": "fisica_circular_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Para a PRF, o movimento circular é a **física da curva**: até que velocidade o carro faz a curva sem derrapar, por que a pista molhada é perigosa, por que a curva tem inclinação. Grave **v = ω·R**, **acp = v²/R** e **v máx = √(μ·g·R)**, e lembre que a massa do veículo **não** entra nessa conta."
+    },
+    {
+     "t": "h2",
+     "text": "1. Grandezas angulares"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Grandeza",
+      "Definição",
+      "Unidade"
+     ],
+     "widths": [
+      0.26,
+      0.5,
+      0.24
+     ],
+     "rows": [
+      [
+       "**Período (T)**",
+       "Tempo de **uma volta** completa",
+       "segundo (s)"
+      ],
+      [
+       "**Frequência (f)**",
+       "Número de voltas por unidade de tempo; **f = 1/T**",
+       "hertz (Hz) = 1/s; rpm"
+      ],
+      [
+       "**Velocidade angular (ω)**",
+       "Ângulo varrido por unidade de tempo; **ω = 2π/T = 2π·f**",
+       "rad/s"
+      ],
+      [
+       "**Velocidade linear (v)**",
+       "**v = ω·R**, tangente à trajetória",
+       "m/s"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Para passar de **rpm** para **Hz**, divida por **60**: 120 rpm = 2 Hz; 3.000 rpm = 50 Hz.",
+      "Período e frequência são **inversamente** proporcionais: se a frequência dobra, o período cai à metade.",
+      "Uma volta completa vale **2π rad** (360°)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. MCU e MCUV"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Movimento circular uniforme (MCU)",
+     "text": "O **módulo** da velocidade é constante, mas a **direção** do vetor velocidade muda a cada instante. Por isso existe aceleração: a **aceleração centrípeta**, dirigida **para o centro**, de módulo **acp = v²/R = ω²·R**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "No MCU, a aceleração **tangencial** é nula; a centrípeta **não**.",
+      "No **MCUV** (circular com velocidade escalar variando, como um carro acelerando na curva), há **duas** componentes: a **tangencial** (muda o módulo da velocidade) e a **centrípeta** (muda a direção). A aceleração total é a soma vetorial das duas.",
+      "Mantido o raio, **dobrar a velocidade quadruplica** a aceleração centrípeta (e a força necessária para fazer a curva).",
+      "Exemplo: a 20 m/s numa curva de raio 100 m, acp = 400/100 = **4 m/s²**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Transmissão de movimento"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ligação",
+      "O que é igual",
+      "Relação"
+     ],
+     "widths": [
+      0.34,
+      0.3,
+      0.36
+     ],
+     "rows": [
+      [
+       "**Correia** ou **corrente**, ou engrenagens **em contato**",
+       "**Velocidade linear (v)** na periferia",
+       "**f1·R1 = f2·R2**: a menor gira mais rápido"
+      ],
+      [
+       "**Mesmo eixo** (coaxiais)",
+       "**Velocidade angular (ω)** e frequência",
+       "**v1/R1 = v2/R2**: a periferia da maior anda mais rápido"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Exemplo: engrenagem A, de raio 10 cm, a 300 rpm, aciona a engrenagem B, de raio 30 cm. fB = 300 × 10 / 30 = **100 rpm**.",
+      "Na bicicleta: a coroa (pedal) e a catraca (roda traseira) são ligadas pela **corrente** (mesma v); a catraca e a roda traseira estão no **mesmo eixo** (mesma ω)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Rodas e pneus"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Na roda que **rola sem deslizar**, a velocidade do carro é **v = ω·R** da roda.",
+      "O ponto do pneu **em contato com o solo** tem velocidade instantânea **nula** em relação ao chão; o **centro** tem velocidade **v**; o ponto **mais alto** tem **2v**.",
+      "Exemplo: pneu de raio 0,3 m com o carro a 108 km/h (30 m/s): ω = 30 / 0,3 = **100 rad/s**; o topo do pneu anda a **60 m/s** em relação ao solo.",
+      "Pneu com raio **menor** que o original (calibragem baixa ou troca de medida) faz o **velocímetro** marcar velocidade **maior** que a real, e vice-versa."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Dinâmica das curvas"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Força centrípeta",
+     "text": "Não é uma força nova: é o **nome da resultante** que aponta para o centro e mantém o corpo na curva, **Fcp = m·v²/R**. Na curva plana, quem a fornece é o **atrito lateral** entre pneus e pista; sem atrito suficiente, o carro **sai pela tangente**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situação",
+      "Equação",
+      "Conclusão"
+     ],
+     "widths": [
+      0.26,
+      0.3,
+      0.44
+     ],
+     "rows": [
+      [
+       "**Curva plana com atrito**",
+       "**μ·m·g = m·v²/R**",
+       "**v máx = √(μ·g·R)**, **independe da massa**"
+      ],
+      [
+       "**Curva com superelevação**, sem atrito",
+       "**tg θ = v²/(R·g)**",
+       "A componente horizontal da **normal** fornece a força centrípeta"
+      ],
+      [
+       "**Topo de lombada** (convexa)",
+       "**N = m·g - m·v²/R**",
+       "Normal **menor** que o peso; perde contato se **v = √(g·R)**"
+      ],
+      [
+       "**Fundo de depressão** (côncava)",
+       "**N = m·g + m·v²/R**",
+       "Normal **maior** que o peso (sensação de “peso” maior)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Exemplo: curva plana de raio **100 m**, μ = **0,4**: v máx = √(0,4 × 10 × 100) = √400 = **20 m/s = 72 km/h**. Um caminhão e uma moto, com os mesmos pneus e pista, teriam o **mesmo** limite.",
+      "**Pista molhada**: se μ cai para **um quarto** (0,1), a velocidade máxima cai à **metade** (10 m/s), porque v máx depende de **√μ**.",
+      "**Lombada** de raio 40 m: o carro perde contato no topo a partir de √(10 × 40) = **20 m/s (72 km/h)**.",
+      "A **superelevação** permite fazer a curva com **menos dependência do atrito**; por isso rodovias têm a pista inclinada para dentro da curva."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: força centrífuga",
+     "text": "A banca diz que o passageiro é “empurrado para fora” por uma força centrífuga. Para quem observa da estrada, **não há** força para fora: o corpo do passageiro tende a seguir **em linha reta** (inércia) enquanto o carro faz a curva."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**f = 1/T**; rpm ÷ 60 = Hz; **ω = 2πf**; **v = ωR**.",
+      "MCU tem aceleração (**centrípeta**); só o módulo da velocidade é constante.",
+      "**Correia**: mesma v. **Eixo**: mesma ω.",
+      "Pneu: contato com o solo v = 0; topo 2v.",
+      "**Curva plana**: v máx = √(μgR), sem massa; μ caiu a 1/4, v cai à metade.",
+      "**Lombada**: N menor que o peso; **depressão**: N maior."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No movimento circular uniforme, o módulo da velocidade é constante, mas a aceleração do corpo não é nula.",
+    "comment": "**Certo.** Há aceleração centrípeta, que muda a direção da velocidade.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No movimento circular uniforme, o vetor velocidade é constante.",
+    "comment": "**Errado.** Sua direção muda a cada instante.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A frequência de 120 rpm corresponde a 2 Hz.",
+    "comment": "**Certo.** 120 / 60 = 2 Hz.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O período e a frequência de um movimento circular são diretamente proporcionais.",
+    "comment": "**Errado.** f = 1/T: são inversamente proporcionais.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Em polias ligadas por uma correia que não desliza, os pontos da periferia das duas polias têm a mesma velocidade linear.",
+    "comment": "**Certo.** A correia transmite a mesma v.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Em duas polias fixadas no mesmo eixo, os pontos da periferia têm a mesma velocidade linear, qualquer que seja o raio de cada uma.",
+    "comment": "**Errado.** No mesmo eixo, a velocidade angular é igual; v = ωR depende do raio.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A aceleração centrípeta tem módulo v²/R e aponta para o centro da trajetória.",
+    "comment": "**Certo.** Definição.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Mantido o raio da curva, dobrar a velocidade dobra a aceleração centrípeta.",
+    "comment": "**Errado.** acp = v²/R: quadruplica.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Na roda que rola sem deslizar, o ponto do pneu em contato com o solo tem velocidade instantânea nula em relação ao solo.",
+    "comment": "**Certo.** Rolamento sem deslizamento.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A força centrípeta é uma força adicional que se soma ao peso, à normal e ao atrito que atuam sobre o veículo na curva.",
+    "comment": "**Errado.** É o nome da resultante dirigida ao centro, fornecida por essas forças.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Uma viatura faz uma curva plana de raio 100 m, em pista com coeficiente de atrito lateral de 0,4. A maior velocidade com que pode fazê-la sem derrapar é de 72 km/h.",
+    "comment": "**Certo.** v = √(0,4 × 10 × 100) = 20 m/s = 72 km/h.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Na mesma curva e nas mesmas condições de pneu e pista, um caminhão, por ter massa maior, teria velocidade máxima menor que a da viatura.",
+    "comment": "**Errado.** v máx = √(μgR) não depende da massa.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Se, com a pista molhada, o coeficiente de atrito na curva cair para um quarto do valor original, a velocidade máxima segura cairá à metade.",
+    "comment": "**Certo.** v máx é proporcional a √μ: √(1/4) = 1/2.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Um carro que percorre a curva de raio 100 m a 20 m/s tem aceleração centrípeta de 2 m/s².",
+    "comment": "**Errado.** acp = 400 / 100 = 4 m/s².",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Um carro trafega a 108 km/h com pneus de raio 0,3 m, sem deslizamento. A velocidade angular das rodas é de 100 rad/s.",
+    "comment": "**Certo.** ω = v / R = 30 / 0,3 = 100 rad/s.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Na situação do item anterior, o ponto mais alto do pneu tem velocidade de 30 m/s em relação ao solo.",
+    "comment": "**Errado.** O topo tem 2v = 60 m/s.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Um carro passa pelo topo de uma lombada de raio de curvatura 40 m. A partir de 72 km/h, ele perde contato com a pista nesse ponto.",
+    "comment": "**Certo.** Perde contato quando N = 0: v = √(gR) = √400 = 20 m/s = 72 km/h.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "No topo de uma elevação convexa da pista, a força normal que o solo exerce sobre o carro é maior que o peso do carro.",
+    "comment": "**Errado.** N = mg - mv²/R: é menor.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Em uma curva com superelevação, a componente horizontal da força normal pode fornecer a força centrípeta mesmo sem atrito.",
+    "comment": "**Certo.** tg θ = v²/(Rg).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Uma engrenagem de raio 10 cm, girando a 300 rpm, aciona outra, em contato, de raio 30 cm. A segunda gira a 900 rpm.",
+    "comment": "**Errado.** fA·RA = fB·RB → fB = 300 × 10 / 30 = 100 rpm.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Movimento circular e dinâmica do movimento curvilíneo no ensino médio; g = 10 m/s².",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

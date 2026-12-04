@@ -1,0 +1,302 @@
+{
+ "id": "fis-momento-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "FIS-05"
+ ],
+ "kind": "resumo",
+ "title": "Quantidade de movimento, impulso e colisões",
+ "subtitle": "Física · Mecânica",
+ "minutes": 25,
+ "pdf": "fisica_momento.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Conservação de Q** em colisões, **teorema do impulso** (air bag) e **tipos de colisão**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Física, o AOCP cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Fórmula ou regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Quantidade de movimento**",
+       "**Q = m·v**, vetorial, kg·m/s"
+      ],
+      [
+       "**Impulso**",
+       "**I = F·Δt**, N·s; área do gráfico **F x t**"
+      ],
+      [
+       "**Teorema do impulso**",
+       "**I = ΔQ**: F·Δt = m·Δv"
+      ],
+      [
+       "**Cinto e air bag**",
+       "Mesmo ΔQ, **mais tempo**, **menos força** média"
+      ],
+      [
+       "**Conservação**",
+       "Sistema isolado: **Q antes = Q depois**"
+      ],
+      [
+       "**Recuo**",
+       "m projétil·v projétil = m arma·v arma"
+      ],
+      [
+       "**Restituição**",
+       "**e = afastamento / aproximação**"
+      ],
+      [
+       "**Elástica (e = 1)**",
+       "Conserva Q e **Ec**; massas iguais **trocam** de velocidade"
+      ],
+      [
+       "**Parcialmente elástica**",
+       "Conserva Q; perde parte da Ec"
+      ],
+      [
+       "**Perfeitamente inelástica (e = 0)**",
+       "Conserva Q; corpos **juntos**; maior perda de Ec"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Q é **vetorial**.",
+      "Impulso em **N·s**.",
+      "**I = ΔQ**.",
+      "Air bag: **mais tempo**.",
+      "Q **sempre** se conserva.",
+      "Ec: só na **elástica**.",
+      "Inelástica: **juntos**.",
+      "Massas iguais: **trocam**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "IMPULSO E COLISÕES",
+  "rootSub": "Física · Mecânica",
+  "left": [
+   {
+    "label": "Quantidade",
+    "items": [
+     "Q = m·v",
+     "Vetorial",
+     "kg·m/s"
+    ]
+   },
+   {
+    "label": "Impulso",
+    "items": [
+     "I = F·Δt",
+     "N·s",
+     "Área de F x t"
+    ]
+   },
+   {
+    "label": "Teorema",
+    "items": [
+     "I = ΔQ",
+     "Mais tempo",
+     "Menos força"
+    ]
+   },
+   {
+    "label": "Conservação",
+    "items": [
+     "Sistema isolado",
+     "Recuo de arma",
+     "Explosão"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Elástica",
+    "items": [
+     "e = 1",
+     "Conserva Ec",
+     "Trocam velocidade"
+    ]
+   },
+   {
+    "label": "Parcial",
+    "items": [
+     "0 < e < 1",
+     "Conserva Q",
+     "Perde Ec"
+    ]
+   },
+   {
+    "label": "Inelástica",
+    "items": [
+     "e = 0",
+     "Seguem juntos",
+     "Maior perda"
+    ]
+   },
+   {
+    "label": "Perícia",
+    "items": [
+     "Q antes = Q depois",
+     "Marca de frenagem",
+     "Velocidade de impacto"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Um caminhão de 10 t a 2 m/s tem a mesma quantidade de movimento que um carro de 1.000 kg a 20 m/s.",
+    "comment": "**Certo.** Ambos: 20.000 kg·m/s.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Quantidade de movimento e energia cinética são grandezas vetoriais.",
+    "comment": "**Errado.** Só a quantidade de movimento é vetorial.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O impulso pode ser medido em N·s ou em kg·m/s.",
+    "comment": "**Certo.** Unidades equivalentes.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O cinto de segurança reduz a força sobre o passageiro porque diminui o tempo de parada.",
+    "comment": "**Errado.** Ele aumenta o tempo de parada.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na explosão de um corpo inicialmente em repouso, a quantidade de movimento total dos fragmentos é nula.",
+    "comment": "**Certo.** Conservação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "Uma bola de 0,2 kg move-se a 15 m/s. O módulo de sua quantidade de movimento é de",
+    "options": [
+     "3 kg·m/s.",
+     "30 kg·m/s.",
+     "1,5 kg·m/s.",
+     "75 kg·m/s.",
+     "22,5 kg·m/s."
+    ],
+    "comment": "**Gabarito: A.** Q = 0,2 × 15 = 3 kg·m/s. A alternativa E é a energia cinética, em joules.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "C",
+    "text": "No Sistema Internacional, o impulso é medido em",
+    "options": [
+     "J.",
+     "W.",
+     "N·s.",
+     "N/s.",
+     "kg·m/s²."
+    ],
+    "comment": "**Gabarito: C.** I = F·Δt: N·s (equivalente a kg·m/s). kg·m/s² é o newton.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "B",
+    "text": "Em uma colisão frontal e elástica entre duas bolas de mesma massa, uma delas em repouso,",
+    "options": [
+     "ambas ficam paradas.",
+     "as bolas trocam de velocidade.",
+     "as bolas seguem juntas.",
+     "a bola parada continua parada.",
+     "as duas seguem com metade da velocidade inicial."
+    ],
+    "comment": "**Gabarito: B.** Corpos de mesma massa em choque frontal elástico trocam de velocidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "D",
+    "text": "Um carro de 600 kg, a 10 m/s, colide com outro de 400 kg, parado, e os dois seguem juntos. A velocidade do conjunto é de",
+    "options": [
+     "10 m/s.",
+     "4 m/s.",
+     "5 m/s.",
+     "6 m/s.",
+     "15 m/s."
+    ],
+    "comment": "**Gabarito: D.** 6.000 = 1.000·v → v = 6 m/s.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "E",
+    "text": "O air bag aumenta a segurança do motorista porque reduz",
+    "options": [
+     "a variação da quantidade de movimento.",
+     "a quantidade de movimento inicial.",
+     "a massa do motorista.",
+     "a velocidade antes da colisão.",
+     "a força média sobre o motorista."
+    ],
+    "comment": "**Gabarito: E.** O ΔQ é o mesmo; o air bag aumenta o tempo de parada e reduz a força média.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Quantidade de movimento e colisões no ensino médio.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

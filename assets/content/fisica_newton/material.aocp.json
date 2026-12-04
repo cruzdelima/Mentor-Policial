@@ -1,0 +1,306 @@
+{
+ "id": "fis-newton-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "FIS-03"
+ ],
+ "kind": "resumo",
+ "title": "Leis de Newton e aplicações",
+ "subtitle": "Física · Mecânica",
+ "minutes": 30,
+ "pdf": "fisica_newton.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Inércia**, **ação e reação**, **atrito** na frenagem e contas com **F = m·a**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Física, o AOCP cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**1ª lei**",
+       "Resultante nula: **repouso ou MRU** (cinto, air bag)"
+      ],
+      [
+       "**2ª lei**",
+       "**FR = m·a**; N = kg·m/s²"
+      ],
+      [
+       "**3ª lei**",
+       "Mesma intensidade e direção, sentidos opostos, **corpos diferentes**: não se anulam"
+      ],
+      [
+       "**Peso x massa**",
+       "**P = m·g**; massa não muda com o lugar"
+      ],
+      [
+       "**Normal**",
+       "Perpendicular ao apoio; **não** é a reação do peso"
+      ],
+      [
+       "**Hooke**",
+       "**F = k·x**"
+      ],
+      [
+       "**Atrito**",
+       "Estático até **μe·N**; cinético **μc·N**; μe maior; **não** depende da área"
+      ],
+      [
+       "**Frenagem**",
+       "**a = μ·g**; **d = v²/(2μg)**; ABS usa o atrito **estático**"
+      ],
+      [
+       "**Blocos**",
+       "**a = F / (m1 + m2)**; tração acelera só o de trás"
+      ],
+      [
+       "**Elevador**",
+       "Sobe acelerando: **N = m(g + a)**; desce acelerando: **m(g - a)**; queda livre: **0**"
+      ],
+      [
+       "**Plano inclinado**",
+       "**a = g·sen θ** (sem atrito); **N = P·cos θ**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "MRU: resultante **nula**.",
+      "**F = m·a**.",
+      "Ação e reação: **corpos diferentes**.",
+      "Normal **não** é reação do peso.",
+      "μe **maior** que μc.",
+      "Frenagem: **sem massa**.",
+      "ABS: atrito **estático**.",
+      "Rampa: **g·sen θ**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEIS DE NEWTON",
+  "rootSub": "Física · Mecânica",
+  "left": [
+   {
+    "label": "1ª lei",
+    "items": [
+     "Inércia",
+     "Repouso ou MRU",
+     "Cinto e air bag"
+    ]
+   },
+   {
+    "label": "2ª lei",
+    "items": [
+     "F = m·a",
+     "Mesmo sentido",
+     "Newton = kg·m/s²"
+    ]
+   },
+   {
+    "label": "3ª lei",
+    "items": [
+     "Ação e reação",
+     "Corpos diferentes",
+     "Não se anulam"
+    ]
+   },
+   {
+    "label": "Forças",
+    "items": [
+     "Peso: mg",
+     "Normal ao apoio",
+     "Mola: kx"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Atrito",
+    "items": [
+     "μe maior que μc",
+     "Sem área",
+     "Pneu empurra o chão"
+    ]
+   },
+   {
+    "label": "Frenagem",
+    "items": [
+     "a = μg",
+     "d = v²/2μg",
+     "ABS: estático"
+    ]
+   },
+   {
+    "label": "Blocos",
+    "items": [
+     "a = F/(m1+m2)",
+     "Tração no cabo",
+     "Atwood"
+    ]
+   },
+   {
+    "label": "Elevador e rampa",
+    "items": [
+     "N = m(g + a)",
+     "Queda: N = 0",
+     "Rampa: g·seno"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O cinto de segurança atua contra a tendência do corpo do passageiro de manter seu estado de movimento, explicada pela 1ª lei de Newton.",
+    "comment": "**Certo.** Inércia.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Numa colisão entre um carro e um caminhão, o caminhão exerce sobre o carro força de intensidade maior que a que recebe dele.",
+    "comment": "**Errado.** Ação e reação têm a mesma intensidade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Um corpo de 70 kg pesa 700 N onde g = 10 m/s².",
+    "comment": "**Certo.** P = m·g.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Massa e peso são grandezas equivalentes, ambas medidas em quilogramas.",
+    "comment": "**Errado.** Peso é força, em newtons.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na frenagem apenas pelo atrito, a distância de parada não depende da massa do veículo.",
+    "comment": "**Certo.** d = v²/(2μg).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "O peso de uma pessoa de 80 kg, em local onde g = 10 m/s², é de",
+    "options": [
+     "80 N.",
+     "8 N.",
+     "800 N.",
+     "8.000 N.",
+     "0,8 N."
+    ],
+    "comment": "**Gabarito: C.** P = m·g = 80 × 10 = 800 N.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "No Sistema Internacional, o newton equivale a",
+    "options": [
+     "kg·m/s².",
+     "kg·m/s.",
+     "kg·m²/s².",
+     "kg/(m·s²).",
+     "g·cm/s."
+    ],
+    "comment": "**Gabarito: A.** F = m·a: kg × m/s². kg·m²/s² é o joule.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "B",
+    "text": "Uma força resultante de 2.000 N é aplicada a um veículo de 500 kg. Sua aceleração é de",
+    "options": [
+     "0,25 m/s².",
+     "4 m/s².",
+     "2,5 m/s².",
+     "40 m/s².",
+     "1.000.000 m/s²."
+    ],
+    "comment": "**Gabarito: B.** a = 2.000 / 500 = 4 m/s².",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "Um caixote de 10 kg está em repouso no chão; o coeficiente de atrito estático é 0,5. Se uma pessoa o empurra horizontalmente com 40 N, a força de atrito sobre o caixote é de",
+    "options": [
+     "50 N.",
+     "0 N.",
+     "10 N.",
+     "100 N.",
+     "40 N."
+    ],
+    "comment": "**Gabarito: E.** O atrito estático máximo é 0,5 × 100 = 50 N. Como 40 N não o supera, o caixote fica parado e o atrito equilibra a força: 40 N.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Em um plano inclinado de ângulo θ, sem outras forças na direção perpendicular ao plano, a força normal sobre um corpo de peso P é igual a",
+    "options": [
+     "P.",
+     "P·sen θ.",
+     "P·tg θ.",
+     "P·cos θ.",
+     "zero."
+    ],
+    "comment": "**Gabarito: D.** A normal equilibra a componente perpendicular do peso: N = P·cos θ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Dinâmica do ensino médio; g = 10 m/s².",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

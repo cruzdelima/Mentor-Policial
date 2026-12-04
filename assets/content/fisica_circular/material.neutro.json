@@ -1,0 +1,251 @@
+{
+ "id": "fis-circular-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "FIS-02"
+ ],
+ "kind": "resumo",
+ "title": "Movimento circular",
+ "subtitle": "Física · Mecânica",
+ "minutes": 25,
+ "pdf": "fisica_circular.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**rpm em Hz**, **v = ωR**, **polias** e a **velocidade máxima na curva**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Fórmula ou regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Período e frequência**",
+       "**f = 1/T**; rpm **÷ 60** = Hz"
+      ],
+      [
+       "**Velocidade angular**",
+       "**ω = 2π/T = 2πf**; **v = ω·R**"
+      ],
+      [
+       "**MCU**",
+       "|v| constante; aceleração **centrípeta** acp = **v²/R = ω²R** (para o centro)"
+      ],
+      [
+       "**MCUV**",
+       "Aceleração **tangencial** + **centrípeta**"
+      ],
+      [
+       "**Correia / contato**",
+       "Mesma **v**: **f1·R1 = f2·R2**"
+      ],
+      [
+       "**Mesmo eixo**",
+       "Mesma **ω** e frequência"
+      ],
+      [
+       "**Pneu**",
+       "Contato: **v = 0**; centro: **v**; topo: **2v**"
+      ],
+      [
+       "**Curva plana**",
+       "**v máx = √(μ·g·R)**, sem massa"
+      ],
+      [
+       "**Superelevação**",
+       "**tg θ = v²/(R·g)**: a normal ajuda"
+      ],
+      [
+       "**Lombada / depressão**",
+       "N = mg **-** mv²/R / N = mg **+** mv²/R"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "rpm **÷ 60** = Hz.",
+      "**v = ωR**.",
+      "MCU **tem** aceleração.",
+      "acp = **v²/R**.",
+      "Correia: mesma **v**.",
+      "Eixo: mesma **ω**.",
+      "Curva: **√(μgR)**.",
+      "Massa **não** entra."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "MOVIMENTO CIRCULAR",
+  "rootSub": "Física · Mecânica",
+  "left": [
+   {
+    "label": "Grandezas",
+    "items": [
+     "f = 1/T",
+     "Angular = 2πf",
+     "Linear = angular x raio"
+    ]
+   },
+   {
+    "label": "MCU",
+    "items": [
+     "|v| constante",
+     "acp = v²/R",
+     "Para o centro"
+    ]
+   },
+   {
+    "label": "Transmissão",
+    "items": [
+     "Correia: mesma v",
+     "Eixo: mesma rotação",
+     "f1R1 = f2R2"
+    ]
+   },
+   {
+    "label": "Pneu",
+    "items": [
+     "Contato: zero",
+     "Centro: v",
+     "Topo: 2v"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Curva plana",
+    "items": [
+     "Atrito lateral",
+     "v máx = √(μgR)",
+     "Sem massa"
+    ]
+   },
+   {
+    "label": "Pista molhada",
+    "items": [
+     "μ menor",
+     "μ/4: v/2",
+     "Sai pela tangente"
+    ]
+   },
+   {
+    "label": "Superelevação",
+    "items": [
+     "Pista inclinada",
+     "Normal ajuda",
+     "Tangente = v²/Rg"
+    ]
+   },
+   {
+    "label": "Lombada",
+    "items": [
+     "N menor que P",
+     "Perde contato",
+     "v = √(gR)"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A frequência de 3.000 rpm corresponde a 50 Hz.",
+    "comment": "**Certo.** 3.000 / 60 = 50."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No MCU, a aceleração é nula porque o módulo da velocidade não varia.",
+    "comment": "**Errado.** Há aceleração centrípeta."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Em engrenagens em contato, a menor gira com frequência maior.",
+    "comment": "**Certo.** f1·R1 = f2·R2."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Em polias coaxiais, a frequência de rotação da maior é menor que a da menor.",
+    "comment": "**Errado.** No mesmo eixo, a frequência é igual."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Numa curva plana, a velocidade máxima sem derrapar independe da massa do veículo.",
+    "comment": "**Certo.** v máx = √(μgR)."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Dobrando o raio da curva, a velocidade máxima sem derrapar também dobra.",
+    "comment": "**Errado.** Multiplica por √2."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Com o carro a 90 km/h, o centro da roda que rola sem deslizar move-se a 25 m/s em relação ao solo.",
+    "comment": "**Certo.** O centro tem a velocidade do carro."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Um pneu de raio 0,25 m, com o carro a 20 m/s, gira com velocidade angular de 5 rad/s.",
+    "comment": "**Errado.** ω = 20 / 0,25 = 80 rad/s."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "No fundo de uma depressão da pista, a normal sobre o carro é maior que o peso.",
+    "comment": "**Certo.** N = mg + mv²/R."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A 10 m/s numa curva de raio 50 m, a aceleração centrípeta é de 5 m/s².",
+    "comment": "**Errado.** acp = 100 / 50 = 2 m/s²."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Movimento circular no ensino médio; g = 10 m/s².",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

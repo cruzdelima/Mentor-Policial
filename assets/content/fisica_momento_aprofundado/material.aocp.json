@@ -1,0 +1,412 @@
+{
+ "id": "fis-momento-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "FIS-05"
+ ],
+ "kind": "aprofundado",
+ "title": "Quantidade de movimento, impulso e colisões",
+ "subtitle": "Física · Mecânica",
+ "minutes": 95,
+ "pdf": "fisica_momento_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É o assunto da **batida**: por que o air bag protege, como o perito descobre a velocidade do carro antes da colisão, por que a energia some mas a quantidade de movimento não. A banca cobra a **conservação** de Q em contas de colisão e o **teorema do impulso** aplicado a cinto e air bag. A pegadinha clássica: **Q sempre se conserva** na colisão; a **energia cinética**, só na elástica."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Física, o AOCP cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."
+    },
+    {
+     "t": "h2",
+     "text": "1. Quantidade de movimento"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Definição",
+     "text": "**Q = m·v**. É grandeza **vetorial**, com a **mesma direção e sentido da velocidade**. Unidade: **kg·m/s**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Um carro de 1.000 kg a 20 m/s tem Q = **20.000 kg·m/s**; um caminhão de 10 t a 2 m/s tem a **mesma** quantidade de movimento.",
+      "Dois corpos podem ter a **mesma energia cinética** e quantidades de movimento **diferentes** (e vice-versa), porque Ec depende de v² e Q de v. Relação útil: **Ec = Q²/(2m)**.",
+      "Num sistema, a quantidade de movimento total é a **soma vetorial**: dois carros iguais, à mesma velocidade, em **sentidos opostos**, têm Q total **nula**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Impulso e teorema do impulso"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Impulso",
+     "text": "**I = F·Δt** (força constante). Unidade: **N·s** (equivale a kg·m/s). Com força variável, o impulso é a **área** sob o gráfico F x t."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Teorema do impulso",
+     "text": "O impulso da **resultante** é igual à variação da quantidade de movimento: **I = ΔQ**, ou seja, **F·Δt = m·Δv**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Para parar um passageiro, a variação de Q é **sempre a mesma** (de m·v até zero). O que o **cinto**, o **air bag** e as **zonas de deformação** da carroceria fazem é **aumentar o tempo** da parada, e com isso **reduzir a força média**.",
+      "Exemplo: passageiro de **70 kg** a **20 m/s** parado em **0,1 s**: F = 70 × 20 / 0,1 = **14.000 N** (cerca de 20 vezes o peso). Se o air bag estender a parada para **0,2 s**, a força média cai à **metade**: **7.000 N**.",
+      "Exemplo: força de **500 N** durante **0,2 s** aplica impulso de **100 N·s**; num corpo de 5 kg em repouso, produz v = 100 / 5 = **20 m/s**."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: air bag",
+     "text": "O air bag **não diminui** a variação da quantidade de movimento do passageiro (ela é a mesma); ele **aumenta o tempo** de interação e **distribui** a força numa área maior. É a **força média** que diminui."
+    },
+    {
+     "t": "h2",
+     "text": "3. Conservação da quantidade de movimento"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Princípio",
+     "text": "Num **sistema isolado** (resultante das forças **externas** nula ou desprezível), a quantidade de movimento total **se conserva**: **Q antes = Q depois**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Numa colisão, as forças **internas** (entre os veículos) são enormes e duram pouco; o atrito com o solo é desprezível **durante** o choque. Por isso trata-se a batida como sistema isolado.",
+      "**Recuo de arma**: antes do disparo, Q = 0; depois, m projétil·v projétil = m arma·v arma (sentidos opostos). Projétil de **10 g** a **800 m/s** numa arma de **4 kg**: v recuo = 0,01 × 800 / 4 = **2 m/s**.",
+      "**Explosão**: um corpo em repouso que se divide em partes tem Q total **nula** depois: as partes saem em sentidos que se compensam."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Colisões"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Coeficiente de restituição",
+     "text": "**e = velocidade relativa de afastamento / velocidade relativa de aproximação**, entre 0 e 1."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "e",
+      "Quantidade de movimento",
+      "Energia cinética"
+     ],
+     "widths": [
+      0.3,
+      0.1,
+      0.28,
+      0.32
+     ],
+     "rows": [
+      [
+       "**Elástica**",
+       "**1**",
+       "**Conserva**",
+       "**Conserva**"
+      ],
+      [
+       "**Parcialmente elástica**",
+       "**entre 0 e 1**",
+       "**Conserva**",
+       "Há **perda**"
+      ],
+      [
+       "**Perfeitamente inelástica**",
+       "**0**",
+       "**Conserva**",
+       "**Maior perda** possível; os corpos seguem **juntos**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Colisão **frontal e elástica** entre corpos de **mesma massa**: eles **trocam de velocidade** (bolas de bilhar).",
+      "Perfeitamente inelástica **não** significa perder **toda** a energia cinética: se o conjunto continua andando, sobra Ec. Só perde tudo se a Q total era nula (dois carros iguais, mesma velocidade, sentidos opostos, ficam parados).",
+      "A energia perdida vira **deformação**, calor e som."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Perícia de sinistros"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Carro **A** (1.000 kg) a **20 m/s** atinge a traseira do carro **B** (1.500 kg), **parado**, e os dois seguem **engatados**. Q antes = 1.000 × 20 = 20.000; depois: 2.500·v → **v = 8 m/s**.",
+      "Energia: antes, 1.000 × 400 / 2 = **200 kJ**; depois, 2.500 × 64 / 2 = **80 kJ**. Foram dissipados **120 kJ (60%)** na deformação.",
+      "Caminho inverso (o que o perito faz): o carro de **1.200 kg** atinge um carro **parado** de **800 kg** e os dois arrastam juntos a **12 m/s** logo após o choque (velocidade obtida pelas marcas de frenagem). Antes: 1.200·v = 2.000 × 12 → **v = 20 m/s = 72 km/h**.",
+      "Combinação típica de prova: marcas de frenagem (Torricelli) dão a velocidade **depois** do choque; a conservação de Q dá a velocidade **antes**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Converta as unidades **antes** da conta (km/h ÷ 3,6; gramas em kg; cm em m) e escreva a fórmula; só então olhe as alternativas.",
+      "Confira a **ordem de grandeza** do resultado: um carro não freia em 2 m a 100 km/h, nem um passageiro de 70 kg pesa 70 N.",
+      "Nos itens conceituais, procure a palavra que estraga a alternativa: “sempre”, “nunca”, “depende da massa”, “se anulam”.",
+      "Sem desconto por erro: elimine as alternativas absurdas e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Q = m·v** é vetorial; **I = F·Δt** em N·s; **I = ΔQ**.",
+      "Cinto e air bag: **mesmo ΔQ**, **mais tempo**, **menos força**.",
+      "Colisão: **Q sempre se conserva**; Ec só na **elástica**.",
+      "Inelástica: corpos juntos, maior perda de Ec, mas não necessariamente toda.",
+      "Recuo: m1·v1 = m2·v2.",
+      "Mesma massa e choque elástico frontal: **trocam** de velocidade."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A quantidade de movimento é uma grandeza vetorial com a mesma direção e o mesmo sentido da velocidade do corpo.",
+    "comment": "**Certo.** Q = m·v.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No SI, o impulso é medido em joules.",
+    "comment": "**Errado.** É medido em N·s (equivalente a kg·m/s).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O impulso da força resultante sobre um corpo é igual à variação de sua quantidade de movimento.",
+    "comment": "**Certo.** Teorema do impulso.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O air bag protege o passageiro porque reduz a variação da quantidade de movimento dele durante a colisão.",
+    "comment": "**Errado.** ΔQ é o mesmo; o air bag aumenta o tempo e reduz a força média.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Em um sistema isolado de forças externas, a quantidade de movimento total se conserva.",
+    "comment": "**Certo.** Princípio da conservação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Em uma colisão perfeitamente inelástica, a quantidade de movimento total do sistema não se conserva.",
+    "comment": "**Errado.** Q se conserva em qualquer colisão; o que não se conserva é a energia cinética.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Em uma colisão elástica, o coeficiente de restituição é igual a 1 e a energia cinética total se conserva.",
+    "comment": "**Certo.** Definição.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Em toda colisão perfeitamente inelástica, toda a energia cinética do sistema é dissipada.",
+    "comment": "**Errado.** Só se o conjunto ficar parado; em geral sobra energia cinética.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Dois corpos podem ter a mesma energia cinética e quantidades de movimento de módulos diferentes.",
+    "comment": "**Certo.** Ex.: 1 kg a 2 m/s (Ec = 2 J, Q = 2) e 4 kg a 1 m/s (Ec = 2 J, Q = 4).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A área sob o gráfico da força em função do tempo representa o trabalho realizado pela força.",
+    "comment": "**Errado.** Representa o impulso.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "Um veículo de 2.000 kg trafega a 54 km/h. Sua quantidade de movimento tem módulo de",
+    "options": [
+     "108.000 kg·m/s.",
+     "30.000 kg·m/s.",
+     "15.000 kg·m/s.",
+     "225.000 kg·m/s.",
+     "60.000 kg·m/s."
+    ],
+    "comment": "**Gabarito: B.** 54 km/h = 15 m/s; Q = 2.000 × 15 = 30.000 kg·m/s. A alternativa A não converte a velocidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "C",
+    "text": "Uma força constante de 200 N atua sobre um corpo durante 0,5 s. O impulso aplicado é de",
+    "options": [
+     "400 N·s.",
+     "200,5 N·s.",
+     "100 N·s.",
+     "50 N·s.",
+     "10 N·s."
+    ],
+    "comment": "**Gabarito: C.** I = F·Δt = 200 × 0,5 = 100 N·s.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "D",
+    "text": "Uma bola de 0,5 kg atinge uma parede a 20 m/s e volta, na mesma direção, a 20 m/s. O módulo da variação de sua quantidade de movimento é de",
+    "options": [
+     "0.",
+     "10 kg·m/s.",
+     "40 kg·m/s.",
+     "20 kg·m/s.",
+     "5 kg·m/s."
+    ],
+    "comment": "**Gabarito: D.** ΔQ = 0,5 × (-20) - 0,5 × 20 = -20 kg·m/s: módulo 20. A alternativa A ignora a mudança de sentido.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "A",
+    "text": "Um motorista de 80 kg, a 25 m/s, é levado ao repouso pelo air bag em 0,5 s. A força média sobre ele é de",
+    "options": [
+     "4.000 N.",
+     "1.000 N.",
+     "40.000 N.",
+     "2.000 N.",
+     "400 N."
+    ],
+    "comment": "**Gabarito: A.** F = m·Δv / Δt = 80 × 25 / 0,5 = 4.000 N.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "E",
+    "text": "Um canhão de 500 kg, inicialmente em repouso, dispara um projétil de 5 kg a 200 m/s. A velocidade de recuo do canhão é de",
+    "options": [
+     "20 m/s.",
+     "0,2 m/s.",
+     "200 m/s.",
+     "1 m/s.",
+     "2 m/s."
+    ],
+    "comment": "**Gabarito: E.** Conservação: 5 × 200 = 500·v → v = 2 m/s.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "Um corpo de 3 kg a 6 m/s colide com outro de 1 kg em repouso, e os dois seguem juntos. A velocidade do conjunto é de",
+    "options": [
+     "6 m/s.",
+     "4,5 m/s.",
+     "2 m/s.",
+     "3 m/s.",
+     "18 m/s."
+    ],
+    "comment": "**Gabarito: B.** 18 = 4·v → v = 4,5 m/s.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "Sobre a colisão perfeitamente inelástica, é correto afirmar que",
+    "options": [
+     "a energia cinética se conserva, mas a quantidade de movimento não.",
+     "a quantidade de movimento e a energia cinética se conservam.",
+     "a quantidade de movimento se conserva e a perda de energia cinética é a maior possível.",
+     "o coeficiente de restituição é igual a 1.",
+     "os corpos se separam com velocidades iguais e opostas."
+    ],
+    "comment": "**Gabarito: C.** Na perfeitamente inelástica (e = 0), os corpos seguem juntos, Q se conserva e a perda de Ec é máxima.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "D",
+    "text": "Um carro de 1.000 kg, a 20 m/s para leste, colide frontalmente com outro de 1.500 kg, a 10 m/s para oeste, e os dois seguem juntos. Logo após o choque, o conjunto se move a",
+    "options": [
+     "14 m/s para leste.",
+     "10 m/s para oeste.",
+     "0 m/s.",
+     "2 m/s para leste.",
+     "2 m/s para oeste."
+    ],
+    "comment": "**Gabarito: D.** Q = 20.000 - 15.000 = 5.000 kg·m/s para leste; v = 5.000 / 2.500 = 2 m/s para leste. A alternativa A soma as quantidades.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "A",
+    "text": "Em uma colisão, a velocidade relativa de aproximação é de 10 m/s e a de afastamento, de 4 m/s. O coeficiente de restituição e o tipo de colisão são",
+    "options": [
+     "0,4; parcialmente elástica.",
+     "2,5; elástica.",
+     "0,4; perfeitamente inelástica.",
+     "0,6; parcialmente elástica.",
+     "1; elástica."
+    ],
+    "comment": "**Gabarito: A.** e = afastamento / aproximação = 4 / 10 = 0,4, entre 0 e 1: parcialmente elástica.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "E",
+    "text": "Um carro de 1.500 kg atinge um carro estacionado de 1.000 kg, e os dois seguem juntos a 10 m/s logo após o choque. A velocidade do primeiro carro antes da colisão era de",
+    "options": [
+     "36 km/h.",
+     "54 km/h.",
+     "90 km/h.",
+     "72 km/h.",
+     "60 km/h."
+    ],
+    "comment": "**Gabarito: E.** 1.500·v = 2.500 × 10 → v ≈ 16,7 m/s ≈ 60 km/h.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Quantidade de movimento, impulso e colisões no ensino médio; g = 10 m/s².",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}
