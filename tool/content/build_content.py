@@ -141,6 +141,18 @@ MODULES = [
     'rlm_probabilidade_aprof', 'rlm_probabilidade_resumo',
     'rlm_funcoes_aprof', 'rlm_funcoes_resumo',
     'rlm_geometria_aprof', 'rlm_geometria_resumo',
+    # Legislação de Trânsito (PRF).
+    'tran_snt_aprof', 'tran_snt_resumo',
+    'tran_circulacao_aprof', 'tran_circulacao_resumo',
+    'tran_pedestres_aprof', 'tran_pedestres_resumo',
+    'tran_sinalizacao_aprof', 'tran_sinalizacao_resumo',
+    'tran_veiculos_aprof', 'tran_veiculos_resumo',
+    'tran_habilitacao_aprof', 'tran_habilitacao_resumo',
+    'tran_infracoes_aprof', 'tran_infracoes_resumo',
+    'tran_penalidades_aprof', 'tran_penalidades_resumo',
+    'tran_processo_aprof', 'tran_processo_resumo',
+    'tran_crimes_aprof', 'tran_crimes_resumo',
+    'tran_resolucoes_aprof', 'tran_resolucoes_resumo',
 ]
 
 PROJ = sys.argv[1] if len(sys.argv) > 1 else os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -683,7 +695,7 @@ def check(C):
 
 
 if __name__ == '__main__':
-    index = {'version': '2026.12.3', 'materials': []}
+    index = {'version': '2026.12.4', 'materials': []}
     for name in MODULES:
         C = importlib.import_module(name)
         m = C.MATERIAL

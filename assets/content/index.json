@@ -1,5 +1,5 @@
 {
- "version": "2026.12.3",
+ "version": "2026.12.4",
  "materials": [
   {
    "id": "lp-ortografia-02",
@@ -4233,6 +4233,402 @@
    "variants": [
     "neutro",
     "aocp"
+   ]
+  },
+  {
+   "id": "tran-snt-02",
+   "folder": "transito_snt_aprofundado",
+   "title": "Sistema Nacional de Trânsito e disposições preliminares",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-01"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-snt-01",
+   "folder": "transito_snt",
+   "title": "Sistema Nacional de Trânsito e disposições preliminares",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-01"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-circulacao-02",
+   "folder": "transito_circulacao_aprofundado",
+   "title": "Normas gerais de circulação e conduta",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-02"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-circulacao-01",
+   "folder": "transito_circulacao",
+   "title": "Normas gerais de circulação e conduta",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-02"
+   ],
+   "kind": "resumo",
+   "minutes": 35,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-pedestres-02",
+   "folder": "transito_pedestres_aprofundado",
+   "title": "Pedestres e condutores de veículos não motorizados",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-03"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-pedestres-01",
+   "folder": "transito_pedestres",
+   "title": "Pedestres e condutores de veículos não motorizados",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-03"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-sinalizacao-02",
+   "folder": "transito_sinalizacao_aprofundado",
+   "title": "Sinalização de trânsito",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-04"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-sinalizacao-01",
+   "folder": "transito_sinalizacao",
+   "title": "Sinalização de trânsito",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-04"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-veiculos-02",
+   "folder": "transito_veiculos_aprofundado",
+   "title": "Veículos: classificação, registro e licenciamento",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-05"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-veiculos-01",
+   "folder": "transito_veiculos",
+   "title": "Veículos: classificação, registro e licenciamento",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-05"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-habilitacao-02",
+   "folder": "transito_habilitacao_aprofundado",
+   "title": "Habilitação",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-06"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-habilitacao-01",
+   "folder": "transito_habilitacao",
+   "title": "Habilitação",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-06"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-infracoes-02",
+   "folder": "transito_infracoes_aprofundado",
+   "title": "Infrações de trânsito",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-07"
+   ],
+   "kind": "aprofundado",
+   "minutes": 130,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-infracoes-01",
+   "folder": "transito_infracoes",
+   "title": "Infrações de trânsito",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-07"
+   ],
+   "kind": "resumo",
+   "minutes": 35,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-penalidades-02",
+   "folder": "transito_penalidades_aprofundado",
+   "title": "Penalidades e medidas administrativas",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-08"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-penalidades-01",
+   "folder": "transito_penalidades",
+   "title": "Penalidades e medidas administrativas",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-08"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-processo-02",
+   "folder": "transito_processo_aprofundado",
+   "title": "Processo administrativo de trânsito",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-09"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-processo-01",
+   "folder": "transito_processo",
+   "title": "Processo administrativo de trânsito",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-09"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-crimes-02",
+   "folder": "transito_crimes_aprofundado",
+   "title": "Crimes de trânsito",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-10"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-crimes-01",
+   "folder": "transito_crimes",
+   "title": "Crimes de trânsito",
+   "subtitle": "Legislação de Trânsito · CTB",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-10"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-resolucoes-02",
+   "folder": "transito_resolucoes_aprofundado",
+   "title": "Resoluções do CONTRAN (principais)",
+   "subtitle": "Legislação de Trânsito · Resoluções do CONTRAN",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-11"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "tran-resolucoes-01",
+   "folder": "transito_resolucoes",
+   "title": "Resoluções do CONTRAN (principais)",
+   "subtitle": "Legislação de Trânsito · Resoluções do CONTRAN",
+   "subjectId": "TRAN",
+   "topicIds": [
+    "TRAN-11"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
    ]
   }
  ]

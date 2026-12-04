@@ -1,7 +1,7 @@
 name: mentor_policial
 description: "Taticum — ciclo básico de estudos para carreiras policiais (Windows e macOS)."
 publish_to: 'none'
-version: 0.13.10+30
+version: 0.13.11+31
 
 environment:
   sdk: ^3.9.0
@@ -227,6 +227,28 @@ flutter:
     - assets/content/raciocinio_sequencias_aprofundado/
     - assets/content/raciocinio_tabela_verdade/
     - assets/content/raciocinio_tabela_verdade_aprofundado/
+    - assets/content/transito_snt_aprofundado/
+    - assets/content/transito_snt/
+    - assets/content/transito_circulacao_aprofundado/
+    - assets/content/transito_circulacao/
+    - assets/content/transito_pedestres_aprofundado/
+    - assets/content/transito_pedestres/
+    - assets/content/transito_sinalizacao_aprofundado/
+    - assets/content/transito_sinalizacao/
+    - assets/content/transito_veiculos_aprofundado/
+    - assets/content/transito_veiculos/
+    - assets/content/transito_habilitacao_aprofundado/
+    - assets/content/transito_habilitacao/
+    - assets/content/transito_infracoes_aprofundado/
+    - assets/content/transito_infracoes/
+    - assets/content/transito_penalidades_aprofundado/
+    - assets/content/transito_penalidades/
+    - assets/content/transito_processo_aprofundado/
+    - assets/content/transito_processo/
+    - assets/content/transito_crimes_aprofundado/
+    - assets/content/transito_crimes/
+    - assets/content/transito_resolucoes_aprofundado/
+    - assets/content/transito_resolucoes/
     - assets/fonts/OFL.txt
   fonts:
     - family: Barlow

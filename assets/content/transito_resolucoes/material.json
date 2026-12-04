@@ -1,0 +1,250 @@
+{
+ "id": "tran-resolucoes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "TRAN",
+ "topicIds": [
+  "TRAN-11"
+ ],
+ "kind": "resumo",
+ "title": "Resoluções do CONTRAN (principais)",
+ "subtitle": "Legislação de Trânsito · Resoluções do CONTRAN",
+ "minutes": 30,
+ "pdf": "transito_resolucoes.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Os **números** das resoluções e quais normas estão **em vigor** (a 432/2013 foi revogada)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Resolução",
+      "Ponto-chave"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**1.031/2026** (álcool)",
+       "Pré-teste não autua; etilômetro só para álcool; **0,05 mg/L** infração, **0,34 mg/L** crime; desconto **0,032** abaixo de 0,40 (8% até 2,00; 30% acima); ao menos **dois sinais**"
+      ],
+      [
+       "**798/2020** (velocidade)",
+       "Medidores fixo, estático, móvel e **portátil** (manual); desconto de **7 km/h** até 107 km/h e **7%** acima"
+      ],
+      [
+       "**36/1998** (emergência)",
+       "Pisca-alerta + triângulo a **30 m** ou mais da traseira"
+      ],
+      [
+       "**110/2000** (licenciamento)",
+       "Finais **1-2** set.; **3-5** out.; **6-8** nov.; **9-0** dez."
+      ],
+      [
+       "**960/2022** (vidros)",
+       "Para-brisa **75%** (colorido 70%); laterais dianteiros **70%**; demais **28%**"
+      ],
+      [
+       "**940/2022** (capacete)",
+       "**INMETRO**, retrorrefletivo, viseira ou óculos, **jugular** afivelada"
+      ],
+      [
+       "**882/2021** (dimensões)",
+       "Largura **2,60 m**; altura **4,40 m**; simples **14 m**; acima, **AET**"
+      ],
+      [
+       "**810/2020** (danos)",
+       "Pequena, média e **grande monta** (baixa)"
+      ],
+      [
+       "**1.020/2025** (habilitação)",
+       "Autoescola opcional; 30 questões (20 acertos); **2 h** de aula"
+      ],
+      [
+       "**508/2014** e **525/2015**",
+       "Passageiros em veículo de carga (sem linha regular); fiscalização do **tempo de direção**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "432 **revogada**.",
+      "**0,05** e **0,34** mg/L.",
+      "Desconto: **0,032**.",
+      "Radar: **7 km/h** ou **7%**.",
+      "Triângulo: **30 m**.",
+      "9 e 0: **dezembro**.",
+      "Vidros: **75/70/28**.",
+      "Altura: **4,40 m**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "RESOLUÇÕES",
+  "rootSub": "CONTRAN, em vigor",
+  "left": [
+   {
+    "label": "Álcool 1.031",
+    "items": [
+     "0,05 mg/L: infração",
+     "0,34 mg/L: crime",
+     "Pré-teste não autua"
+    ]
+   },
+   {
+    "label": "Desconto",
+    "items": [
+     "Até 0,40: 0,032",
+     "0,40 a 2,00: 8%",
+     "Acima: 30%"
+    ]
+   },
+   {
+    "label": "Velocidade 798",
+    "items": [
+     "Fixo e estático",
+     "Móvel e portátil",
+     "7 km/h ou 7%"
+    ]
+   },
+   {
+    "label": "Emergência 36",
+    "items": [
+     "Pisca-alerta",
+     "Triângulo",
+     "30 metros"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Licenciamento 110",
+    "items": [
+     "1 e 2: setembro",
+     "3 a 8: out. e nov.",
+     "9 e 0: dezembro"
+    ]
+   },
+   {
+    "label": "Vidros 960",
+    "items": [
+     "Para-brisa 75%",
+     "Laterais 70%",
+     "Demais 28%"
+    ]
+   },
+   {
+    "label": "Veículo",
+    "items": [
+     "Capacete INMETRO",
+     "Altura 4,40 m",
+     "Grande monta: baixa"
+    ]
+   },
+   {
+    "label": "Habilitação 1.020",
+    "items": [
+     "Autoescola opcional",
+     "30 questões",
+     "2 h de aula"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A Resolução CONTRAN 1.031/2026 revogou a Resolução 432/2013.",
+    "comment": "**Certo.** Revogação expressa."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O resultado do pré-teste com etilômetro passivo é suficiente para a autuação pelo art. 165.",
+    "comment": "**Errado.** É apenas indicativo."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Para medições do etilômetro entre 0,40 e 2,00 mg/L, o erro máximo admissível é de 8%.",
+    "comment": "**Certo.** Anexo I da Res. 1.031/2026."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O medidor de velocidade estático é aquele direcionado manualmente pelo agente ao veículo alvo.",
+    "comment": "**Errado.** Esse é o portátil; o estático fica em veículo parado ou suporte."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Em medição de velocidade de até 107 km/h, desconta-se 7 km/h para obter a velocidade considerada.",
+    "comment": "**Certo.** Res. 798/2020."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Os veículos com placa de final 1 ou 2 têm até dezembro para o licenciamento.",
+    "comment": "**Errado.** Até setembro (Res. 110/2000)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A transmitância luminosa mínima do para-brisa incolor é de 75%.",
+    "comment": "**Certo.** Res. 960/2022."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A largura máxima dos veículos, sem autorização especial, é de 3,00 m.",
+    "comment": "**Errado.** É de 2,60 m."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Com o veículo imobilizado na via, o condutor deve acionar o pisca-alerta e colocar o triângulo a, no mínimo, 30 metros da traseira.",
+    "comment": "**Certo.** Res. 36/1998."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O etilômetro pode ser usado para constatar a influência de qualquer substância psicoativa.",
+    "comment": "**Errado.** Só de álcool."
+   }
+  ]
+ },
+ "sources": [
+  "Resoluções CONTRAN 36/1998, 110/2000, 508/2014, 525/2015, 798/2020, 810/2020, 882/2021, 940/2022, 960/2022, 1.020/2025 e 1.031/2026.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

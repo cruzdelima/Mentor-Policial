@@ -1,0 +1,274 @@
+{
+ "id": "tran-infracoes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "TRAN",
+ "topicIds": [
+  "TRAN-07"
+ ],
+ "kind": "resumo",
+ "title": "Infrações de trânsito",
+ "subtitle": "Legislação de Trânsito · CTB",
+ "minutes": 35,
+ "pdf": "transito_infracoes.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Natureza**, **multiplicador**, **suspensão** e **medida administrativa** de cada infração."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Natureza",
+      "Multa / pontos"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "**Gravíssima**",
+       "R$ 293,47 / **7**"
+      ],
+      [
+       "**Grave**",
+       "R$ 195,23 / **5**"
+      ],
+      [
+       "**Média**",
+       "R$ 130,16 / **4**"
+      ],
+      [
+       "**Leve**",
+       "R$ 88,38 / **3**"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Multiplicador",
+      "Infrações"
+     ],
+     "widths": [
+      0.2,
+      0.8
+     ],
+     "rows": [
+      [
+       "**60x**",
+       "Organizador de bloqueio deliberado da via (253-A)"
+      ],
+      [
+       "**20x**",
+       "Bloqueio deliberado da via (253-A) + suspensão de 12 meses"
+      ],
+      [
+       "**10x**",
+       "**Álcool** e **recusa** (165, 165-A); **racha** (173); exibição (174); manobra perigosa (175); **forçar passagem** (191); todos com suspensão"
+      ],
+      [
+       "**5x**",
+       "Sinistro com vítima sem socorro (176, + suspensão); ultrapassar pelo **acostamento** ou em interseção (202); ultrapassagem proibida pela **contramão** (203); toxicológico (165-B, C, D)"
+      ],
+      [
+       "**3x**",
+       "Velocidade **acima de 50%** (218, + suspensão); transitar em **calçada ou acostamento** (193); dirigir **sem CNH** ou **suspenso** (162, I e II)"
+      ],
+      [
+       "**2x**",
+       "Categoria diferente (162, III)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Velocidade: até 20% **média**; até 50% **grave**; acima, **gravíssima**.",
+      "Celular na mão: **gravíssima**; fone ou uma só mão: **média**. Sem cinto: **grave**. Criança sem dispositivo: **gravíssima**.",
+      "Etilômetro: infração a partir de **0,05 mg/L** (descontado o erro); crime a partir de **0,34 mg/L**. Pré-teste não autua.",
+      "Estacionar **na pista** da rodovia: gravíssima; **no acostamento**: leve. **Parar** na pista: grave.",
+      "**Não geram pontos** (art. 259, § 4º): infrações com **suspensão específica**, as documentais do proprietário e as de passageiros de ônibus de longa distância."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "7, 5, 4 e **3 pontos**.",
+      "Álcool e recusa: **10x**.",
+      "Racha: **10x**.",
+      "Acostamento: **5x**.",
+      "Linha amarela: **5x**.",
+      "Velocidade +50%: **3x**.",
+      "Celular na mão: **gravíssima**.",
+      "Bloqueio: **20x e 60x**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INFRAÇÕES",
+  "rootSub": "CTB, arts. 161 a 255",
+  "left": [
+   {
+    "label": "Valores",
+    "items": [
+     "Gravíssima: 7 pontos",
+     "Grave: 5 pontos",
+     "Média 4, leve 3"
+    ]
+   },
+   {
+    "label": "Álcool",
+    "items": [
+     "10x + 12 meses",
+     "Recusa: igual",
+     "0,05 mg/L"
+    ]
+   },
+   {
+    "label": "Perigo",
+    "items": [
+     "Racha: 10x",
+     "Forçar passagem: 10x",
+     "Sem socorro: 5x"
+    ]
+   },
+   {
+    "label": "Bloqueio",
+    "items": [
+     "20x + 12 meses",
+     "Organizador: 60x",
+     "Remoção"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Ultrapassagem",
+    "items": [
+     "Acostamento: 5x",
+     "Contramão proibida: 5x",
+     "Pela direita: média"
+    ]
+   },
+   {
+    "label": "Velocidade",
+    "items": [
+     "Até 20%: média",
+     "Até 50%: grave",
+     "Acima: 3x + suspensão"
+    ]
+   },
+   {
+    "label": "Direção",
+    "items": [
+     "Celular na mão",
+     "Fone: média",
+     "Cinto: grave"
+    ]
+   },
+   {
+    "label": "Estacionar",
+    "items": [
+     "Pista: gravíssima",
+     "Acostamento: leve",
+     "Vaga especial: gravíssima"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A infração grave gera cinco pontos no prontuário do condutor.",
+    "comment": "**Certo.** Art. 259, II."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Forçar passagem entre veículos em sentidos opostos é infração grave, sem suspensão.",
+    "comment": "**Errado.** Gravíssima, 10x e suspensão (art. 191)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Transitar com o veículo pelo acostamento é infração gravíssima, com multa multiplicada por três.",
+    "comment": "**Certo.** Art. 193."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Deixar de usar o cinto de segurança é infração média.",
+    "comment": "**Errado.** É grave (art. 167)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Pela Resolução CONTRAN 1.031/2026, a medição de 0,34 mg/L ou mais no etilômetro caracteriza também o crime de embriaguez ao volante.",
+    "comment": "**Certo.** Art. 306 do CTB e Res. 1.031/2026."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Estacionar na pista de rolamento de rodovia é infração leve.",
+    "comment": "**Errado.** É gravíssima (art. 181, V)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Ultrapassar pela direita veículo de transporte coletivo parado para embarque de passageiros é infração gravíssima.",
+    "comment": "**Certo.** Art. 200."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Transpor bloqueio viário policial é infração média.",
+    "comment": "**Errado.** Gravíssima com suspensão (art. 210)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Na reincidência em doze meses, a multa por dirigir sob influência de álcool é aplicada em dobro.",
+    "comment": "**Certo.** Art. 165, parágrafo único."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Usar a buzina entre 22h e 6h é infração grave.",
+    "comment": "**Errado.** É leve (art. 227, III)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CTB, arts. 161 a 259; Res. CONTRAN 1.031/2026.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

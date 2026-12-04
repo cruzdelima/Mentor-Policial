@@ -1,0 +1,523 @@
+{
+ "id": "tran-circulacao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "TRAN",
+ "topicIds": [
+  "TRAN-02"
+ ],
+ "kind": "aprofundado",
+ "title": "Normas gerais de circulação e conduta",
+ "subtitle": "Legislação de Trânsito · CTB",
+ "minutes": 120,
+ "pdf": "transito_circulacao_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É o capítulo **mais longo** e um dos mais cobrados. A banca monta situações (“um condutor, ao chegar a um cruzamento sem sinalização...”) e cobra **números**: velocidades do art. 61, metade da máxima, 10 anos e 1,45 m, 5h30 de direção. Decore as **três regras de preferência** e a **ordem de responsabilidade** do § 2º do art. 29."
+    },
+    {
+     "t": "h2",
+     "text": "1. Deveres gerais e preferência (arts. 26 a 29)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Art. 26**: os usuários devem abster-se de todo ato que constitua **perigo ou obstáculo** ao trânsito, ou que possa causar danos a pessoas, bens públicos ou privados; e de obstruir o trânsito atirando, depositando ou abandonando objetos ou substâncias na via.",
+      "**Art. 27**: antes de pôr o veículo em circulação, o condutor verifica a existência e as **boas condições dos equipamentos** obrigatórios e a existência de **combustível** suficiente para chegar ao destino.",
+      "**Art. 28**: o condutor deverá, a todo momento, ter **domínio de seu veículo**, dirigindo com atenção e os cuidados indispensáveis."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Art. 29",
+      "Regra"
+     ],
+     "widths": [
+      0.14,
+      0.86
+     ],
+     "rows": [
+      [
+       "**I**",
+       "Circulação pelo **lado direito** da via, admitidas as exceções sinalizadas"
+      ],
+      [
+       "**II**",
+       "Guardar **distância de segurança lateral e frontal**, considerando velocidade, condições do local, da circulação, do veículo e climáticas"
+      ],
+      [
+       "**III**",
+       "Cruzamento **sem sinalização**: tem preferência **a)** quem circula por **rodovia**; **b)** em **rotatória**, quem estiver circulando por ela; **c)** nos demais casos, quem vier **pela direita** do condutor"
+      ],
+      [
+       "**IV**",
+       "Várias faixas no mesmo sentido: as da **direita** para veículos **mais lentos e de maior porte**; as da **esquerda** para **ultrapassagem** e veículos de maior velocidade"
+      ],
+      [
+       "**V**",
+       "Trânsito sobre **passeios, calçadas e acostamentos** só para **entrar ou sair** de imóveis ou áreas de estacionamento"
+      ],
+      [
+       "**VI**",
+       "Veículos precedidos de **batedores** têm **prioridade** de passagem, respeitadas as demais normas"
+      ],
+      [
+       "**VII**",
+       "Socorro de incêndio e salvamento, **polícia**, fiscalização e operação de trânsito e **ambulâncias**: prioridade, **livre circulação, estacionamento e parada**, quando em serviço de urgência e identificados por **alarme sonoro e luz vermelha intermitente**"
+      ],
+      [
+       "**VIII**",
+       "Prestadores de **serviço de utilidade pública**: luz **amarelo-âmbar** intermitente; livre **parada e estacionamento** no local do serviço"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Com o alarme e a luz acionados, os demais condutores deixam livre a **faixa da esquerda**, indo para a **direita** e parando, se necessário; os pedestres aguardam no passeio.",
+      "O alarme sonoro e a luz vermelha intermitente **só** podem ser usados na **efetiva prestação de serviço de urgência**; a prioridade se exerce com **velocidade reduzida** e os devidos cuidados."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 29, § 2º: quem responde por quem",
+     "text": "Respeitadas as normas de circulação, os veículos de **maior porte** são sempre responsáveis pela segurança dos **menores**; os **motorizados**, pelos **não motorizados**; e, **juntos**, pela incolumidade dos **pedestres**."
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: preferência no cruzamento",
+     "text": "Sem sinalização, a regra “**quem vem pela direita**” é **residual**: antes dela vêm a **rodovia** e a **rotatória**. O item que diz que, na rotatória, a preferência é de quem vai **entrar** nela está **errado**."
+    },
+    {
+     "t": "h2",
+     "text": "2. Ultrapassagem e manobras (arts. 29 a 39)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A ultrapassagem é feita **pela esquerda**, obedecida a sinalização, **exceto** quando o veículo da frente indicar que vai **entrar à esquerda** (art. 29, IX).",
+      "Antes de ultrapassar, o condutor certifica-se de que **ninguém o está ultrapassando**, de que quem está à frente **não indicou** manobra para ultrapassar e de que a **faixa está livre** numa extensão suficiente (art. 29, X).",
+      "Ao ultrapassar, **indica com antecedência**, afasta-se do usuário ultrapassado de forma a deixar **livre distância lateral** e retoma a faixa de origem **após sinalizar**, sem perigo (art. 29, XI).",
+      "**Art. 30**: quem vai ser ultrapassado, se estiver na faixa **da esquerda**, desloca-se para a da direita **sem acelerar**; nas demais faixas, **não acelera**.",
+      "**Art. 31**: ao ultrapassar **transporte coletivo parado** para embarque ou desembarque, **reduz a velocidade** e dá preferência aos pedestres.",
+      "**Art. 32**: nas vias de **duplo sentido de direção e pista única**, **não** se ultrapassa nos **trechos em curva e em aclive sem visibilidade** suficiente, nas **passagens de nível**, nas **pontes e viadutos** e nas **travessias de pedestres**, **exceto** quando houver sinalização permitindo.",
+      "**Art. 33**: nas **interseções** e suas proximidades, o condutor **não** poderá efetuar ultrapassagem."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Manobra",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Deslocamento lateral (art. 35)**",
+       "Indicar com antecedência, por **luz indicadora de direção** ou **gesto convencional de braço**"
+      ],
+      [
+       "**Sair de lote lindeiro (art. 36)**",
+       "Dar **preferência** aos veículos e pedestres que já transitam pela via"
+      ],
+      [
+       "**Conversão à esquerda e retorno em via com acostamento (art. 37)**",
+       "Aguardar **no acostamento, à direita**, para cruzar a pista com segurança"
+      ],
+      [
+       "**Conversão à direita (art. 38, I)**",
+       "Aproximar-se o máximo possível do **bordo direito** e fazer a manobra no menor espaço"
+      ],
+      [
+       "**Conversão à esquerda (art. 38, II)**",
+       "Aproximar-se do **eixo ou linha divisória** (mão dupla) ou do **bordo esquerdo** (mão única)"
+      ],
+      [
+       "**Durante a conversão (parágrafo único)**",
+       "Ceder passagem aos **pedestres e ciclistas** e aos veículos que transitem em sentido contrário pela pista de onde vai sair"
+      ],
+      [
+       "**Retorno em via urbana (art. 39)**",
+       "Somente nos locais **permitidos** pela sinalização"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Luzes, buzina, parada e estacionamento (arts. 40 a 51)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Art. 40",
+      "Uso das luzes (redação da Lei 14.071/2020)"
+     ],
+     "widths": [
+      0.14,
+      0.86
+     ],
+     "rows": [
+      [
+       "**I**",
+       "**Luz baixa** acesa **à noite** e, **de dia**, nos **túneis** e sob **chuva, neblina ou cerração**"
+      ],
+      [
+       "**II**",
+       "Troca **intermitente** entre baixa e alta, por curto período: indicar intenção de **ultrapassar** ou a existência de **risco**"
+      ],
+      [
+       "**III**",
+       "**Luz alta** em vias **não iluminadas**, exceto ao **cruzar** com outro veículo ou ao **segui-lo**"
+      ],
+      [
+       "**IV**",
+       "**Luzes de posição** acesas, à noite, quando parado para **embarque, desembarque, carga ou descarga**"
+      ],
+      [
+       "**V**",
+       "**Pisca-alerta**: em **imobilizações** ou situações de **emergência**, ou quando a regulamentação da via determinar"
+      ],
+      [
+       "**§ 2º**",
+       "Veículo **sem luz de rodagem diurna (DRL)**: faróis acesos **também de dia** nas **rodovias de pista simples** situadas **fora do perímetro urbano**"
+      ],
+      [
+       "**Parágrafo único**",
+       "**Ciclomotores e motocicletas** e veículos de transporte coletivo em faixa própria: farol de **luz baixa de dia e à noite**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Buzina (art. 41)**: só em **toque breve**, para fazer **advertências** necessárias a evitar sinistros e, **fora das áreas urbanas**, para avisar outro condutor de que vai ultrapassá-lo. Buzinar entre **22h e 6h** é infração (art. 227).",
+      "**Art. 42**: nenhum condutor deverá **frear bruscamente**, salvo por razões de segurança.",
+      "**Art. 44**: ao aproximar-se de cruzamento, o condutor demonstra **prudência especial**, transitando em velocidade moderada para **deter-se** diante de pedestre ou de veículo com preferência.",
+      "**Art. 45**: mesmo com o sinal verde, **não** entra na interseção se houver possibilidade de ficar **parado** sobre ela, obstruindo o trânsito transversal.",
+      "**Art. 46**: na **imobilização temporária** de emergência, providenciar a **sinalização de advertência** (triângulo e pisca-alerta).",
+      "**Art. 47**: a **parada** só pelo tempo indispensável para **embarque ou desembarque**, sem interromper o fluxo nem prejudicar a circulação.",
+      "**Art. 48**: parada e estacionamento **paralelamente ao bordo** da pista, junto à guia da calçada; nas vias **com acostamento**, a operação é feita **no acostamento**.",
+      "**Art. 49**: o condutor e os passageiros só abrem a porta, a deixam aberta ou descem **após certificar-se** de que não há perigo; o **embarque e o desembarque** ocorrem sempre **do lado da calçada**, exceto para o condutor."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: luz baixa de dia",
+     "text": "Desde a **Lei 14.071/2020**, a regra de farol aceso de dia **não** vale para **todas** as rodovias: vale para **pista simples**, **fora do perímetro urbano**, e só para veículos **sem DRL**. Motocicletas e ciclomotores mantêm a luz baixa acesa **sempre**."
+    },
+    {
+     "t": "h2",
+     "text": "4. Motos, ciclomotores, tração animal e animais (arts. 52 a 57)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Art. 52**: veículos de **tração animal** são conduzidos **pela direita** da pista, junto à guia ou ao acostamento, quando não houver faixa especial.",
+      "**Art. 53**: animais isolados ou em grupos só circulam **conduzidos por um guia**; os **rebanhos** são divididos em grupos de tamanho moderado e separados uns dos outros.",
+      "**Art. 54**: o **condutor** de motocicleta, motoneta e ciclomotor usa **capacete** com viseira ou óculos protetores, segura o guidom **com as duas mãos** e usa vestuário de proteção conforme o CONTRAN.",
+      "**Art. 55**: o **passageiro** usa capacete, viaja em **carro lateral** ou **assento suplementar atrás** do condutor e usa vestuário de proteção.",
+      "**Art. 57**: os **ciclomotores** circulam pela **faixa da direita** ou no bordo direito; são **proibidos** nas **vias de trânsito rápido** e sobre as **calçadas**. Se a faixa da direita for exclusiva de outro tipo de veículo, usam a **adjacente**."
+     ]
+    },
+    {
+     "t": "note",
+     "text": "O art. 56, que permitia a moto trafegar **entre veículos** (o “corredor”), foi **vetado**; não há proibição expressa no CTB."
+    },
+    {
+     "t": "h2",
+     "text": "5. Classificação das vias e velocidades (arts. 60 a 62)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Via (art. 60)",
+      "Característica",
+      "Máxima sem placa (art. 61)"
+     ],
+     "widths": [
+      0.2,
+      0.52,
+      0.28
+     ],
+     "rows": [
+      [
+       "**Trânsito rápido**",
+       "Acessos especiais, trânsito livre, **sem interseções em nível**, sem acesso direto aos lotes e sem travessia em nível",
+       "**80 km/h**"
+      ],
+      [
+       "**Arterial**",
+       "Interseções em nível, em geral **com semáforo**, com acesso aos lotes e às vias secundárias",
+       "**60 km/h**"
+      ],
+      [
+       "**Coletora**",
+       "**Coleta e distribui** o trânsito que entra ou sai das vias rápidas ou arteriais",
+       "**40 km/h**"
+      ],
+      [
+       "**Local**",
+       "Interseções **sem semáforo**, só para acesso **local** ou a áreas restritas",
+       "**30 km/h**"
+      ],
+      [
+       "**Rodovia de pista dupla**",
+       "Via rural pavimentada",
+       "**110 km/h** automóveis, camionetas, caminhonetes e motos; **90 km/h** demais"
+      ],
+      [
+       "**Rodovia de pista simples**",
+       "Via rural pavimentada",
+       "**100 km/h** automóveis, camionetas, caminhonetes e motos; **90 km/h** demais"
+      ],
+      [
+       "**Estrada**",
+       "Via rural **não** pavimentada",
+       "**60 km/h**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O órgão com circunscrição sobre a via pode **regulamentar**, por sinalização, velocidades **superiores ou inferiores** às do art. 61 (§ 2º).",
+      "**Art. 62**: a velocidade **mínima** não pode ser inferior à **metade** da máxima estabelecida, respeitadas as condições operacionais do trânsito e da via."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Cinto, crianças e motorista profissional"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Art. 65**: é obrigatório o uso do **cinto de segurança** para **condutor e passageiros** em **todas as vias** do território nacional, salvo situações regulamentadas pelo CONTRAN.",
+      "**Art. 64** (Lei 14.071/2020): as crianças com **idade inferior a 10 anos** que **não tenham atingido 1,45 m** de altura devem ser transportadas nos **bancos traseiros**, em **dispositivo de retenção** adequado a idade, peso e altura, salvo exceções do CONTRAN."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Motorista profissional (arts. 67-C e 67-E)",
+      "Regra"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "Direção ininterrupta",
+       "**Vedado** dirigir por mais de **5h30** ininterruptas (carga e passageiros)"
+      ],
+      [
+       "Pausa no transporte de **carga**",
+       "**30 minutos** dentro de cada **6 horas** de direção, podendo ser fracionados, sem ultrapassar 5h30 contínuas"
+      ],
+      [
+       "Pausa no transporte de **passageiros**",
+       "**30 minutos** a cada **4 horas** de direção, podendo ser fracionados"
+      ],
+      [
+       "Descanso diário",
+       "**11 horas** em cada 24 h, fracionáveis, com no mínimo **8 horas ininterruptas** no primeiro período"
+      ],
+      [
+       "Início da viagem",
+       "Só depois de cumprido **integralmente** o descanso"
+      ],
+      [
+       "Controle",
+       "O motorista é **responsável** por controlar e registrar o tempo (diário de bordo, papeleta ou meio eletrônico)"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Lei 14.599/2023: o CONTRAN define as situações **excepcionais** em que o descumprimento do tempo de direção é justificado, como a falta de pontos de parada ou de vagas para descanso (art. 67-C, § 8º)."
+    },
+    {
+     "t": "h2",
+     "text": "7. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Preferência** sem sinalização: rodovia > rotatória (quem está nela) > quem vem pela direita.",
+      "**Responsabilidade**: maior pelo menor, motorizado pelo não motorizado, todos pelo pedestre.",
+      "**Ultrapassagem** pela esquerda; proibida em curva, aclive sem visibilidade, ponte, viaduto, passagem de nível, faixa de pedestres e interseções.",
+      "**Luzes**: farol de dia só em rodovia de pista simples fora do perímetro urbano (sem DRL); moto sempre com luz baixa.",
+      "**Velocidades**: 80/60/40/30; 110/90; 100/90; 60. **Mínima**: metade.",
+      "**Crianças**: menos de 10 anos **e** menos de 1,45 m, no banco traseiro."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Em um cruzamento não sinalizado entre uma rodovia e uma estrada, tem preferência de passagem o veículo que circula pela rodovia.",
+    "comment": "**Certo.** Art. 29, III, a.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Em uma rotatória sem sinalização, tem preferência o veículo que pretende ingressar nela, por vir pela direita dos que já a percorrem.",
+    "comment": "**Errado.** A preferência é de quem já circula pela rotatória (art. 29, III, b).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Os veículos de maior porte são sempre responsáveis pela segurança dos menores, os motorizados pelos não motorizados e, juntos, pela incolumidade dos pedestres.",
+    "comment": "**Certo.** Art. 29, § 2º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A ultrapassagem deve ser feita sempre pela esquerda, sem exceções.",
+    "comment": "**Errado.** Exceção: quando o veículo da frente indicar que vai entrar à esquerda (art. 29, IX).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O condutor que for ultrapassado, estando na faixa da esquerda, deve deslocar-se para a faixa da direita sem acelerar a marcha.",
+    "comment": "**Certo.** Art. 30, I.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A velocidade máxima permitida em via arterial urbana sem sinalização regulamentadora é de 80 km/h.",
+    "comment": "**Errado.** Arterial: 60 km/h; 80 km/h é a via de trânsito rápido.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A velocidade mínima de uma via não pode ser inferior à metade da velocidade máxima nela estabelecida.",
+    "comment": "**Certo.** Art. 62.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "As crianças com menos de dez anos devem ser transportadas no banco traseiro, qualquer que seja sua altura.",
+    "comment": "**Errado.** A regra vale para menores de 10 anos que não tenham atingido 1,45 m (art. 64).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O condutor de motocicleta deve circular com o farol aceso, utilizando luz baixa, durante o dia e a noite.",
+    "comment": "**Certo.** Art. 40, parágrafo único.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O motorista profissional no transporte de cargas pode dirigir por até seis horas ininterruptas, desde que descanse trinta minutos ao final.",
+    "comment": "**Errado.** É vedado dirigir mais de 5h30 ininterruptas (art. 67-C).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Um condutor que circula durante o dia em rodovia de pista simples, fora do perímetro urbano, com automóvel não equipado com luz de rodagem diurna, deve manter os faróis acesos.",
+    "comment": "**Certo.** Art. 40, § 2º (Lei 14.071/2020).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Um automóvel trafega às 15h, com tempo bom, em rodovia de pista dupla; por estar em rodovia, o condutor deve obrigatoriamente manter os faróis acesos.",
+    "comment": "**Errado.** Depois da Lei 14.071/2020, a regra diurna vale para rodovias de pista simples.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Em rodovia de pista simples sem sinalização regulamentadora, um ônibus pode trafegar a, no máximo, 90 km/h, e um automóvel, a 100 km/h.",
+    "comment": "**Certo.** Art. 61, § 1º, II, b.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Em rodovia de pista dupla sem sinalização regulamentadora, um caminhão pode trafegar a 110 km/h, por se tratar da velocidade máxima da via.",
+    "comment": "**Errado.** Para os demais veículos, o limite é 90 km/h.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Em via provida de acostamento, o condutor que pretende fazer conversão à esquerda ou retorno deve aguardar no acostamento, à direita, para cruzar a pista com segurança.",
+    "comment": "**Certo.** Art. 37.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Uma ambulância que retorna ao hospital sem paciente, sem situação de urgência, pode trafegar com a sirene e a luz vermelha intermitente acionadas para usufruir da prioridade de passagem.",
+    "comment": "**Errado.** Só na efetiva prestação de serviço de urgência (art. 29, VII, c).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "O veículo prestador de serviço de utilidade pública, quando em atendimento na via, goza de livre parada e estacionamento no local, devendo usar luz intermitente amarelo-âmbar.",
+    "comment": "**Certo.** Art. 29, VIII.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "É permitida a ultrapassagem em pontes e viadutos de via de mão dupla, desde que o condutor sinalize a manobra com antecedência.",
+    "comment": "**Errado.** É proibida, salvo sinalização permitindo (art. 32).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Mesmo com o sinal verde, o condutor não deve entrar em uma interseção se houver a possibilidade de ficar nela imobilizado, obstruindo o trânsito transversal.",
+    "comment": "**Certo.** Art. 45.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "No transporte rodoviário de passageiros, o motorista profissional deve observar intervalo de trinta minutos a cada seis horas de direção.",
+    "comment": "**Errado.** Passageiros: 30 minutos a cada 4 horas; carga: a cada 6 horas.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Código de Trânsito Brasileiro, arts. 26 a 67-E, com as Leis 13.103/2015, 14.071/2020 e 14.599/2023.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

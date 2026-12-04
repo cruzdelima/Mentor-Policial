@@ -1,0 +1,246 @@
+{
+ "id": "tran-sinalizacao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "TRAN",
+ "topicIds": [
+  "TRAN-04"
+ ],
+ "kind": "resumo",
+ "title": "Sinalização de trânsito",
+ "subtitle": "Legislação de Trânsito · CTB",
+ "minutes": 30,
+ "pdf": "transito_sinalizacao.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Prevalência** (art. 89), sinalização **incorreta** (art. 90), **48 horas** e o **Anexo II**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Classificação: **verticais, horizontais, auxiliares, luminosos, sonoros e gestos**.",
+      "Prevalência: **agente** > **semáforo** > **sinais** > normas gerais.",
+      "Sinalização **insuficiente ou incorreta**: **sem sanção**; o órgão responde pela falha.",
+      "Via só é entregue ou reaberta **sinalizada vertical e horizontalmente**.",
+      "Obra ou evento: **permissão prévia**; quem executa **sinaliza**; interdição avisada com **48 h**.",
+      "Lombada e sonorizador: **proibidos**, salvo casos especiais no padrão do CONTRAN.",
+      "Publicidade ao longo da via: **prévia aprovação**; sobre a placa: **proibida**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Item",
+      "Regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Regulamentação**",
+       "Circular, branca, orla vermelha; **R-1** octógono, **R-2** triângulo"
+      ],
+      [
+       "**Advertência**",
+       "Losango **amarelo** (obras: laranja; passagem de nível: cruz de Santo André)"
+      ],
+      [
+       "**Indicação**",
+       "Retangular; serviços **azul**, turismo **marrom**"
+      ],
+      [
+       "**Marcas**",
+       "**Amarela**: sentidos opostos; **branca**: mesmo sentido; **vermelha**: ciclovia; **azul**: pessoa com deficiência"
+      ],
+      [
+       "**Apito**",
+       "1 breve: **siga**; 2 breves: **pare**; 1 longo: **diminua**"
+      ],
+      [
+       "**Agente**",
+       "Braço vertical: **todos param**; braços horizontais: param os que **cortam**; vaivém: **reduzir**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Agente, semáforo, **sinal**.",
+      "Sinal errado: **sem multa**.",
+      "Interdição: **48 horas**.",
+      "Obra: sinaliza **quem executa**.",
+      "R-1 **octógono**.",
+      "Advertência: **losango amarelo**.",
+      "Amarela: **sentidos opostos**.",
+      "Dois silvos: **pare**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "SINALIZAÇÃO",
+  "rootSub": "CTB, arts. 80 a 95",
+  "left": [
+   {
+    "label": "Prevalência",
+    "items": [
+     "Agente",
+     "Semáforo",
+     "Sinais sobre normas"
+    ]
+   },
+   {
+    "label": "Art. 90",
+    "items": [
+     "Insuficiente: sem sanção",
+     "Incorreta: sem sanção",
+     "Órgão responde"
+    ]
+   },
+   {
+    "label": "Obras",
+    "items": [
+     "Permissão prévia",
+     "Quem executa sinaliza",
+     "Aviso com 48 horas"
+    ]
+   },
+   {
+    "label": "Proibições",
+    "items": [
+     "Publicidade na placa",
+     "Lombada sem padrão",
+     "Sinal não previsto"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Vertical",
+    "items": [
+     "Regulamentação circular",
+     "Advertência losango",
+     "Indicação retangular"
+    ]
+   },
+   {
+    "label": "Horizontal",
+    "items": [
+     "Amarela: opostos",
+     "Branca: mesmo sentido",
+     "Azul: deficiência"
+    ]
+   },
+   {
+    "label": "Luminosa",
+    "items": [
+     "Amarelo: parar",
+     "Amarelo piscante: atenção",
+     "Pedestre: não iniciar"
+    ]
+   },
+   {
+    "label": "Gestos e sons",
+    "items": [
+     "Braço vertical: pare",
+     "Um silvo: siga",
+     "Silvo longo: diminua"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "As indicações do semáforo prevalecem sobre os demais sinais de trânsito.",
+    "comment": "**Certo.** Art. 89, II."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As normas gerais de circulação prevalecem sobre as indicações das placas.",
+    "comment": "**Errado.** Os sinais prevalecem sobre as demais normas (art. 89, III)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O órgão com circunscrição sobre a via responde pela falta, insuficiência ou incorreta colocação da sinalização.",
+    "comment": "**Certo.** Art. 90, § 1º."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A placa de dê a preferência tem forma octogonal.",
+    "comment": "**Errado.** É triangular; a octogonal é a de parada obrigatória."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na sinalização horizontal, a cor branca separa fluxos de mesmo sentido.",
+    "comment": "**Certo.** Anexo II."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Um silvo longo de apito significa siga.",
+    "comment": "**Errado.** Significa diminua a marcha."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Nenhuma obra que possa perturbar a circulação pode ser iniciada sem permissão prévia do órgão com circunscrição sobre a via.",
+    "comment": "**Certo.** Art. 95."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A publicidade ao longo das vias independe de autorização, desde que não seja afixada sobre a sinalização.",
+    "comment": "**Errado.** Depende de prévia aprovação (art. 83)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "As placas de advertência alertam para condições potencialmente perigosas e têm, em regra, fundo amarelo.",
+    "comment": "**Certo.** Anexo II."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "No semáforo veicular, o amarelo indica que o condutor deve acelerar para cruzar antes do vermelho.",
+    "comment": "**Errado.** Indica parar, salvo se isso gerar situação de perigo."
+   }
+  ]
+ },
+ "sources": [
+  "CTB, arts. 80 a 95 e Anexo II.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

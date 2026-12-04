@@ -1,0 +1,375 @@
+{
+ "id": "tran-crimes-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "TRAN",
+ "topicIds": [
+  "TRAN-10"
+ ],
+ "kind": "aprofundado",
+ "title": "Crimes de trânsito",
+ "subtitle": "Legislação de Trânsito · CTB",
+ "minutes": 120,
+ "pdf": "transito_crimes_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Os crimes de trânsito caem em **toda** prova policial. O Cebraspe cobra: as **penas** (sobretudo quais são de **reclusão**), as **exceções da Lei 9.099/1995** na lesão culposa (álcool, racha e **50 km/h** acima), o **flagrante** do art. 301, a diferença entre crimes de **perigo abstrato** (306, 310) e **concreto** (309, 311) e as súmulas **720 do STF** e **575 do STJ**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Disposições gerais (arts. 291 a 301)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Art. 291**: aos crimes cometidos **na direção de veículos automotores** aplicam-se o **CP**, o **CPP** e, no que couber, a **Lei 9.099/1995**.",
+      "**§ 1º**: na **lesão corporal culposa** aplicam-se a **composição civil**, a **transação penal** e a **representação** (arts. 74, 76 e 88 da Lei 9.099/1995), **exceto** se o agente estiver: **I** — sob influência de **álcool** ou substância psicoativa; **II** — participando de **racha** ou exibição não autorizada; **III** — em velocidade superior à máxima da via em **50 km/h**. Nessas hipóteses, instaura-se **inquérito policial** (§ 2º).",
+      "**Arts. 292 e 293**: a **suspensão ou proibição** de obter a Permissão ou a CNH pode ser imposta **isolada ou cumulativamente**, com duração de **2 meses a 5 anos**. Transitada em julgado, o réu entrega o documento em **48 horas**. A penalidade **não corre** enquanto o condenado estiver **preso**.",
+      "**Art. 294**: em qualquer fase, para garantia da **ordem pública**, o juiz pode decretar **cautelarmente** a suspensão ou proibição, **de ofício**, a requerimento do **MP** ou por **representação da autoridade policial**; cabe **recurso em sentido estrito**, **sem efeito suspensivo**.",
+      "**Art. 296**: se o réu for **reincidente** em crime do CTB, o juiz **aplicará** a suspensão, sem prejuízo das demais sanções.",
+      "**Art. 297**: **multa reparatória**, depositada em favor da **vítima**, quando houver **prejuízo material**; não pode superar o prejuízo demonstrado e é **descontada** da indenização civil."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Art. 298: agravantes",
+      "O crime é cometido..."
+     ],
+     "widths": [
+      0.12,
+      0.88
+     ],
+     "rows": [
+      [
+       "**I**",
+       "Com dano potencial para **duas ou mais pessoas** ou grande risco de grave dano patrimonial"
+      ],
+      [
+       "**II**",
+       "Com veículo **sem placas** ou com placas **falsas ou adulteradas**"
+      ],
+      [
+       "**III e IV**",
+       "**Sem** Permissão ou CNH, ou com habilitação de **categoria diferente**"
+      ],
+      [
+       "**V**",
+       "Quando a **profissão** exige cuidados especiais com transporte de **passageiros ou carga**"
+      ],
+      [
+       "**VI**",
+       "Com veículo **adulterado** em equipamentos que afetem a segurança ou a velocidade"
+      ],
+      [
+       "**VII**",
+       "Sobre **faixa** destinada a **pedestres**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 301: flagrante e fiança",
+     "text": "Ao condutor envolvido em sinistro **com vítima** **não se imporá prisão em flagrante**, **nem se exigirá fiança**, se ele **prestar pronto e integral socorro** à vítima."
+    },
+    {
+     "t": "h2",
+     "text": "2. Homicídio e lesão corporal culposos (arts. 302 e 303)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Pena"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "**Homicídio culposo** na direção de veículo automotor (art. 302)",
+       "**Detenção, 2 a 4 anos**, e suspensão ou proibição"
+      ],
+      [
+       "**§ 3º**: com capacidade psicomotora alterada por **álcool ou droga**",
+       "**Reclusão, 5 a 8 anos**, e suspensão ou proibição"
+      ],
+      [
+       "**Lesão corporal culposa** (art. 303)",
+       "**Detenção, 6 meses a 2 anos**, e suspensão ou proibição"
+      ],
+      [
+       "**§ 2º**: sob efeito de **álcool ou droga** e lesão **grave ou gravíssima**",
+       "**Reclusão, 2 a 5 anos**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Aumento de 1/3 à metade** (art. 302, § 1º, e art. 303, § 1º) se o agente: **I** — **não possuir** Permissão ou CNH; **II** — praticar o crime **em faixa de pedestres ou na calçada**; **III** — **deixar de prestar socorro**, quando possível sem risco pessoal; **IV** — no exercício da profissão, conduzir veículo de **transporte de passageiros**.",
+      "**Art. 312-B**: nos crimes dos arts. **302, § 3º**, e **303, § 2º** (álcool ou droga), **não** cabe a substituição da pena por restritiva de direitos do art. 44, I, do CP.",
+      "**Art. 312-A**: quando cabível a substituição, a prestação de serviço é em atividades de **resgate, atendimento e recuperação de vítimas de trânsito** (bombeiros, pronto-socorro, clínicas de recuperação)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: álcool e homicídio",
+     "text": "O § 3º do art. 302 é **culposo qualificado**, com **reclusão** de 5 a 8 anos; não exige que o agente quisesse o resultado. Em casos extremos, a jurisprudência pode reconhecer **dolo eventual** (homicídio doloso do CP, júri), mas isso depende das circunstâncias, não da simples embriaguez."
+    },
+    {
+     "t": "h2",
+     "text": "3. Omissão de socorro e fuga do local (arts. 304 e 305)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Art. 304**: deixar o condutor, na ocasião do sinistro, de prestar **imediato socorro** à vítima ou, não podendo fazê-lo por justa causa, de **solicitar auxílio** da autoridade: **detenção, 6 meses a 1 ano, ou multa**, se o fato não constituir crime mais grave.",
+      "**Parágrafo único**: responde **ainda que** a omissão seja **suprida por terceiros** ou que a vítima tenha **morte instantânea** ou **ferimentos leves**.",
+      "O art. 304 é **subsidiário**: se o condutor **causou culposamente** a morte ou a lesão e não socorreu, responde pelo art. 302 ou 303 **com aumento** (§ 1º, III), e não pelo 304.",
+      "**Art. 305**: **afastar-se do local** do sinistro para **fugir à responsabilidade penal ou civil**: **detenção, 6 meses a 1 ano, ou multa**. O STF declarou o tipo **constitucional** (Tema 907): não viola o direito de não produzir prova contra si."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Embriaguez ao volante e racha (arts. 306 e 308)"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 306",
+     "text": "Conduzir veículo automotor com **capacidade psicomotora alterada** em razão de **álcool ou outra substância psicoativa**: **detenção, 6 meses a 3 anos**, multa e suspensão ou proibição. Constata-se por concentração **igual ou superior a 6 dg de álcool por litro de sangue** ou **0,3 mg por litro de ar alveolar**, ou por **sinais** de alteração psicomotora (§ 1º)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Provas (§ 2º)**: teste de alcoolemia ou toxicológico, exame clínico, perícia, **vídeo**, **prova testemunhal** ou outros meios admitidos, assegurada a **contraprova**.",
+      "No etilômetro, com o desconto do erro máximo admissível, o crime se caracteriza a partir da leitura de **0,34 mg/L** (Res. CONTRAN 1.031/2026).",
+      "Crime de **perigo abstrato**: não precisa provar que o condutor dirigia de forma anormal ou gerou perigo concreto.",
+      "**Art. 308 (racha)**: participar, na direção de veículo automotor, em via pública, de **corrida, disputa ou competição** ou de **exibição de perícia** não autorizada, **gerando situação de risco** à incolumidade: **detenção, 6 meses a 3 anos**, multa e suspensão ou proibição. Se resultar **lesão grave** (culposa): **reclusão, 3 a 6 anos**; se resultar **morte** (culposa): **reclusão, 5 a 10 anos**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Demais crimes (arts. 307 e 309 a 312)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Pena e observações"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "**Art. 307**: **violar a suspensão ou proibição** de obter a habilitação imposta com fundamento no CTB; ou **não entregar** o documento em 48 horas",
+       "**Detenção, 6 meses a 1 ano**, e multa, com **nova** suspensão por **idêntico prazo**. Para o STJ, só a suspensão **judicial** configura o crime"
+      ],
+      [
+       "**Art. 309**: dirigir **sem Permissão ou CNH**, ou com o direito de dirigir **cassado**, **gerando perigo de dano**",
+       "**Detenção, 6 meses a 1 ano, ou multa**. Perigo **concreto**: sem perigo, só infração administrativa. **Súmula 720 do STF**: derrogou o art. 32 da LCP nas vias terrestres"
+      ],
+      [
+       "**Art. 310**: **permitir, confiar ou entregar** a direção a não habilitado, cassado, suspenso, ou a quem não tem condições de saúde ou está **embriagado**",
+       "**Detenção, 6 meses a 1 ano, ou multa**. **Súmula 575 do STJ**: crime de perigo **abstrato**, independe de lesão ou perigo concreto"
+      ],
+      [
+       "**Art. 311**: velocidade **incompatível** perto de **escolas, hospitais**, estações, logradouros estreitos ou concentração de pessoas, **gerando perigo de dano**",
+       "**Detenção, 6 meses a 1 ano, ou multa**. Perigo **concreto**"
+      ],
+      [
+       "**Art. 312**: **inovar artificiosamente** o lugar, a coisa ou a pessoa, em sinistro **com vítima**, para induzir a erro o policial, o perito ou o juiz",
+       "**Detenção, 6 meses a 1 ano, ou multa**; vale **ainda que** o inquérito ou o processo não tenham começado"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: 309 x 310",
+     "text": "Quem **dirige** sem habilitação só comete crime se **gerar perigo de dano** (art. 309). Quem **entrega** o carro ao não habilitado comete crime **mesmo sem perigo** (art. 310 e Súmula 575 do STJ). E o art. 309 não fala em habilitação **suspensa**: dirigir suspenso por decisão judicial é o art. **307**."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Reclusão** só em: 302, § 3º (5 a 8); 303, § 2º (2 a 5); 308, §§ 1º e 2º (3 a 6; 5 a 10). O resto é **detenção**.",
+      "**Lei 9.099/1995** na lesão culposa, salvo álcool, racha e **50 km/h** acima.",
+      "**Socorro** pronto e integral: sem flagrante e sem fiança.",
+      "**Suspensão judicial**: 2 meses a 5 anos; cautelar de ofício, a pedido do MP ou da autoridade policial; RESE sem efeito suspensivo.",
+      "**Perigo abstrato**: 306 e 310. **Perigo concreto**: 309 e 311.",
+      "**Súmula 575 do STJ** (entregar a direção) e **Súmula 720 do STF** (309 x LCP)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O homicídio culposo na direção de veículo automotor é punido com detenção de dois a quatro anos e suspensão ou proibição de se obter a permissão ou a habilitação.",
+    "comment": "**Certo.** Art. 302.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O homicídio culposo praticado por condutor com capacidade psicomotora alterada pelo álcool é punido com detenção de dois a quatro anos, aumentada de metade.",
+    "comment": "**Errado.** Reclusão de 5 a 8 anos (art. 302, § 3º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A pena do homicídio culposo de trânsito é aumentada de um terço à metade se o crime for praticado em faixa de pedestres ou na calçada.",
+    "comment": "**Certo.** Art. 302, § 1º, II.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A suspensão ou proibição de se obter a habilitação, como pena, tem duração de seis meses a dez anos.",
+    "comment": "**Errado.** De 2 meses a 5 anos (art. 293).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Ao condutor que presta pronto e integral socorro à vítima não se impõe prisão em flagrante nem se exige fiança.",
+    "comment": "**Certo.** Art. 301.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Aplica-se a transação penal à lesão corporal culposa praticada por condutor que trafegava a 60 km/h acima da velocidade máxima da via.",
+    "comment": "**Errado.** Exceção do art. 291, § 1º, III: mais de 50 km/h acima.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O crime de omissão de socorro do art. 304 do CTB se configura ainda que a vítima tenha morte instantânea.",
+    "comment": "**Certo.** Art. 304, parágrafo único.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O crime de embriaguez ao volante exige prova de que o condutor dirigia de forma anormal, gerando perigo concreto.",
+    "comment": "**Errado.** É crime de perigo abstrato; basta a capacidade alterada comprovada pelos meios do § 1º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A embriaguez ao volante pode ser comprovada por vídeo e prova testemunhal, assegurada a contraprova.",
+    "comment": "**Certo.** Art. 306, § 2º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O racha que resulta culposamente em morte é punido com detenção de seis meses a três anos.",
+    "comment": "**Errado.** Reclusão de 5 a 10 anos (art. 308, § 2º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Um condutor não habilitado é flagrado dirigindo em linha reta, em velocidade compatível, sem colocar ninguém em risco. Não há o crime do art. 309, mas há infração administrativa.",
+    "comment": "**Certo.** O art. 309 exige perigo de dano; resta o art. 162, I.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Um pai empresta o carro ao filho de 16 anos, que dirige com cuidado e sem gerar perigo. Por não ter havido perigo concreto, não há crime.",
+    "comment": "**Errado.** Súmula 575 do STJ: o art. 310 é de perigo abstrato.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Um motorista atropela culposamente um pedestre e foge sem prestar socorro, podendo fazê-lo. Ele responde pela lesão culposa com aumento de pena, e não pelo crime autônomo de omissão de socorro do art. 304.",
+    "comment": "**Certo.** Arts. 303, § 1º, e 302, § 1º, III.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "O juiz só pode decretar a suspensão cautelar da habilitação a requerimento do Ministério Público.",
+    "comment": "**Errado.** Também de ofício ou por representação da autoridade policial (art. 294).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "O condutor que, logo após o sinistro com vítima, altera a posição do veículo para induzir o perito a erro comete crime, ainda que o inquérito não tenha sido instaurado.",
+    "comment": "**Certo.** Art. 312 e parágrafo único.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Um condutor com a CNH suspensa por decisão administrativa do DETRAN, por pontos, é flagrado dirigindo. Para o STJ, ele comete o crime do art. 307 do CTB.",
+    "comment": "**Errado.** O STJ exige suspensão imposta judicialmente; há infração gravíssima e cassação.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Ao homicídio culposo cometido por condutor sob influência de álcool não se aplica a substituição da pena privativa de liberdade por restritiva de direitos prevista no art. 44, I, do CP.",
+    "comment": "**Certo.** Art. 312-B.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "Dirigir em velocidade incompatível nas proximidades de uma escola é crime de perigo abstrato, configurado independentemente de perigo de dano.",
+    "comment": "**Errado.** O art. 311 exige perigo de dano (perigo concreto).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A multa reparatória é paga em favor da vítima quando houver prejuízo material e não pode superar o valor do prejuízo demonstrado.",
+    "comment": "**Certo.** Art. 297.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Os crimes do CTB alcançam qualquer veículo, inclusive a bicicleta, conduzida em via pública.",
+    "comment": "**Errado.** Aplicam-se aos crimes cometidos na direção de veículos automotores (art. 291).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "Código de Trânsito Brasileiro, arts. 291 a 312-B, com as Leis 12.971/2014, 13.546/2017, 14.071/2020 e 14.599/2023.",
+  "Súmula 720 do STF; Súmula 575 do STJ; STF, RE 971.959 (Tema 907); Res. CONTRAN 1.031/2026.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "tran-veiculos-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "TRAN",
+ "topicIds": [
+  "TRAN-05"
+ ],
+ "kind": "resumo",
+ "title": "Veículos: classificação, registro e licenciamento",
+ "subtitle": "Legislação de Trânsito · CTB",
+ "minutes": 30,
+ "pdf": "transito_veiculos.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Hipóteses de **novo CRV**, prazos de **30 e 60 dias**, licenciamento **anual** e **tacógrafo**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.28,
+      0.72
+     ],
+     "rows": [
+      [
+       "**Classificação**",
+       "Tração, **espécie** (passageiros, carga, misto, competição, tração, especial, coleção) e **categoria** (oficial, diplomático, particular, aluguel, aprendizagem)"
+      ],
+      [
+       "**Novo CRV**",
+       "Transferência; mudança de **Município**; alteração de característica; mudança de categoria"
+      ],
+      [
+       "**Prazos**",
+       "Comprador: **30 dias**; vendedor comunica em **60 dias** (senão, solidário nas penalidades, não no IPVA)"
+      ],
+      [
+       "**Débitos**",
+       "Sem quitação, não há **novo CRV** nem **licenciamento**"
+      ],
+      [
+       "**Licenciamento**",
+       "**Anual**, no Estado do registro; o 1º junto com o registro; novos e importados dispensados no trajeto"
+      ],
+      [
+       "**CLA**",
+       "Porte obrigatório, **dispensado** se houver consulta ao sistema"
+      ],
+      [
+       "**Tacógrafo**",
+       "Escolar; passageiros com **mais de 10 lugares**; carga com PBT **acima de 4.536 kg**"
+      ],
+      [
+       "**AET**",
+       "Excesso de peso ou dimensões; órgão **rodoviário**; prazo certo, por viagem"
+      ],
+      [
+       "**Municipal**",
+       "Registro de veículos de **propulsão humana** e **tração animal**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Lei 15.153/2025: **transferência eletrônica**, com assinatura qualificada ou avançada e vistoria eletrônica a critério do Estado.",
+      "Transporte de passageiros em veículo de carga: só **sem linha regular** de ônibus, a título **precário**.",
+      "Sem registro e licenciamento: **gravíssima** + remoção. Sem documento de porte obrigatório: **leve** + retenção."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Novo CRV: **4 hipóteses**.",
+      "Comprador: **30 dias**.",
+      "Vendedor: **60 dias**.",
+      "IPVA: **Súmula 585**.",
+      "Licenciamento **anual**.",
+      "CLA: consulta **dispensa**.",
+      "Tacógrafo: **4.536 kg**.",
+      "Carroça: **Município**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "VEÍCULOS",
+  "rootSub": "CTB, arts. 96 a 135",
+  "left": [
+   {
+    "label": "Classificação",
+    "items": [
+     "Tração",
+     "Espécie",
+     "Categoria"
+    ]
+   },
+   {
+    "label": "Segurança",
+    "items": [
+     "Modificação autorizada",
+     "AET por viagem",
+     "Tacógrafo"
+    ]
+   },
+   {
+    "label": "Identificação",
+    "items": [
+     "Chassi gravado",
+     "Placas Mercosul",
+     "Moto: só traseira"
+    ]
+   },
+   {
+    "label": "Infrações",
+    "items": [
+     "Sem licença: gravíssima",
+     "Sem placa: gravíssima",
+     "Sem documento: leve"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Registro",
+    "items": [
+     "DETRAN do domicílio",
+     "CRV físico ou digital",
+     "Transferência eletrônica"
+    ]
+   },
+   {
+    "label": "Novo CRV",
+    "items": [
+     "Venda",
+     "Outro Município",
+     "Característica ou categoria"
+    ]
+   },
+   {
+    "label": "Prazos",
+    "items": [
+     "Comprador: 30 dias",
+     "Vendedor: 60 dias",
+     "IPVA fora"
+    ]
+   },
+   {
+    "label": "Licenciamento",
+    "items": [
+     "Anual",
+     "Débitos quitados",
+     "CLA dispensável"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A mudança de categoria do veículo, de particular para aluguel, exige a expedição de novo CRV.",
+    "comment": "**Certo.** Art. 123, IV."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A mudança de endereço dentro do mesmo Município exige a imediata expedição de novo CRV.",
+    "comment": "**Errado.** Comunica-se em 30 dias e aguarda-se o novo licenciamento (art. 123, § 2º)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O antigo proprietário que não comunica a venda em sessenta dias responde solidariamente pelas penalidades até a data da comunicação.",
+    "comment": "**Certo.** Art. 134."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O veículo pode ser considerado licenciado ainda que existam multas de trânsito pendentes, desde que o IPVA esteja pago.",
+    "comment": "**Errado.** Exige a quitação também das multas (art. 131, § 2º)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Os veículos importados, no trajeto entre a alfândega e o Município de destino, não estão sujeitos ao licenciamento.",
+    "comment": "**Certo.** Art. 132."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Os veículos de transporte de passageiros com mais de oito lugares devem ter tacógrafo.",
+    "comment": "**Errado.** Com mais de dez lugares (art. 105, II)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Conduzir veículo que não esteja registrado e devidamente licenciado é infração gravíssima, com remoção do veículo.",
+    "comment": "**Certo.** Art. 230, V."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A Autorização Especial de Trânsito é expedida pelo DETRAN e vale por um ano.",
+    "comment": "**Errado.** É do órgão rodoviário, com prazo certo, para cada viagem (art. 101)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O veículo irrecuperável deve ter seu registro baixado.",
+    "comment": "**Certo.** Art. 126."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O porte do CLA é obrigatório em qualquer hipótese, sob pena de remoção do veículo.",
+    "comment": "**Errado.** É dispensado com consulta ao sistema; a falta é infração leve com retenção (arts. 133 e 232)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CTB, arts. 96 a 135, 230 e 232; Súmula 585 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

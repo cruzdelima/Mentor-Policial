@@ -1,0 +1,492 @@
+{
+ "id": "tran-penalidades-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "TRAN",
+ "topicIds": [
+  "TRAN-08"
+ ],
+ "kind": "aprofundado",
+ "title": "Penalidades e medidas administrativas",
+ "subtitle": "Legislação de Trânsito · CTB",
+ "minutes": 110,
+ "pdf": "transito_penalidades_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "O ponto mais cobrado é a diferença entre **penalidade** (aplicada pela **autoridade**, depois de processo) e **medida administrativa** (adotada pelo **agente**, na hora, para proteger a vida). A banca adora dizer que “retenção” ou “remoção” é penalidade: **não é**. Depois, decore a escada de pontos (**20, 30, 40**), os prazos de suspensão e as hipóteses de **cassação**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Penalidades (art. 256) e responsabilidade (art. 257)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Art. 256",
+      "Penalidades"
+     ],
+     "widths": [
+      0.12,
+      0.88
+     ],
+     "rows": [
+      [
+       "**I**",
+       "**Advertência por escrito**"
+      ],
+      [
+       "**II**",
+       "**Multa**"
+      ],
+      [
+       "**III**",
+       "**Suspensão do direito de dirigir**"
+      ],
+      [
+       "**IV**",
+       "**Revogado** (era a apreensão do veículo, extinta pela Lei 13.281/2016)"
+      ],
+      [
+       "**V e VI**",
+       "**Cassação** da CNH e da **Permissão para Dirigir**"
+      ],
+      [
+       "**VII**",
+       "**Frequência obrigatória em curso de reciclagem**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As penalidades são impostas pela **autoridade de trânsito** com jurisdição sobre a via e **não elidem** as punições penais pelos crimes de trânsito (§ 1º).",
+      "**Art. 266**: cometidas **simultaneamente** duas ou mais infrações, as penalidades são aplicadas **cumulativamente**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Art. 257",
+      "Quem responde"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "**Proprietário** (§ 2º)",
+       "Regularização e formalidades do veículo, **conservação** e inalterabilidade das características, **habilitação legal e compatível** de quem conduz"
+      ],
+      [
+       "**Condutor** (§ 3º)",
+       "Atos praticados **na direção** do veículo"
+      ],
+      [
+       "**Embarcador** (§ 4º)",
+       "**Excesso de peso** quando for o **único remetente** e o peso declarado na nota fiscal for **inferior** ao aferido"
+      ],
+      [
+       "**Transportador e embarcador** (§§ 5º e 6º)",
+       "**Solidários** pelo excesso de peso em certas hipóteses (carga de mais de um embarcador, PBT acima do declarado)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**§ 7º (Lei 14.071/2020)**: não sendo imediata a identificação do infrator, o **principal condutor** ou o **proprietário** tem **30 dias** da notificação da autuação para **indicá-lo**; não o fazendo, responde pela infração o principal condutor ou, na falta dele, o proprietário.",
+      "**§ 8º**: a **pessoa jurídica** proprietária que **não indica** o condutor paga **nova multa** (NIC), de valor igual ao da multa originária **multiplicado** pelo número de infrações iguais cometidas em 12 meses."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Advertência por escrito e multa"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 267 (Lei 14.071/2020)",
+     "text": "**Deverá** ser imposta a **advertência por escrito** à infração de natureza **leve ou média**, passível de multa, **caso o infrator não tenha cometido nenhuma outra infração nos últimos 12 meses**. Antes de 2021, a advertência era **faculdade** da autoridade; hoje é **obrigatória** quando preenchidos os requisitos."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Valores (art. 258): gravíssima **R$ 293,47**; grave **R$ 195,23**; média **R$ 130,16**; leve **R$ 88,38**.",
+      "Pontos (art. 259): **7, 5, 4 e 3**. Infrações punidas **especificamente com suspensão** **não somam pontos** (art. 259, § 4º, III): já levam à suspensão própria. O pagamento antecipado gera **desconto de 20%** (ou 40% no sistema eletrônico), visto no tópico de processo administrativo."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: advertência",
+     "text": "Advertência **não** se aplica a infração **grave ou gravíssima**, e o requisito é não ter cometido **nenhuma outra infração** em 12 meses (não basta não ser reincidente na mesma infração)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Suspensão do direito de dirigir (art. 261)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Hipótese",
+      "Regra (Lei 14.071/2020)"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "**I — Por pontos em 12 meses**",
+       "**20 pontos**, se houver **duas ou mais** gravíssimas; **30 pontos**, se houver **uma** gravíssima; **40 pontos**, se **não** houver gravíssima"
+      ],
+      [
+       "**Prazo (inciso I)**",
+       "De **6 meses a 1 ano**; na reincidência em 12 meses, de **8 meses a 2 anos**"
+      ],
+      [
+       "**II — Infração com suspensão específica**",
+       "Ex.: álcool, racha, velocidade acima de 50%"
+      ],
+      [
+       "**Prazo (inciso II)**",
+       "De **2 a 8 meses**, salvo prazo próprio no artigo (ex.: álcool, **12 meses**); na reincidência, de **8 a 18 meses**"
+      ],
+      [
+       "**Condutor que exerce atividade remunerada (§ 5º)**",
+       "Suspensão por pontos só aos **40 pontos**, **qualquer** que seja a natureza das infrações; ao atingir **30 pontos**, pode fazer **curso preventivo de reciclagem**"
+      ],
+      [
+       "**Curso preventivo (§§ 6º e 7º)**",
+       "Concluído, os pontos são **eliminados**; nova opção só depois de **12 meses**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cumprida a suspensão **e** o curso de reciclagem, a CNH é **devolvida imediatamente** (§ 2º).",
+      "Dirigir depois de **notificado da suspensão** é a infração do art. 162, II (gravíssima, 3x) e leva à **cassação** (§ 9º; art. 263, I).",
+      "Quem aplica: suspensão por **pontos**, o órgão **estadual**; suspensão **específica**, o órgão autuador que tenha essa competência (ex.: **PRF**, art. 20, XII)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Cassação e curso de reciclagem"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Art. 263",
+      "A cassação ocorre:"
+     ],
+     "widths": [
+      0.1,
+      0.9
+     ],
+     "rows": [
+      [
+       "**I**",
+       "Quando, **suspenso** o direito de dirigir, o infrator **conduzir qualquer veículo**"
+      ],
+      [
+       "**II**",
+       "Na **reincidência, em 12 meses**, das infrações do art. 162, III (**categoria diferente**) e dos arts. **163, 164** (entregar ou permitir a direção), **165** (álcool), **173** (racha), **174** (exibição) e **175** (manobra perigosa)"
+      ],
+      [
+       "**III**",
+       "Quando **condenado judicialmente** por delito de trânsito"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**§ 2º**: decorridos **2 anos** da cassação, o infrator pode requerer a **reabilitação**, submetendo-se a **todos os exames**.",
+      "**Art. 278-A**: condutor que usa o veículo para **receptação, descaminho ou contrabando**, condenado com trânsito em julgado, tem a habilitação **cassada** ou fica **impedido de se habilitar por 5 anos**.",
+      "**Art. 265**: suspensão e cassação exigem **decisão fundamentada**, em **processo administrativo** com amplo direito de defesa."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Art. 268: curso de reciclagem",
+      "Quando"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "**II**",
+       "Quando **suspenso** o direito de dirigir"
+      ],
+      [
+       "**III**",
+       "Quando envolvido em **sinistro grave** para o qual tenha **contribuído**, **independentemente de processo judicial**"
+      ],
+      [
+       "**IV**",
+       "Quando **condenado** judicialmente por delito de trânsito"
+      ],
+      [
+       "**V**",
+       "A qualquer tempo, se constatado que coloca em **risco** a segurança do trânsito"
+      ],
+      [
+       "**VI**",
+       "Em outras situações definidas pelo **CONTRAN**"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Nos casos dos incisos III, IV e V, exige-se também **avaliação psicológica**."
+    },
+    {
+     "t": "h2",
+     "text": "5. Medidas administrativas (arts. 269 a 279-A)"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 269, §§ 1º e 2º",
+     "text": "As medidas administrativas têm por **objetivo prioritário a proteção à vida e à incolumidade física** da pessoa. Elas **não elidem** as penalidades: têm caráter **complementar**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Rol (art. 269)**: retenção do veículo; remoção do veículo; recolhimento da CNH, da Permissão, do CRV e do CLA; transbordo do excesso de carga; teste de alcoolemia ou perícia de substância entorpecente; recolhimento de **animais soltos** nas vias e na faixa de domínio; realização de exames de aptidão, legislação, primeiros socorros e direção."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Medida",
+      "Regra"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "**Retenção** (art. 270)",
+       "Sanada a irregularidade **no local**, o veículo é liberado. Se não puder, e houver segurança, é entregue a **condutor habilitado**, com **recolhimento do CLA** e prazo de **até 30 dias** para regularizar; sem condutor habilitado, é **removido**. A critério do agente, **não** se retém de imediato **coletivo com passageiros**, nem carga **perigosa ou perecível**, se houver segurança"
+      ],
+      [
+       "**Remoção** (art. 271)",
+       "Para o **depósito**; restituição após pagamento de **multas, taxas e despesas** de remoção e estada (estada limitada a **6 meses**). Não reclamado em **60 dias**, o veículo vai a **leilão** (art. 328)"
+      ],
+      [
+       "**Recolhimento da CNH** (art. 272)",
+       "Além dos casos do Código, quando houver suspeita de **inautenticidade ou adulteração**"
+      ],
+      [
+       "**Recolhimento do CRV** (art. 273)",
+       "Suspeita de inautenticidade ou adulteração; ou veículo alienado **sem transferência em 30 dias**"
+      ],
+      [
+       "**Recolhimento do CLA** (art. 274)",
+       "Suspeita de inautenticidade; **licenciamento vencido**; retenção não sanável no local"
+      ],
+      [
+       "**Transbordo** (art. 275)",
+       "Condição para prosseguir viagem com **excesso de peso**, às custas do proprietário, sem prejuízo da multa"
+      ],
+      [
+       "**Evasão da pesagem** (art. 278)",
+       "Multa do art. 209 e obrigação de **retornar** ao ponto de pesagem"
+      ],
+      [
+       "**Tacógrafo** (art. 279)",
+       "Em sinistro com vítima, só o **perito oficial** retira o disco ou a unidade de registro"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: penalidade x medida",
+     "text": "**Penalidade** (advertência, multa, suspensão, cassação, reciclagem) pune e depende de processo. **Medida administrativa** (retenção, remoção, recolhimento, transbordo, teste) é imediata e preventiva. A **apreensão do veículo** deixou de existir como penalidade em 2016."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Penalidades**: advertência, multa, suspensão, cassação (CNH e Permissão), reciclagem. **Medidas**: retenção, remoção, recolhimento, transbordo, testes.",
+      "**Advertência**: obrigatória para **leve ou média** sem outra infração em 12 meses.",
+      "**Pontos**: 20 (2+ gravíssimas), 30 (1), 40 (nenhuma); **remunerado**: 40 sempre.",
+      "**Suspensão**: pontos 6 meses a 1 ano (8 meses a 2 anos); específica 2 a 8 meses (8 a 18).",
+      "**Cassação**: dirigir suspenso, reincidência nas infrações listadas, condenação; reabilitação após **2 anos**.",
+      "**Retenção**: até **30 dias** para regularizar; **remoção**: estada até 6 meses; leilão após **60 dias**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "São penalidades previstas no CTB a advertência por escrito, a multa, a suspensão do direito de dirigir, a cassação da CNH e da Permissão para Dirigir e a frequência obrigatória em curso de reciclagem.",
+    "comment": "**Certo.** Art. 256.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A remoção do veículo é penalidade de trânsito aplicada pela autoridade após o devido processo administrativo.",
+    "comment": "**Errado.** É medida administrativa (art. 269, II).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A suspensão do direito de dirigir por pontos ocorre ao atingir 30 pontos em doze meses, quando houver uma infração gravíssima na pontuação.",
+    "comment": "**Certo.** Art. 261, I, b.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O condutor sem nenhuma infração gravíssima na pontuação tem o direito de dirigir suspenso ao atingir 20 pontos em doze meses.",
+    "comment": "**Errado.** Sem gravíssima, o limite é 40 pontos (art. 261, I, c).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na suspensão por pontos, o prazo é de seis meses a um ano e, na reincidência em doze meses, de oito meses a dois anos.",
+    "comment": "**Certo.** Art. 261, § 1º, I.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A advertência por escrito pode ser aplicada a infração grave, desde que o infrator não seja reincidente.",
+    "comment": "**Errado.** Só leve ou média, sem outra infração em 12 meses (art. 267).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Será cassada a CNH do condutor que, com o direito de dirigir suspenso, conduzir qualquer veículo.",
+    "comment": "**Certo.** Art. 263, I.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Após a cassação da CNH, o infrator pode requerer a reabilitação depois de um ano, bastando refazer o exame de direção.",
+    "comment": "**Errado.** Após 2 anos, com todos os exames (art. 263, § 2º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "As medidas administrativas têm caráter complementar às penalidades e por objetivo prioritário a proteção à vida e à incolumidade física.",
+    "comment": "**Certo.** Art. 269, §§ 1º e 2º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O veículo removido ao depósito e não reclamado pelo proprietário poderá ser levado a leilão após trinta dias.",
+    "comment": "**Errado.** Após 60 dias (art. 328).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Um motorista de caminhão que exerce atividade remunerada acumula 32 pontos, com duas infrações gravíssimas, em doze meses. Ele ainda não terá o direito de dirigir suspenso por pontos.",
+    "comment": "**Certo.** Para quem exerce atividade remunerada, o limite é 40 pontos (art. 261, § 5º).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Um policial rodoviário constata pneu careca em um ônibus lotado de passageiros. Pelo CTB, deve retê-lo imediatamente no local, ainda que o veículo ofereça condições de segurança para seguir viagem.",
+    "comment": "**Errado.** A critério do agente, não se retém de imediato coletivo com passageiros que ofereça segurança (art. 270, § 5º).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Uma empresa proprietária de veículo flagrado por radar deixa de indicar o condutor no prazo. Além da multa original, ela fica sujeita a nova multa, calculada com base no número de infrações iguais cometidas em doze meses.",
+    "comment": "**Certo.** Art. 257, § 8º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "O embarcador nunca responde pela infração de excesso de peso, que é sempre de responsabilidade do condutor.",
+    "comment": "**Errado.** Responde quando for o único remetente e o peso declarado for inferior ao aferido (art. 257, § 4º).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Um condutor flagrado com veículo cuja irregularidade não pode ser sanada no local pode ter o veículo entregue a outro condutor habilitado, com recolhimento do CLA e prazo de até trinta dias para a regularização.",
+    "comment": "**Certo.** Art. 270, § 2º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "O condutor reincidente, em doze meses, na infração de dirigir sem cinto de segurança tem sua CNH cassada.",
+    "comment": "**Errado.** O art. 263, II, lista apenas as infrações dos arts. 162, III, 163, 164, 165, 173, 174 e 175.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "O condutor envolvido em sinistro grave para o qual tenha contribuído pode ser submetido a curso de reciclagem independentemente de processo judicial.",
+    "comment": "**Certo.** Art. 268, III.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "Em sinistro com vítima envolvendo caminhão com tacógrafo, o policial que atende a ocorrência deve retirar o disco do aparelho e entregá-lo ao proprietário.",
+    "comment": "**Errado.** Somente o perito oficial pode retirá-lo (art. 279).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "O recolhimento do CRV ocorre, entre outros casos, quando o veículo for alienado e a propriedade não for transferida em trinta dias.",
+    "comment": "**Certo.** Art. 273, II.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "O condutor que concluir o curso preventivo de reciclagem pode repeti-lo a cada seis meses para evitar a suspensão.",
+    "comment": "**Errado.** Nova opção só depois de 12 meses (art. 261, § 7º).",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Código de Trânsito Brasileiro, arts. 256 a 279-A e 328, com as Leis 13.281/2016, 14.071/2020 e 14.599/2023.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

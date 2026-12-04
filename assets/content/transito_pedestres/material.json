@@ -1,0 +1,241 @@
+{
+ "id": "tran-pedestres-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "TRAN",
+ "topicIds": [
+  "TRAN-03"
+ ],
+ "kind": "resumo",
+ "title": "Pedestres e condutores de veículos não motorizados",
+ "subtitle": "Legislação de Trânsito · CTB",
+ "minutes": 25,
+ "pdf": "transito_pedestres.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Sentido de circulação de **bicicletas** e **pedestres**, a regra dos **50 metros** e a prioridade na **faixa**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Quem",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Bicicleta**",
+       "Ciclovia, ciclofaixa ou acostamento; na falta, **bordo da pista**, **mesmo sentido** dos carros, com **preferência** sobre os automotores. Contramão: só com **ciclofaixa** autorizada. Passeio: só **autorizado e sinalizado**"
+      ],
+      [
+       "**Ciclista desmontado**",
+       "**Pedestre**"
+      ],
+      [
+       "**Pedestre urbano**",
+       "Passeio; sem passeio, **bordos** da pista, **fila única**, com prioridade"
+      ],
+      [
+       "**Pedestre rural**",
+       "Acostamento; sem acostamento, bordos, fila única, **contra o fluxo**"
+      ],
+      [
+       "**Travessia**",
+       "Faixa obrigatória se estiver a **até 50 m**; sem faixa, **perpendicular**; na interseção, na continuação da calçada"
+      ],
+      [
+       "**Prioridade**",
+       "Na faixa, sim; com semáforo, valem as luzes, mas quem **não concluiu** a travessia tem preferência"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Bicicleta: **campainha**, sinalização noturna (dianteira, traseira, lateral e pedais) e **retrovisor esquerdo**.",
+      "Infrações: **1,50 m** do ciclista (média); pedestre na faixa (**gravíssima**); travessia iniciada sem sinalização (**grave**); não reduzir ao ultrapassar ciclista (**grave**); bicicleta no passeio proibido (**média**); pedestre infrator: **leve**, multa de **50%**."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Bicicleta: **mesmo sentido**.",
+      "Contramão: só com **ciclofaixa**.",
+      "Desmontado = **pedestre**.",
+      "Rural sem acostamento: **contra o fluxo**.",
+      "Faixa a até **50 m**.",
+      "Sem faixa: **perpendicular**.",
+      "Ciclista: **1,50 m**.",
+      "Pedestre: multa de **50%**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "NÃO MOTORIZADOS",
+  "rootSub": "CTB, arts. 58 a 71",
+  "left": [
+   {
+    "label": "Bicicleta",
+    "items": [
+     "Mesmo sentido da via",
+     "Preferência",
+     "Passeio se sinalizado"
+    ]
+   },
+   {
+    "label": "Conceitos",
+    "items": [
+     "Ciclovia: separada",
+     "Ciclofaixa: pintada",
+     "Passeio: livre"
+    ]
+   },
+   {
+    "label": "Equipamentos",
+    "items": [
+     "Campainha",
+     "Sinalização noturna",
+     "Retrovisor esquerdo"
+    ]
+   },
+   {
+    "label": "Infrações",
+    "items": [
+     "1,50 m: média",
+     "Faixa: gravíssima",
+     "Passeio: média"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Pedestre urbano",
+    "items": [
+     "Passeio",
+     "Bordo da pista",
+     "Fila única"
+    ]
+   },
+   {
+    "label": "Pedestre rural",
+    "items": [
+     "Acostamento",
+     "Contra o fluxo",
+     "Fila única"
+    ]
+   },
+   {
+    "label": "Travessia",
+    "items": [
+     "Faixa a até 50 m",
+     "Perpendicular",
+     "Continuação da calçada"
+    ]
+   },
+   {
+    "label": "Prioridade",
+    "items": [
+     "Sobre a faixa",
+     "Semáforo manda",
+     "Quem não concluiu"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A bicicleta tem preferência sobre os veículos automotores quando circula nos bordos da pista de rolamento.",
+    "comment": "**Certo.** Art. 58."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na falta de ciclovia, a bicicleta deve circular pelo bordo esquerdo da pista, contra o fluxo, para ver os veículos que se aproximam.",
+    "comment": "**Errado.** No mesmo sentido de circulação da via (art. 58)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Ciclofaixa é a parte da pista de rolamento destinada aos ciclos e delimitada por sinalização específica.",
+    "comment": "**Certo.** Anexo I."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O ciclista desmontado que empurra a bicicleta continua sujeito às regras dos condutores de veículos.",
+    "comment": "**Errado.** Equipara-se ao pedestre."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Nas áreas urbanas sem passeio, o pedestre circula pelos bordos da pista, em fila única, com prioridade sobre os veículos.",
+    "comment": "**Certo.** Art. 68, § 2º."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O pedestre pode atravessar fora da faixa sempre que ela estiver a mais de 20 metros de distância.",
+    "comment": "**Errado.** A distância é de 50 metros (art. 69)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Mesmo que o semáforo mude e libere os veículos, tem preferência o pedestre que não concluiu a travessia.",
+    "comment": "**Certo.** Art. 70, parágrafo único."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Deixar de reduzir a velocidade ao ultrapassar ciclista é infração leve.",
+    "comment": "**Errado.** É grave (art. 220, XIII)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O espelho retrovisor do lado esquerdo é equipamento obrigatório da bicicleta.",
+    "comment": "**Certo.** Art. 105, VI."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O pedestre infrator é punido com multa de valor igual ao da infração leve.",
+    "comment": "**Errado.** Multa de 50% do valor da infração leve (art. 254)."
+   }
+  ]
+ },
+ "sources": [
+  "CTB, arts. 58, 59, 68 a 71, 105, VI, 201, 214, 220, 254 e 255.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

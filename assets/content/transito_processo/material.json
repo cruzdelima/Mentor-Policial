@@ -1,0 +1,244 @@
+{
+ "id": "tran-processo-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "TRAN",
+ "topicIds": [
+  "TRAN-09"
+ ],
+ "kind": "resumo",
+ "title": "Processo administrativo de trânsito",
+ "subtitle": "Legislação de Trânsito · CTB",
+ "minutes": 25,
+ "pdf": "transito_processo.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Prazos**, **efeito suspensivo**, **descontos** e **quem julga** cada instância."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Fase",
+      "Regra"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Auto**",
+       "Tipificação, local/data/hora, placa, prontuário e assinatura **sempre que possível**; servidor civil ou **PM designado**"
+      ],
+      [
+       "**Notificação da autuação**",
+       "Expedir em **30 dias** (senão, arquivamento); defesa prévia com prazo **mínimo de 30 dias**"
+      ],
+      [
+       "**Notificação da penalidade**",
+       "Em **180 dias** (sem defesa) ou **360** (com defesa); devolvida por endereço desatualizado = válida"
+      ],
+      [
+       "**Pagamento**",
+       "**80%** até o vencimento; **60%** no sistema eletrônico com renúncia; sem restrição antes do fim da instância"
+      ],
+      [
+       "**JARI**",
+       "Recurso à autoridade que impôs a penalidade; **efeito suspensivo**; **sem depósito**; pode ser entregue no **domicílio**"
+      ],
+      [
+       "**2ª instância**",
+       "**30 dias**; União: **colegiado especial**; Estados/Municípios: **CETRAN**; DF: **CONTRANDIFE**"
+      ],
+      [
+       "**Fim da instância**",
+       "Julgamento final; perda do prazo; **pagamento** com reconhecimento"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Súmulas do STJ: **312** (duas notificações); **127** (sem notificação, não se condiciona o licenciamento à multa); **434** (pagar não impede discutir na Justiça)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Autuação: **30 dias**.",
+      "Defesa: **mínimo 30**.",
+      "Penalidade: **180 ou 360**.",
+      "Desconto: **20% ou 40%**.",
+      "Recurso **sem depósito**.",
+      "JARI: **efeito suspensivo**.",
+      "PRF: **colegiado especial**.",
+      "DETRAN: **CETRAN**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PROCESSO",
+  "rootSub": "CTB, arts. 280 a 290",
+  "left": [
+   {
+    "label": "Auto",
+    "items": [
+     "Assinatura se possível",
+     "Prova por equipamento",
+     "PM designado lavra"
+    ]
+   },
+   {
+    "label": "Autuação",
+    "items": [
+     "Expedir em 30 dias",
+     "Defesa prévia",
+     "Indicar condutor"
+    ]
+   },
+   {
+    "label": "Penalidade",
+    "items": [
+     "180 dias sem defesa",
+     "360 com defesa",
+     "Decadência"
+    ]
+   },
+   {
+    "label": "Pagamento",
+    "items": [
+     "80% no prazo",
+     "60% no SNE",
+     "Sem restrição antes"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "JARI",
+    "items": [
+     "Efeito suspensivo",
+     "Sem depósito",
+     "Até 24 meses"
+    ]
+   },
+   {
+    "label": "2ª instância",
+    "items": [
+     "Prazo de 30 dias",
+     "Recorre quem perdeu",
+     "Autoridade também"
+    ]
+   },
+   {
+    "label": "Quem julga",
+    "items": [
+     "União: colegiado",
+     "Estado: CETRAN",
+     "DF: CONTRANDIFE"
+    ]
+   },
+   {
+    "label": "Súmulas STJ",
+    "items": [
+     "312: duas notificações",
+     "127: notificação",
+     "434: pagar e discutir"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A notificação da autuação deve ser expedida em até trinta dias, sob pena de arquivamento do auto.",
+    "comment": "**Certo.** Art. 281, II."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O agente de trânsito que lavra o auto de infração deve ser obrigatoriamente servidor estatutário.",
+    "comment": "**Errado.** Pode ser celetista ou policial militar designado (art. 280, § 4º)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Aderindo ao sistema de notificação eletrônica e renunciando à defesa e ao recurso, o infrator pode pagar a multa com 40% de desconto.",
+    "comment": "**Certo.** Art. 284, § 1º."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O recurso à JARI não tem efeito suspensivo, de modo que a penalidade pode ser executada de imediato.",
+    "comment": "**Errado.** Tem efeito suspensivo (art. 285)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O recurso de 2ª instância contra penalidade aplicada pelo DETRAN é julgado pelo CETRAN.",
+    "comment": "**Certo.** Art. 289, II."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Na 2ª instância, só o infrator pode recorrer.",
+    "comment": "**Errado.** A autoridade também recorre se a JARI der provimento (art. 288)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A notificação de penalidade devolvida por recusa do destinatário é considerada válida.",
+    "comment": "**Certo.** Art. 282, § 1º."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O prazo para recorrer da penalidade é de, no máximo, quinze dias.",
+    "comment": "**Errado.** Não inferior a 30 dias (art. 282, § 4º)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Pela Súmula 312 do STJ, o processo de imposição de multa exige a notificação da autuação e a da penalidade.",
+    "comment": "**Certo.** Súmula 312."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O não pagamento da multa durante o recurso administrativo gera juros de mora desde o vencimento original.",
+    "comment": "**Errado.** Não incide cobrança moratória antes de encerrada a instância (art. 284, § 3º)."
+   }
+  ]
+ },
+ "sources": [
+  "CTB, arts. 280 a 290; Súmulas 127, 312 e 434 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

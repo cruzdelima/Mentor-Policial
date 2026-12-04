@@ -1,0 +1,255 @@
+{
+ "id": "tran-snt-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "TRAN",
+ "topicIds": [
+  "TRAN-01"
+ ],
+ "kind": "resumo",
+ "title": "Sistema Nacional de Trânsito e disposições preliminares",
+ "subtitle": "Legislação de Trânsito · CTB",
+ "minutes": 30,
+ "pdf": "transito_snt.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Conceito de **trânsito**, vias **equiparadas**, **composição** do SNT, quem **julga** recursos e o **art. 20** (PRF)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Trânsito**: pessoas, veículos e **animais**, para **circulação, parada, estacionamento e carga ou descarga** (art. 1º, § 1º).",
+      "Trânsito seguro: **direito de todos**, dever do SNT; responsabilidade **objetiva** dos órgãos; prioridade à **defesa da vida**.",
+      "Vias equiparadas: **praias** abertas, **vias internas de condomínios**, **estacionamentos** privados de uso coletivo.",
+      "**Rodovia** = rural pavimentada; **estrada** = rural não pavimentada."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Órgão",
+      "Papel"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**CONTRAN**",
+       "Coordenador e órgão máximo **normativo e consultivo**; Ministros de Estado; dirime conflitos entre União, Estados e DF; deliberação de urgência vale **120 dias** sem referendo"
+      ],
+      [
+       "**CETRAN / CONTRANDIFE**",
+       "Julgam recurso contra **JARI** e inaptidão permanente (sem recurso administrativo); membros nomeados pelo **Governador**, mandato de **2 anos**, recondução admitida"
+      ],
+      [
+       "**JARI**",
+       "Junto a **cada** órgão executivo de trânsito ou rodoviário; julgam os recursos contra as penalidades **desse** órgão"
+      ],
+      [
+       "**Senatran**",
+       "Órgão máximo executivo da União: RENACH, RENAVAM, RNPC; pode assumir DETRAN deficiente (com aprovação do CONTRAN)"
+      ],
+      [
+       "**PRF**",
+       "Rodovias federais: patrulhamento, autuação, advertência e multa, medidas administrativas, escolta, perícia, **suspensão específica**"
+      ],
+      [
+       "**DETRAN**",
+       "Habilitação, registro e licenciamento, **suspensão por pontos**"
+      ],
+      [
+       "**Município**",
+       "Privativas: velocidade (**218**), estacionamento, parada; precisa **integrar o SNT**"
+      ],
+      [
+       "**PM**",
+       "Fiscaliza **mediante convênio**"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "O SNT tem 7 grupos: CONTRAN; CETRAN/CONTRANDIFE; executivos de trânsito; executivos rodoviários; PRF; PM; JARI. PF e Polícia Civil **não**."
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Trânsito inclui **animais**.",
+      "Responsabilidade **objetiva**.",
+      "Condomínio e estacionamento de uso coletivo: **via**.",
+      "CONTRAN **normatiza**, não julga multa.",
+      "CETRAN julga recurso da **JARI**.",
+      "PRF: suspensão só **específica**.",
+      "Pontos: suspensão pelo **DETRAN**.",
+      "Velocidade urbana: **Município**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "SNT",
+  "rootSub": "CTB, arts. 1º a 25",
+  "left": [
+   {
+    "label": "Art. 1º",
+    "items": [
+     "Pessoas, veículos, animais",
+     "Direito de todos",
+     "Responsabilidade objetiva"
+    ]
+   },
+   {
+    "label": "Vias",
+    "items": [
+     "Rodovia pavimentada",
+     "Praias e condomínios",
+     "Estacionamento coletivo"
+    ]
+   },
+   {
+    "label": "CONTRAN",
+    "items": [
+     "Normativo e consultivo",
+     "Ministros de Estado",
+     "Urgência: 120 dias"
+    ]
+   },
+   {
+    "label": "CETRAN e JARI",
+    "items": [
+     "JARI: 1ª instância",
+     "CETRAN: recurso da JARI",
+     "Mandato de 2 anos"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "PRF",
+    "items": [
+     "Rodovias federais",
+     "Advertência e multa",
+     "Suspensão específica"
+    ]
+   },
+   {
+    "label": "DETRAN",
+    "items": [
+     "Habilitação",
+     "Registro e licenciamento",
+     "Suspensão por pontos"
+    ]
+   },
+   {
+    "label": "Município",
+    "items": [
+     "Velocidade (218)",
+     "Estacionamento",
+     "Integrar o SNT"
+    ]
+   },
+   {
+    "label": "Outros",
+    "items": [
+     "DNIT: rodoviário",
+     "PM: convênio",
+     "Senatran: registros"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "As vias e áreas de estacionamento de estabelecimentos privados de uso coletivo são consideradas vias terrestres para os fins do CTB.",
+    "comment": "**Certo.** Art. 2º, parágrafo único."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O conceito legal de trânsito abrange a utilização das vias por pessoas e veículos, mas não por animais.",
+    "comment": "**Errado.** Inclui animais (art. 1º, § 1º)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A responsabilidade dos órgãos do SNT por danos decorrentes de erro na manutenção de serviços de trânsito é objetiva.",
+    "comment": "**Certo.** Art. 1º, § 3º."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As Polícias Civis dos Estados integram o Sistema Nacional de Trânsito.",
+    "comment": "**Errado.** Não constam do art. 7º."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O CONTRAN é composto por Ministros de Estado e é presidido pelo Ministro ao qual se subordina o órgão máximo executivo de trânsito da União.",
+    "comment": "**Certo.** Art. 10, § 3º-A."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Das decisões do CETRAN que julgam recursos contra decisões das JARI cabe recurso administrativo ao CONTRAN.",
+    "comment": "**Errado.** Não cabe recurso administrativo (art. 14, parágrafo único)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Compete à PRF realizar perícia administrativa nos locais de sinistros de trânsito ocorridos em rodovias federais.",
+    "comment": "**Certo.** Art. 20, XIII (Lei 14.599/2023)."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Compete à PRF aplicar a suspensão do direito de dirigir por atingimento do limite de pontos.",
+    "comment": "**Errado.** É do órgão estadual (art. 22, § 1º)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Os órgãos executivos rodoviários aplicam penalidades por excesso de peso, dimensões e lotação dos veículos.",
+    "comment": "**Certo.** Art. 21."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A Polícia Militar fiscaliza o trânsito independentemente de convênio, por ser órgão do SNT.",
+    "comment": "**Errado.** Depende de convênio (art. 23, III)."
+   }
+  ]
+ },
+ "sources": [
+  "CTB, arts. 1º a 25 e Anexo I; CF, art. 144, § 2º.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}
