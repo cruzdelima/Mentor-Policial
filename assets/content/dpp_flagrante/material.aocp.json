@@ -1,0 +1,302 @@
+{
+ "id": "dpp-flagrante-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-06"
+ ],
+ "kind": "resumo",
+ "title": "Prisão em flagrante e audiência de custódia",
+ "subtitle": "Direito Processual Penal · Prisões",
+ "minutes": 25,
+ "pdf": "dpp_flagrante.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Espécies**, **prazos do auto**, **custódia** e **vedações**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Sujeitos**",
+       "Qualquer do povo pode; polícia deve"
+      ],
+      [
+       "**Próprio**",
+       "Está cometendo ou acaba de cometer"
+      ],
+      [
+       "**Impróprio**",
+       "Perseguido logo após (perseguição ininterrupta)"
+      ],
+      [
+       "**Presumido**",
+       "Encontrado logo depois com instrumentos ou objetos"
+      ],
+      [
+       "**Doutrina**",
+       "Preparado: ilegal (Súm. 145); esperado: válido; forjado: crime; diferido: Orcrim comunica, Drogas autoriza"
+      ],
+      [
+       "**Auto**",
+       "Condutor, testemunhas, interrogatório; sem testemunhas: 2 da apresentação"
+      ],
+      [
+       "**Prazos**",
+       "Comunicação imediata (juiz, MP, família); auto ao juiz e nota de culpa em 24 h; fiança do delegado: pena máx. até 4"
+      ],
+      [
+       "**Custódia**",
+       "24 h; videoconferência como regra (Lei 15.358/2026); relaxar, converter ou liberdade"
+      ],
+      [
+       "**Lei 15.272**",
+       "§ 5º: reiteração, violência, outra custódia, pendência de processo, fuga, prova; art. 310-A: DNA"
+      ],
+      [
+       "**Sem flagrante**",
+       "Menor potencial com compromisso; usuário de drogas; socorro no trânsito; Presidente"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Polícia **deve** prender.",
+      "Presumido: **sem perseguição**.",
+      "Preparado: **crime impossível**.",
+      "Nota de culpa: **24 h**.",
+      "Custódia: **24 h**, vídeo.",
+      "Delegado: fiança até **4 anos**.",
+      "Socorro no trânsito: **sem flagrante**.",
+      "Parlamentar: só **inafiançável**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "FLAGRANTE",
+  "rootSub": "CPP, arts. 301 a 310-A",
+  "left": [
+   {
+    "label": "Sujeitos",
+    "items": [
+     "Povo: pode",
+     "Polícia: deve",
+     "Folga também"
+    ]
+   },
+   {
+    "label": "Art. 302",
+    "items": [
+     "Próprio",
+     "Impróprio",
+     "Presumido"
+    ]
+   },
+   {
+    "label": "Doutrina",
+    "items": [
+     "Preparado: ilegal",
+     "Esperado: válido",
+     "Diferido"
+    ]
+   },
+   {
+    "label": "Auto",
+    "items": [
+     "Condutor",
+     "Testemunhas",
+     "Interrogatório"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Prazos",
+    "items": [
+     "Comunicação imediata",
+     "Auto: 24 h",
+     "Nota de culpa: 24 h"
+    ]
+   },
+   {
+    "label": "Custódia",
+    "items": [
+     "24 h",
+     "Videoconferência",
+     "Relaxar ou converter"
+    ]
+   },
+   {
+    "label": "Lei 15.272",
+    "items": [
+     "Reiteração",
+     "Violência",
+     "Coleta de DNA"
+    ]
+   },
+   {
+    "label": "Sem flagrante",
+    "items": [
+     "Menor potencial",
+     "Usuário",
+     "Socorro"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Considera-se em flagrante quem é encontrado, logo depois, com armas que façam presumir ser ele o autor da infração.",
+    "comment": "**Certo.** Presumido.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O policial de folga não está obrigado a efetuar a prisão em flagrante.",
+    "comment": "**Errado.** Flagrante obrigatório para agentes.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O flagrante preparado configura crime impossível.",
+    "comment": "**Certo.** Súmula 145.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A nota de culpa deve ser entregue ao preso em 48 horas.",
+    "comment": "**Errado.** 24 horas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O delegado pode arbitrar fiança em crime com pena máxima de 4 anos.",
+    "comment": "**Certo.** Art. 322.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "Em relação à prisão em flagrante, as autoridades policiais e seus agentes",
+    "options": [
+     "podem prender.",
+     "deverão prender.",
+     "só prendem com mandado.",
+     "só prendem em crimes graves.",
+     "dependem de ordem do delegado."
+    ],
+    "comment": "**Gabarito: B.** Flagrante obrigatório.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "Nas infrações permanentes, o agente está em flagrante",
+    "options": [
+     "apenas no início.",
+     "nas primeiras 24 horas.",
+     "só com mandado.",
+     "após a perícia.",
+     "enquanto não cessar a permanência."
+    ],
+    "comment": "**Gabarito: E.** Art. 303.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "O flagrante em que a polícia apenas aguarda a prática do crime, sem induzir o agente, é chamado de",
+    "options": [
+     "esperado, e é válido.",
+     "preparado, e é ilegal.",
+     "forjado.",
+     "presumido.",
+     "impróprio."
+    ],
+    "comment": "**Gabarito: A.** Diferente do preparado.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "C",
+    "text": "A falta de testemunhas da infração",
+    "options": [
+     "impede o auto.",
+     "anula a prisão.",
+     "não impede o auto, que será assinado por duas pessoas que presenciaram a apresentação do preso.",
+     "exige a presença do juiz.",
+     "obriga a soltura."
+    ],
+    "comment": "**Gabarito: C.** Art. 304, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Ao usuário de drogas flagrado nas condutas do art. 28 da Lei 11.343/2006",
+    "options": [
+     "impõe-se prisão em flagrante.",
+     "aplica-se fiança.",
+     "aplica-se preventiva.",
+     "não se imporá prisão em flagrante.",
+     "aplica-se temporária."
+    ],
+    "comment": "**Gabarito: D.** Art. 48, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 301 a 310-A; CF; CTB; Leis 9.099/1995 e 11.343/2006.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

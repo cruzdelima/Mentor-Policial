@@ -1,0 +1,250 @@
+{
+ "id": "dpp-flagrante-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-06"
+ ],
+ "kind": "resumo",
+ "title": "Prisão em flagrante e audiência de custódia",
+ "subtitle": "Direito Processual Penal · Prisões",
+ "minutes": 25,
+ "pdf": "dpp_flagrante.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Espécies**, **prazos do auto**, **custódia** e **vedações**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Sujeitos**",
+       "Qualquer do povo pode; polícia deve"
+      ],
+      [
+       "**Próprio**",
+       "Está cometendo ou acaba de cometer"
+      ],
+      [
+       "**Impróprio**",
+       "Perseguido logo após (perseguição ininterrupta)"
+      ],
+      [
+       "**Presumido**",
+       "Encontrado logo depois com instrumentos ou objetos"
+      ],
+      [
+       "**Doutrina**",
+       "Preparado: ilegal (Súm. 145); esperado: válido; forjado: crime; diferido: Orcrim comunica, Drogas autoriza"
+      ],
+      [
+       "**Auto**",
+       "Condutor, testemunhas, interrogatório; sem testemunhas: 2 da apresentação"
+      ],
+      [
+       "**Prazos**",
+       "Comunicação imediata (juiz, MP, família); auto ao juiz e nota de culpa em 24 h; fiança do delegado: pena máx. até 4"
+      ],
+      [
+       "**Custódia**",
+       "24 h; videoconferência como regra (Lei 15.358/2026); relaxar, converter ou liberdade"
+      ],
+      [
+       "**Lei 15.272**",
+       "§ 5º: reiteração, violência, outra custódia, pendência de processo, fuga, prova; art. 310-A: DNA"
+      ],
+      [
+       "**Sem flagrante**",
+       "Menor potencial com compromisso; usuário de drogas; socorro no trânsito; Presidente"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Polícia **deve** prender.",
+      "Presumido: **sem perseguição**.",
+      "Preparado: **crime impossível**.",
+      "Nota de culpa: **24 h**.",
+      "Custódia: **24 h**, vídeo.",
+      "Delegado: fiança até **4 anos**.",
+      "Socorro no trânsito: **sem flagrante**.",
+      "Parlamentar: só **inafiançável**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "FLAGRANTE",
+  "rootSub": "CPP, arts. 301 a 310-A",
+  "left": [
+   {
+    "label": "Sujeitos",
+    "items": [
+     "Povo: pode",
+     "Polícia: deve",
+     "Folga também"
+    ]
+   },
+   {
+    "label": "Art. 302",
+    "items": [
+     "Próprio",
+     "Impróprio",
+     "Presumido"
+    ]
+   },
+   {
+    "label": "Doutrina",
+    "items": [
+     "Preparado: ilegal",
+     "Esperado: válido",
+     "Diferido"
+    ]
+   },
+   {
+    "label": "Auto",
+    "items": [
+     "Condutor",
+     "Testemunhas",
+     "Interrogatório"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Prazos",
+    "items": [
+     "Comunicação imediata",
+     "Auto: 24 h",
+     "Nota de culpa: 24 h"
+    ]
+   },
+   {
+    "label": "Custódia",
+    "items": [
+     "24 h",
+     "Videoconferência",
+     "Relaxar ou converter"
+    ]
+   },
+   {
+    "label": "Lei 15.272",
+    "items": [
+     "Reiteração",
+     "Violência",
+     "Coleta de DNA"
+    ]
+   },
+   {
+    "label": "Sem flagrante",
+    "items": [
+     "Menor potencial",
+     "Usuário",
+     "Socorro"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Considera-se em flagrante quem é encontrado, logo depois, com armas que façam presumir ser ele o autor da infração.",
+    "comment": "**Certo.** Presumido."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O policial de folga não está obrigado a efetuar a prisão em flagrante.",
+    "comment": "**Errado.** Flagrante obrigatório para agentes."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O flagrante preparado configura crime impossível.",
+    "comment": "**Certo.** Súmula 145."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A nota de culpa deve ser entregue ao preso em 48 horas.",
+    "comment": "**Errado.** 24 horas."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O delegado pode arbitrar fiança em crime com pena máxima de 4 anos.",
+    "comment": "**Certo.** Art. 322."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O usuário de drogas flagrado com porção para consumo pessoal deve ser preso em flagrante.",
+    "comment": "**Errado.** Art. 48, § 2º."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A audiência de custódia deve ocorrer em até 24 horas após a prisão.",
+    "comment": "**Certo.** Art. 310."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A prisão ilegal deve ser convertida em preventiva.",
+    "comment": "**Errado.** Deve ser relaxada."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Na ação controlada da Lei de Drogas, a não atuação policial depende de autorização judicial.",
+    "comment": "**Certo.** Art. 53, II."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O Presidente da República pode ser preso em flagrante por crime inafiançável.",
+    "comment": "**Errado.** Não sofre prisão antes da sentença (CF, art. 86, § 3º)."
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 301 a 310-A; CF; CTB; Leis 9.099/1995 e 11.343/2006.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

@@ -150,12 +150,32 @@ AOCP_INTRO = {
            "cobra a **letra do Código Penal** e as **súmulas** do STF e do STJ: **penas** (o CP mudou muito entre 2024 e 2026: feminicídio, furto, roubo, "
            "estelionato, crimes sexuais contra vulnerável), **frações** (tentativa, concurso de crimes, livramento) e a diferença entre institutos "
            "parecidos (concussão x corrupção, erro de tipo x erro de proibição)."),
+    'DPP': ("Sua banca: Instituto AOCP",
+            "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP "
+            "cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de "
+            "**flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): "
+            "audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."),
+    'LPE': ("Sua banca: Instituto AOCP",
+            "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Na legislação especial, "
+            "o AOCP cobra a **letra da lei**: **penas**, **verbos** dos tipos, **vedações** (fiança, graça, anistia, indulto) e as **causas de aumento**. "
+            "Várias leis mudaram em 2024, 2025 e 2026: confira sempre a redação atual."),
 }
 
 AOCP_HOW = {
 }
 
 AOCP_HOW = {
+    'DPP': ["Monte uma tabela de **prazos**: inquérito (10 preso, 30 solto; federal 15 + 15 e 30), denúncia (5 preso, 15 solto), temporária "
+            "(5 + 5; hediondos 30 + 30), decadência (6 meses; 12 na violência doméstica contra a mulher).",
+            "Nas prisões, a alternativa errada troca **um requisito**: a preventiva **não** pode ser decretada de ofício; a temporária só cabe no "
+            "**inquérito**; o flagrante **presumido** exige ser encontrado logo depois com objetos.",
+            "Na ação penal, ache a **regra**: pública incondicionada (regra), condicionada (representação ou requisição) ou privada (queixa).",
+            "Sem desconto por erro: elimine o que souber e marque a mais provável."],
+    'LPE': ["Associe cada lei ao seu **número** e aos **pontos-chave**: Drogas (11.343/2006), Desarmamento (10.826/2003), Hediondos (8.072/1990), "
+            "Tortura (9.455/1997), Abuso de Autoridade (13.869/2019), Organização Criminosa (12.850/2013), Maria da Penha (11.340/2006).",
+            "As alternativas erradas trocam **um número** (penas, quantidade de integrantes, prazos) ou **uma vedação** (hediondo admite fiança? não).",
+            "Atenção às mudanças recentes: Lei Antifacção (15.358/2026), pacote antifeminicídio (14.994/2024) e as novas medidas protetivas.",
+            "Sem desconto por erro: elimine o que souber e marque a mais provável."],
     'DPM': ["Compare cada número com o CPM **atual**: a Lei 14.688/2023 revogou penas (reforma, suspensão do posto) e mudou regras (menoridade, "
             "concurso formal, sistema trifásico).",
             "Nas questões de **competência**, pergunte: o réu é **civil** ou **militar estadual**? A vítima de crime doloso contra a vida é "

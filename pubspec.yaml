@@ -1,7 +1,7 @@
 name: mentor_policial
 description: "Taticum — ciclo básico de estudos para carreiras policiais (Windows e macOS)."
 publish_to: 'none'
-version: 0.13.16+36
+version: 0.13.17+37
 
 environment:
   sdk: ^3.9.0
@@ -95,6 +95,34 @@ flutter:
     - assets/content/constitucional_teoria_aprofundado/
     - assets/content/contabilidade_conceitos/
     - assets/content/contabilidade_conceitos_aprofundado/
+    - assets/content/direito_penal_adm_publica/
+    - assets/content/direito_penal_adm_publica_aprofundado/
+    - assets/content/direito_penal_concurso_pessoas/
+    - assets/content/direito_penal_concurso_pessoas_aprofundado/
+    - assets/content/direito_penal_culpabilidade/
+    - assets/content/direito_penal_culpabilidade_aprofundado/
+    - assets/content/direito_penal_dignidade_sexual/
+    - assets/content/direito_penal_dignidade_sexual_aprofundado/
+    - assets/content/direito_penal_extincao/
+    - assets/content/direito_penal_extincao_aprofundado/
+    - assets/content/direito_penal_fato_tipico/
+    - assets/content/direito_penal_fato_tipico_aprofundado/
+    - assets/content/direito_penal_fe_publica/
+    - assets/content/direito_penal_fe_publica_aprofundado/
+    - assets/content/direito_penal_ilicitude/
+    - assets/content/direito_penal_ilicitude_aprofundado/
+    - assets/content/direito_penal_iter/
+    - assets/content/direito_penal_iter_aprofundado/
+    - assets/content/direito_penal_lei/
+    - assets/content/direito_penal_lei_aprofundado/
+    - assets/content/direito_penal_patrimonio/
+    - assets/content/direito_penal_patrimonio_aprofundado/
+    - assets/content/direito_penal_penas/
+    - assets/content/direito_penal_penas_aprofundado/
+    - assets/content/direito_penal_pessoa/
+    - assets/content/direito_penal_pessoa_aprofundado/
+    - assets/content/direito_penal_principios/
+    - assets/content/direito_penal_principios_aprofundado/
     - assets/content/direitos_humanos_cf88/
     - assets/content/direitos_humanos_cf88_aprofundado/
     - assets/content/direitos_humanos_crianca/
@@ -117,40 +145,84 @@ flutter:
     - assets/content/direitos_humanos_tortura_aprofundado/
     - assets/content/direitos_humanos_uso_forca/
     - assets/content/direitos_humanos_uso_forca_aprofundado/
+    - assets/content/dpp_acao_penal/
+    - assets/content/dpp_acao_penal_aprofundado/
+    - assets/content/dpp_busca_apreensao/
+    - assets/content/dpp_busca_apreensao_aprofundado/
+    - assets/content/dpp_cautelares/
+    - assets/content/dpp_cautelares_aprofundado/
+    - assets/content/dpp_competencia/
+    - assets/content/dpp_competencia_aprofundado/
+    - assets/content/dpp_flagrante/
+    - assets/content/dpp_flagrante_aprofundado/
+    - assets/content/dpp_inquerito/
+    - assets/content/dpp_inquerito_aprofundado/
+    - assets/content/dpp_juiz_garantias_anpp/
+    - assets/content/dpp_juiz_garantias_anpp_aprofundado/
+    - assets/content/dpp_preventiva_temporaria/
+    - assets/content/dpp_preventiva_temporaria_aprofundado/
+    - assets/content/dpp_principios/
+    - assets/content/dpp_principios_aprofundado/
+    - assets/content/dpp_provas/
+    - assets/content/dpp_provas_aprofundado/
+    - assets/content/etica_servico_publico/
+    - assets/content/etica_servico_publico_aprofundado/
+    - assets/content/fisica_cinematica/
+    - assets/content/fisica_cinematica_aprofundado/
+    - assets/content/fisica_circular/
+    - assets/content/fisica_circular_aprofundado/
+    - assets/content/fisica_eletricidade/
+    - assets/content/fisica_eletricidade_aprofundado/
+    - assets/content/fisica_energia/
+    - assets/content/fisica_energia_aprofundado/
+    - assets/content/fisica_hidrostatica/
+    - assets/content/fisica_hidrostatica_aprofundado/
+    - assets/content/fisica_momento/
+    - assets/content/fisica_momento_aprofundado/
+    - assets/content/fisica_newton/
+    - assets/content/fisica_newton_aprofundado/
+    - assets/content/fisica_termologia/
+    - assets/content/fisica_termologia_aprofundado/
+    - assets/content/geopolitica_brasileira/
+    - assets/content/geopolitica_brasileira_aprofundado/
+    - assets/content/informatica_criptografia/
+    - assets/content/informatica_criptografia_aprofundado/
+    - assets/content/informatica_editores_texto/
+    - assets/content/informatica_editores_texto_aprofundado/
+    - assets/content/informatica_hardware/
+    - assets/content/informatica_hardware_aprofundado/
+    - assets/content/informatica_internet/
+    - assets/content/informatica_internet_aprofundado/
+    - assets/content/informatica_linux/
+    - assets/content/informatica_linux_aprofundado/
+    - assets/content/informatica_navegadores/
+    - assets/content/informatica_navegadores_aprofundado/
+    - assets/content/informatica_nuvem/
+    - assets/content/informatica_nuvem_aprofundado/
+    - assets/content/informatica_planilhas/
+    - assets/content/informatica_planilhas_aprofundado/
+    - assets/content/informatica_protecao/
+    - assets/content/informatica_protecao_aprofundado/
+    - assets/content/informatica_redes/
+    - assets/content/informatica_redes_aprofundado/
+    - assets/content/informatica_seguranca/
+    - assets/content/informatica_seguranca_aprofundado/
+    - assets/content/informatica_tcpip_osi/
+    - assets/content/informatica_tcpip_osi_aprofundado/
     - assets/content/informatica_virus/
     - assets/content/informatica_virus_aprofundado/
-    - assets/content/informatica_criptografia_aprofundado/
-    - assets/content/informatica_criptografia/
-    - assets/content/informatica_hardware_aprofundado/
-    - assets/content/informatica_hardware/
-    - assets/content/informatica_internet_aprofundado/
-    - assets/content/informatica_internet/
-    - assets/content/informatica_linux_aprofundado/
-    - assets/content/informatica_linux/
-    - assets/content/informatica_navegadores_aprofundado/
-    - assets/content/informatica_navegadores/
-    - assets/content/informatica_nuvem_aprofundado/
-    - assets/content/informatica_nuvem/
-    - assets/content/informatica_planilhas_aprofundado/
-    - assets/content/informatica_planilhas/
-    - assets/content/informatica_protecao_aprofundado/
-    - assets/content/informatica_protecao/
-    - assets/content/informatica_redes_aprofundado/
-    - assets/content/informatica_redes/
-    - assets/content/informatica_seguranca_aprofundado/
-    - assets/content/informatica_seguranca/
-    - assets/content/informatica_tcpip_osi_aprofundado/
-    - assets/content/informatica_tcpip_osi/
-    - assets/content/informatica_editores_texto_aprofundado/
-    - assets/content/informatica_editores_texto/
-    - assets/content/informatica_windows_aprofundado/
     - assets/content/informatica_windows/
+    - assets/content/informatica_windows_aprofundado/
     - assets/content/institucional_codigo_disciplinar/
     - assets/content/institucional_codigo_disciplinar_aprofundado/
     - assets/content/institucional_lei_organica/
     - assets/content/institucional_lei_organica_aprofundado/
     - assets/content/institucional_organizacao_cbmpe/
     - assets/content/institucional_organizacao_cbmpe_aprofundado/
+    - assets/content/lingua_espanhola/
+    - assets/content/lingua_espanhola_aprofundado/
+    - assets/content/lingua_inglesa/
+    - assets/content/lingua_inglesa_aprofundado/
     - assets/content/penal_militar_acao_extincao/
     - assets/content/penal_militar_acao_extincao_aprofundado/
     - assets/content/penal_militar_administracao/
@@ -225,6 +297,22 @@ flutter:
     - assets/content/portugues_variacao_aprofundado/
     - assets/content/portugues_verbos/
     - assets/content/portugues_verbos_aprofundado/
+    - assets/content/processual_penal_militar_acao/
+    - assets/content/processual_penal_militar_acao_aprofundado/
+    - assets/content/processual_penal_militar_atos/
+    - assets/content/processual_penal_militar_atos_aprofundado/
+    - assets/content/processual_penal_militar_especiais/
+    - assets/content/processual_penal_militar_especiais_aprofundado/
+    - assets/content/processual_penal_militar_incidentes/
+    - assets/content/processual_penal_militar_incidentes_aprofundado/
+    - assets/content/processual_penal_militar_ipm/
+    - assets/content/processual_penal_militar_ipm_aprofundado/
+    - assets/content/processual_penal_militar_justica/
+    - assets/content/processual_penal_militar_justica_aprofundado/
+    - assets/content/processual_penal_militar_ordinario/
+    - assets/content/processual_penal_militar_ordinario_aprofundado/
+    - assets/content/processual_penal_militar_prisao/
+    - assets/content/processual_penal_militar_prisao_aprofundado/
     - assets/content/raciocinio_argumentacao/
     - assets/content/raciocinio_argumentacao_aprofundado/
     - assets/content/raciocinio_conjuntos/
@@ -253,52 +341,28 @@ flutter:
     - assets/content/raciocinio_sequencias_aprofundado/
     - assets/content/raciocinio_tabela_verdade/
     - assets/content/raciocinio_tabela_verdade_aprofundado/
-    - assets/content/transito_snt_aprofundado/
-    - assets/content/transito_snt/
-    - assets/content/transito_circulacao_aprofundado/
     - assets/content/transito_circulacao/
-    - assets/content/transito_pedestres_aprofundado/
-    - assets/content/transito_pedestres/
-    - assets/content/transito_sinalizacao_aprofundado/
-    - assets/content/transito_sinalizacao/
-    - assets/content/transito_veiculos_aprofundado/
-    - assets/content/transito_veiculos/
-    - assets/content/transito_habilitacao_aprofundado/
-    - assets/content/transito_habilitacao/
-    - assets/content/transito_infracoes_aprofundado/
-    - assets/content/transito_infracoes/
-    - assets/content/transito_penalidades_aprofundado/
-    - assets/content/transito_penalidades/
-    - assets/content/transito_processo_aprofundado/
-    - assets/content/transito_processo/
-    - assets/content/transito_crimes_aprofundado/
+    - assets/content/transito_circulacao_aprofundado/
     - assets/content/transito_crimes/
-    - assets/content/transito_resolucoes_aprofundado/
+    - assets/content/transito_crimes_aprofundado/
+    - assets/content/transito_habilitacao/
+    - assets/content/transito_habilitacao_aprofundado/
+    - assets/content/transito_infracoes/
+    - assets/content/transito_infracoes_aprofundado/
+    - assets/content/transito_pedestres/
+    - assets/content/transito_pedestres_aprofundado/
+    - assets/content/transito_penalidades/
+    - assets/content/transito_penalidades_aprofundado/
+    - assets/content/transito_processo/
+    - assets/content/transito_processo_aprofundado/
     - assets/content/transito_resolucoes/
-    - assets/content/fisica_cinematica_aprofundado/
-    - assets/content/fisica_cinematica/
-    - assets/content/fisica_circular_aprofundado/
-    - assets/content/fisica_circular/
-    - assets/content/fisica_newton_aprofundado/
-    - assets/content/fisica_newton/
-    - assets/content/fisica_energia_aprofundado/
-    - assets/content/fisica_energia/
-    - assets/content/fisica_momento_aprofundado/
-    - assets/content/fisica_momento/
-    - assets/content/fisica_hidrostatica_aprofundado/
-    - assets/content/fisica_hidrostatica/
-    - assets/content/fisica_termologia_aprofundado/
-    - assets/content/fisica_termologia/
-    - assets/content/fisica_eletricidade_aprofundado/
-    - assets/content/fisica_eletricidade/
-    - assets/content/etica_servico_publico_aprofundado/
-    - assets/content/etica_servico_publico/
-    - assets/content/geopolitica_brasileira_aprofundado/
-    - assets/content/geopolitica_brasileira/
-    - assets/content/lingua_inglesa_aprofundado/
-    - assets/content/lingua_inglesa/
-    - assets/content/lingua_espanhola_aprofundado/
-    - assets/content/lingua_espanhola/
+    - assets/content/transito_resolucoes_aprofundado/
+    - assets/content/transito_sinalizacao/
+    - assets/content/transito_sinalizacao_aprofundado/
+    - assets/content/transito_snt/
+    - assets/content/transito_snt_aprofundado/
+    - assets/content/transito_veiculos/
+    - assets/content/transito_veiculos_aprofundado/
     - assets/fonts/OFL.txt
   fonts:
     - family: Barlow

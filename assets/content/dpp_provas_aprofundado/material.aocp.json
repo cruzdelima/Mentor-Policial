@@ -1,0 +1,398 @@
+{
+ "id": "dpp-provas-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-04"
+ ],
+ "kind": "aprofundado",
+ "title": "Provas",
+ "subtitle": "Direito Processual Penal · Provas",
+ "minutes": 150,
+ "pdf": "dpp_provas_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Provas é um dos assuntos mais extensos e cobrados. A banca pergunta: o juiz pode condenar só com o inquérito? A confissão supre o exame de corpo de delito? Quem pode recusar-se a depor? O que é prova derivada da ilícita? Quais as etapas da **cadeia de custódia**? Responda cada pergunta com o artigo na ponta da língua."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "h2",
+     "text": "1. Teoria geral"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Sistema de valoração**: o CPP adota o **livre convencimento motivado** (persuasão racional): o juiz forma sua convicção pela **livre apreciação da prova produzida em contraditório judicial**, com fundamentação (art. 155). No **júri**, vigora a **íntima convicção** dos jurados. Resquício de prova tarifada: quanto ao **estado das pessoas**, observam-se as restrições da lei civil (art. 155, parágrafo único: casamento prova-se por certidão).",
+      "**Elementos informativos** (colhidos no inquérito) x **provas** (produzidas em contraditório): o juiz **não** pode condenar **exclusivamente** com base nos elementos informativos, **ressalvadas** as provas **cautelares**, **não repetíveis** e **antecipadas**.",
+      "**Ônus da prova** (art. 156): incumbe a **quem alegar**. Na prática, a acusação prova o fato e a autoria; a defesa, as excludentes que alega. Na dúvida, absolve-se.",
+      "O juiz pode, de ofício, ordenar a **produção antecipada** de provas urgentes e relevantes, mesmo antes da ação, e determinar diligências para dirimir dúvida (art. 156, I e II), observada a estrutura acusatória (art. 3º-A).",
+      "Não dependem de prova: fatos **notórios**, **axiomáticos** (evidentes), **inúteis** e **presunções legais**. O **direito** em regra não se prova, salvo o municipal, estadual, estrangeiro ou consuetudinário.",
+      "**Prova emprestada**: admitida, desde que observado o contraditório no processo de destino."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Provas ilícitas"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 157 do CPP",
+     "text": "São **inadmissíveis**, devendo ser **desentranhadas** do processo, as provas ilícitas, assim entendidas as obtidas em violação a normas constitucionais ou legais."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Ilícitas por derivação** (§ 1º): também inadmissíveis (teoria dos **frutos da árvore envenenada**), **salvo** quando não evidenciado o **nexo de causalidade** ou quando puderem ser obtidas por **fonte independente**.",
+      "**Fonte independente** (§ 2º): aquela que, por si só, seguindo os trâmites típicos da investigação, seria capaz de conduzir ao fato (a doutrina aproxima a definição legal da **descoberta inevitável**).",
+      "Preclusa a decisão de desentranhamento, a prova ilícita será **inutilizada** por decisão judicial, facultado às partes acompanhar (§ 3º).",
+      "O § 5º (o juiz que conhecesse a prova inadmissível não poderia sentenciar) foi declarado **inconstitucional** pelo STF (ADI 6298 e outras).",
+      "A prova ilícita **pode** ser usada em favor do réu, para provar sua inocência (proporcionalidade pro reo).",
+      "Exemplos de ilicitude: confissão sob tortura; interceptação sem ordem judicial; ingresso em domicílio sem fundadas razões; acesso a dados do celular apreendido **sem autorização** judicial (salvo consentimento); gravação clandestina por **terceiro**. A **gravação ambiental feita por um dos interlocutores**, sem conhecimento do outro, é, em regra, **lícita** (STF, Tema 237)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Cadeia de custódia e perícias"
+    },
+    {
+     "t": "p",
+     "text": "**Cadeia de custódia** (art. 158-A) é o conjunto de procedimentos para manter e documentar a **história cronológica** do vestígio coletado, para rastrear sua posse e manuseio desde o reconhecimento até o descarte. Começa com a **preservação do local** ou com procedimentos policiais ou periciais em que se detecte o vestígio. O agente público que reconhecer um vestígio é responsável por sua preservação."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Etapas (art. 158-B)",
+      ""
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "1. **Reconhecimento**",
+       "6. **Transporte**"
+      ],
+      [
+       "2. **Isolamento**",
+       "7. **Recebimento**"
+      ],
+      [
+       "3. **Fixação**",
+       "8. **Processamento**"
+      ],
+      [
+       "4. **Coleta**",
+       "9. **Armazenamento**"
+      ],
+      [
+       "5. **Acondicionamento**",
+       "10. **Descarte**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A coleta deve ser feita **preferencialmente por perito oficial** (art. 158-C). É **proibida** a entrada em locais isolados e a remoção de vestígios **antes da liberação** pelo perito, configurando **fraude processual** a violação.",
+      "**Exame de corpo de delito** (art. 158): **indispensável** quando a infração deixar **vestígios**, direto ou indireto, **não podendo supri-lo a confissão**. Se os vestígios desaparecerem, a **prova testemunhal** pode suprir a falta (art. 167). Prioridade: violência doméstica contra a mulher e violência contra criança, adolescente, idoso ou pessoa com deficiência.",
+      "**Perito** (art. 159): **um perito oficial** com diploma superior; na falta, **duas pessoas idôneas** com diploma superior, preferencialmente na área. As partes podem formular quesitos e indicar **assistente técnico**, que atua **após** a admissão pelo juiz e a conclusão dos exames.",
+      "O laudo é elaborado em até **10 dias** (prorrogável) (art. 160). O juiz **não fica adstrito** ao laudo, podendo aceitá-lo ou rejeitá-lo, no todo ou em parte (art. 182).",
+      "**Necropsia** (autópsia): pelo menos **6 horas** depois do óbito, salvo evidência de morte (art. 162)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Interrogatório e confissão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Interrogatório** (arts. 185 a 196): é **meio de defesa** e de prova. Exige a **presença de defensor**, com direito a **entrevista reservada** prévia. É o **último ato** da instrução (art. 400).",
+      "O acusado será informado do **direito de permanecer calado**, que **não importa confissão** nem pode ser interpretado em prejuízo da defesa (art. 186). Na qualificação (identificação pessoal), a doutrina majoritária entende que não há direito de mentir.",
+      "**Videoconferência** (art. 185, § 2º): **excepcional**, por decisão fundamentada, para prevenir risco à segurança, viabilizar a participação de réu com dificuldade de comparecimento, impedir a influência sobre testemunhas ou responder a gravíssima questão de ordem pública. As partes são intimadas com **10 dias** de antecedência.",
+      "**Confissão** (arts. 197 a 200): valorada em confronto com as demais provas; é **divisível** (o juiz pode aceitar parte) e **retratável**. A confissão **não supre** o exame de corpo de delito.",
+      "**Ofendido** (art. 201): não presta compromisso; pode ser conduzido coercitivamente se não comparecer sem motivo justo; deve ser comunicado dos atos relativos ao ingresso e saída do acusado da prisão."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Testemunhas, reconhecimento e outros meios"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Toda pessoa** pode ser testemunha (art. 202). A testemunha presta **compromisso** de dizer a verdade (falso testemunho, CP, art. 342).",
+      "**Podem recusar-se** a depor (art. 206): ascendente, descendente, afim em linha reta, cônjuge (ainda que separado) e companheiro, irmão, pai, mãe ou filho adotivo do acusado, **salvo** quando não for possível, por outro modo, obter a prova. Nesse caso, depõem **sem compromisso** (art. 208), assim como os doentes mentais e os **menores de 14 anos** (informantes).",
+      "**Proibidas** de depor (art. 207): as pessoas que, em razão de **função, ministério, ofício ou profissão**, devam guardar segredo (padre, advogado, médico), **salvo** se, **desobrigadas** pela parte interessada, **quiserem** dar seu testemunho.",
+      "Número máximo: **8** no procedimento ordinário, **5** no sumário, **3** no sumaríssimo; no júri, **8** na primeira fase e **5** em plenário.",
+      "**Inquirição direta** (art. 212): as partes perguntam **diretamente** à testemunha; o juiz complementa. Primeiro pergunta quem arrolou.",
+      "Testemunha que se recusar a comparecer sem justo motivo pode ser **conduzida coercitivamente**, pagar multa e responder por desobediência (art. 218).",
+      "**Reconhecimento de pessoas** (art. 226): a pessoa descreve o suspeito; este é colocado, se possível, **ao lado de outras** com semelhança; lavra-se auto. O STJ (HC 598.886, 2020) passou a exigir a **observância** do procedimento: o reconhecimento irregular, inclusive o **fotográfico**, não serve sozinho para a condenação.",
+      "**Acareação** (art. 229): confronto entre pessoas com declarações divergentes.",
+      "**Indício** (art. 239): circunstância conhecida e provada que, relacionada ao fato, autoriza concluir pela existência de outras circunstâncias. Pode fundamentar condenação, se o conjunto for coeso."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Monte uma tabela de **prazos**: inquérito (10 preso, 30 solto; federal 15 + 15 e 30), denúncia (5 preso, 15 solto), temporária (5 + 5; hediondos 30 + 30), decadência (6 meses; 12 na violência doméstica contra a mulher).",
+      "Nas prisões, a alternativa errada troca **um requisito**: a preventiva **não** pode ser decretada de ofício; a temporária só cabe no **inquérito**; o flagrante **presumido** exige ser encontrado logo depois com objetos.",
+      "Na ação penal, ache a **regra**: pública incondicionada (regra), condicionada (representação ou requisição) ou privada (queixa).",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Art. 155: não condena só com o inquérito, salvo cautelares, não repetíveis e antecipadas.",
+      "Confissão não supre exame de corpo de delito; testemunhal supre se os vestígios sumiram.",
+      "Derivadas são ilícitas, salvo nexo ausente e fonte independente.",
+      "Parentes podem recusar-se; quem tem sigilo profissional é proibido, salvo desobrigado e querendo.",
+      "Cadeia de custódia: 10 etapas, coleta preferencial por perito oficial."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O juiz não pode fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.",
+    "comment": "**Certo.** Art. 155.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Quando a infração deixar vestígios, a confissão do acusado poderá suprir o exame de corpo de delito.",
+    "comment": "**Errado.** Art. 158: não pode supri-lo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Não sendo possível o exame de corpo de delito por haverem desaparecido os vestígios, a prova testemunhal poderá suprir-lhe a falta.",
+    "comment": "**Certo.** Art. 167.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As provas derivadas das ilícitas são sempre admissíveis, desde que lícito o meio empregado para obtê-las.",
+    "comment": "**Errado.** Inadmissíveis, salvo nexo ausente ou fonte independente.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A gravação de conversa feita por um dos interlocutores, sem o conhecimento do outro, é, em regra, prova lícita.",
+    "comment": "**Certo.** STF, Tema 237.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O STF manteve a regra segundo a qual o juiz que conhecer do conteúdo de prova declarada inadmissível não poderá proferir a sentença.",
+    "comment": "**Errado.** O § 5º do art. 157 foi declarado inconstitucional.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A cadeia de custódia compreende o rastreamento do vestígio desde o seu reconhecimento até o descarte.",
+    "comment": "**Certo.** Art. 158-A.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O exame de corpo de delito exige, obrigatoriamente, dois peritos oficiais.",
+    "comment": "**Errado.** Basta um perito oficial.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O juiz não ficará adstrito ao laudo pericial, podendo aceitá-lo ou rejeitá-lo, no todo ou em parte.",
+    "comment": "**Certo.** Art. 182.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O silêncio do acusado no interrogatório pode ser considerado pelo juiz como indício de culpa.",
+    "comment": "**Errado.** Art. 186, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "A",
+    "text": "Quando a infração deixar vestígios, o exame de corpo de delito",
+    "options": [
+     "será indispensável, não podendo supri-lo a confissão do acusado.",
+     "poderá ser suprido pela confissão.",
+     "é facultativo.",
+     "só é exigido nos crimes hediondos.",
+     "é feito apenas pelo juiz."
+    ],
+    "comment": "**Gabarito: A.** Art. 158.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "D",
+    "text": "São inadmissíveis as provas derivadas das ilícitas, salvo quando",
+    "options": [
+     "o réu confessar.",
+     "o crime for grave.",
+     "o MP concordar.",
+     "não evidenciado o nexo de causalidade ou puderem ser obtidas por fonte independente.",
+     "o juiz considerá-las úteis."
+    ],
+    "comment": "**Gabarito: D.** Art. 157, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "B",
+    "text": "O exame pericial será realizado, em regra, por",
+    "options": [
+     "dois peritos oficiais.",
+     "um perito oficial, portador de diploma de curso superior.",
+     "qualquer servidor.",
+     "o delegado.",
+     "três pessoas idôneas."
+    ],
+    "comment": "**Gabarito: B.** Art. 159.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "A cadeia de custódia, segundo o CPP, inicia-se",
+    "options": [
+     "com o recebimento da denúncia.",
+     "com a sentença.",
+     "com o laudo.",
+     "com o interrogatório.",
+     "com a preservação do local de crime ou com procedimentos em que se detecte vestígio."
+    ],
+    "comment": "**Gabarito: E.** Art. 158-A, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "Sobre a confissão, é correto afirmar que",
+    "options": [
+     "é indivisível.",
+     "é irretratável.",
+     "é divisível e retratável.",
+     "supre o exame de corpo de delito.",
+     "tem valor absoluto."
+    ],
+    "comment": "**Gabarito: C.** Art. 200.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "O interrogatório do réu por videoconferência",
+    "options": [
+     "é excepcional e depende de decisão fundamentada.",
+     "é a regra.",
+     "dispensa defensor.",
+     "é proibido.",
+     "só ocorre no júri."
+    ],
+    "comment": "**Gabarito: A.** Art. 185, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "D",
+    "text": "Podem recusar-se a depor como testemunha, salvo quando não for possível obter a prova de outro modo,",
+    "options": [
+     "o padre e o médico.",
+     "os policiais.",
+     "os vizinhos.",
+     "o cônjuge, o ascendente, o descendente e o irmão do acusado.",
+     "os menores de 18 anos."
+    ],
+    "comment": "**Gabarito: D.** Art. 206.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "B",
+    "text": "São proibidas de depor, salvo se desobrigadas pela parte interessada e quiserem dar o testemunho, as pessoas que",
+    "options": [
+     "sejam parentes do acusado.",
+     "devam guardar segredo em razão de função, ministério, ofício ou profissão.",
+     "sejam menores de 14 anos.",
+     "sejam policiais.",
+     "tenham antecedentes."
+    ],
+    "comment": "**Gabarito: B.** Art. 207.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "E",
+    "text": "No procedimento comum ordinário, o número máximo de testemunhas por parte é de",
+    "options": [
+     "3.",
+     "5.",
+     "10.",
+     "6.",
+     "8."
+    ],
+    "comment": "**Gabarito: E.** Sumário: 5; sumaríssimo: 3.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "C",
+    "text": "Na audiência de instrução, o interrogatório do acusado é realizado",
+    "options": [
+     "antes da oitiva do ofendido.",
+     "antes das testemunhas de acusação.",
+     "ao final, como último ato da instrução.",
+     "no início.",
+     "apenas se o réu pedir."
+    ],
+    "comment": "**Gabarito: C.** Art. 400.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 155 a 239 e 400; CF, art. 5º, LVI e LXIII; STF: ADI 6298 e outras (art. 157, § 5º), Tema 237 (RE 583.937); STJ, HC 598.886.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "id": "dpp-cautelares-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-08"
+ ],
+ "kind": "resumo",
+ "title": "Medidas cautelares, liberdade provisória e fiança",
+ "subtitle": "Direito Processual Penal · Prisões",
+ "minutes": 25,
+ "pdf": "dpp_cautelares.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Regras do art. 282**, **rol do art. 319**, **fiança** e **inafiançáveis**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Art. 282**",
+       "Necessidade e adequação; isoladas ou cumuladas; não de ofício; contraditório em 5 dias, salvo urgência"
+      ],
+      [
+       "**Descumprimento**",
+       "Substitui, cumula ou, em último caso, preventiva"
+      ],
+      [
+       "**Art. 319**",
+       "Comparecimento; proibição de lugares; de contato; de sair da comarca; recolhimento noturno; suspensão de função; internação provisória; fiança; monitoração"
+      ],
+      [
+       "**Art. 320**",
+       "Sair do país: passaporte em 24 h"
+      ],
+      [
+       "**Liberdade provisória**",
+       "Com ou sem fiança; inafiançável admite sem fiança; pobreza: dispensa (art. 350)"
+      ],
+      [
+       "**Quem concede**",
+       "Delegado: pena máx. até 4 anos; juiz: demais, em 48 h"
+      ],
+      [
+       "**Valores**",
+       "1 a 100 SM (até 4 anos); 10 a 200 SM (acima); reduz 2/3, aumenta 1.000 vezes"
+      ],
+      [
+       "**Obrigações**",
+       "Comparecer; não mudar de residência; não se ausentar mais de 8 dias sem avisar"
+      ],
+      [
+       "**Quebra e perda**",
+       "Quebra: metade; perda total: condenado não se apresenta"
+      ],
+      [
+       "**Inafiançáveis**",
+       "Racismo, TTTH, grupos armados"
+      ],
+      [
+       "**Lei 15.280**",
+       "Protetivas para crimes sexuais e vítimas vulneráveis (arts. 350-A e 350-B)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cautelar: **não de ofício**.",
+      "Contraditório: **5 dias**.",
+      "Delegado: fiança até **4 anos**.",
+      "Juiz: decide em **48 h**.",
+      "Quebra: perde **metade**.",
+      "Inafiançável: **liberdade sem fiança**.",
+      "Ausência: **8 dias**.",
+      "Passaporte: **24 h**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CAUTELARES",
+  "rootSub": "Liberdade provisória e fiança",
+  "left": [
+   {
+    "label": "Art. 282",
+    "items": [
+     "Necessidade",
+     "Adequação",
+     "Não de ofício"
+    ]
+   },
+   {
+    "label": "Art. 319 (1)",
+    "items": [
+     "Comparecimento",
+     "Lugares e contato",
+     "Comarca"
+    ]
+   },
+   {
+    "label": "Art. 319 (2)",
+    "items": [
+     "Recolhimento noturno",
+     "Suspensão de função",
+     "Internação"
+    ]
+   },
+   {
+    "label": "Art. 319 (3)",
+    "items": [
+     "Fiança",
+     "Monitoração",
+     "Passaporte (320)"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Fiança",
+    "items": [
+     "Delegado: até 4",
+     "Juiz: 48 h",
+     "1 a 100 SM"
+    ]
+   },
+   {
+    "label": "Obrigações",
+    "items": [
+     "Comparecer",
+     "Residência",
+     "8 dias"
+    ]
+   },
+   {
+    "label": "Quebra",
+    "items": [
+     "Metade",
+     "Perda total",
+     "Cassação"
+    ]
+   },
+   {
+    "label": "Inafiançáveis",
+    "items": [
+     "Racismo",
+     "TTTH",
+     "Grupos armados"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A monitoração eletrônica é medida cautelar diversa da prisão.",
+    "comment": "**Certo.** Art. 319, IX.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O delegado pode conceder fiança em crime com pena máxima de 6 anos.",
+    "comment": "**Errado.** Só até 4 anos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O quebramento da fiança importa a perda de metade do seu valor.",
+    "comment": "**Certo.** Art. 343.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As cautelares dispensam sempre o contraditório prévio.",
+    "comment": "**Errado.** Contraditório em 5 dias, salvo urgência.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O crime de tortura é inafiançável.",
+    "comment": "**Certo.** CF, art. 5º, XLIII.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "O descumprimento de medida cautelar pode levar o juiz, em último caso, a",
+    "options": [
+     "absolver o réu.",
+     "extinguir a punibilidade.",
+     "aplicar multa penal.",
+     "decretar a prisão preventiva.",
+     "arquivar o processo."
+    ],
+    "comment": "**Gabarito: D.** Art. 282, § 4º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "O afiançado não pode ausentar-se de sua residência, sem comunicar o lugar onde será encontrado, por mais de",
+    "options": [
+     "8 dias.",
+     "15 dias.",
+     "30 dias.",
+     "3 dias.",
+     "60 dias."
+    ],
+    "comment": "**Gabarito: A.** Art. 328.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "Para infrações com pena máxima de até 4 anos, o valor da fiança é fixado entre",
+    "options": [
+     "10 e 200 salários mínimos.",
+     "1 e 10 salários mínimos.",
+     "1 e 100 salários mínimos.",
+     "100 e 1.000 salários mínimos.",
+     "1 e 50 salários mínimos."
+    ],
+    "comment": "**Gabarito: C.** Art. 325, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "A monitoração eletrônica, no CPP, é",
+    "options": [
+     "pena.",
+     "efeito da condenação.",
+     "medida de segurança.",
+     "proibida.",
+     "medida cautelar diversa da prisão."
+    ],
+    "comment": "**Gabarito: E.** Art. 319, IX.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "O condenado que não se apresentar para o início do cumprimento da pena perderá",
+    "options": [
+     "metade da fiança.",
+     "a totalidade do valor da fiança.",
+     "nada.",
+     "um terço da fiança.",
+     "o direito de recorrer."
+    ],
+    "comment": "**Gabarito: B.** Art. 344.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 282 a 350-B; CF, art. 5º.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

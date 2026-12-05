@@ -1,0 +1,306 @@
+{
+ "id": "dpp-provas-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-04"
+ ],
+ "kind": "resumo",
+ "title": "Provas",
+ "subtitle": "Direito Processual Penal · Provas",
+ "minutes": 30,
+ "pdf": "dpp_provas.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Art. 155**, **ilícitas e derivadas**, **corpo de delito**, **interrogatório** e **testemunhas**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Valoração**",
+       "Livre convencimento motivado; júri: íntima convicção; estado das pessoas: lei civil"
+      ],
+      [
+       "**Art. 155**",
+       "Não condena só com o inquérito; ressalva: cautelares, não repetíveis e antecipadas"
+      ],
+      [
+       "**Ilícitas**",
+       "Desentranhadas e inutilizadas; derivadas também, salvo nexo ausente e fonte independente; uso pro reo admitido"
+      ],
+      [
+       "**Gravação**",
+       "Por um dos interlocutores: lícita (Tema 237)"
+      ],
+      [
+       "**Custódia**",
+       "10 etapas, do reconhecimento ao descarte; coleta preferencial por perito oficial"
+      ],
+      [
+       "**Corpo de delito**",
+       "Indispensável se há vestígios; confissão não supre; testemunhal supre se sumiram"
+      ],
+      [
+       "**Perícia**",
+       "1 perito oficial ou 2 idôneos; laudo em 10 dias; juiz não adstrito"
+      ],
+      [
+       "**Interrogatório**",
+       "Com defensor; silêncio sem prejuízo; último ato; videoconferência excepcional"
+      ],
+      [
+       "**Confissão**",
+       "Divisível e retratável"
+      ],
+      [
+       "**Testemunhas**",
+       "Parentes podem recusar; sigilo profissional proibido salvo desobrigado e querendo; 8, 5, 3"
+      ],
+      [
+       "**Reconhecimento**",
+       "Art. 226; irregular ou só fotográfico não condena (STJ)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "IP sozinho **não condena**.",
+      "Confissão **não supre** corpo de delito.",
+      "Derivada: **ilícita**, salvo fonte independente.",
+      "Silêncio **sem prejuízo**.",
+      "Confissão: **divisível e retratável**.",
+      "Parente: **pode recusar**.",
+      "Sigilo profissional: **proibido**.",
+      "Ordinário: **8 testemunhas**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PROVAS",
+  "rootSub": "CPP, arts. 155 a 250",
+  "left": [
+   {
+    "label": "Valoração",
+    "items": [
+     "Livre convencimento",
+     "Art. 155",
+     "Júri: íntima"
+    ]
+   },
+   {
+    "label": "Ilícitas",
+    "items": [
+     "Desentranhar",
+     "Derivadas",
+     "Fonte independente"
+    ]
+   },
+   {
+    "label": "Custódia",
+    "items": [
+     "10 etapas",
+     "Perito oficial",
+     "Não remover"
+    ]
+   },
+   {
+    "label": "Perícia",
+    "items": [
+     "Corpo de delito",
+     "1 perito oficial",
+     "Juiz não adstrito"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Interrogatório",
+    "items": [
+     "Com defensor",
+     "Silêncio",
+     "Último ato"
+    ]
+   },
+   {
+    "label": "Confissão",
+    "items": [
+     "Divisível",
+     "Retratável",
+     "Não supre exame"
+    ]
+   },
+   {
+    "label": "Testemunhas",
+    "items": [
+     "Parentes: recusa",
+     "Sigilo: proibido",
+     "8, 5, 3"
+    ]
+   },
+   {
+    "label": "Outros",
+    "items": [
+     "Reconhecimento",
+     "Acareação",
+     "Indícios"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A prova ilícita pode ser utilizada em favor do réu.",
+    "comment": "**Certo.** Proporcionalidade pro reo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A confissão supre a falta do exame de corpo de delito.",
+    "comment": "**Errado.** Art. 158.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O perito oficial deve ser portador de diploma de curso superior.",
+    "comment": "**Certo.** Art. 159.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O assistente técnico atua desde o início dos exames periciais.",
+    "comment": "**Errado.** Após a conclusão dos exames.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O pai do acusado pode recusar-se a depor.",
+    "comment": "**Certo.** Art. 206.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "Não sendo possível o exame de corpo de delito por terem desaparecido os vestígios,",
+    "options": [
+     "o réu é absolvido.",
+     "a prova testemunhal poderá suprir-lhe a falta.",
+     "a confissão supre a falta.",
+     "o processo é anulado.",
+     "o juiz faz o exame."
+    ],
+    "comment": "**Gabarito: B.** Art. 167.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "O sistema de valoração da prova adotado como regra pelo CPP é o",
+    "options": [
+     "da prova tarifada.",
+     "da íntima convicção.",
+     "da certeza moral do juiz.",
+     "do livre convencimento motivado.",
+     "da prova legal."
+    ],
+    "comment": "**Gabarito: D.** Art. 155.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "A gravação de conversa feita por um dos interlocutores sem o conhecimento do outro é, em regra,",
+    "options": [
+     "lícita.",
+     "ilícita.",
+     "inexistente.",
+     "nula de pleno direito.",
+     "crime."
+    ],
+    "comment": "**Gabarito: A.** STF, Tema 237.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "O menor de 14 anos, quando ouvido como testemunha,",
+    "options": [
+     "presta compromisso.",
+     "é proibido de depor.",
+     "depõe por escrito.",
+     "responde por falso testemunho.",
+     "não presta compromisso."
+    ],
+    "comment": "**Gabarito: E.** Art. 208.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "O juiz, em relação ao laudo pericial,",
+    "options": [
+     "fica vinculado.",
+     "deve sempre aceitá-lo.",
+     "não fica adstrito, podendo aceitá-lo ou rejeitá-lo, no todo ou em parte.",
+     "só pode rejeitá-lo com nova perícia.",
+     "não pode analisá-lo."
+    ],
+    "comment": "**Gabarito: C.** Art. 182.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 155 a 239; STF; STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -154,6 +154,16 @@ MODULES = [
     'dp_fe_publica_aprof', 'dp_fe_publica_resumo',
     'dp_adm_publica_aprof', 'dp_adm_publica_resumo',
     'dp_principios_aprof', 'dp_principios_resumo',
+    'dpp_principios_aprof', 'dpp_principios_resumo',
+    'dpp_inquerito_aprof', 'dpp_inquerito_resumo',
+    'dpp_acao_aprof', 'dpp_acao_resumo',
+    'dpp_provas_aprof', 'dpp_provas_resumo',
+    'dpp_busca_aprof', 'dpp_busca_resumo',
+    'dpp_flagrante_aprof', 'dpp_flagrante_resumo',
+    'dpp_preventiva_aprof', 'dpp_preventiva_resumo',
+    'dpp_cautelares_aprof', 'dpp_cautelares_resumo',
+    'dpp_garantias_aprof', 'dpp_garantias_resumo',
+    'dpp_competencia_aprof', 'dpp_competencia_resumo',
     'rlm_proposicoes_aprof', 'rlm_proposicoes_resumo',
     'rlm_tabela_aprof', 'rlm_tabela_resumo',
     'rlm_equivalencias_aprof', 'rlm_equivalencias_resumo',
@@ -736,7 +746,7 @@ def check(C):
 
 
 if __name__ == '__main__':
-    index = {'version': '2026.12.8', 'materials': []}
+    index = {'version': '2026.12.9', 'materials': []}
     for name in MODULES:
         C = importlib.import_module(name)
         m = C.MATERIAL

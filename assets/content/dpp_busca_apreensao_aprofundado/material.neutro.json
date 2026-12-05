@@ -1,0 +1,293 @@
+{
+ "id": "dpp-busca-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-05"
+ ],
+ "kind": "aprofundado",
+ "title": "Busca e apreensão",
+ "subtitle": "Direito Processual Penal · Provas",
+ "minutes": 90,
+ "pdf": "dpp_busca_apreensao_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Para a PRF, é assunto de rotina: abordagem, revista pessoal e de veículos, ingresso em residência após flagrante. A banca cobra a **letra do CPP** e, cada vez mais, a **jurisprudência**: o que é **fundada suspeita**, quando o ingresso em domicílio sem mandado é válido e como provar o **consentimento** do morador."
+    },
+    {
+     "t": "h2",
+     "text": "1. Natureza e espécies"
+    },
+    {
+     "t": "p",
+     "text": "A busca e apreensão é **meio de obtenção de prova** (e também medida cautelar), que pode ocorrer **antes** do inquérito, **durante** ele, no processo e até na execução. A **busca** é a procura; a **apreensão**, a retirada da coisa ou pessoa. Pode haver busca sem apreensão (nada encontrado) e apreensão sem busca (entrega voluntária)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Quando cabe (art. 240)"
+     ],
+     "widths": [
+      0.2,
+      0.8
+     ],
+     "rows": [
+      [
+       "**Domiciliar** (§ 1º)",
+       "Quando **fundadas razões** a autorizarem, para: prender criminosos; apreender coisas achadas ou obtidas por meios criminosos; apreender instrumentos de falsificação ou contrafação e objetos falsificados; apreender armas e munições e instrumentos do crime; descobrir objetos necessários à prova; apreender cartas destinadas ao acusado (cuja recepção pela CF é discutida); apreender pessoas vítimas de crime; colher qualquer elemento de convicção"
+      ],
+      [
+       "**Pessoal** (§ 2º)",
+       "Quando houver **fundada suspeita** de que alguém oculte consigo arma proibida ou objetos das alíneas do § 1º"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Busca domiciliar"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "CF, art. 5º, XI",
+     "text": "A casa é **asilo inviolável** do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, **salvo** em caso de **flagrante delito** ou **desastre**, ou para prestar **socorro**, ou, **durante o dia**, por **determinação judicial**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Casa** (CP, art. 150, § 4º): qualquer compartimento habitado, aposento ocupado de habitação coletiva (quarto de hotel ocupado) e compartimento **não aberto ao público** onde alguém exerce profissão ou atividade (consultório, escritório). **Não** são casa: hospedaria aberta enquanto aberta, taverna, casa de jogo.",
+      "**Mandado judicial**: só o **juiz** pode expedir (cláusula de **reserva de jurisdição**). Nem o delegado nem o MP podem determinar a busca domiciliar. A busca pessoalmente realizada pela autoridade judiciária ou policial dispensa mandado no texto do art. 241, mas, para a busca **domiciliar**, a exigência constitucional de ordem judicial prevalece.",
+      "**Requisitos do mandado** (art. 243): indicar, o mais precisamente possível, a **casa** e o nome do proprietário ou morador; mencionar o **motivo** e os **fins** da diligência; ser subscrito pelo escrivão e assinado pela autoridade que o expedir. Mandados **genéricos** (todas as casas de uma rua ou comunidade) são ilegais.",
+      "**Horário**: com mandado, só **durante o dia**. A Lei de Abuso de Autoridade pune quem cumpre mandado de busca domiciliar **após as 21 horas** ou **antes das 5 horas** (Lei 13.869/2019, art. 22, § 1º, III). A diligência iniciada de dia pode prosseguir à noite, se necessário.",
+      "**Execução** (arts. 245 e 248): antes de entrar, os executores mostram e **leem o mandado** ao morador e o **intimam a abrir a porta**. Se houver **desobediência**, a porta pode ser **arrombada**, e, se o morador estiver **ausente**, intima-se qualquer vizinho a assistir. Usa-se a força contra coisas existentes no interior para descobrir o que se procura. Ao final, lavra-se **auto circunstanciado**, assinado por **duas testemunhas presenciais**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Ingresso sem mandado"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Flagrante delito**: a qualquer hora, de dia ou de noite. Nos **crimes permanentes** (tráfico de drogas na modalidade guardar, posse ilegal de arma, cárcere privado), o flagrante dura enquanto não cessar a permanência.",
+      "**STF, Tema 280** (RE 603.616): a entrada forçada em domicílio sem mandado só é lícita, mesmo em período noturno, quando amparada em **fundadas razões**, **devidamente justificadas a posteriori**, que indiquem que dentro da casa ocorre **situação de flagrante delito**, sob pena de responsabilidade disciplinar, civil e penal do agente e de nulidade dos atos praticados.",
+      "**Não bastam**, segundo o STJ: denúncia anônima isolada, fuga do suspeito ao avistar a viatura, nervosismo, local conhecido como ponto de tráfico, faro do cão farejador sem outros elementos. É preciso **investigação prévia** ou elementos **objetivos** e concretos.",
+      "**Consentimento do morador** (STJ, HC 598.051, 2021): deve ser **livre e voluntário**; cabe ao Estado **provar** a voluntariedade, preferencialmente com **declaração assinada** e **registro audiovisual** da diligência. Na dúvida, presume-se inválido.",
+      "**Desastre** e **socorro**: a qualquer hora, sem mandado."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha",
+     "text": "Item que afirma que o flagrante de crime permanente legitima, **por si só**, o ingresso em qualquer casa, ainda que sem indícios prévios, está **errado**: o STF exige **fundadas razões** prévias, justificadas depois. E a descoberta posterior da droga **não convalida** o ingresso ilegal."
+    },
+    {
+     "t": "h2",
+     "text": "4. Busca pessoal"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Independe de mandado** (art. 244) no caso de **prisão** ou quando houver **fundada suspeita** de que a pessoa esteja na posse de **arma proibida** ou de objetos ou papéis que constituam **corpo de delito**, ou quando a medida for determinada **no curso de busca domiciliar**.",
+      "**Fundada suspeita** exige elementos **objetivos e concretos**, descritos e justificáveis; não basta impressão subjetiva, “atitude suspeita”, “nervosismo” ou “tirocínio policial” (STJ, RHC 158.580, 2022).",
+      "A busca pessoal baseada em **raça, cor, aparência** ou **perfil** social é **ilegal** (STF, HC 208.240, 2024: o perfilamento racial invalida a abordagem).",
+      "**Busca em mulher** (art. 249): será feita **por outra mulher**, se não importar **retardamento** ou prejuízo da diligência.",
+      "**Veículos**: a busca em automóvel, em regra, **equipara-se à busca pessoal** e dispensa mandado, havendo fundada suspeita. Quando o veículo é usado como **moradia** (trailer, cabine de caminhão destinada a pernoite, motorhome), aplicam-se as regras do domicílio.",
+      "**Fiscalização administrativa** de trânsito (verificação de documentos, vistoria de carga em fiscalização regulada) não se confunde com busca pessoal de natureza processual penal, mas também exige respeito à dignidade e à legalidade.",
+      "A busca pessoal não pode ser **vexatória**: deve preservar a dignidade e a intimidade."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Execução, apreensão e casos especiais"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Escritório de advocacia** (Lei 8.906/1994, art. 7º, II e § 6º): inviolável; a busca só pode ser decretada por **juiz**, em decisão motivada, quando houver indícios de autoria e materialidade de crime **pelo advogado**, com mandado **específico e pormenorizado**, cumprido na presença de **representante da OAB**. É vedado usar documentos dos **clientes**, salvo se também investigados pelo mesmo crime.",
+      "**Documento em poder do defensor** do acusado: **não** será apreendido, salvo quando constituir **elemento do corpo de delito** (art. 243, § 2º).",
+      "**Outra jurisdição** (art. 250): a autoridade pode penetrar no território de outra jurisdição quando, em **seguimento** de pessoa ou coisa, apresentando-se à autoridade local, antes ou depois da diligência.",
+      "**Celular apreendido**: o acesso ao **conteúdo** (mensagens, fotos) exige, em regra, **autorização judicial** ou consentimento válido; a simples apreensão do aparelho não autoriza a devassa dos dados (STJ).",
+      "**Coisas apreendidas**: restituição (arts. 118 a 124), quando não interessarem ao processo e não forem instrumentos ou produto do crime de posse ilícita."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Domiciliar: mandado judicial e durante o dia; flagrante, desastre e socorro a qualquer hora.",
+      "Tema 280: fundadas razões justificadas a posteriori.",
+      "Consentimento: prova a cargo do Estado (registro).",
+      "Pessoal: sem mandado, com fundada suspeita objetiva.",
+      "Mulher revistada por mulher, se não houver retardamento."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A busca pessoal independe de mandado quando houver fundada suspeita de que a pessoa oculte consigo arma proibida.",
+    "comment": "**Certo.** Art. 244.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O delegado de polícia pode expedir mandado de busca domiciliar em caso de urgência.",
+    "comment": "**Errado.** Reserva de jurisdição: só o juiz.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Em caso de flagrante delito, o ingresso em domicílio pode ocorrer a qualquer hora do dia ou da noite.",
+    "comment": "**Certo.** CF, art. 5º, XI.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O mandado judicial de busca domiciliar pode ser cumprido em qualquer horário, inclusive de madrugada.",
+    "comment": "**Errado.** Só durante o dia.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Segundo o STF, a entrada forçada em domicílio sem mandado é lícita quando amparada em fundadas razões, justificadas a posteriori, de que ali ocorre situação de flagrante delito.",
+    "comment": "**Certo.** Tema 280.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A simples fuga do suspeito ao avistar a viatura policial configura, por si só, fundada razão para o ingresso em seu domicílio.",
+    "comment": "**Errado.** STJ: não basta, isoladamente.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Segundo o STJ, cabe ao Estado comprovar a voluntariedade do consentimento do morador para o ingresso em domicílio.",
+    "comment": "**Certo.** HC 598.051.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A posterior apreensão de drogas no interior da residência convalida o ingresso feito sem fundadas razões.",
+    "comment": "**Errado.** A prova é ilícita.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A busca em mulher será feita por outra mulher, se não importar retardamento ou prejuízo da diligência.",
+    "comment": "**Certo.** Art. 249.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O conceito de casa, para fins de inviolabilidade, não abrange o escritório profissional fechado ao público.",
+    "comment": "**Errado.** Abrange (CP, art. 150, § 4º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A busca realizada no interior de automóvel, em regra, equipara-se à busca pessoal, dispensando mandado judicial.",
+    "comment": "**Certo.** Salvo uso como moradia.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A fundada suspeita pode basear-se exclusivamente na intuição do policial experiente.",
+    "comment": "**Errado.** Exige elementos objetivos (RHC 158.580).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Antes de penetrarem na casa, os executores mostrarão e lerão o mandado ao morador, intimando-o a abrir a porta.",
+    "comment": "**Certo.** Art. 245.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "É lícito o mandado de busca genérico, que autoriza o ingresso em todas as residências de determinada comunidade.",
+    "comment": "**Errado.** O mandado deve indicar a casa (art. 243).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Não será permitida a apreensão de documento em poder do defensor do acusado, salvo quando constituir elemento do corpo de delito.",
+    "comment": "**Certo.** Art. 243, § 2º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "A busca em escritório de advocacia dispensa a presença de representante da OAB quando autorizada por juiz.",
+    "comment": "**Errado.** Exige representante da OAB.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "A Lei de Abuso de Autoridade pune o cumprimento de mandado de busca domiciliar após as 21 horas ou antes das 5 horas.",
+    "comment": "**Certo.** Art. 22, § 1º, III.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "A abordagem policial fundada na cor da pele do abordado é válida quando realizada em local conhecido como ponto de tráfico.",
+    "comment": "**Errado.** Perfilamento racial invalida (STF, HC 208.240).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A autoridade pode penetrar no território de jurisdição alheia quando em seguimento de pessoa ou coisa, apresentando-se à autoridade local.",
+    "comment": "**Certo.** Art. 250.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "A apreensão do celular do preso em flagrante autoriza o policial a acessar livremente suas mensagens, independentemente de ordem judicial.",
+    "comment": "**Errado.** Exige autorização judicial ou consentimento.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CF, art. 5º, XI; CPP, arts. 240 a 250; CP, art. 150, § 4º; Lei 13.869/2019, art. 22; Lei 8.906/1994, art. 7º; STF: RE 603.616 (Tema 280) e HC 208.240; STJ: HC 598.051 e RHC 158.580.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "id": "dpp-preventiva-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-07"
+ ],
+ "kind": "resumo",
+ "title": "Prisão preventiva e prisão temporária",
+ "subtitle": "Direito Processual Penal · Prisões",
+ "minutes": 25,
+ "pdf": "dpp_preventiva_temporaria.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Legitimidade**, **requisitos**, **art. 313** e **prazos da temporária**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Preventiva**",
+       "Qualquer fase; juiz a pedido (MP, querelante, assistente, delegado); nunca de ofício; ultima ratio"
+      ],
+      [
+       "**Requisitos**",
+       "Prova do crime + indício de autoria + perigo da liberdade (ordem pública, econômica, instrução, aplicação da lei)"
+      ],
+      [
+       "**Lei 15.272**",
+       "Periculosidade: modus operandi, orcrim, drogas e armas, reiteração; gravidade abstrata não basta"
+      ],
+      [
+       "**Art. 313**",
+       "Doloso com máx. > 4; reincidente doloso; violência doméstica (protetivas); dúvida de identidade; V: grupos da Lei 15.358"
+      ],
+      [
+       "**Limites**",
+       "Excludente de ilicitude afasta (314); fundamentação concreta (315); não antecipa pena"
+      ],
+      [
+       "**Revisão**",
+       "90 dias, de ofício; sem soltura automática (STF)"
+      ],
+      [
+       "**Domiciliar**",
+       "80 anos; doença grave; cuida de menor de 6; gestante; mulher com filho até 12; 318-A: sem violência e não contra o filho"
+      ],
+      [
+       "**Temporária**",
+       "Só no IP; representação ou requerimento; decisão em 24 h"
+      ],
+      [
+       "**Prazos**",
+       "5 + 5; hediondos e equiparados 30 + 30; soltura imediata ao fim"
+      ],
+      [
+       "**STF**",
+       "Requisitos cumulativos; falta de residência sozinha não basta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Preventiva: **nunca de ofício**.",
+      "Doloso com máx. **> 4 anos**.",
+      "Gravidade abstrata **não basta**.",
+      "Revisão: **90 dias**.",
+      "Domiciliar: **80 anos**.",
+      "Temporária: **só no IP**.",
+      "Temporária: **5 + 5**.",
+      "Hediondos: **30 + 30**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PREVENTIVA E TEMPORÁRIA",
+  "rootSub": "Prisões cautelares",
+  "left": [
+   {
+    "label": "Quem pede",
+    "items": [
+     "MP e delegado",
+     "Querelante",
+     "Não de ofício"
+    ]
+   },
+   {
+    "label": "Requisitos",
+    "items": [
+     "Prova do crime",
+     "Indício de autoria",
+     "Perigo da liberdade"
+    ]
+   },
+   {
+    "label": "Art. 313",
+    "items": [
+     "Doloso > 4 anos",
+     "Reincidente",
+     "Violência doméstica"
+    ]
+   },
+   {
+    "label": "Limites",
+    "items": [
+     "Excludente",
+     "Fundamentação",
+     "Gravidade abstrata"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Revisão",
+    "items": [
+     "90 dias",
+     "De ofício",
+     "Sem soltura automática"
+    ]
+   },
+   {
+    "label": "Domiciliar",
+    "items": [
+     "80 anos",
+     "Gestante",
+     "Filho até 12"
+    ]
+   },
+   {
+    "label": "Temporária",
+    "items": [
+     "Só no inquérito",
+     "5 + 5",
+     "30 + 30"
+    ]
+   },
+   {
+    "label": "STF",
+    "items": [
+     "Cumulativos",
+     "Fatos contemporâneos",
+     "Não p/ interrogar"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A autoridade policial pode representar pela prisão preventiva.",
+    "comment": "**Certo.** Art. 311.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A prisão temporária pode ser decretada no curso da ação penal.",
+    "comment": "**Errado.** Só no inquérito.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O agente que praticou o fato em legítima defesa não pode ter a preventiva decretada.",
+    "comment": "**Certo.** Art. 314.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A temporária tem prazo de 10 dias, prorrogável por igual período.",
+    "comment": "**Errado.** 5 + 5.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A preventiva deve basear-se em fatos novos ou contemporâneos que a justifiquem.",
+    "comment": "**Certo.** Art. 312, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "Na prisão preventiva, o perigo gerado pelo estado de liberdade relaciona-se, entre outros, à garantia",
+    "options": [
+     "da ampla defesa.",
+     "do contraditório.",
+     "da ordem pública.",
+     "da publicidade.",
+     "do duplo grau."
+    ],
+    "comment": "**Gabarito: C.** Art. 312.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "A prisão temporária será decretada pelo juiz",
+    "options": [
+     "mediante representação da autoridade policial ou requerimento do MP.",
+     "de ofício.",
+     "a pedido da vítima.",
+     "por solicitação do réu.",
+     "pelo delegado."
+    ],
+    "comment": "**Gabarito: A.** Lei 7.960/1989, art. 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "Findo o prazo da temporária, sem prorrogação ou preventiva, o preso",
+    "options": [
+     "aguarda alvará.",
+     "fica preso até a denúncia.",
+     "é transferido.",
+     "paga fiança.",
+     "deve ser posto imediatamente em liberdade."
+    ],
+    "comment": "**Gabarito: E.** Art. 2º, § 7º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "D",
+    "text": "Segundo o STF, a falta da revisão nonagesimal da preventiva",
+    "options": [
+     "gera soltura automática.",
+     "anula o processo.",
+     "extingue a punibilidade.",
+     "não gera revogação automática da prisão.",
+     "converte em temporária."
+    ],
+    "comment": "**Gabarito: D.** SL 1.395.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "A preventiva para assegurar a execução de medidas protetivas cabe nos crimes envolvendo",
+    "options": [
+     "contravenções.",
+     "violência doméstica e familiar contra mulher, criança, adolescente, idoso, enfermo ou pessoa com deficiência.",
+     "crimes culposos.",
+     "crimes de trânsito sem vítima.",
+     "crimes contra o patrimônio público."
+    ],
+    "comment": "**Gabarito: B.** Art. 313, III.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 311 a 318-B; Lei 7.960/1989; Lei 8.072/1990; STF.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

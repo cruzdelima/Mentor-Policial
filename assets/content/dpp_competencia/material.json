@@ -1,0 +1,246 @@
+{
+ "id": "dpp-competencia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-10"
+ ],
+ "kind": "resumo",
+ "title": "Jurisdição e competência",
+ "subtitle": "Direito Processual Penal · Competência",
+ "minutes": 25,
+ "pdf": "dpp_competencia.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Lugar**, **art. 109** e **súmulas**, **júri** e **art. 78**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Natureza**",
+       "Matéria e pessoa: absolutas; lugar: relativa (prorroga; Súm. 706: prevenção relativa)"
+      ],
+      [
+       "**Lugar**",
+       "Consumação; tentativa: último ato; estelionato por depósito, cheque ou transferência: domicílio da vítima"
+      ],
+      [
+       "**Outros**",
+       "Continuado ou permanente: prevenção; desconhecido: domicílio do réu; JECrim: atividade"
+      ],
+      [
+       "**Júri**",
+       "Dolosos contra a vida; latrocínio não (Súm. 603)"
+      ],
+      [
+       "**Federal**",
+       "Bens e serviços da União (sem contravenção); tratado (tráfico internacional); DH com IDC; navios e aeronaves"
+      ],
+      [
+       "**Súmulas STJ**",
+       "38 contravenção: estadual; 42 economia mista: estadual; 73 moeda grosseira: estadual; 122 conexão: federal; 140 indígena: estadual; 147 servidor federal: federal; 546 documento: órgão a quem apresentado"
+      ],
+      [
+       "**Rodovia federal**",
+       "Não atrai a Federal; crime contra PRF em serviço, sim"
+      ],
+      [
+       "**Art. 78**",
+       "Júri prevalece (exceção da Lei 15.358 para homicídios de facções); mais grave; maior número; prevenção; especial prevalece"
+      ],
+      [
+       "**Separação**",
+       "Comum x militar; comum x menores"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Regra: **consumação**.",
+      "PIX: **domicílio da vítima**.",
+      "Contravenção: **estadual**.",
+      "Banco do Brasil: **estadual**.",
+      "Contra PRF em serviço: **federal**.",
+      "BR não atrai **federal**.",
+      "Latrocínio: **juiz singular**.",
+      "Conexão federal + estadual: **federal**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "COMPETÊNCIA",
+  "rootSub": "CPP e CF, art. 109",
+  "left": [
+   {
+    "label": "Jurisdição",
+    "items": [
+     "Investidura",
+     "Juiz natural",
+     "Indelegável"
+    ]
+   },
+   {
+    "label": "Natureza",
+    "items": [
+     "Matéria: absoluta",
+     "Pessoa: absoluta",
+     "Lugar: relativa"
+    ]
+   },
+   {
+    "label": "Lugar",
+    "items": [
+     "Consumação",
+     "Tentativa: último ato",
+     "Estelionato: vítima"
+    ]
+   },
+   {
+    "label": "Júri",
+    "items": [
+     "Dolosos contra a vida",
+     "Latrocínio: não",
+     "Conexos"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Federal",
+    "items": [
+     "Bens da União",
+     "Tráfico internacional",
+     "Navio e aeronave"
+    ]
+   },
+   {
+    "label": "Súmulas",
+    "items": [
+     "38, 42, 73",
+     "122, 140",
+     "147, 546"
+    ]
+   },
+   {
+    "label": "Conexão",
+    "items": [
+     "Intersubjetiva",
+     "Objetiva",
+     "Probatória"
+    ]
+   },
+   {
+    "label": "Art. 78",
+    "items": [
+     "Júri prevalece",
+     "Mais grave",
+     "Especial prevalece"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A competência em razão da matéria é absoluta.",
+    "comment": "**Certo.** Nulidade absoluta."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A contravenção penal contra bem da União é julgada pela Justiça Federal.",
+    "comment": "**Errado.** Súmula 38 do STJ."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O tráfico internacional de drogas é de competência da Justiça Federal.",
+    "comment": "**Certo.** Transnacionalidade."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O latrocínio é julgado pelo Tribunal do Júri.",
+    "comment": "**Errado.** Súmula 603 do STF."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Crime contra servidor público federal relacionado ao exercício da função é de competência federal.",
+    "comment": "**Certo.** Súmula 147."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O crime praticado em rodovia federal é sempre de competência da Justiça Federal.",
+    "comment": "**Errado.** Não atrai."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na tentativa, a competência é do lugar do último ato de execução.",
+    "comment": "**Certo.** Art. 70."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Nos Juizados, adota-se a teoria do resultado.",
+    "comment": "**Errado.** Atividade (art. 63)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Na conexão entre crime federal e estadual, a competência é da Justiça Federal.",
+    "comment": "**Certo.** Súmula 122."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Entre a jurisdição comum e a especial, prevalece a comum.",
+    "comment": "**Errado.** Prevalece a especial (art. 78, IV)."
+   }
+  ]
+ },
+ "sources": [
+  "CF; CPP; súmulas do STF e do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

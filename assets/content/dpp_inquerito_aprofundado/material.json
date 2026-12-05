@@ -1,0 +1,378 @@
+{
+ "id": "dpp-inquerito-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-02"
+ ],
+ "kind": "aprofundado",
+ "title": "Inquérito policial",
+ "subtitle": "Direito Processual Penal · Investigação",
+ "minutes": 140,
+ "pdf": "dpp_inquerito_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Para o policial, o inquérito é o assunto mais prático do Processo Penal, e a banca sabe disso. Os itens giram em torno das **características** (o delegado **não arquiva**; o IP é **dispensável**), das formas de **instauração** conforme o tipo de ação penal e dos **prazos**. Atenção ao novo prazo da Lei Antifacção (**90 e 270 dias**) e ao novo regime de **arquivamento** fixado pelo STF."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceito e características"
+    },
+    {
+     "t": "p",
+     "text": "O **inquérito policial** (IP) é o procedimento **administrativo**, presidido pelo **delegado de polícia**, que reúne elementos de **materialidade** e **autoria** de uma infração penal para subsidiar a ação penal. A **polícia judiciária** (Polícia Civil e Polícia Federal) o conduz (CF, art. 144, §§ 1º e 4º). A PRF **não** é polícia judiciária: faz o patrulhamento ostensivo das rodovias federais, prende em flagrante e encaminha à autoridade de polícia judiciária."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica",
+      "Significado"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Administrativo**",
+       "Não é processo: não há acusação nem partes; seus vícios, em regra, **não anulam** a ação penal"
+      ],
+      [
+       "**Inquisitivo**",
+       "Sem contraditório pleno nem ampla defesa; o defensor pode, porém, acompanhar e requerer diligências"
+      ],
+      [
+       "**Escrito**",
+       "Todas as peças reduzidas a escrito (art. 9º)"
+      ],
+      [
+       "**Sigiloso**",
+       "O delegado assegura o sigilo necessário (art. 20). O advogado tem acesso aos elementos **já documentados** que digam respeito ao direito de defesa (**Súmula Vinculante 14**), não às diligências em andamento"
+      ],
+      [
+       "**Dispensável**",
+       "A ação penal pode basear-se em outras peças de informação (art. 12, 27, 39, § 5º)"
+      ],
+      [
+       "**Oficioso** e **oficial**",
+       "Nos crimes de ação pública incondicionada, instaura-se de ofício; conduzido por órgão oficial"
+      ],
+      [
+       "**Indisponível**",
+       "A autoridade policial **não pode arquivar** os autos (art. 17)"
+      ],
+      [
+       "**Discricionário**",
+       "O delegado escolhe as diligências conforme o caso (art. 14: pode indeferir as requeridas, salvo o exame de corpo de delito, art. 184)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A **incomunicabilidade** do indiciado (art. 21) **não foi recepcionada** pela CF/1988 (art. 136, § 3º, IV veda até no estado de defesa).",
+      "O MP também pode investigar por procedimento próprio (STF, RE 593.727), com controle judicial.",
+      "Nas infrações de menor potencial ofensivo, lavra-se **termo circunstanciado** (Lei 9.099/1995, art. 69), não inquérito."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Instauração (art. 5º)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ação penal",
+      "Como se instaura o IP"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Pública incondicionada**",
+       "**De ofício** (portaria); por **requisição** do MP (ou do juiz, segundo o texto do CPP, hoje criticado pelo sistema acusatório); a **requerimento** do ofendido (indeferido, cabe recurso ao chefe de polícia, § 2º); pelo **auto de prisão em flagrante**"
+      ],
+      [
+       "**Pública condicionada**",
+       "Só com a **representação** do ofendido (ou **requisição** do Ministro da Justiça) (§ 4º)"
+      ],
+      [
+       "**Privada**",
+       "Só a **requerimento** de quem tenha qualidade para ajuizar a queixa (§ 5º)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Delatio criminis**: qualquer pessoa pode comunicar crime de ação pública (§ 3º).",
+      "**Denúncia anônima** (apócrifa) **não basta**, sozinha, para instaurar o IP: a polícia deve fazer **diligências preliminares** para verificar a procedência das informações (STF e STJ).",
+      "A requisição do MP tem natureza de **ordem legal**: o delegado deve cumpri-la, salvo se manifestamente ilegal."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Diligências e indiciamento"
+    },
+    {
+     "t": "p",
+     "text": "Logo que tiver conhecimento do crime, a autoridade policial deverá (art. 6º): **dirigir-se ao local** e providenciar que não se alterem o estado e a conservação das coisas até a chegada dos **peritos**; **apreender** os objetos relacionados, **após liberados** pelos peritos; colher as provas; **ouvir o ofendido** e o **indiciado**; proceder a **reconhecimento** e **acareações**; determinar o **exame de corpo de delito**; **identificar** o indiciado pelo processo datiloscópico, se possível; averiguar a **vida pregressa**; e colher informação sobre a existência de **filhos** e de seu responsável."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Reprodução simulada** (art. 7º): permitida desde que não contrarie a **moralidade** ou a **ordem pública**. O investigado **não é obrigado** a participar.",
+      "**Identificação criminal**: o civilmente identificado **não** será submetido a ela, salvo nas hipóteses da Lei 12.037/2009 (documento rasurado, conflitante, insuficiente, essencial às investigações por decisão judicial).",
+      "**Indiciamento**: ato **privativo do delegado**, por despacho **fundamentado**, com análise técnico-jurídica do fato, indicando autoria, materialidade e circunstâncias (Lei 12.830/2013, art. 2º, § 6º). Nem o juiz nem o MP podem requisitar o indiciamento.",
+      "**Requisição de dados** (arts. 13-A e 13-B): nos crimes de sequestro, tráfico de pessoas e outros, o delegado ou o MP podem requisitar **dados cadastrais** diretamente; a localização por sinais de celular (ERBs) depende, em regra, de **autorização judicial**.",
+      "**Nota de culpa** e demais garantias do preso: ver o material de prisão em flagrante."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Prazos para conclusão"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regime",
+      "Preso",
+      "Solto"
+     ],
+     "widths": [
+      0.4,
+      0.3,
+      0.3
+     ],
+     "rows": [
+      [
+       "**CPP** (art. 10)",
+       "**10 dias** (prorrogável **uma vez** por até **15 dias** pelo juiz das garantias, art. 3º-B, § 2º)",
+       "**30 dias** (prorrogáveis, se de difícil elucidação)"
+      ],
+      [
+       "**Justiça Federal** (Lei 5.010/1966, art. 66)",
+       "**15 + 15** dias",
+       "30 dias"
+      ],
+      [
+       "**Lei de Drogas** (Lei 11.343/2006, art. 51)",
+       "**30 dias**",
+       "**90 dias** (ambos **duplicáveis**)"
+      ],
+      [
+       "**Economia popular** (Lei 1.521/1951)",
+       "10 dias",
+       "10 dias"
+      ],
+      [
+       "**Lei Antifacção** (Lei 15.358/2026, art. 5º)",
+       "**90 dias**",
+       "**270 dias** (ambos prorrogáveis por **igual período**)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Na Lei Antifacção, o juiz decide as representações do delegado e os requerimentos do MP em **15 dias**, o MP opina em **5 dias** sobre a representação, e, nos casos urgentes, há prazo de 24 horas. O esgotamento do prazo **não** gera soltura automática do preso. No CPP, o prazo do preso conta-se a partir do dia em que se executar a ordem de prisão."
+    },
+    {
+     "t": "h2",
+     "text": "5. Conclusão, arquivamento e valor probatório"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Relatório** (art. 10, § 1º): minucioso, sobre o que foi apurado, e enviado ao juiz competente (no regime do juiz das garantias, a comunicação é ao juízo e ao MP). O delegado **não** opina sobre o mérito da acusação, mas pode indicar testemunhas não inquiridas.",
+      "**Devolução** (art. 16): o MP só pode requerer a volta do IP à polícia para **diligências imprescindíveis** ao oferecimento da denúncia.",
+      "**Arquivamento** (art. 28, segundo o STF, ADIs 6298 e outras, 2023): o **MP** ordena o arquivamento, **comunica** a vítima, o investigado e a autoridade policial e **submete** a decisão ao juiz e à **instância de revisão ministerial**, quando houver. A **vítima** pode pedir a revisão em **30 dias**. O **juiz** pode provocar a revisão ministerial se vir **patente ilegalidade** ou teratologia. O delegado **nunca** arquiva.",
+      "**Desarquivamento** (art. 18): a autoridade pode fazer novas pesquisas se tiver **notícia de outras provas**; a ação penal só pode ser iniciada com **provas novas** (Súmula 524 do STF).",
+      "Arquivamento por **atipicidade** ou **extinção da punibilidade** faz **coisa julgada material** (não pode ser reaberto), salvo certidão de óbito falsa.",
+      "**Valor probatório** (art. 155): o juiz **não pode** fundamentar a condenação **exclusivamente** nos elementos do inquérito, **ressalvadas** as provas **cautelares**, **não repetíveis** e **antecipadas** (como as perícias)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha",
+     "text": "“O delegado poderá mandar arquivar o inquérito quando concluir pela atipicidade” — **errado** (art. 17). “Os vícios do inquérito anulam a ação penal” — **errado**, em regra. “O IP é indispensável à denúncia” — **errado**."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Características: dispensável, sigiloso (SV 14), inquisitivo, indisponível.",
+      "Instauração conforme a ação penal; denúncia anônima exige diligências preliminares.",
+      "Prazos: 10 e 30 dias (CPP); 15 + 15 (federal); 30 e 90 (drogas); 90 e 270 (Lei Antifacção).",
+      "Indiciamento privativo do delegado e fundamentado.",
+      "Arquivamento pelo MP com controle; desarquivamento com provas novas."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A autoridade policial não poderá mandar arquivar autos de inquérito.",
+    "comment": "**Certo.** Art. 17 do CPP.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O inquérito policial é peça indispensável ao oferecimento da denúncia.",
+    "comment": "**Errado.** É dispensável.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Ao advogado é assegurado acesso aos elementos de prova já documentados no inquérito que digam respeito ao exercício do direito de defesa.",
+    "comment": "**Certo.** Súmula Vinculante 14.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Nos crimes de ação penal pública condicionada, o inquérito pode ser instaurado de ofício pela autoridade policial, independentemente de representação.",
+    "comment": "**Errado.** Depende da representação (art. 5º, § 4º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A denúncia anônima, por si só, não autoriza a instauração do inquérito, devendo ser precedida de diligências preliminares.",
+    "comment": "**Certo.** STF e STJ.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O indiciamento pode ser requisitado pelo juiz ou pelo Ministério Público.",
+    "comment": "**Errado.** É ato privativo do delegado (Lei 12.830/2013).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Pelo CPP, o inquérito deve terminar em 10 dias se o indiciado estiver preso e em 30 dias se estiver solto.",
+    "comment": "**Certo.** Art. 10.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Na Justiça Federal, o prazo para conclusão do inquérito com indiciado preso é de 10 dias, improrrogável.",
+    "comment": "**Errado.** 15 + 15 dias.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Na Lei de Drogas, o inquérito deve ser concluído em 30 dias, se preso o indiciado, e em 90 dias, se solto, prazos que podem ser duplicados.",
+    "comment": "**Certo.** Art. 51.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O investigado é obrigado a participar da reprodução simulada dos fatos determinada pelo delegado.",
+    "comment": "**Errado.** Não autoincriminação.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Nos crimes da Lei 15.358/2026, o inquérito será concluído em 90 dias se o indiciado estiver preso e em 270 dias se solto, prorrogáveis por igual período.",
+    "comment": "**Certo.** Art. 5º.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Esgotado o prazo do inquérito nos crimes da Lei 15.358/2026, o preso deve ser solto automaticamente.",
+    "comment": "**Errado.** A lei afasta a soltura automática.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "O juiz não pode fundamentar a condenação exclusivamente nos elementos informativos colhidos no inquérito, ressalvadas as provas cautelares, não repetíveis e antecipadas.",
+    "comment": "**Certo.** Art. 155.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Arquivado o inquérito por falta de provas, a ação penal pode ser iniciada a qualquer tempo, independentemente de novas provas.",
+    "comment": "**Errado.** Súmula 524 do STF exige provas novas.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Segundo o STF, a vítima pode submeter à instância de revisão ministerial o arquivamento do inquérito, no prazo de 30 dias.",
+    "comment": "**Certo.** Art. 28.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "A incomunicabilidade do indiciado, prevista no CPP, é plenamente compatível com a Constituição de 1988.",
+    "comment": "**Errado.** Não recepcionada.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Os vícios eventualmente ocorridos no inquérito, em regra, não contaminam a ação penal.",
+    "comment": "**Certo.** Procedimento administrativo.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "A Polícia Rodoviária Federal exerce a função de polícia judiciária da União, competindo-lhe presidir inquéritos sobre crimes em rodovias federais.",
+    "comment": "**Errado.** A polícia judiciária da União é a PF (CF, art. 144).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Do despacho que indeferir o requerimento de abertura de inquérito caberá recurso para o chefe de Polícia.",
+    "comment": "**Certo.** Art. 5º, § 2º.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "O arquivamento do inquérito fundado na atipicidade da conduta faz apenas coisa julgada formal, admitindo reabertura com novas provas.",
+    "comment": "**Errado.** Faz coisa julgada material.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 4º a 23, 28, 155 e 184; Lei 12.830/2013, art. 2º, § 6º; Lei 12.037/2009; Lei 5.010/1966, art. 66; Lei 11.343/2006, art. 51; Lei 15.358/2026, art. 5º; Súmulas Vinculante 14 e 524 do STF; STF, ADIs 6298, 6299, 6300 e 6305 e RE 593.727.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

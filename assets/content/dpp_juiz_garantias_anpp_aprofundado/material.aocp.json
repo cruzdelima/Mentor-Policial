@@ -1,0 +1,432 @@
+{
+ "id": "dpp-garantias-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-09"
+ ],
+ "kind": "aprofundado",
+ "title": "Juiz das garantias e acordo de não persecução penal",
+ "subtitle": "Direito Processual Penal · Pacote Anticrime",
+ "minutes": 100,
+ "pdf": "dpp_juiz_garantias_anpp_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Dois institutos do **Pacote Anticrime** (Lei 13.964/2019) que a banca adora. No juiz das garantias, o segredo é estudar **o que o STF decidiu**, porque a letra da lei foi alterada pelo julgamento (por exemplo, a competência termina com o **oferecimento**, e não com o recebimento da denúncia). No ANPP, decore os **requisitos** e as **vedações** do § 2º."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "h2",
+     "text": "1. Juiz das garantias"
+    },
+    {
+     "t": "p",
+     "text": "O **juiz das garantias** é o responsável pelo **controle da legalidade da investigação** e pela **salvaguarda dos direitos individuais** cuja franquia tenha sido reservada ao Judiciário (art. 3º-B). A ideia é separar o juiz que atua na **investigação** do juiz que **julga**, protegendo a **imparcialidade** de quem sentencia."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Competências (art. 3º-B, exemplos)",
+      ""
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Receber a comunicação imediata da **prisão**",
+       "Receber o **auto de prisão em flagrante** e realizar a **audiência de custódia**"
+      ],
+      [
+       "Zelar pelos **direitos do preso**",
+       "Ser informado da instauração de investigação"
+      ],
+      [
+       "Decidir sobre **prisão provisória** e outras **cautelares**",
+       "Prorrogar a prisão provisória ou cautelar e substituí-la ou revogá-la"
+      ],
+      [
+       "Decidir sobre **produção antecipada de provas**",
+       "**Prorrogar** o inquérito de **preso**, uma vez, por até **15 dias** (§ 2º)"
+      ],
+      [
+       "Determinar o **trancamento** do inquérito sem fundamento razoável",
+       "Requisitar documentos, laudos e informações ao delegado"
+      ],
+      [
+       "Decidir sobre **interceptação**, quebra de sigilos, **busca e apreensão**",
+       "Julgar **habeas corpus** antes do oferecimento da denúncia"
+      ],
+      [
+       "Decidir sobre homologação de **ANPP** e de **colaboração premiada** na investigação",
+       "Assegurar o **acesso da defesa** aos elementos já documentados"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. O que o STF decidiu (ADIs 6298, 6299, 6300 e 6305, agosto de 2023)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O juiz das garantias é **constitucional** e **obrigatório**; os tribunais tiveram **12 meses**, prorrogáveis por mais 12, para implantá-lo, segundo diretrizes do CNJ (Resolução 562/2024).",
+      "A competência do juiz das garantias **cessa com o oferecimento** da denúncia (e não com o recebimento, como dizia a lei). Quem recebe a denúncia e julga as questões pendentes é o **juiz da instrução**.",
+      "**Não se aplica** aos processos de competência **originária dos tribunais**, ao **Tribunal do Júri**, aos casos de **violência doméstica e familiar** e às infrações de **menor potencial ofensivo**.",
+      "O art. 3º-D (impedimento do juiz que praticou atos na investigação, em comarcas com um só juiz) foi declarado **inconstitucional**.",
+      "Os autos da investigação **são remetidos** ao juiz da instrução (o STF invalidou a regra que os mantinha acautelados na secretaria).",
+      "O juiz da instrução deve **reexaminar** as cautelares em vigor em até **10 dias**.",
+      "**Art. 3º-A**: válido, com a ressalva de que o juiz pode determinar, de modo pontual, diligências **suplementares** para esclarecer dúvida relevante.",
+      "A **audiência de custódia** deve ocorrer em **24 horas** (hoje, por **videoconferência** como regra, Lei 15.358/2026)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Acordo de não persecução penal (ANPP): requisitos"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 28-A do CPP",
+     "text": "Não sendo caso de **arquivamento** e tendo o investigado **confessado formal e circunstancialmente** a prática de infração penal **sem violência ou grave ameaça** e com **pena mínima inferior a 4 anos**, o **Ministério Público poderá** propor ANPP, desde que **necessário e suficiente** para a reprovação e prevenção do crime."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Para aferir a pena mínima, consideram-se as **causas de aumento e de diminuição** aplicáveis ao caso (§ 1º).",
+      "A violência que impede o acordo é a **dolosa** contra a pessoa; crimes **culposos** com resultado violento (homicídio culposo no trânsito, por exemplo) admitem, em tese, o ANPP (entendimento do STJ e dos enunciados do MP).",
+      "É um **negócio jurídico pré-processual**: o MP não é obrigado a propor (há juízo de **conveniência** fundamentado), e o investigado não é obrigado a aceitar. Não é direito subjetivo do investigado (STF)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Condições e vedações"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Condições (art. 28-A, ajustadas cumulativa ou alternativamente)",
+      ""
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "I. **Reparar o dano** ou restituir a coisa à vítima, salvo impossibilidade",
+       "II. **Renunciar** voluntariamente a bens e direitos indicados como **instrumentos, produto ou proveito** do crime"
+      ],
+      [
+       "III. **Prestar serviço à comunidade** pelo período da pena mínima **diminuída de 1/3 a 2/3**",
+       "IV. Pagar **prestação pecuniária** a entidade pública ou de interesse social"
+      ],
+      [
+       "V. Cumprir **outra condição** indicada pelo MP, proporcional e compatível",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Vedações (§ 2º): NÃO cabe ANPP",
+      ""
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "I. Se for cabível **transação penal** (Juizados)",
+       "II. Investigado **reincidente** ou com elementos de conduta criminal **habitual, reiterada ou profissional**, salvo infrações pretéritas insignificantes"
+      ],
+      [
+       "III. Ter sido beneficiado, nos **5 anos** anteriores, por **ANPP, transação penal ou suspensão condicional do processo**",
+       "IV. Crimes praticados no âmbito de **violência doméstica ou familiar**, ou contra a **mulher por razões da condição de sexo feminino**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Homologação e efeitos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O acordo é **formalizado por escrito** e firmado pelo MP, pelo investigado e por seu **defensor** (§ 3º).",
+      "**Homologação** (§ 4º): em **audiência**, o juiz verifica a **voluntariedade**, ouvindo o investigado na presença do defensor, e a **legalidade**.",
+      "Se considerar as condições **inadequadas, insuficientes ou abusivas**, o juiz **devolve** os autos ao MP para reformular a proposta (§ 5º); pode **recusar** a homologação se não atender aos requisitos (§ 7º), devolvendo ao MP para complementar as investigações ou oferecer denúncia (§ 8º).",
+      "A **vítima** é intimada da homologação e do eventual descumprimento (§ 9º).",
+      "O acordo é executado perante o **juízo da execução penal** (§ 6º).",
+      "**Descumprimento**: o MP comunica ao juízo para **rescisão** e posterior **oferecimento de denúncia** (§ 10); o descumprimento pode justificar o não oferecimento de suspensão condicional do processo (§ 11).",
+      "**Cumprimento integral**: o juiz decreta a **extinção da punibilidade** (§ 13). O acordo **não** consta da certidão de antecedentes, salvo para impedir novo benefício em 5 anos (§ 12).",
+      "**Recusa do MP** em propor: o investigado pode requerer a **remessa dos autos ao órgão superior** do MP (§ 14).",
+      "A **prescrição** não corre enquanto não cumprido ou não rescindido o acordo (CP, art. 116, IV).",
+      "**Retroatividade** (STF, HC 185.913, 2024): cabe ANPP nos processos que estavam em curso quando a Lei 13.964/2019 entrou em vigor, mesmo sem confissão até então, desde que o pedido seja feito **antes do trânsito em julgado**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Monte uma tabela de **prazos**: inquérito (10 preso, 30 solto; federal 15 + 15 e 30), denúncia (5 preso, 15 solto), temporária (5 + 5; hediondos 30 + 30), decadência (6 meses; 12 na violência doméstica contra a mulher).",
+      "Nas prisões, a alternativa errada troca **um requisito**: a preventiva **não** pode ser decretada de ofício; a temporária só cabe no **inquérito**; o flagrante **presumido** exige ser encontrado logo depois com objetos.",
+      "Na ação penal, ache a **regra**: pública incondicionada (regra), condicionada (representação ou requisição) ou privada (queixa).",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Competência do juiz das garantias termina com o oferecimento da denúncia (STF).",
+      "Exceções: tribunais, júri, violência doméstica, menor potencial ofensivo.",
+      "ANPP: confissão + sem violência ou grave ameaça + pena mínima menor que 4 anos.",
+      "Vedações: transação cabível, reincidência, benefício em 5 anos, violência doméstica ou contra a mulher.",
+      "Homologação judicial em audiência; cumprimento extingue a punibilidade."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O juiz das garantias é responsável pelo controle da legalidade da investigação criminal e pela salvaguarda dos direitos individuais.",
+    "comment": "**Certo.** Art. 3º-B.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Segundo o STF, a competência do juiz das garantias cessa com o recebimento da denúncia.",
+    "comment": "**Errado.** Cessa com o oferecimento.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O STF afastou a aplicação do juiz das garantias aos processos do Tribunal do Júri e aos casos de violência doméstica e familiar.",
+    "comment": "**Certo.** Exceções fixadas em 2023.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O STF declarou o juiz das garantias facultativo, cabendo a cada tribunal decidir sobre sua implantação.",
+    "comment": "**Errado.** É obrigatório.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O juiz das garantias pode prorrogar o inquérito de investigado preso, uma única vez, por até 15 dias.",
+    "comment": "**Certo.** Art. 3º-B, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O juiz das garantias aplica-se às infrações de menor potencial ofensivo.",
+    "comment": "**Errado.** Excluídas pelo STF.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Recebida a denúncia, o juiz da instrução deve reexaminar a necessidade das cautelares em vigor em até 10 dias.",
+    "comment": "**Certo.** Art. 3º-C.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O art. 3º-D do CPP, que impedia o juiz que atuou na investigação de funcionar no processo, foi mantido pelo STF.",
+    "comment": "**Errado.** Declarado inconstitucional.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O ANPP exige confissão formal e circunstanciada da prática da infração.",
+    "comment": "**Certo.** Art. 28-A, caput.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Cabe ANPP em crime praticado com grave ameaça, desde que a pena mínima seja inferior a 4 anos.",
+    "comment": "**Errado.** Exige ausência de violência ou grave ameaça.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "A",
+    "text": "O juiz das garantias é responsável",
+    "options": [
+     "pelo controle da legalidade da investigação e pela salvaguarda dos direitos individuais.",
+     "pelo julgamento do mérito.",
+     "pela execução da pena.",
+     "pela acusação.",
+     "pela presidência do inquérito."
+    ],
+    "comment": "**Gabarito: A.** Art. 3º-B.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "D",
+    "text": "Segundo o STF, a competência do juiz das garantias cessa com",
+    "options": [
+     "a instauração do inquérito.",
+     "a sentença.",
+     "o recebimento da denúncia.",
+     "o oferecimento da denúncia.",
+     "o trânsito em julgado."
+    ],
+    "comment": "**Gabarito: D.** ADIs 6298 e outras (2023).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "C",
+    "text": "Segundo o STF, o juiz das garantias NÃO se aplica",
+    "options": [
+     "aos crimes contra o patrimônio.",
+     "aos crimes federais.",
+     "aos processos do Tribunal do Júri e aos casos de violência doméstica e familiar.",
+     "aos crimes hediondos.",
+     "aos crimes com pena superior a 4 anos."
+    ],
+    "comment": "**Gabarito: C.** Também tribunais e menor potencial ofensivo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "O juiz das garantias pode prorrogar o inquérito de investigado preso",
+    "options": [
+     "indefinidamente.",
+     "uma única vez, por até 15 dias.",
+     "por 30 dias.",
+     "duas vezes, por 10 dias.",
+     "por 90 dias."
+    ],
+    "comment": "**Gabarito: B.** Art. 3º-B, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "E",
+    "text": "O acordo de não persecução penal exige, entre outros requisitos,",
+    "options": [
+     "pena máxima inferior a 4 anos.",
+     "crime de menor potencial ofensivo.",
+     "réu reincidente.",
+     "crime com violência.",
+     "confissão formal e circunstanciada."
+    ],
+    "comment": "**Gabarito: E.** Art. 28-A.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "Para o cabimento do ANPP, a pena mínima cominada à infração deve ser",
+    "options": [
+     "inferior a 4 anos, consideradas as causas de aumento e diminuição.",
+     "inferior a 2 anos.",
+     "igual ou superior a 4 anos.",
+     "inferior a 8 anos.",
+     "qualquer uma."
+    ],
+    "comment": "**Gabarito: A.** Art. 28-A, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "D",
+    "text": "NÃO cabe ANPP",
+    "options": [
+     "nos crimes sem violência.",
+     "para réu primário.",
+     "nos crimes contra a fé pública.",
+     "se for cabível transação penal.",
+     "nos crimes tributários."
+    ],
+    "comment": "**Gabarito: D.** § 2º, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "C",
+    "text": "Na prestação de serviços à comunidade ajustada no ANPP, o período corresponde",
+    "options": [
+     "à pena máxima.",
+     "a 6 meses fixos.",
+     "à pena mínima diminuída de um a dois terços.",
+     "ao dobro da pena mínima.",
+     "a 1 ano."
+    ],
+    "comment": "**Gabarito: C.** Art. 28-A, III.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "Cumprido integralmente o ANPP, o juiz",
+    "options": [
+     "condena o investigado.",
+     "decreta a extinção da punibilidade.",
+     "aplica pena alternativa.",
+     "suspende o processo.",
+     "arquiva o inquérito sem efeitos."
+    ],
+    "comment": "**Gabarito: B.** § 13.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "E",
+    "text": "Recusando-se o MP a propor o ANPP, o investigado poderá",
+    "options": [
+     "impetrar mandado de segurança obrigatório.",
+     "obter o acordo diretamente do juiz.",
+     "recorrer ao tribunal.",
+     "pedir à vítima.",
+     "requerer a remessa dos autos ao órgão superior do MP."
+    ],
+    "comment": "**Gabarito: E.** § 14.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 3º-A a 3º-F e 28-A; CP, art. 116, IV; STF: ADIs 6298, 6299, 6300 e 6305 (2023) e HC 185.913 (2024); CNJ, Resolução 562/2024.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

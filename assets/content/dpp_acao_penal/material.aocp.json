@@ -1,0 +1,302 @@
+{
+ "id": "dpp-acao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-03"
+ ],
+ "kind": "resumo",
+ "title": "Ação penal",
+ "subtitle": "Direito Processual Penal · Ação penal",
+ "minutes": 25,
+ "pdf": "dpp_acao_penal.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Espécies**, **prazos**, **representação** e **renúncia x perdão x perempção**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Regra**",
+       "Pública incondicionada (silêncio da lei)"
+      ],
+      [
+       "**Condicionada**",
+       "Representação (ameaça, lesão leve e culposa) ou requisição do Ministro da Justiça (sem prazo, não vincula)"
+      ],
+      [
+       "**Incondicionadas notáveis**",
+       "Dignidade sexual; lesão em violência doméstica contra a mulher (Súm. 542); estelionato (Lei 15.397/2026)"
+      ],
+      [
+       "**Privada**",
+       "Exclusiva, personalíssima e subsidiária (só inércia do MP)"
+      ],
+      [
+       "**Princípios**",
+       "Pública: obrigatoriedade, indisponibilidade; privada: oportunidade, disponibilidade, indivisibilidade"
+      ],
+      [
+       "**Prazos**",
+       "Denúncia 5 (preso) e 15 (solto); decadência 6 meses, 12 na violência doméstica contra a mulher"
+      ],
+      [
+       "**Retratação**",
+       "Até o oferecimento; Maria da Penha: perante o juiz, antes do recebimento"
+      ],
+      [
+       "**Renúncia**",
+       "Antes da queixa; unilateral; aproveita a todos"
+      ],
+      [
+       "**Perdão**",
+       "Depois; bilateral; não vale a quem recusa"
+      ],
+      [
+       "**Perempção**",
+       "30 dias parado; 60 dias sem sucessor; não pedir condenação"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Silêncio da lei: **incondicionada**.",
+      "Denúncia: **5 e 15** dias.",
+      "Decadência: **6 meses** (12 na VD).",
+      "Retratação: até **oferecimento**.",
+      "MP **não desiste**.",
+      "Subsidiária: **inércia**.",
+      "Renúncia **unilateral**.",
+      "Perdão **bilateral**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "AÇÃO PENAL",
+  "rootSub": "CPP, arts. 24 a 62",
+  "left": [
+   {
+    "label": "Pública",
+    "items": [
+     "Incondicionada",
+     "Representação",
+     "Requisição"
+    ]
+   },
+   {
+    "label": "Privada",
+    "items": [
+     "Exclusiva",
+     "Personalíssima",
+     "Subsidiária"
+    ]
+   },
+   {
+    "label": "Princípios MP",
+    "items": [
+     "Obrigatoriedade",
+     "Indisponibilidade",
+     "Divisibilidade"
+    ]
+   },
+   {
+    "label": "Princípios queixa",
+    "items": [
+     "Oportunidade",
+     "Disponibilidade",
+     "Indivisibilidade"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Prazos",
+    "items": [
+     "Preso: 5 dias",
+     "Solto: 15 dias",
+     "Decadência: 6 m"
+    ]
+   },
+   {
+    "label": "Representação",
+    "items": [
+     "Sem forma",
+     "Retratável",
+     "VD: 12 meses"
+    ]
+   },
+   {
+    "label": "Extinção",
+    "items": [
+     "Renúncia",
+     "Perdão",
+     "Perempção"
+    ]
+   },
+   {
+    "label": "Rejeição",
+    "items": [
+     "Inépcia",
+     "Pressuposto",
+     "Justa causa"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A lesão corporal culposa é crime de ação penal pública condicionada à representação.",
+    "comment": "**Certo.** Lei 9.099/1995, art. 88.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A denúncia contra réu solto deve ser oferecida em 5 dias.",
+    "comment": "**Errado.** Solto: 15 dias.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A requisição do Ministro da Justiça não vincula o Ministério Público.",
+    "comment": "**Certo.** Ato político.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Oferecida a denúncia, o ofendido ainda pode retratar-se da representação.",
+    "comment": "**Errado.** Só até o oferecimento.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O perdão aceito por um dos querelados não produz efeito em relação ao que o recusar.",
+    "comment": "**Certo.** Art. 51.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "A lesão corporal leve praticada com violência doméstica contra a mulher é de ação penal",
+    "options": [
+     "privada.",
+     "pública condicionada.",
+     "pública incondicionada.",
+     "privada subsidiária.",
+     "condicionada à requisição."
+    ],
+    "comment": "**Gabarito: C.** Súmula 542 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "A requisição do Ministro da Justiça",
+    "options": [
+     "não vincula o MP e não está sujeita a prazo decadencial.",
+     "vincula o MP.",
+     "tem prazo de 6 meses.",
+     "é feita pela vítima.",
+     "dispensa a denúncia."
+    ],
+    "comment": "**Gabarito: A.** Ato político.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "O Ministério Público, uma vez proposta a ação penal pública,",
+    "options": [
+     "pode desistir livremente.",
+     "pode transacionar sobre o mérito.",
+     "pode retirar a denúncia após a citação.",
+     "pode arquivar o processo.",
+     "não pode desistir da ação."
+    ],
+    "comment": "**Gabarito: E.** Art. 42.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "A queixa contra qualquer dos autores do crime obrigará ao processo de todos, por força do princípio da",
+    "options": [
+     "obrigatoriedade.",
+     "indivisibilidade.",
+     "oficialidade.",
+     "divisibilidade.",
+     "intranscendência."
+    ],
+    "comment": "**Gabarito: B.** Art. 48.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Morto o ofendido, o direito de representação passa a",
+    "options": [
+     "MP.",
+     "delegado.",
+     "juiz.",
+     "cônjuge, ascendente, descendente ou irmão.",
+     "defensor público."
+    ],
+    "comment": "**Gabarito: D.** Art. 24, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPP; CP; Lei 15.438/2026; Súmulas 542 do STJ e 714 do STF.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

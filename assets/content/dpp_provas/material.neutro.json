@@ -1,0 +1,255 @@
+{
+ "id": "dpp-provas-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-04"
+ ],
+ "kind": "resumo",
+ "title": "Provas",
+ "subtitle": "Direito Processual Penal · Provas",
+ "minutes": 30,
+ "pdf": "dpp_provas.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Art. 155**, **ilícitas e derivadas**, **corpo de delito**, **interrogatório** e **testemunhas**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Valoração**",
+       "Livre convencimento motivado; júri: íntima convicção; estado das pessoas: lei civil"
+      ],
+      [
+       "**Art. 155**",
+       "Não condena só com o inquérito; ressalva: cautelares, não repetíveis e antecipadas"
+      ],
+      [
+       "**Ilícitas**",
+       "Desentranhadas e inutilizadas; derivadas também, salvo nexo ausente e fonte independente; uso pro reo admitido"
+      ],
+      [
+       "**Gravação**",
+       "Por um dos interlocutores: lícita (Tema 237)"
+      ],
+      [
+       "**Custódia**",
+       "10 etapas, do reconhecimento ao descarte; coleta preferencial por perito oficial"
+      ],
+      [
+       "**Corpo de delito**",
+       "Indispensável se há vestígios; confissão não supre; testemunhal supre se sumiram"
+      ],
+      [
+       "**Perícia**",
+       "1 perito oficial ou 2 idôneos; laudo em 10 dias; juiz não adstrito"
+      ],
+      [
+       "**Interrogatório**",
+       "Com defensor; silêncio sem prejuízo; último ato; videoconferência excepcional"
+      ],
+      [
+       "**Confissão**",
+       "Divisível e retratável"
+      ],
+      [
+       "**Testemunhas**",
+       "Parentes podem recusar; sigilo profissional proibido salvo desobrigado e querendo; 8, 5, 3"
+      ],
+      [
+       "**Reconhecimento**",
+       "Art. 226; irregular ou só fotográfico não condena (STJ)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "IP sozinho **não condena**.",
+      "Confissão **não supre** corpo de delito.",
+      "Derivada: **ilícita**, salvo fonte independente.",
+      "Silêncio **sem prejuízo**.",
+      "Confissão: **divisível e retratável**.",
+      "Parente: **pode recusar**.",
+      "Sigilo profissional: **proibido**.",
+      "Ordinário: **8 testemunhas**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PROVAS",
+  "rootSub": "CPP, arts. 155 a 250",
+  "left": [
+   {
+    "label": "Valoração",
+    "items": [
+     "Livre convencimento",
+     "Art. 155",
+     "Júri: íntima"
+    ]
+   },
+   {
+    "label": "Ilícitas",
+    "items": [
+     "Desentranhar",
+     "Derivadas",
+     "Fonte independente"
+    ]
+   },
+   {
+    "label": "Custódia",
+    "items": [
+     "10 etapas",
+     "Perito oficial",
+     "Não remover"
+    ]
+   },
+   {
+    "label": "Perícia",
+    "items": [
+     "Corpo de delito",
+     "1 perito oficial",
+     "Juiz não adstrito"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Interrogatório",
+    "items": [
+     "Com defensor",
+     "Silêncio",
+     "Último ato"
+    ]
+   },
+   {
+    "label": "Confissão",
+    "items": [
+     "Divisível",
+     "Retratável",
+     "Não supre exame"
+    ]
+   },
+   {
+    "label": "Testemunhas",
+    "items": [
+     "Parentes: recusa",
+     "Sigilo: proibido",
+     "8, 5, 3"
+    ]
+   },
+   {
+    "label": "Outros",
+    "items": [
+     "Reconhecimento",
+     "Acareação",
+     "Indícios"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A prova ilícita pode ser utilizada em favor do réu.",
+    "comment": "**Certo.** Proporcionalidade pro reo."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A confissão supre a falta do exame de corpo de delito.",
+    "comment": "**Errado.** Art. 158."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O perito oficial deve ser portador de diploma de curso superior.",
+    "comment": "**Certo.** Art. 159."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O assistente técnico atua desde o início dos exames periciais.",
+    "comment": "**Errado.** Após a conclusão dos exames."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O pai do acusado pode recusar-se a depor.",
+    "comment": "**Certo.** Art. 206."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O padre está obrigado a depor sobre fatos conhecidos na confissão religiosa.",
+    "comment": "**Errado.** Proibido, salvo desobrigado e querendo."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A confissão é retratável.",
+    "comment": "**Certo.** Art. 200."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "No procedimento sumaríssimo, cada parte pode arrolar até 8 testemunhas.",
+    "comment": "**Errado.** Até 3."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A coleta de vestígios deve ser realizada preferencialmente por perito oficial.",
+    "comment": "**Certo.** Art. 158-C."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O interrogatório dispensa a presença de defensor quando o réu confessa.",
+    "comment": "**Errado.** Defensor sempre."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CPP, arts. 155 a 239; STF; STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

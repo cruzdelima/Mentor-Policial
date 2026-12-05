@@ -1,5 +1,5 @@
 {
- "version": "2026.12.8",
+ "version": "2026.12.9",
  "materials": [
   {
    "id": "lp-ortografia-02",
@@ -4715,6 +4715,386 @@
    ],
    "kind": "resumo",
    "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-principios-02",
+   "folder": "dpp_principios_aprofundado",
+   "title": "Princípios e aplicação da lei processual penal",
+   "subtitle": "Direito Processual Penal · Teoria geral",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-01"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-principios-01",
+   "folder": "dpp_principios",
+   "title": "Princípios e aplicação da lei processual penal",
+   "subtitle": "Direito Processual Penal · Teoria geral",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-01"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-inquerito-02",
+   "folder": "dpp_inquerito_aprofundado",
+   "title": "Inquérito policial",
+   "subtitle": "Direito Processual Penal · Investigação",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-02"
+   ],
+   "kind": "aprofundado",
+   "minutes": 140,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-inquerito-01",
+   "folder": "dpp_inquerito",
+   "title": "Inquérito policial",
+   "subtitle": "Direito Processual Penal · Investigação",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-02"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-acao-02",
+   "folder": "dpp_acao_penal_aprofundado",
+   "title": "Ação penal",
+   "subtitle": "Direito Processual Penal · Ação penal",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-03"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-acao-01",
+   "folder": "dpp_acao_penal",
+   "title": "Ação penal",
+   "subtitle": "Direito Processual Penal · Ação penal",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-03"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-provas-02",
+   "folder": "dpp_provas_aprofundado",
+   "title": "Provas",
+   "subtitle": "Direito Processual Penal · Provas",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-04"
+   ],
+   "kind": "aprofundado",
+   "minutes": 150,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-provas-01",
+   "folder": "dpp_provas",
+   "title": "Provas",
+   "subtitle": "Direito Processual Penal · Provas",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-04"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-busca-02",
+   "folder": "dpp_busca_apreensao_aprofundado",
+   "title": "Busca e apreensão",
+   "subtitle": "Direito Processual Penal · Provas",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-05"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-busca-01",
+   "folder": "dpp_busca_apreensao",
+   "title": "Busca e apreensão",
+   "subtitle": "Direito Processual Penal · Provas",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-05"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-flagrante-02",
+   "folder": "dpp_flagrante_aprofundado",
+   "title": "Prisão em flagrante e audiência de custódia",
+   "subtitle": "Direito Processual Penal · Prisões",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-06"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-flagrante-01",
+   "folder": "dpp_flagrante",
+   "title": "Prisão em flagrante e audiência de custódia",
+   "subtitle": "Direito Processual Penal · Prisões",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-06"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-preventiva-02",
+   "folder": "dpp_preventiva_temporaria_aprofundado",
+   "title": "Prisão preventiva e prisão temporária",
+   "subtitle": "Direito Processual Penal · Prisões",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-07"
+   ],
+   "kind": "aprofundado",
+   "minutes": 130,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-preventiva-01",
+   "folder": "dpp_preventiva_temporaria",
+   "title": "Prisão preventiva e prisão temporária",
+   "subtitle": "Direito Processual Penal · Prisões",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-07"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-cautelares-02",
+   "folder": "dpp_cautelares_aprofundado",
+   "title": "Medidas cautelares, liberdade provisória e fiança",
+   "subtitle": "Direito Processual Penal · Prisões",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-08"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-cautelares-01",
+   "folder": "dpp_cautelares",
+   "title": "Medidas cautelares, liberdade provisória e fiança",
+   "subtitle": "Direito Processual Penal · Prisões",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-08"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-garantias-02",
+   "folder": "dpp_juiz_garantias_anpp_aprofundado",
+   "title": "Juiz das garantias e acordo de não persecução penal",
+   "subtitle": "Direito Processual Penal · Pacote Anticrime",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-09"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-garantias-01",
+   "folder": "dpp_juiz_garantias_anpp",
+   "title": "Juiz das garantias e acordo de não persecução penal",
+   "subtitle": "Direito Processual Penal · Pacote Anticrime",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-09"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-competencia-02",
+   "folder": "dpp_competencia_aprofundado",
+   "title": "Jurisdição e competência",
+   "subtitle": "Direito Processual Penal · Competência",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-10"
+   ],
+   "kind": "aprofundado",
+   "minutes": 130,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-competencia-01",
+   "folder": "dpp_competencia",
+   "title": "Jurisdição e competência",
+   "subtitle": "Direito Processual Penal · Competência",
+   "subjectId": "DPP",
+   "topicIds": [
+    "DPP-10"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
    "questions": 10,
    "version": "0.1.0",
    "status": "Em revisão pelo autor",

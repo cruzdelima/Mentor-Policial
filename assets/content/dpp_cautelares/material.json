@@ -1,0 +1,254 @@
+{
+ "id": "dpp-cautelares-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-08"
+ ],
+ "kind": "resumo",
+ "title": "Medidas cautelares, liberdade provisória e fiança",
+ "subtitle": "Direito Processual Penal · Prisões",
+ "minutes": 25,
+ "pdf": "dpp_cautelares.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Regras do art. 282**, **rol do art. 319**, **fiança** e **inafiançáveis**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Art. 282**",
+       "Necessidade e adequação; isoladas ou cumuladas; não de ofício; contraditório em 5 dias, salvo urgência"
+      ],
+      [
+       "**Descumprimento**",
+       "Substitui, cumula ou, em último caso, preventiva"
+      ],
+      [
+       "**Art. 319**",
+       "Comparecimento; proibição de lugares; de contato; de sair da comarca; recolhimento noturno; suspensão de função; internação provisória; fiança; monitoração"
+      ],
+      [
+       "**Art. 320**",
+       "Sair do país: passaporte em 24 h"
+      ],
+      [
+       "**Liberdade provisória**",
+       "Com ou sem fiança; inafiançável admite sem fiança; pobreza: dispensa (art. 350)"
+      ],
+      [
+       "**Quem concede**",
+       "Delegado: pena máx. até 4 anos; juiz: demais, em 48 h"
+      ],
+      [
+       "**Valores**",
+       "1 a 100 SM (até 4 anos); 10 a 200 SM (acima); reduz 2/3, aumenta 1.000 vezes"
+      ],
+      [
+       "**Obrigações**",
+       "Comparecer; não mudar de residência; não se ausentar mais de 8 dias sem avisar"
+      ],
+      [
+       "**Quebra e perda**",
+       "Quebra: metade; perda total: condenado não se apresenta"
+      ],
+      [
+       "**Inafiançáveis**",
+       "Racismo, TTTH, grupos armados"
+      ],
+      [
+       "**Lei 15.280**",
+       "Protetivas para crimes sexuais e vítimas vulneráveis (arts. 350-A e 350-B)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cautelar: **não de ofício**.",
+      "Contraditório: **5 dias**.",
+      "Delegado: fiança até **4 anos**.",
+      "Juiz: decide em **48 h**.",
+      "Quebra: perde **metade**.",
+      "Inafiançável: **liberdade sem fiança**.",
+      "Ausência: **8 dias**.",
+      "Passaporte: **24 h**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CAUTELARES",
+  "rootSub": "Liberdade provisória e fiança",
+  "left": [
+   {
+    "label": "Art. 282",
+    "items": [
+     "Necessidade",
+     "Adequação",
+     "Não de ofício"
+    ]
+   },
+   {
+    "label": "Art. 319 (1)",
+    "items": [
+     "Comparecimento",
+     "Lugares e contato",
+     "Comarca"
+    ]
+   },
+   {
+    "label": "Art. 319 (2)",
+    "items": [
+     "Recolhimento noturno",
+     "Suspensão de função",
+     "Internação"
+    ]
+   },
+   {
+    "label": "Art. 319 (3)",
+    "items": [
+     "Fiança",
+     "Monitoração",
+     "Passaporte (320)"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Fiança",
+    "items": [
+     "Delegado: até 4",
+     "Juiz: 48 h",
+     "1 a 100 SM"
+    ]
+   },
+   {
+    "label": "Obrigações",
+    "items": [
+     "Comparecer",
+     "Residência",
+     "8 dias"
+    ]
+   },
+   {
+    "label": "Quebra",
+    "items": [
+     "Metade",
+     "Perda total",
+     "Cassação"
+    ]
+   },
+   {
+    "label": "Inafiançáveis",
+    "items": [
+     "Racismo",
+     "TTTH",
+     "Grupos armados"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A monitoração eletrônica é medida cautelar diversa da prisão.",
+    "comment": "**Certo.** Art. 319, IX."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O delegado pode conceder fiança em crime com pena máxima de 6 anos.",
+    "comment": "**Errado.** Só até 4 anos."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O quebramento da fiança importa a perda de metade do seu valor.",
+    "comment": "**Certo.** Art. 343."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As cautelares dispensam sempre o contraditório prévio.",
+    "comment": "**Errado.** Contraditório em 5 dias, salvo urgência."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O crime de tortura é inafiançável.",
+    "comment": "**Certo.** CF, art. 5º, XLIII."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Crime inafiançável impede qualquer forma de liberdade provisória.",
+    "comment": "**Errado.** Cabe sem fiança."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O juiz pode dispensar a fiança do preso pobre.",
+    "comment": "**Certo.** Art. 350."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A suspensão do exercício de função pública não está prevista no rol do art. 319.",
+    "comment": "**Errado.** Inciso VI."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A fiança pode ser prestada enquanto não transitar em julgado a sentença condenatória.",
+    "comment": "**Certo.** Art. 334."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O condenado que não se apresenta para cumprir a pena perde metade do valor da fiança.",
+    "comment": "**Errado.** Perde a totalidade (art. 344)."
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 282 a 350-B; CF, art. 5º.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

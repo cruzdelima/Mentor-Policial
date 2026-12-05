@@ -1,0 +1,298 @@
+{
+ "id": "dpp-principios-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-01"
+ ],
+ "kind": "resumo",
+ "title": "Princípios e aplicação da lei processual penal",
+ "subtitle": "Direito Processual Penal · Teoria geral",
+ "minutes": 20,
+ "pdf": "dpp_principios.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Tempus regit actum**, **normas mistas**, **presunção de inocência** e **não autoincriminação**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Sistema**",
+       "Acusatório (art. 3º-A): sem iniciativa do juiz na investigação; diligência suplementar pontual admitida (STF)"
+      ],
+      [
+       "**No tempo**",
+       "Aplicação imediata; atos anteriores válidos; vale ainda que mais gravosa"
+      ],
+      [
+       "**Normas mistas**",
+       "Seguem o penal: retroagem só se benéficas (decadência, representação, perempção)"
+      ],
+      [
+       "**No espaço**",
+       "Territorialidade (art. 1º) com ressalvas: tratados, Justiça Militar, tribunais especiais"
+      ],
+      [
+       "**Interpretação**",
+       "Admite extensiva e analogia (art. 3º)"
+      ],
+      [
+       "**Presunção de inocência**",
+       "Execução após o trânsito; cautelares permitidas; júri: execução imediata (Tema 1.068)"
+      ],
+      [
+       "**Não autoincriminação**",
+       "Silêncio não é confissão; não colabora com prova ativa; falsa identidade é crime (Súm. 522 STJ)"
+      ],
+      [
+       "**Ampla defesa**",
+       "Técnica indispensável; autodefesa renunciável; Súm. 523: falta absoluta, deficiência exige prejuízo"
+      ],
+      [
+       "**Outros**",
+       "Juiz natural; publicidade restringível; motivação; favor rei; identidade física do juiz"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Lei processual: **aplicação imediata**.",
+      "Mista: **regra penal**.",
+      "Processo penal **admite analogia**.",
+      "Silêncio **não é confissão**.",
+      "Bafômetro: **não obrigatório**.",
+      "Júri: **execução imediata**.",
+      "Falta de defesa: **absoluta**.",
+      "Art. 3º-A: **acusatório**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PRINCÍPIOS",
+  "rootSub": "Aplicação da lei processual",
+  "left": [
+   {
+    "label": "Sistema",
+    "items": [
+     "Acusatório",
+     "Art. 3º-A",
+     "Juiz imparcial"
+    ]
+   },
+   {
+    "label": "No tempo",
+    "items": [
+     "Tempus regit actum",
+     "Atos válidos",
+     "Mistas: regra penal"
+    ]
+   },
+   {
+    "label": "No espaço",
+    "items": [
+     "Territorialidade",
+     "Ressalvas do art. 1º",
+     "Carta rogatória"
+    ]
+   },
+   {
+    "label": "Interpretação",
+    "items": [
+     "Extensiva",
+     "Analogia",
+     "Princípios gerais"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Inocência",
+    "items": [
+     "Trânsito em julgado",
+     "In dubio pro reo",
+     "Júri: imediata"
+    ]
+   },
+   {
+    "label": "Defesa",
+    "items": [
+     "Técnica: indispensável",
+     "Autodefesa",
+     "Súmula 523"
+    ]
+   },
+   {
+    "label": "Nemo tenetur",
+    "items": [
+     "Silêncio",
+     "Sem prova ativa",
+     "Súmula 522 STJ"
+    ]
+   },
+   {
+    "label": "Outros",
+    "items": [
+     "Juiz natural",
+     "Publicidade",
+     "Motivação"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A lei processual penal aplica-se imediatamente aos processos em curso.",
+    "comment": "**Certo.** Tempus regit actum.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As normas processuais mistas mais gravosas retroagem para alcançar fatos anteriores.",
+    "comment": "**Errado.** Seguem a irretroatividade penal.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A lei processual penal admite interpretação extensiva e aplicação analógica.",
+    "comment": "**Certo.** Art. 3º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O silêncio do réu pode ser interpretado como confissão tácita.",
+    "comment": "**Errado.** Art. 186, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A falta de defesa técnica gera nulidade absoluta.",
+    "comment": "**Certo.** Súmula 523 do STF.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "A regra tempus regit actum significa que",
+    "options": [
+     "vale a lei do tempo do crime.",
+     "vale a lei do tempo do ato processual.",
+     "vale a lei mais benéfica sempre.",
+     "vale a lei do tempo da sentença.",
+     "vale a lei do domicílio do réu."
+    ],
+    "comment": "**Gabarito: B.** Art. 2º do CPP.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "A defesa técnica, no processo penal, é",
+    "options": [
+     "renunciável.",
+     "facultativa no júri.",
+     "dispensável se o réu confessar.",
+     "indispensável.",
+     "exigida só nos crimes hediondos."
+    ],
+    "comment": "**Gabarito: D.** A autodefesa é que é renunciável.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "A presunção de inocência",
+    "options": [
+     "não impede as prisões cautelares devidamente fundamentadas.",
+     "impede qualquer prisão antes do trânsito.",
+     "só vale na fase policial.",
+     "inverte o ônus da prova para a defesa.",
+     "foi revogada pelo Pacote Anticrime."
+    ],
+    "comment": "**Gabarito: A.** Cautelares são compatíveis.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "No Tribunal do Júri, assegura-se a",
+    "options": [
+     "ampla defesa restrita.",
+     "íntima convicção do juiz togado.",
+     "dispensa de defensor.",
+     "publicidade restrita.",
+     "plenitude de defesa."
+    ],
+    "comment": "**Gabarito: E.** CF, art. 5º, XXXVIII.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "A lei processual penal, quanto à interpretação,",
+    "options": [
+     "proíbe a analogia.",
+     "só admite interpretação restritiva.",
+     "admite interpretação extensiva e aplicação analógica.",
+     "depende de lei complementar.",
+     "segue apenas os costumes."
+    ],
+    "comment": "**Gabarito: C.** Art. 3º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CF/1988; CPP; STF e STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

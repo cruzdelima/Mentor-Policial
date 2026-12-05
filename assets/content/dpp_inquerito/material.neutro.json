@@ -1,0 +1,247 @@
+{
+ "id": "dpp-inquerito-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-02"
+ ],
+ "kind": "resumo",
+ "title": "Inquérito policial",
+ "subtitle": "Direito Processual Penal · Investigação",
+ "minutes": 30,
+ "pdf": "dpp_inquerito.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Características**, **instauração**, **prazos** e **arquivamento**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Características**",
+       "Administrativo, inquisitivo, escrito, sigiloso (SV 14), dispensável, indisponível (delegado não arquiva)"
+      ],
+      [
+       "**Instauração**",
+       "Incondicionada: ofício, requisição, requerimento (recurso ao chefe de polícia), flagrante; condicionada: representação; privada: requerimento"
+      ],
+      [
+       "**Anônima**",
+       "Exige diligências preliminares"
+      ],
+      [
+       "**Indiciamento**",
+       "Privativo do delegado, fundamentado (Lei 12.830/2013)"
+      ],
+      [
+       "**Prazos**",
+       "CPP 10 preso (+15 pelo juiz das garantias) e 30 solto; federal 15 + 15; drogas 30 e 90 (dobráveis); Lei 15.358: 90 e 270 (+ igual período)"
+      ],
+      [
+       "**Arquivamento**",
+       "MP decide, comunica e submete à revisão; vítima: 30 dias; delegado nunca"
+      ],
+      [
+       "**Desarquivar**",
+       "Notícia de novas provas (art. 18); denúncia só com provas novas (Súm. 524)"
+      ],
+      [
+       "**Coisa julgada**",
+       "Atipicidade e extinção da punibilidade: material"
+      ],
+      [
+       "**Valor**",
+       "Não condena sozinho; ressalva: cautelares, não repetíveis, antecipadas (art. 155)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Delegado **não arquiva**.",
+      "IP é **dispensável**.",
+      "SV 14: **documentado**.",
+      "Indiciar: **só o delegado**.",
+      "CPP: **10 e 30**.",
+      "Federal: **15 + 15**.",
+      "Antifacção: **90 e 270**.",
+      "Súmula 524: **provas novas**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INQUÉRITO",
+  "rootSub": "CPP, arts. 4º a 23",
+  "left": [
+   {
+    "label": "Natureza",
+    "items": [
+     "Administrativo",
+     "Inquisitivo",
+     "Dispensável"
+    ]
+   },
+   {
+    "label": "Sigilo",
+    "items": [
+     "Art. 20",
+     "SV 14",
+     "Documentado"
+    ]
+   },
+   {
+    "label": "Instauração",
+    "items": [
+     "Ofício",
+     "Representação",
+     "Requerimento"
+    ]
+   },
+   {
+    "label": "Diligências",
+    "items": [
+     "Local do crime",
+     "Corpo de delito",
+     "Reprodução simulada"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Indiciamento",
+    "items": [
+     "Delegado",
+     "Fundamentado",
+     "Lei 12.830"
+    ]
+   },
+   {
+    "label": "Prazos",
+    "items": [
+     "CPP: 10 e 30",
+     "Federal: 15 + 15",
+     "Antifacção: 90 e 270"
+    ]
+   },
+   {
+    "label": "Arquivamento",
+    "items": [
+     "MP decide",
+     "Vítima: 30 dias",
+     "Delegado não"
+    ]
+   },
+   {
+    "label": "Valor",
+    "items": [
+     "Art. 155",
+     "Não condena só",
+     "Cautelares valem"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O inquérito policial é procedimento administrativo e dispensável.",
+    "comment": "**Certo.** Características."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O delegado pode arquivar o inquérito quando constatar a atipicidade do fato.",
+    "comment": "**Errado.** Art. 17."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Nos crimes de ação privada, o inquérito depende de requerimento de quem tenha qualidade para intentar a queixa.",
+    "comment": "**Certo.** Art. 5º, § 5º."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O MP pode requisitar ao delegado o indiciamento de determinado investigado.",
+    "comment": "**Errado.** Ato privativo do delegado."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "No CPP, o prazo do inquérito com indiciado solto é de 30 dias.",
+    "comment": "**Certo.** Art. 10."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Na Lei de Drogas, os prazos do inquérito são de 10 e 30 dias.",
+    "comment": "**Errado.** São 30 e 90, duplicáveis."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Pela Súmula 524 do STF, arquivado o inquérito por despacho do juiz a requerimento do promotor, a ação penal só pode ser iniciada com novas provas.",
+    "comment": "**Certo.** Desarquivamento."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O advogado tem acesso irrestrito às diligências ainda em andamento no inquérito.",
+    "comment": "**Errado.** SV 14: só ao já documentado."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A Lei 15.358/2026 fixou em 270 dias o prazo do inquérito com indiciado solto, nos crimes que prevê.",
+    "comment": "**Certo.** Prorrogável."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A condenação pode basear-se exclusivamente em depoimentos colhidos no inquérito.",
+    "comment": "**Errado.** Art. 155."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CPP; Lei 12.830/2013; Lei 15.358/2026; SV 14; Súmula 524 do STF.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

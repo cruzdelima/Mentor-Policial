@@ -1,0 +1,250 @@
+{
+ "id": "dpp-garantias-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-09"
+ ],
+ "kind": "resumo",
+ "title": "Juiz das garantias e acordo de não persecução penal",
+ "subtitle": "Direito Processual Penal · Pacote Anticrime",
+ "minutes": 20,
+ "pdf": "dpp_juiz_garantias_anpp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Decisão do STF** sobre o juiz das garantias e **requisitos e vedações** do ANPP."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Juiz das garantias**",
+       "Controla a legalidade da investigação e os direitos do investigado; obrigatório (STF)"
+      ],
+      [
+       "**Fim da competência**",
+       "Oferecimento da denúncia"
+      ],
+      [
+       "**Não se aplica**",
+       "Tribunais (originária), júri, violência doméstica, menor potencial ofensivo"
+      ],
+      [
+       "**Invalidado**",
+       "Art. 3º-D (impedimento); autos acautelados na secretaria"
+      ],
+      [
+       "**Prorrogação do IP preso**",
+       "Uma vez, até 15 dias"
+      ],
+      [
+       "**ANPP: requisitos**",
+       "Não ser caso de arquivamento; confissão formal e circunstanciada; sem violência ou grave ameaça; pena mínima < 4"
+      ],
+      [
+       "**Condições**",
+       "Reparar; renunciar a bens; serviço (mínima reduzida de 1/3 a 2/3); prestação pecuniária; outra"
+      ],
+      [
+       "**Vedações**",
+       "Transação cabível; reincidente ou habitual; benefício em 5 anos; violência doméstica ou contra a mulher"
+      ],
+      [
+       "**Homologação**",
+       "Audiência; voluntariedade e legalidade; juiz devolve se inadequado"
+      ],
+      [
+       "**Efeitos**",
+       "Cumprido: extinção da punibilidade; descumprido: rescisão e denúncia; recusa do MP: órgão superior"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Garantias até o **oferecimento**.",
+      "Fora: **júri** e **violência doméstica**.",
+      "Prorroga IP preso: **15 dias**.",
+      "ANPP: **confissão**.",
+      "Pena mínima **< 4 anos**.",
+      "Sem **violência ou grave ameaça**.",
+      "Benefício anterior: **5 anos**.",
+      "Cumprido: **extingue** a punibilidade."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PACOTE ANTICRIME",
+  "rootSub": "Garantias e ANPP",
+  "left": [
+   {
+    "label": "Juiz das garantias",
+    "items": [
+     "Legalidade",
+     "Direitos do preso",
+     "Obrigatório"
+    ]
+   },
+   {
+    "label": "Competência",
+    "items": [
+     "Até o oferecimento",
+     "Custódia",
+     "Cautelares"
+    ]
+   },
+   {
+    "label": "Exceções",
+    "items": [
+     "Tribunais",
+     "Júri",
+     "Violência doméstica"
+    ]
+   },
+   {
+    "label": "STF",
+    "items": [
+     "3º-D inválido",
+     "Autos remetidos",
+     "Diligência pontual"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "ANPP requisitos",
+    "items": [
+     "Confissão",
+     "Sem violência",
+     "Mínima < 4"
+    ]
+   },
+   {
+    "label": "Condições",
+    "items": [
+     "Reparar dano",
+     "Serviço",
+     "Prestação pecuniária"
+    ]
+   },
+   {
+    "label": "Vedações",
+    "items": [
+     "Transação cabível",
+     "Reincidente",
+     "5 anos"
+    ]
+   },
+   {
+    "label": "Efeitos",
+    "items": [
+     "Homologação",
+     "Rescisão",
+     "Extinção"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A competência do juiz das garantias termina com o oferecimento da denúncia, segundo o STF.",
+    "comment": "**Certo.** ADI 6298 e outras."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O juiz das garantias atua nos processos de competência originária dos tribunais.",
+    "comment": "**Errado.** Excluídos."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O ANPP pressupõe que não seja caso de arquivamento.",
+    "comment": "**Certo.** Art. 28-A."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O ANPP é cabível para reincidente, desde que a pena mínima seja baixa.",
+    "comment": "**Errado.** Vedado (§ 2º, II)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O cumprimento integral do ANPP extingue a punibilidade.",
+    "comment": "**Certo.** § 13."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O juiz é obrigado a homologar o ANPP firmado entre MP e investigado.",
+    "comment": "**Errado.** Pode devolver ou recusar."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A recusa do MP em propor o ANPP pode ser revista pelo órgão superior do MP.",
+    "comment": "**Certo.** § 14."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A violência doméstica não impede o ANPP quando a pena mínima é inferior a 4 anos.",
+    "comment": "**Errado.** Vedação expressa."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O juiz das garantias decide sobre interceptação telefônica e busca e apreensão durante a investigação.",
+    "comment": "**Certo.** Art. 3º-B."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O ANPP é firmado sem a participação de defensor.",
+    "comment": "**Errado.** Firmam MP, investigado e defensor."
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 3º-A a 3º-F e 28-A; STF.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

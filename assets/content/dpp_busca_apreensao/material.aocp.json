@@ -1,0 +1,306 @@
+{
+ "id": "dpp-busca-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-05"
+ ],
+ "kind": "resumo",
+ "title": "Busca e apreensão",
+ "subtitle": "Direito Processual Penal · Provas",
+ "minutes": 20,
+ "pdf": "dpp_busca_apreensao.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Mandado e horário**, **ingresso sem mandado**, **fundada suspeita** e **formalidades**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Domiciliar**",
+       "Fundadas razões; mandado só do juiz; durante o dia (abuso: após 21 h ou antes das 5 h)"
+      ],
+      [
+       "**Sem mandado**",
+       "Flagrante, desastre, socorro: qualquer hora; consentimento"
+      ],
+      [
+       "**Tema 280**",
+       "Fundadas razões de flagrante, justificadas a posteriori"
+      ],
+      [
+       "**Não bastam**",
+       "Denúncia anônima isolada, fuga, nervosismo, local de tráfico"
+      ],
+      [
+       "**Consentimento**",
+       "Livre; prova pelo Estado; registro audiovisual (HC 598.051)"
+      ],
+      [
+       "**Pessoal**",
+       "Sem mandado: prisão, fundada suspeita objetiva, curso de busca domiciliar"
+      ],
+      [
+       "**Proibido**",
+       "Perfilamento racial (HC 208.240); revista vexatória"
+      ],
+      [
+       "**Mulher**",
+       "Por mulher, se não retardar"
+      ],
+      [
+       "**Veículo**",
+       "Equipara-se à pessoal; moradia: regra do domicílio"
+      ],
+      [
+       "**Execução**",
+       "Ler o mandado; arrombar se desobedecer; auto com 2 testemunhas"
+      ],
+      [
+       "**Advogado**",
+       "Escritório: juiz + mandado específico + OAB; documento do defensor só se corpo de delito"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Mandado: **só juiz**.",
+      "Com mandado: **de dia**.",
+      "Flagrante: **qualquer hora**.",
+      "Tema 280: **fundadas razões**.",
+      "Consentimento: **Estado prova**.",
+      "Pessoal: **sem mandado**.",
+      "Suspeita: **objetiva**.",
+      "Mulher revista **mulher**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "BUSCA E APREENSÃO",
+  "rootSub": "CPP, arts. 240 a 250",
+  "left": [
+   {
+    "label": "Domiciliar",
+    "items": [
+     "Fundadas razões",
+     "Mandado do juiz",
+     "Durante o dia"
+    ]
+   },
+   {
+    "label": "Sem mandado",
+    "items": [
+     "Flagrante",
+     "Desastre",
+     "Socorro"
+    ]
+   },
+   {
+    "label": "Jurisprudência",
+    "items": [
+     "Tema 280",
+     "HC 598.051",
+     "Anônima não basta"
+    ]
+   },
+   {
+    "label": "Execução",
+    "items": [
+     "Ler o mandado",
+     "Arrombamento",
+     "Auto e testemunhas"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Pessoal",
+    "items": [
+     "Sem mandado",
+     "Fundada suspeita",
+     "Objetiva"
+    ]
+   },
+   {
+    "label": "Limites",
+    "items": [
+     "Sem perfil racial",
+     "Sem vexame",
+     "Mulher por mulher"
+    ]
+   },
+   {
+    "label": "Veículo",
+    "items": [
+     "Como pessoal",
+     "Moradia: casa",
+     "Trailer"
+    ]
+   },
+   {
+    "label": "Especiais",
+    "items": [
+     "Escritório: OAB",
+     "Defensor",
+     "Outra jurisdição"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A busca domiciliar depende de ordem judicial, salvo flagrante, desastre, socorro ou consentimento do morador.",
+    "comment": "**Certo.** CF, art. 5º, XI.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O MP pode determinar diretamente a busca domiciliar no curso de sua investigação.",
+    "comment": "**Errado.** Reserva de jurisdição.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A busca pessoal dispensa mandado quando realizada no caso de prisão.",
+    "comment": "**Certo.** Art. 244.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O nervosismo do abordado basta, por si só, como fundada suspeita.",
+    "comment": "**Errado.** Exige elementos objetivos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O auto circunstanciado da busca deve ser assinado por duas testemunhas presenciais.",
+    "comment": "**Certo.** Art. 245, § 7º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "O conceito de casa, para fins de inviolabilidade de domicílio, abrange",
+    "options": [
+     "o quarto de hotel ocupado.",
+     "o bar aberto ao público.",
+     "a casa de jogo.",
+     "a via pública.",
+     "a hospedaria aberta."
+    ],
+    "comment": "**Gabarito: A.** CP, art. 150, § 4º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "Antes de penetrarem na casa, os executores do mandado deverão",
+    "options": [
+     "arrombar a porta.",
+     "aguardar o juiz.",
+     "chamar a imprensa.",
+     "fotografar o morador.",
+     "mostrar e ler o mandado ao morador, intimando-o a abrir a porta."
+    ],
+    "comment": "**Gabarito: E.** Art. 245.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "A busca no interior de automóvel, em regra,",
+    "options": [
+     "exige mandado.",
+     "é proibida.",
+     "equipara-se à busca pessoal.",
+     "depende de autorização do dono.",
+     "só pode ser feita pela PF."
+    ],
+    "comment": "**Gabarito: C.** Salvo uso como moradia.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Segundo o STF, a abordagem policial fundada na cor da pele do abordado é",
+    "options": [
+     "válida.",
+     "ilegal.",
+     "válida se em área de risco.",
+     "válida se houver fuga.",
+     "facultativa."
+    ],
+    "comment": "**Gabarito: B.** HC 208.240.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "O auto circunstanciado da busca domiciliar deve ser assinado",
+    "options": [
+     "só pelo delegado.",
+     "pelo juiz.",
+     "pelo morador.",
+     "por duas testemunhas presenciais.",
+     "pelo MP."
+    ],
+    "comment": "**Gabarito: D.** Art. 245, § 7º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CF; CPP, arts. 240 a 250; STF (Tema 280; HC 208.240); STJ (HC 598.051; RHC 158.580).",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "id": "dpp-competencia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-10"
+ ],
+ "kind": "resumo",
+ "title": "Jurisdição e competência",
+ "subtitle": "Direito Processual Penal · Competência",
+ "minutes": 25,
+ "pdf": "dpp_competencia.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Lugar**, **art. 109** e **súmulas**, **júri** e **art. 78**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Natureza**",
+       "Matéria e pessoa: absolutas; lugar: relativa (prorroga; Súm. 706: prevenção relativa)"
+      ],
+      [
+       "**Lugar**",
+       "Consumação; tentativa: último ato; estelionato por depósito, cheque ou transferência: domicílio da vítima"
+      ],
+      [
+       "**Outros**",
+       "Continuado ou permanente: prevenção; desconhecido: domicílio do réu; JECrim: atividade"
+      ],
+      [
+       "**Júri**",
+       "Dolosos contra a vida; latrocínio não (Súm. 603)"
+      ],
+      [
+       "**Federal**",
+       "Bens e serviços da União (sem contravenção); tratado (tráfico internacional); DH com IDC; navios e aeronaves"
+      ],
+      [
+       "**Súmulas STJ**",
+       "38 contravenção: estadual; 42 economia mista: estadual; 73 moeda grosseira: estadual; 122 conexão: federal; 140 indígena: estadual; 147 servidor federal: federal; 546 documento: órgão a quem apresentado"
+      ],
+      [
+       "**Rodovia federal**",
+       "Não atrai a Federal; crime contra PRF em serviço, sim"
+      ],
+      [
+       "**Art. 78**",
+       "Júri prevalece (exceção da Lei 15.358 para homicídios de facções); mais grave; maior número; prevenção; especial prevalece"
+      ],
+      [
+       "**Separação**",
+       "Comum x militar; comum x menores"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Regra: **consumação**.",
+      "PIX: **domicílio da vítima**.",
+      "Contravenção: **estadual**.",
+      "Banco do Brasil: **estadual**.",
+      "Contra PRF em serviço: **federal**.",
+      "BR não atrai **federal**.",
+      "Latrocínio: **juiz singular**.",
+      "Conexão federal + estadual: **federal**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "COMPETÊNCIA",
+  "rootSub": "CPP e CF, art. 109",
+  "left": [
+   {
+    "label": "Jurisdição",
+    "items": [
+     "Investidura",
+     "Juiz natural",
+     "Indelegável"
+    ]
+   },
+   {
+    "label": "Natureza",
+    "items": [
+     "Matéria: absoluta",
+     "Pessoa: absoluta",
+     "Lugar: relativa"
+    ]
+   },
+   {
+    "label": "Lugar",
+    "items": [
+     "Consumação",
+     "Tentativa: último ato",
+     "Estelionato: vítima"
+    ]
+   },
+   {
+    "label": "Júri",
+    "items": [
+     "Dolosos contra a vida",
+     "Latrocínio: não",
+     "Conexos"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Federal",
+    "items": [
+     "Bens da União",
+     "Tráfico internacional",
+     "Navio e aeronave"
+    ]
+   },
+   {
+    "label": "Súmulas",
+    "items": [
+     "38, 42, 73",
+     "122, 140",
+     "147, 546"
+    ]
+   },
+   {
+    "label": "Conexão",
+    "items": [
+     "Intersubjetiva",
+     "Objetiva",
+     "Probatória"
+    ]
+   },
+   {
+    "label": "Art. 78",
+    "items": [
+     "Júri prevalece",
+     "Mais grave",
+     "Especial prevalece"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A competência em razão da matéria é absoluta.",
+    "comment": "**Certo.** Nulidade absoluta.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A contravenção penal contra bem da União é julgada pela Justiça Federal.",
+    "comment": "**Errado.** Súmula 38 do STJ.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O tráfico internacional de drogas é de competência da Justiça Federal.",
+    "comment": "**Certo.** Transnacionalidade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O latrocínio é julgado pelo Tribunal do Júri.",
+    "comment": "**Errado.** Súmula 603 do STF.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Crime contra servidor público federal relacionado ao exercício da função é de competência federal.",
+    "comment": "**Certo.** Súmula 147.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "No caso de tentativa, a competência é do lugar",
+    "options": [
+     "do resultado pretendido.",
+     "do domicílio do réu.",
+     "da prisão.",
+     "em que foi praticado o último ato de execução.",
+     "da vítima."
+    ],
+    "comment": "**Gabarito: D.** Art. 70.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "O tráfico internacional de drogas é julgado pela",
+    "options": [
+     "Justiça Federal.",
+     "Justiça Estadual.",
+     "Justiça Militar.",
+     "Justiça Eleitoral.",
+     "Justiça do Trabalho."
+    ],
+    "comment": "**Gabarito: A.** Transnacionalidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "Segundo a Súmula 73 do STJ, a moeda falsa grosseira configura",
+    "options": [
+     "crime de moeda falsa federal.",
+     "fato atípico.",
+     "estelionato, de competência da Justiça Estadual.",
+     "contravenção.",
+     "crime militar."
+    ],
+    "comment": "**Gabarito: C.** Incapaz de enganar o homem médio.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "No concurso entre a jurisdição comum e a especial eleitoral,",
+    "options": [
+     "prevalece a comum.",
+     "separam-se os processos.",
+     "prevalece o júri.",
+     "decide o STJ.",
+     "prevalece a especial."
+    ],
+    "comment": "**Gabarito: E.** Art. 78, IV.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "Sendo desconhecido o lugar da infração, a competência regula-se",
+    "options": [
+     "pela prevenção.",
+     "pelo domicílio ou residência do réu.",
+     "pela sede do tribunal.",
+     "pelo domicílio da vítima.",
+     "pela distribuição."
+    ],
+    "comment": "**Gabarito: B.** Art. 72.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CF; CPP; súmulas do STF e do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

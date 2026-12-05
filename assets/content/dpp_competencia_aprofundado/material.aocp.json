@@ -1,0 +1,455 @@
+{
+ "id": "dpp-competencia-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-10"
+ ],
+ "kind": "aprofundado",
+ "title": "Jurisdição e competência",
+ "subtitle": "Direito Processual Penal · Competência",
+ "minutes": 130,
+ "pdf": "dpp_competencia_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra competência com **casos práticos**: crime contra policial rodoviário federal, moeda falsa grosseira, estelionato por PIX, tráfico internacional. Decore o art. 109 da CF e as **súmulas**; a pegadinha clássica é achar que todo crime em **rodovia federal** é da Justiça Federal (não é)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "h2",
+     "text": "1. Jurisdição"
+    },
+    {
+     "t": "p",
+     "text": "**Jurisdição** é o poder-dever do Estado de aplicar o direito ao caso concreto, substituindo a vontade das partes. **Competência** é a **medida** da jurisdição: a parcela atribuída a cada órgão."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Investidura**: só exerce jurisdição quem foi regularmente investido no cargo de juiz.",
+      "**Indeclinabilidade** (inafastabilidade): o juiz não pode recusar-se a julgar.",
+      "**Indelegabilidade**: o juiz não delega sua função (a carta precatória é cooperação, não delegação).",
+      "**Juiz natural**: competência fixada **antes** do fato; vedados tribunais de exceção.",
+      "**Inércia**: o juiz não age de ofício para iniciar a ação penal.",
+      "**Improrrogabilidade** e **unidade**: limites legais da competência; a jurisdição é una, dividida apenas para fins de organização."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Critérios de competência"
+    },
+    {
+     "t": "p",
+     "text": "O art. 69 do CPP lista os critérios: **lugar da infração**; **domicílio ou residência do réu**; **natureza da infração**; **distribuição**; **conexão ou continência**; **prevenção**; **prerrogativa de função**. Na prática, segue-se uma ordem lógica: (1) qual **Justiça** (especial ou comum; federal ou estadual); (2) se há **foro por prerrogativa**; (3) qual **foro** (comarca ou seção judiciária, pelo lugar); (4) qual **juízo** (vara, por natureza, distribuição ou prevenção)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Natureza",
+      "Consequência da violação"
+     ],
+     "widths": [
+      0.3,
+      0.3,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Em razão da matéria** e **da pessoa**",
+       "**Absoluta**",
+       "Nulidade absoluta; pode ser reconhecida a qualquer tempo"
+      ],
+      [
+       "**Territorial** (lugar)",
+       "**Relativa**",
+       "Deve ser arguida no momento oportuno, sob pena de **prorrogação** (Súmula 706 do STF: a prevenção também é relativa)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Justiças especiais**: **Militar** (crimes militares; a estadual julga militares dos estados, nunca civis) e **Eleitoral** (crimes eleitorais e os comuns **conexos**, segundo o STF).",
+      "**Justiça comum**: **Federal** (art. 109 da CF, competência **expressa**) e **Estadual** (**residual**).",
+      "**Tribunal do Júri** (CF, art. 5º, XXXVIII): crimes **dolosos contra a vida** (homicídio, induzimento ou auxílio ao suicídio e à automutilação, infanticídio e aborto) e os conexos. **Latrocínio** não é crime contra a vida: é julgado pelo **juiz singular** (Súmula 603 do STF)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Competência pelo lugar da infração"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Regra** (art. 70): o **lugar em que se consumar** a infração (teoria do **resultado**); na **tentativa**, o lugar em que for praticado o **último ato de execução**.",
+      "**Crimes à distância** (execução no Brasil e resultado no exterior, ou vice-versa): ambos os lugares (teoria da **ubiquidade**, CP, art. 6º).",
+      "**Estelionato** (art. 70, § 4º, Lei 14.155/2021): quando praticado mediante **depósito**, **cheque sem fundos** ou com pagamento frustrado, ou **transferência de valores** (inclusive PIX), a competência é do **domicílio da vítima**; havendo várias vítimas, fixa-se pela **prevenção**.",
+      "**Crime continuado ou permanente** em mais de uma jurisdição: **prevenção** (art. 71).",
+      "**Lugar desconhecido**: **domicílio ou residência do réu** (art. 72). Na ação **privada exclusiva**, o querelante pode preferir o domicílio do réu, mesmo conhecido o lugar da infração (art. 73).",
+      "**Juizados Especiais** (Lei 9.099/1995, art. 63): lugar em que foi **praticada** a infração (teoria da **atividade**).",
+      "**Homicídio** com ação em um lugar e morte em outro: o STJ admite fixar a competência no lugar da **ação**, para facilitar a prova (exceção jurisprudencial à regra do resultado).",
+      "Crimes a bordo de **navio** ou **aeronave**: primeiro porto ou aeroporto brasileiro após o crime, ou o último de onde partiu (arts. 89 e 90)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Justiça Federal (CF, art. 109)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Compete aos juízes federais processar e julgar",
+      ""
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "**Crimes políticos** (IV)",
+       "Infrações contra **bens, serviços ou interesse** da **União**, autarquias ou empresas públicas federais, **excluídas as contravenções** (IV)"
+      ],
+      [
+       "Crimes previstos em **tratado** quando iniciada a execução no país e o resultado no exterior, ou vice-versa (V): **tráfico internacional**",
+       "**Graves violações de direitos humanos**, com **deslocamento** (IDC) suscitado pelo **PGR** e deferido pelo **STJ** (V-A e § 5º)"
+      ],
+      [
+       "Crimes contra a **organização do trabalho** (coletivos) e, nos casos da lei, contra o **sistema financeiro** e a ordem econômico-financeira (VI)",
+       "**Habeas corpus** em matéria de sua competência (VII)"
+      ],
+      [
+       "Crimes cometidos a bordo de **navios ou aeronaves**, ressalvada a Justiça Militar (IX)",
+       "**Ingresso ou permanência irregular** de estrangeiro (X) e disputa sobre **direitos indígenas** (XI)"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Súmula",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.18,
+      0.82
+     ],
+     "rows": [
+      [
+       "**38 STJ**",
+       "**Contravenção** penal, ainda que contra bens da União: **Justiça Estadual**"
+      ],
+      [
+       "**42 STJ**",
+       "Crimes contra **sociedade de economia mista** (Banco do Brasil, Petrobras): **Justiça Estadual**"
+      ],
+      [
+       "**73 STJ**",
+       "**Moeda falsa grosseira** (incapaz de enganar o homem médio) configura **estelionato**: **Justiça Estadual**"
+      ],
+      [
+       "**122 STJ**",
+       "Crimes conexos de competência federal e estadual: **Justiça Federal** (não se aplica o art. 78, II, a, do CPP)"
+      ],
+      [
+       "**140 STJ**",
+       "Crime em que o **indígena** figure como autor ou vítima: **Justiça Estadual** (salvo disputa sobre direitos indígenas)"
+      ],
+      [
+       "**147 STJ**",
+       "Crimes contra **funcionário público federal**, quando relacionados ao **exercício da função**: **Justiça Federal**"
+      ],
+      [
+       "**546 STJ**",
+       "**Uso de documento falso**: competência fixada pela natureza do órgão ou entidade a quem o documento foi **apresentado**"
+      ],
+      [
+       "**522 STF**",
+       "**Tráfico** de drogas: Justiça Estadual, salvo tráfico **internacional** (federal)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha da rodovia federal",
+     "text": "Um roubo de carga na BR **não** é, por isso, de competência federal: a rodovia ser federal não atrai a Justiça Federal. Mas o crime **contra o policial rodoviário federal no exercício da função** (resistência, desacato, lesão) é **federal** (Súmula 147 do STJ), e o tráfico com origem no exterior é federal (transnacionalidade). Tráfico **interestadual** é estadual."
+    },
+    {
+     "t": "h2",
+     "text": "5. Prerrogativa de função, conexão e continência"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Foro por prerrogativa de função**: STF (Presidente, Vice, parlamentares federais, ministros, PGR, nas infrações comuns); STJ (governadores, desembargadores, membros dos TRFs e TCEs); TRF (juízes federais, membros do MPU que atuem na primeira instância, prefeitos em crimes federais); TJ (juízes estaduais, promotores, prefeitos em crimes estaduais). Segundo o STF (AP 937 e HC 232.627, 2025), o foro vale para crimes cometidos **no cargo e em razão das funções**, e **subsiste** após a saída do cargo.",
+      "O foro por prerrogativa previsto na CF **prevalece** sobre o júri; o previsto **só** na Constituição estadual, não (Súmula Vinculante 45).",
+      "**Conexão** (art. 76): vínculo entre **crimes** (intersubjetiva, por simultaneidade, concurso ou reciprocidade; objetiva ou teleológica, quando um crime facilita ou oculta outro; instrumental ou probatória, quando a prova de um influi no outro).",
+      "**Continência** (art. 77): **uma** conduta e vários agentes (concurso de pessoas) ou uma conduta com vários resultados (concurso formal, aberratio ictus e criminis com duplo resultado).",
+      "**Prevalência** (art. 78): (I) no concurso entre o **júri** e outro órgão da jurisdição comum, prevalece o **júri**; desde a **Lei 15.358/2026**, a regra tem **exceção** para homicídios cometidos por integrantes de organizações criminosas ultraviolentas, grupos paramilitares ou milícias, ponto questionado no STF (ADI 7957); (II) entre jurisdições da mesma categoria: a do crime **mais grave**; se iguais, a do **maior número** de infrações; se iguais, a **prevenção**; (III) entre jurisdições de categorias diferentes, a de **maior graduação**; (IV) entre a comum e a **especial**, prevalece a **especial** (eleitoral).",
+      "**Separação** (art. 79): não haverá unidade de processo entre a **comum e a militar** e entre a **comum e a do juízo de menores**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Monte uma tabela de **prazos**: inquérito (10 preso, 30 solto; federal 15 + 15 e 30), denúncia (5 preso, 15 solto), temporária (5 + 5; hediondos 30 + 30), decadência (6 meses; 12 na violência doméstica contra a mulher).",
+      "Nas prisões, a alternativa errada troca **um requisito**: a preventiva **não** pode ser decretada de ofício; a temporária só cabe no **inquérito**; o flagrante **presumido** exige ser encontrado logo depois com objetos.",
+      "Na ação penal, ache a **regra**: pública incondicionada (regra), condicionada (representação ou requisição) ou privada (queixa).",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Lugar da consumação; tentativa: último ato; estelionato por PIX: domicílio da vítima.",
+      "Súmulas 38, 42, 73, 122, 140, 147 e 546 do STJ.",
+      "Rodovia federal não atrai a Justiça Federal; crime contra PRF no exercício atrai.",
+      "Latrocínio: juiz singular; júri: dolosos contra a vida.",
+      "Territorial é relativa; matéria e pessoa são absolutas."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A competência será, de regra, determinada pelo lugar em que se consumar a infração.",
+    "comment": "**Certo.** Art. 70.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No caso de tentativa, a competência é do lugar onde o crime se consumaria.",
+    "comment": "**Errado.** Lugar do último ato de execução.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "No estelionato praticado mediante transferência de valores, a competência é definida pelo local do domicílio da vítima.",
+    "comment": "**Certo.** Art. 70, § 4º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A competência territorial é absoluta, podendo a incompetência ser reconhecida a qualquer tempo.",
+    "comment": "**Errado.** É relativa e prorroga-se.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Compete à Justiça Estadual processar e julgar contravenção penal praticada em detrimento de bens da União.",
+    "comment": "**Certo.** Súmula 38 do STJ.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O roubo de carga praticado em rodovia federal é de competência da Justiça Federal, pela natureza da rodovia.",
+    "comment": "**Errado.** Não atrai a Federal.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Compete à Justiça Federal julgar crime de resistência praticado contra policial rodoviário federal no exercício da função.",
+    "comment": "**Certo.** Súmula 147 do STJ.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Crimes contra o Banco do Brasil, sociedade de economia mista, são de competência da Justiça Federal.",
+    "comment": "**Errado.** Estadual (Súmula 42 do STJ).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A falsificação grosseira de moeda, incapaz de enganar o homem médio, pode configurar estelionato, de competência da Justiça Estadual.",
+    "comment": "**Certo.** Súmula 73 do STJ.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O tráfico interestadual de drogas é de competência da Justiça Federal.",
+    "comment": "**Errado.** Só o internacional (transnacional).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "Em regra, a competência é determinada pelo lugar",
+    "options": [
+     "do domicílio do réu.",
+     "em que se consumar a infração.",
+     "do domicílio da vítima.",
+     "da prisão.",
+     "da sede do MP."
+    ],
+    "comment": "**Gabarito: B.** Art. 70.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "No estelionato praticado mediante transferência de valores, a competência é definida",
+    "options": [
+     "pelo lugar da agência bancária do autor.",
+     "pelo domicílio do réu.",
+     "pela sede do banco.",
+     "pela prevenção.",
+     "pelo domicílio da vítima."
+    ],
+    "comment": "**Gabarito: E.** Art. 70, § 4º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "Compete à Justiça Estadual julgar a contravenção penal praticada em detrimento de bens da União, conforme a Súmula",
+    "options": [
+     "38 do STJ.",
+     "42 do STJ.",
+     "122 do STJ.",
+     "147 do STJ.",
+     "603 do STF."
+    ],
+    "comment": "**Gabarito: A.** Contravenção nunca é federal.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "D",
+    "text": "O crime praticado contra policial rodoviário federal no exercício da função é de competência",
+    "options": [
+     "da Justiça Estadual.",
+     "da Justiça Militar.",
+     "do Tribunal do Júri estadual.",
+     "da Justiça Federal.",
+     "dos Juizados estaduais."
+    ],
+    "comment": "**Gabarito: D.** Súmula 147 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "O roubo praticado contra agência do Banco do Brasil (sociedade de economia mista) é julgado pela",
+    "options": [
+     "Justiça Federal.",
+     "Justiça Militar.",
+     "Justiça Estadual.",
+     "Justiça Eleitoral.",
+     "Justiça do Trabalho."
+    ],
+    "comment": "**Gabarito: C.** Súmula 42 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "O latrocínio é julgado",
+    "options": [
+     "pelo Tribunal do Júri.",
+     "pelo juiz singular.",
+     "pela Justiça Federal.",
+     "pelo Juizado Especial.",
+     "pela Justiça Militar."
+    ],
+    "comment": "**Gabarito: B.** Súmula 603 do STF.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "E",
+    "text": "Havendo conexão entre crime de competência federal e crime de competência estadual,",
+    "options": [
+     "prevalece a Justiça Estadual.",
+     "separam-se os processos.",
+     "decide a vítima.",
+     "prevalece a prevenção.",
+     "a competência é da Justiça Federal."
+    ],
+    "comment": "**Gabarito: E.** Súmula 122 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "A competência territorial é",
+    "options": [
+     "relativa, prorrogando-se se não arguida oportunamente.",
+     "absoluta.",
+     "inexistente.",
+     "fixada pelo MP.",
+     "sempre do domicílio do réu."
+    ],
+    "comment": "**Gabarito: A.** Súmula 706 do STF (prevenção).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "D",
+    "text": "Nos Juizados Especiais Criminais, a competência é determinada pelo lugar",
+    "options": [
+     "do resultado.",
+     "do domicílio do réu.",
+     "do domicílio da vítima.",
+     "em que foi praticada a infração.",
+     "da sede do Juizado."
+    ],
+    "comment": "**Gabarito: D.** Lei 9.099/1995, art. 63.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "C",
+    "text": "Entre a jurisdição comum e a militar,",
+    "options": [
+     "prevalece a comum.",
+     "prevalece a militar, com unidade de processo.",
+     "não haverá unidade de processo.",
+     "decide o STF.",
+     "prevalece a prevenção."
+    ],
+    "comment": "**Gabarito: C.** Art. 79, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CF, arts. 5º, XXXVIII, 102, 105, 108, 109 e 125; CPP, arts. 69 a 91 (Leis 14.155/2021 e 15.358/2026); Lei 9.099/1995, art. 63; Súmulas 522, 603 e 706 do STF e Vinculante 45; Súmulas 38, 42, 73, 122, 140, 147 e 546 do STJ; STF, AP 937 e HC 232.627.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

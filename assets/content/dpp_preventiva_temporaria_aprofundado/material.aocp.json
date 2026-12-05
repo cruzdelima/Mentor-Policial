@@ -1,0 +1,440 @@
+{
+ "id": "dpp-preventiva-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-07"
+ ],
+ "kind": "aprofundado",
+ "title": "Prisão preventiva e prisão temporária",
+ "subtitle": "Direito Processual Penal · Prisões",
+ "minutes": 130,
+ "pdf": "dpp_preventiva_temporaria_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra o **quem pode pedir** (o juiz **não** decreta de ofício), os **requisitos** do art. 312, as **hipóteses** do art. 313 e, na temporária, os **prazos** (5 + 5; 30 + 30 nos hediondos) e o fato de caber **só no inquérito**. Em 2025 e 2026, o CPP ganhou critérios de **periculosidade** e a vedação da preventiva baseada só na **gravidade abstrata** do crime."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "h2",
+     "text": "1. Prisão preventiva: quem e quando"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cabe em **qualquer fase** da investigação ou do processo (art. 311).",
+      "É decretada pelo **juiz**, a **requerimento** do MP, do querelante ou do assistente, ou por **representação** da autoridade policial. Desde o Pacote Anticrime, é **vedada a decretação de ofício**, inclusive na conversão do flagrante (STF e STJ).",
+      "É **ultima ratio**: só cabe quando **não** for cabível sua substituição por outra medida cautelar (art. 282, § 6º).",
+      "**Não** é antecipação de pena: não pode ser decretada com essa finalidade, nem como decorrência imediata da investigação ou do recebimento da denúncia (art. 313, § 2º)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Requisitos (art. 312)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Elemento",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Fumus comissi delicti**",
+       "**Prova da existência do crime** e **indício suficiente de autoria**"
+      ],
+      [
+       "**Periculum libertatis**",
+       "**Perigo gerado pelo estado de liberdade** do imputado, para: garantia da **ordem pública**; garantia da **ordem econômica**; conveniência da **instrução criminal**; assegurar a **aplicação da lei penal**"
+      ],
+      [
+       "**Descumprimento**",
+       "Também cabe em caso de descumprimento de outra cautelar imposta (§ 1º)"
+      ],
+      [
+       "**Contemporaneidade**",
+       "A decisão deve ser motivada no receio de perigo e na existência de **fatos novos ou contemporâneos** (§ 2º)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Periculosidade (art. 312, §§ 3º e 4º, Lei 15.272/2025)",
+     "text": "Para aferir a periculosidade que põe em risco a ordem pública, consideram-se: o **modus operandi** (violência ou grave ameaça reiteradas, premeditação); a participação em **organização criminosa**; a **natureza, quantidade e variedade** de drogas, armas ou munições apreendidas; e o fundado receio de **reiteração**, inclusive pela existência de outros inquéritos e ações penais. A preventiva **não** pode ser decretada com base **apenas na gravidade abstrata** do crime."
+    },
+    {
+     "t": "h2",
+     "text": "3. Hipóteses de cabimento (art. 313) e limites"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Inciso",
+      "Hipótese"
+     ],
+     "widths": [
+      0.14,
+      0.86
+     ],
+     "rows": [
+      [
+       "**I**",
+       "Crimes **dolosos** com pena privativa de liberdade **máxima superior a 4 anos**"
+      ],
+      [
+       "**II**",
+       "Condenado por outro crime doloso, em sentença transitada em julgado (**reincidente** em crime doloso), ressalvado o período depurador de 5 anos (CP, art. 64, I)"
+      ],
+      [
+       "**III**",
+       "Crime envolvendo **violência doméstica e familiar** contra a mulher, criança, adolescente, idoso, enfermo ou pessoa com deficiência, para garantir a execução das **medidas protetivas** de urgência"
+      ],
+      [
+       "**§ 1º**",
+       "**Dúvida sobre a identidade civil** ou falta de elementos para esclarecê-la; o preso é solto logo após a identificação"
+      ],
+      [
+       "**V** (Lei 15.358/2026)",
+       "Crime praticado por integrante de **organização criminosa ultraviolenta, grupo paramilitar ou milícia**, no contexto das condutas do art. 2º da Lei Antifacção"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Art. 314**: a preventiva **não** será decretada se o juiz verificar que o agente agiu sob **excludente de ilicitude** (legítima defesa, estado de necessidade, estrito cumprimento do dever legal, exercício regular de direito).",
+      "**Crimes culposos** e **contravenções** não admitem preventiva pelo inciso I.",
+      "**Fundamentação** (art. 315): a decisão que decreta, substitui ou denega a preventiva deve ser **motivada e fundamentada**; não se considera fundamentada a que apenas reproduz o texto da lei, usa conceitos jurídicos indeterminados sem explicar o caso ou invoca motivos que serviriam a qualquer decisão (§ 2º)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Revisão periódica e prisão domiciliar"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Revogação e nova decretação** (art. 316): o juiz pode revogar a preventiva se faltar motivo para que subsista e voltar a decretá-la se sobrevierem razões.",
+      "**Revisão a cada 90 dias** (parágrafo único): o órgão que decretou deve **revisar a necessidade** da prisão de ofício, sob pena de torná-la **ilegal**. Segundo o STF, a falta de revisão **não** gera soltura **automática**: o juiz deve ser instado a reavaliar (SL 1.395).",
+      "**Prisão domiciliar substitutiva** (art. 318): o juiz **pode** substituir a preventiva pela domiciliar quando o agente for: **maior de 80 anos**; **extremamente debilitado** por doença grave; **imprescindível** aos cuidados especiais de pessoa **menor de 6 anos** ou com deficiência; **gestante**; **mulher com filho de até 12 anos** incompletos; **homem**, caso seja o **único responsável** pelos cuidados do filho de até 12 anos incompletos. Exige prova idônea.",
+      "**Art. 318-A**: a preventiva da **gestante** ou da mãe ou responsável por crianças ou pessoas com deficiência **será** substituída pela domiciliar, desde que **não** tenha cometido crime com **violência ou grave ameaça** e **não** o tenha cometido **contra seu filho ou dependente**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Prisão temporária (Lei 7.960/1989)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Aspecto",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Momento**",
+       "**Só no inquérito policial**; não cabe no processo"
+      ],
+      [
+       "**Quem pede**",
+       "**Representação** da autoridade policial (o juiz ouve o MP) ou **requerimento** do MP. **Não** há decretação de ofício"
+      ],
+      [
+       "**Decisão**",
+       "Fundamentada, em **24 horas** após a representação ou o requerimento"
+      ],
+      [
+       "**Prazo**",
+       "**5 dias**, prorrogáveis por **mais 5** em caso de extrema e comprovada necessidade. Nos **hediondos**, tráfico, tortura e terrorismo: **30 + 30 dias** (Lei 8.072/1990, art. 2º, § 4º)"
+      ],
+      [
+       "**Fim do prazo**",
+       "Liberdade **imediata**, independentemente de nova ordem, salvo se prorrogada ou decretada a preventiva (art. 2º, § 7º)"
+      ],
+      [
+       "**Cumprimento**",
+       "Mandado em duas vias, uma entregue ao preso como **nota de culpa**; presos temporários **separados** dos demais"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "O art. 1º prevê: (I) quando **imprescindível** para as investigações do inquérito; (II) quando o indiciado **não tiver residência fixa** ou não fornecer elementos para sua identificação; (III) quando houver **fundadas razões** de autoria ou participação em crimes listados (homicídio doloso, sequestro ou cárcere privado, roubo, extorsão, extorsão mediante sequestro, estupro, epidemia com morte, envenenamento de água ou alimento com morte, associação criminosa, genocídio, tráfico de drogas, crimes contra o sistema financeiro e terrorismo)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Leitura do STF (ADIs 3360 e 4109, 2022)",
+     "text": "A temporária só é cabível quando, **cumulativamente**: (1) for **imprescindível** para as investigações, com elementos concretos; (2) houver **fundadas razões** de autoria ou participação nos crimes do inciso III; (3) estiver justificada em **fatos novos ou contemporâneos**; (4) for **adequada** à gravidade e às circunstâncias; (5) forem **insuficientes** as cautelares diversas. O inciso II, **sozinho**, não basta, e a temporária **não** pode servir só para o interrogatório do investigado."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Monte uma tabela de **prazos**: inquérito (10 preso, 30 solto; federal 15 + 15 e 30), denúncia (5 preso, 15 solto), temporária (5 + 5; hediondos 30 + 30), decadência (6 meses; 12 na violência doméstica contra a mulher).",
+      "Nas prisões, a alternativa errada troca **um requisito**: a preventiva **não** pode ser decretada de ofício; a temporária só cabe no **inquérito**; o flagrante **presumido** exige ser encontrado logo depois com objetos.",
+      "Na ação penal, ache a **regra**: pública incondicionada (regra), condicionada (representação ou requisição) ou privada (queixa).",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Preventiva: em qualquer fase; nunca de ofício; ultima ratio.",
+      "Art. 313, I: dolosos com pena máxima acima de 4 anos.",
+      "Gravidade abstrata não basta; fatos novos ou contemporâneos.",
+      "Revisão a cada 90 dias, sem soltura automática.",
+      "Temporária: só no inquérito; 5 + 5 ou 30 + 30; soltura automática ao fim do prazo."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A prisão preventiva pode ser decretada em qualquer fase da investigação policial ou do processo penal.",
+    "comment": "**Certo.** Art. 311.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O juiz pode decretar a prisão preventiva de ofício no curso da ação penal.",
+    "comment": "**Errado.** Vedada a decretação de ofício.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A preventiva exige prova da existência do crime, indício suficiente de autoria e perigo gerado pelo estado de liberdade do imputado.",
+    "comment": "**Certo.** Art. 312.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A gravidade abstrata do crime basta, por si só, para justificar a prisão preventiva para garantia da ordem pública.",
+    "comment": "**Errado.** Art. 312, § 4º (Lei 15.272/2025).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A natureza, a quantidade e a variedade de drogas, armas ou munições apreendidas são critérios legais para aferir a periculosidade do agente.",
+    "comment": "**Certo.** Art. 312, § 3º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "É admitida a preventiva em crime culposo, desde que a pena máxima seja superior a 4 anos.",
+    "comment": "**Errado.** Inciso I exige crime doloso.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Cabe preventiva quando houver dúvida sobre a identidade civil da pessoa, devendo o preso ser posto em liberdade após a identificação.",
+    "comment": "**Certo.** Art. 313, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A preventiva poderá ser decretada ainda que o juiz verifique que o agente agiu em legítima defesa.",
+    "comment": "**Errado.** Art. 314.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A necessidade da preventiva deve ser revisada a cada 90 dias, de ofício, pelo órgão que a decretou.",
+    "comment": "**Certo.** Art. 316, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Segundo o STF, a ausência de revisão nonagesimal da preventiva implica a revogação automática da prisão.",
+    "comment": "**Errado.** SL 1.395: não é automática.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "D",
+    "text": "A prisão preventiva poderá ser decretada",
+    "options": [
+     "de ofício pelo juiz.",
+     "pelo delegado.",
+     "apenas na fase policial.",
+     "pelo juiz, a requerimento do MP, do querelante ou do assistente, ou por representação da autoridade policial.",
+     "pelo MP, diretamente."
+    ],
+    "comment": "**Gabarito: D.** Art. 311; vedada de ofício.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "São pressupostos da preventiva",
+    "options": [
+     "prova da existência do crime e indício suficiente de autoria.",
+     "confissão e flagrante.",
+     "reincidência e maus antecedentes.",
+     "denúncia recebida e citação.",
+     "gravidade abstrata e clamor público."
+    ],
+    "comment": "**Gabarito: A.** Art. 312.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "C",
+    "text": "Segundo a Lei 15.272/2025, a prisão preventiva",
+    "options": [
+     "pode basear-se só na gravidade abstrata do crime.",
+     "dispensa fundamentação.",
+     "não pode ser decretada com base apenas na gravidade abstrata do crime.",
+     "é obrigatória nos crimes violentos.",
+     "dispensa fatos contemporâneos."
+    ],
+    "comment": "**Gabarito: C.** Art. 312, § 4º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "Será admitida a preventiva nos crimes",
+    "options": [
+     "culposos com pena máxima superior a 4 anos.",
+     "punidos só com multa.",
+     "de menor potencial ofensivo.",
+     "contravenções.",
+     "dolosos punidos com pena privativa de liberdade máxima superior a 4 anos."
+    ],
+    "comment": "**Gabarito: E.** Art. 313, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "B",
+    "text": "A preventiva não será decretada se o juiz verificar que o agente praticou o fato",
+    "options": [
+     "em concurso de pessoas.",
+     "em legítima defesa.",
+     "à noite.",
+     "com arma.",
+     "contra servidor."
+    ],
+    "comment": "**Gabarito: B.** Art. 314.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "D",
+    "text": "A necessidade da prisão preventiva deve ser revisada pelo órgão que a decretou a cada",
+    "options": [
+     "30 dias.",
+     "60 dias.",
+     "120 dias.",
+     "90 dias.",
+     "180 dias."
+    ],
+    "comment": "**Gabarito: D.** Art. 316, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "O juiz poderá substituir a preventiva pela prisão domiciliar quando o agente for",
+    "options": [
+     "maior de 80 anos.",
+     "maior de 60 anos.",
+     "primário.",
+     "servidor público.",
+     "estudante."
+    ],
+    "comment": "**Gabarito: A.** Art. 318, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "C",
+    "text": "A prisão temporária",
+    "options": [
+     "cabe em qualquer fase.",
+     "pode ser decretada de ofício.",
+     "só cabe durante o inquérito policial.",
+     "dura 30 dias em qualquer crime.",
+     "dispensa fundamentação."
+    ],
+    "comment": "**Gabarito: C.** Lei 7.960/1989.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "E",
+    "text": "O prazo da prisão temporária, fora dos crimes hediondos e equiparados, é de",
+    "options": [
+     "10 dias.",
+     "15 dias.",
+     "30 dias.",
+     "3 dias.",
+     "5 dias, prorrogáveis por igual período."
+    ],
+    "comment": "**Gabarito: E.** Art. 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "B",
+    "text": "Nos crimes hediondos, a prisão temporária tem prazo de",
+    "options": [
+     "5 dias.",
+     "30 dias, prorrogáveis por igual período.",
+     "60 dias improrrogáveis.",
+     "10 dias.",
+     "90 dias."
+    ],
+    "comment": "**Gabarito: B.** Lei 8.072/1990, art. 2º, § 4º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 282, 311 a 318-B (Leis 13.964/2019, 15.272/2025 e 15.358/2026); Lei 7.960/1989; Lei 8.072/1990, art. 2º, § 4º; STF: ADIs 3360 e 4109 e SL 1.395.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

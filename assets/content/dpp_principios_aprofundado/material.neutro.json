@@ -1,0 +1,346 @@
+{
+ "id": "dpp-principios-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-01"
+ ],
+ "kind": "aprofundado",
+ "title": "Princípios e aplicação da lei processual penal",
+ "subtitle": "Direito Processual Penal · Teoria geral",
+ "minutes": 100,
+ "pdf": "dpp_principios_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É o assunto de entrada do Processo Penal e aparece em quase toda prova. A banca cobra três coisas: (1) a **aplicação imediata** da lei processual (art. 2º) e a exceção das **normas mistas**; (2) o conteúdo dos princípios, sobretudo **presunção de inocência** e **não autoincriminação**; (3) a **estrutura acusatória** do art. 3º-A, incluída pelo Pacote Anticrime."
+    },
+    {
+     "t": "h2",
+     "text": "1. Sistemas processuais"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Sistema",
+      "Características"
+     ],
+     "widths": [
+      0.2,
+      0.8
+     ],
+     "rows": [
+      [
+       "**Inquisitivo**",
+       "Mesmo órgão acusa, defende e julga; réu como objeto; processo sigiloso e escrito; confissão como rainha das provas"
+      ],
+      [
+       "**Acusatório**",
+       "Funções **separadas**: quem acusa (MP ou querelante) não julga; juiz **imparcial** e equidistante; contraditório, publicidade, réu como **sujeito de direitos**"
+      ],
+      [
+       "**Misto**",
+       "Fase de investigação inquisitiva e fase judicial acusatória"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 3º-A do CPP",
+     "text": "“O processo penal terá **estrutura acusatória**, vedadas a **iniciativa do juiz na fase de investigação** e a **substituição da atuação probatória do órgão de acusação**.” O STF validou o dispositivo, mas admitiu que o juiz determine, de forma pontual e fundamentada, diligências **suplementares** para esclarecer dúvida relevante (ADIs 6298, 6299, 6300 e 6305, 2023)."
+    },
+    {
+     "t": "p",
+     "text": "A doutrina majoritária afirma que a CF/1988 adotou o sistema **acusatório** (MP como titular privativo da ação penal pública, art. 129, I). O inquérito policial, por ser procedimento administrativo e pré-processual, conserva traços inquisitivos."
+    },
+    {
+     "t": "h2",
+     "text": "2. Princípios constitucionais"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Princípio",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Devido processo legal** (art. 5º, LIV)",
+       "Ninguém será privado da liberdade ou de seus bens sem o devido processo legal"
+      ],
+      [
+       "**Contraditório** (LV)",
+       "Ciência e possibilidade de **reação** a cada ato (informação + participação)"
+      ],
+      [
+       "**Ampla defesa** (LV)",
+       "**Defesa técnica** (por advogado, **indispensável**) + **autodefesa** (direito de presença e de audiência, dispensável). Súmula 523 do STF: a **falta** de defesa é nulidade absoluta; a **deficiência** só anula se houver prova de prejuízo"
+      ],
+      [
+       "**Presunção de inocência** (LVII)",
+       "Ninguém será considerado culpado até o **trânsito em julgado**. Regra de **tratamento** (ninguém é tratado como culpado antes) e regra **probatória** (ônus da acusação; na dúvida, absolve: **in dubio pro reo**)"
+      ],
+      [
+       "**Juiz natural** (XXXVII e LIII)",
+       "Juízo competente fixado **antes** do fato por regras gerais; proibidos os tribunais de exceção"
+      ],
+      [
+       "**Vedação das provas ilícitas** (LVI)",
+       "São inadmissíveis as provas obtidas por meios ilícitos"
+      ],
+      [
+       "**Publicidade** (LX e art. 93, IX)",
+       "Atos públicos; a lei pode restringi-la para defesa da **intimidade** ou do **interesse social**"
+      ],
+      [
+       "**Motivação** (art. 93, IX)",
+       "Decisões judiciais fundamentadas, sob pena de nulidade"
+      ],
+      [
+       "**Duração razoável** (LXXVIII)",
+       "Processo sem dilações indevidas"
+      ],
+      [
+       "**Plenitude de defesa** (XXXVIII)",
+       "No **júri**: mais ampla que a ampla defesa (permite argumentos extrajurídicos)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Sobre a presunção de inocência, o STF decidiu (ADCs 43, 44 e 54, 2019) que a pena só pode ser executada após o **trânsito em julgado**; prisão antes disso só como **cautelar** (flagrante, preventiva, temporária). Exceção: condenação pelo **Tribunal do Júri**, cuja execução é **imediata**, em respeito à soberania dos veredictos (STF, Tema 1.068, 2024)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Outros princípios"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Não autoincriminação** (nemo tenetur se detegere): ninguém é obrigado a produzir prova contra si. Abrange o **direito ao silêncio** (art. 5º, LXIII), que **não importa confissão** nem pode prejudicar a defesa (art. 186, parágrafo único, do CPP), e o direito de **não participar** de provas que exijam comportamento ativo (bafômetro, reconstituição, padrão grafotécnico). Não protege quem mente sobre a **própria identidade** para ocultar maus antecedentes: isso é falsa identidade (Súmula 522 do STJ).",
+      "**Verdade real** ou **processual**: busca da reconstrução mais fiel possível dos fatos, nos limites legais.",
+      "**Favor rei**: na dúvida, interpreta-se a favor do acusado; só a **defesa** tem revisão criminal e embargos infringentes.",
+      "**Oficialidade**: a persecução penal pública cabe a órgãos oficiais (polícia judiciária e MP).",
+      "**Obrigatoriedade** e **indisponibilidade** da ação pública (ver o material de ação penal).",
+      "**Identidade física do juiz** (art. 399, § 2º): o juiz que presidiu a instrução deve proferir a sentença.",
+      "**Duplo grau de jurisdição**: direito de recorrer (decorre da Convenção Americana, art. 8.2.h).",
+      "**Vedação da revisão pro societate**: não se rescinde absolvição transitada em julgado.",
+      "**Paridade de armas**: igualdade de oportunidades entre acusação e defesa."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Lei processual penal no tempo"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 2º do CPP",
+     "text": "“A lei processual penal aplicar-se-á **desde logo**, sem prejuízo da **validade dos atos realizados** sob a vigência da lei anterior.” Princípio **tempus regit actum**: vale a lei do tempo do **ato processual**, e não a do tempo do crime."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A lei processual **nova** aplica-se aos processos **em curso**, ainda que mais gravosa ao réu; os atos já praticados continuam válidos.",
+      "**Normas mistas** (ou híbridas), com conteúdo **penal e processual** (por exemplo, as que tratam de representação, decadência, perempção, extinção da punibilidade), seguem a regra do **direito penal**: retroagem se benéficas e **não retroagem** se prejudiciais (CF, art. 5º, XL).",
+      "Exemplo: a Lei 15.438/2026 ampliou de 6 para **12 meses** o prazo de representação nos crimes de violência doméstica contra a mulher. Por tratar de decadência (instituto penal), **não alcança** fatos anteriores à sua vigência.",
+      "Exemplo histórico: o acordo de não persecução penal (norma mista e benéfica) alcança processos em curso sem trânsito em julgado (STF, HC 185.913, 2024)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Lei processual penal no espaço e interpretação"
+    },
+    {
+     "t": "p",
+     "text": "**Territorialidade** (art. 1º): o CPP rege o processo penal em todo o território nacional, **ressalvados**: tratados e convenções internacionais; prerrogativas do Presidente, dos ministros e dos ministros do STF nos crimes de responsabilidade; a **Justiça Militar**; os tribunais especiais; e outras leis especiais. A lei processual brasileira **não** se aplica fora do país: um ato praticado no exterior segue a lei local (**lex fori**), e vem ao Brasil por **carta rogatória**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Art. 3º: a lei processual penal admite **interpretação extensiva** e **aplicação analógica**, bem como o suplemento dos **princípios gerais do direito**. Diferença do direito penal: no penal, a analogia **in malam partem** é proibida; no processo penal, a analogia é admitida.",
+      "Aplicação em relação às **pessoas**: imunidades diplomáticas (Convenção de Viena), imunidades parlamentares (CF, art. 53) e foro por prerrogativa de função."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Lei processual nova aplica-se aos processos em curso, ainda que prejudicial; as mistas seguem a regra penal.",
+      "Silêncio não é confissão; o réu não é obrigado a colaborar com prova ativa.",
+      "Presunção de inocência: execução após o trânsito em julgado, salvo a do júri.",
+      "Art. 3º-A: estrutura acusatória.",
+      "Analogia é admitida no processo penal."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A lei processual penal aplica-se desde logo, sem prejuízo da validade dos atos realizados sob a vigência da lei anterior.",
+    "comment": "**Certo.** Art. 2º do CPP.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A lei processual penal nova que seja mais gravosa ao réu não se aplica aos processos em curso.",
+    "comment": "**Errado.** Aplica-se desde logo (tempus regit actum).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "As normas processuais de conteúdo misto, que repercutem no direito de punir, seguem a regra de irretroatividade da lei penal mais gravosa.",
+    "comment": "**Certo.** CF, art. 5º, XL.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A lei processual penal, assim como a lei penal, não admite aplicação analógica.",
+    "comment": "**Errado.** Art. 3º do CPP admite analogia e interpretação extensiva.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O silêncio do acusado no interrogatório não importará confissão nem poderá ser interpretado em prejuízo da defesa.",
+    "comment": "**Certo.** Art. 186, parágrafo único.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O condutor de veículo é obrigado a se submeter ao teste do etilômetro, sob pena de crime de desobediência.",
+    "comment": "**Errado.** Não é obrigado a produzir prova contra si; a recusa gera só consequências administrativas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O processo penal brasileiro tem estrutura acusatória, vedada a iniciativa do juiz na fase de investigação.",
+    "comment": "**Certo.** Art. 3º-A.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A deficiência da defesa técnica constitui nulidade absoluta, independentemente de prova de prejuízo.",
+    "comment": "**Errado.** Súmula 523 do STF: a falta é absoluta; a deficiência exige prejuízo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Segundo o STF, a pena imposta pelo Tribunal do Júri pode ser executada imediatamente, em razão da soberania dos veredictos.",
+    "comment": "**Certo.** Tema 1.068.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Pela presunção de inocência, é vedada qualquer prisão antes do trânsito em julgado da sentença condenatória.",
+    "comment": "**Errado.** Admitem-se as prisões cautelares.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A autodefesa é renunciável pelo acusado, ao passo que a defesa técnica é indispensável.",
+    "comment": "**Certo.** Ampla defesa.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "O princípio da não autoincriminação autoriza o preso a atribuir-se falsa identidade para ocultar maus antecedentes.",
+    "comment": "**Errado.** Súmula 522 do STJ.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "O princípio do juiz natural veda a criação de tribunais de exceção.",
+    "comment": "**Certo.** CF, art. 5º, XXXVII.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "A publicidade dos atos processuais é absoluta, não podendo ser restringida por lei.",
+    "comment": "**Errado.** Pode, para intimidade ou interesse social.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "A plenitude de defesa, assegurada no Tribunal do Júri, permite o uso de argumentos não jurídicos.",
+    "comment": "**Certo.** Mais ampla que a ampla defesa.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "O CPP aplica-se, sem ressalvas, a todos os processos criminais em trâmite no território nacional, inclusive aos da Justiça Militar.",
+    "comment": "**Errado.** Ressalvas do art. 1º, entre elas a Justiça Militar.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "A ampliação do prazo decadencial para representação, por ser norma de natureza penal, não alcança fatos anteriores à vigência da lei mais gravosa.",
+    "comment": "**Certo.** Decadência é instituto penal.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "Pelo princípio do favor rei, a revisão criminal pode ser ajuizada tanto pela defesa quanto pela acusação.",
+    "comment": "**Errado.** Só em favor do réu.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A regra probatória decorrente da presunção de inocência impõe à acusação o ônus de provar a culpa do réu.",
+    "comment": "**Certo.** In dubio pro reo.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "O STF declarou inconstitucional o art. 3º-A do CPP, por violar a autonomia do juiz na busca da verdade.",
+    "comment": "**Errado.** Foi validado, com interpretação que admite diligências suplementares.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CF/1988, art. 5º e art. 93, IX; CPP, arts. 1º a 3º-A, 186 e 399; STF: ADCs 43, 44 e 54; ADIs 6298, 6299, 6300 e 6305; Tema 1.068; HC 185.913; Súmulas 523 do STF e 522 do STJ.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

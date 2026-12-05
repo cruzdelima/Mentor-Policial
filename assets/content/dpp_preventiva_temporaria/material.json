@@ -1,0 +1,250 @@
+{
+ "id": "dpp-preventiva-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-07"
+ ],
+ "kind": "resumo",
+ "title": "Prisão preventiva e prisão temporária",
+ "subtitle": "Direito Processual Penal · Prisões",
+ "minutes": 25,
+ "pdf": "dpp_preventiva_temporaria.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Legitimidade**, **requisitos**, **art. 313** e **prazos da temporária**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Preventiva**",
+       "Qualquer fase; juiz a pedido (MP, querelante, assistente, delegado); nunca de ofício; ultima ratio"
+      ],
+      [
+       "**Requisitos**",
+       "Prova do crime + indício de autoria + perigo da liberdade (ordem pública, econômica, instrução, aplicação da lei)"
+      ],
+      [
+       "**Lei 15.272**",
+       "Periculosidade: modus operandi, orcrim, drogas e armas, reiteração; gravidade abstrata não basta"
+      ],
+      [
+       "**Art. 313**",
+       "Doloso com máx. > 4; reincidente doloso; violência doméstica (protetivas); dúvida de identidade; V: grupos da Lei 15.358"
+      ],
+      [
+       "**Limites**",
+       "Excludente de ilicitude afasta (314); fundamentação concreta (315); não antecipa pena"
+      ],
+      [
+       "**Revisão**",
+       "90 dias, de ofício; sem soltura automática (STF)"
+      ],
+      [
+       "**Domiciliar**",
+       "80 anos; doença grave; cuida de menor de 6; gestante; mulher com filho até 12; 318-A: sem violência e não contra o filho"
+      ],
+      [
+       "**Temporária**",
+       "Só no IP; representação ou requerimento; decisão em 24 h"
+      ],
+      [
+       "**Prazos**",
+       "5 + 5; hediondos e equiparados 30 + 30; soltura imediata ao fim"
+      ],
+      [
+       "**STF**",
+       "Requisitos cumulativos; falta de residência sozinha não basta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Preventiva: **nunca de ofício**.",
+      "Doloso com máx. **> 4 anos**.",
+      "Gravidade abstrata **não basta**.",
+      "Revisão: **90 dias**.",
+      "Domiciliar: **80 anos**.",
+      "Temporária: **só no IP**.",
+      "Temporária: **5 + 5**.",
+      "Hediondos: **30 + 30**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PREVENTIVA E TEMPORÁRIA",
+  "rootSub": "Prisões cautelares",
+  "left": [
+   {
+    "label": "Quem pede",
+    "items": [
+     "MP e delegado",
+     "Querelante",
+     "Não de ofício"
+    ]
+   },
+   {
+    "label": "Requisitos",
+    "items": [
+     "Prova do crime",
+     "Indício de autoria",
+     "Perigo da liberdade"
+    ]
+   },
+   {
+    "label": "Art. 313",
+    "items": [
+     "Doloso > 4 anos",
+     "Reincidente",
+     "Violência doméstica"
+    ]
+   },
+   {
+    "label": "Limites",
+    "items": [
+     "Excludente",
+     "Fundamentação",
+     "Gravidade abstrata"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Revisão",
+    "items": [
+     "90 dias",
+     "De ofício",
+     "Sem soltura automática"
+    ]
+   },
+   {
+    "label": "Domiciliar",
+    "items": [
+     "80 anos",
+     "Gestante",
+     "Filho até 12"
+    ]
+   },
+   {
+    "label": "Temporária",
+    "items": [
+     "Só no inquérito",
+     "5 + 5",
+     "30 + 30"
+    ]
+   },
+   {
+    "label": "STF",
+    "items": [
+     "Cumulativos",
+     "Fatos contemporâneos",
+     "Não p/ interrogar"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A autoridade policial pode representar pela prisão preventiva.",
+    "comment": "**Certo.** Art. 311."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A prisão temporária pode ser decretada no curso da ação penal.",
+    "comment": "**Errado.** Só no inquérito."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O agente que praticou o fato em legítima defesa não pode ter a preventiva decretada.",
+    "comment": "**Certo.** Art. 314."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A temporária tem prazo de 10 dias, prorrogável por igual período.",
+    "comment": "**Errado.** 5 + 5."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A preventiva deve basear-se em fatos novos ou contemporâneos que a justifiquem.",
+    "comment": "**Certo.** Art. 312, § 2º."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O reincidente em crime culposo está sujeito à preventiva com base no art. 313, II.",
+    "comment": "**Errado.** Reincidência em crime doloso."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Nos crimes hediondos, a temporária pode durar 30 dias, prorrogáveis por mais 30.",
+    "comment": "**Certo.** Lei 8.072/1990."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A falta de revisão da preventiva após 90 dias gera a soltura automática do preso.",
+    "comment": "**Errado.** STF: não automática."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O juiz decide sobre a temporária em 24 horas.",
+    "comment": "**Certo.** Lei 7.960/1989, art. 2º, § 2º."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A preventiva pode ser decretada como forma de antecipação do cumprimento da pena.",
+    "comment": "**Errado.** Vedado (art. 313, § 2º)."
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 311 a 318-B; Lei 7.960/1989; Lei 8.072/1990; STF.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "id": "dpp-acao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-03"
+ ],
+ "kind": "resumo",
+ "title": "Ação penal",
+ "subtitle": "Direito Processual Penal · Ação penal",
+ "minutes": 25,
+ "pdf": "dpp_acao_penal.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Espécies**, **prazos**, **representação** e **renúncia x perdão x perempção**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Regra**",
+       "Pública incondicionada (silêncio da lei)"
+      ],
+      [
+       "**Condicionada**",
+       "Representação (ameaça, lesão leve e culposa) ou requisição do Ministro da Justiça (sem prazo, não vincula)"
+      ],
+      [
+       "**Incondicionadas notáveis**",
+       "Dignidade sexual; lesão em violência doméstica contra a mulher (Súm. 542); estelionato (Lei 15.397/2026)"
+      ],
+      [
+       "**Privada**",
+       "Exclusiva, personalíssima e subsidiária (só inércia do MP)"
+      ],
+      [
+       "**Princípios**",
+       "Pública: obrigatoriedade, indisponibilidade; privada: oportunidade, disponibilidade, indivisibilidade"
+      ],
+      [
+       "**Prazos**",
+       "Denúncia 5 (preso) e 15 (solto); decadência 6 meses, 12 na violência doméstica contra a mulher"
+      ],
+      [
+       "**Retratação**",
+       "Até o oferecimento; Maria da Penha: perante o juiz, antes do recebimento"
+      ],
+      [
+       "**Renúncia**",
+       "Antes da queixa; unilateral; aproveita a todos"
+      ],
+      [
+       "**Perdão**",
+       "Depois; bilateral; não vale a quem recusa"
+      ],
+      [
+       "**Perempção**",
+       "30 dias parado; 60 dias sem sucessor; não pedir condenação"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Silêncio da lei: **incondicionada**.",
+      "Denúncia: **5 e 15** dias.",
+      "Decadência: **6 meses** (12 na VD).",
+      "Retratação: até **oferecimento**.",
+      "MP **não desiste**.",
+      "Subsidiária: **inércia**.",
+      "Renúncia **unilateral**.",
+      "Perdão **bilateral**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "AÇÃO PENAL",
+  "rootSub": "CPP, arts. 24 a 62",
+  "left": [
+   {
+    "label": "Pública",
+    "items": [
+     "Incondicionada",
+     "Representação",
+     "Requisição"
+    ]
+   },
+   {
+    "label": "Privada",
+    "items": [
+     "Exclusiva",
+     "Personalíssima",
+     "Subsidiária"
+    ]
+   },
+   {
+    "label": "Princípios MP",
+    "items": [
+     "Obrigatoriedade",
+     "Indisponibilidade",
+     "Divisibilidade"
+    ]
+   },
+   {
+    "label": "Princípios queixa",
+    "items": [
+     "Oportunidade",
+     "Disponibilidade",
+     "Indivisibilidade"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Prazos",
+    "items": [
+     "Preso: 5 dias",
+     "Solto: 15 dias",
+     "Decadência: 6 m"
+    ]
+   },
+   {
+    "label": "Representação",
+    "items": [
+     "Sem forma",
+     "Retratável",
+     "VD: 12 meses"
+    ]
+   },
+   {
+    "label": "Extinção",
+    "items": [
+     "Renúncia",
+     "Perdão",
+     "Perempção"
+    ]
+   },
+   {
+    "label": "Rejeição",
+    "items": [
+     "Inépcia",
+     "Pressuposto",
+     "Justa causa"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A lesão corporal culposa é crime de ação penal pública condicionada à representação.",
+    "comment": "**Certo.** Lei 9.099/1995, art. 88."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A denúncia contra réu solto deve ser oferecida em 5 dias.",
+    "comment": "**Errado.** Solto: 15 dias."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A requisição do Ministro da Justiça não vincula o Ministério Público.",
+    "comment": "**Certo.** Ato político."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Oferecida a denúncia, o ofendido ainda pode retratar-se da representação.",
+    "comment": "**Errado.** Só até o oferecimento."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O perdão aceito por um dos querelados não produz efeito em relação ao que o recusar.",
+    "comment": "**Certo.** Art. 51."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A renúncia ao direito de queixa depende de aceitação do autor do fato.",
+    "comment": "**Errado.** É unilateral."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O MP não pode desistir da ação penal pública.",
+    "comment": "**Certo.** Art. 42."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A ação penal privada subsidiária cabe quando o MP requer o arquivamento do inquérito.",
+    "comment": "**Errado.** Exige inércia."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A queixa contra qualquer dos autores do crime obrigará ao processo de todos.",
+    "comment": "**Certo.** Art. 48."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Na violência doméstica contra a mulher, o prazo decadencial para representar continua sendo de 6 meses.",
+    "comment": "**Errado.** 12 meses (Lei 15.438/2026)."
+   }
+  ]
+ },
+ "sources": [
+  "CPP; CP; Lei 15.438/2026; Súmulas 542 do STJ e 714 do STF.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

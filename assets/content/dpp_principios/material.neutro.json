@@ -1,0 +1,247 @@
+{
+ "id": "dpp-principios-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-01"
+ ],
+ "kind": "resumo",
+ "title": "Princípios e aplicação da lei processual penal",
+ "subtitle": "Direito Processual Penal · Teoria geral",
+ "minutes": 20,
+ "pdf": "dpp_principios.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Tempus regit actum**, **normas mistas**, **presunção de inocência** e **não autoincriminação**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Sistema**",
+       "Acusatório (art. 3º-A): sem iniciativa do juiz na investigação; diligência suplementar pontual admitida (STF)"
+      ],
+      [
+       "**No tempo**",
+       "Aplicação imediata; atos anteriores válidos; vale ainda que mais gravosa"
+      ],
+      [
+       "**Normas mistas**",
+       "Seguem o penal: retroagem só se benéficas (decadência, representação, perempção)"
+      ],
+      [
+       "**No espaço**",
+       "Territorialidade (art. 1º) com ressalvas: tratados, Justiça Militar, tribunais especiais"
+      ],
+      [
+       "**Interpretação**",
+       "Admite extensiva e analogia (art. 3º)"
+      ],
+      [
+       "**Presunção de inocência**",
+       "Execução após o trânsito; cautelares permitidas; júri: execução imediata (Tema 1.068)"
+      ],
+      [
+       "**Não autoincriminação**",
+       "Silêncio não é confissão; não colabora com prova ativa; falsa identidade é crime (Súm. 522 STJ)"
+      ],
+      [
+       "**Ampla defesa**",
+       "Técnica indispensável; autodefesa renunciável; Súm. 523: falta absoluta, deficiência exige prejuízo"
+      ],
+      [
+       "**Outros**",
+       "Juiz natural; publicidade restringível; motivação; favor rei; identidade física do juiz"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Lei processual: **aplicação imediata**.",
+      "Mista: **regra penal**.",
+      "Processo penal **admite analogia**.",
+      "Silêncio **não é confissão**.",
+      "Bafômetro: **não obrigatório**.",
+      "Júri: **execução imediata**.",
+      "Falta de defesa: **absoluta**.",
+      "Art. 3º-A: **acusatório**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PRINCÍPIOS",
+  "rootSub": "Aplicação da lei processual",
+  "left": [
+   {
+    "label": "Sistema",
+    "items": [
+     "Acusatório",
+     "Art. 3º-A",
+     "Juiz imparcial"
+    ]
+   },
+   {
+    "label": "No tempo",
+    "items": [
+     "Tempus regit actum",
+     "Atos válidos",
+     "Mistas: regra penal"
+    ]
+   },
+   {
+    "label": "No espaço",
+    "items": [
+     "Territorialidade",
+     "Ressalvas do art. 1º",
+     "Carta rogatória"
+    ]
+   },
+   {
+    "label": "Interpretação",
+    "items": [
+     "Extensiva",
+     "Analogia",
+     "Princípios gerais"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Inocência",
+    "items": [
+     "Trânsito em julgado",
+     "In dubio pro reo",
+     "Júri: imediata"
+    ]
+   },
+   {
+    "label": "Defesa",
+    "items": [
+     "Técnica: indispensável",
+     "Autodefesa",
+     "Súmula 523"
+    ]
+   },
+   {
+    "label": "Nemo tenetur",
+    "items": [
+     "Silêncio",
+     "Sem prova ativa",
+     "Súmula 522 STJ"
+    ]
+   },
+   {
+    "label": "Outros",
+    "items": [
+     "Juiz natural",
+     "Publicidade",
+     "Motivação"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A lei processual penal aplica-se imediatamente aos processos em curso.",
+    "comment": "**Certo.** Tempus regit actum."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As normas processuais mistas mais gravosas retroagem para alcançar fatos anteriores.",
+    "comment": "**Errado.** Seguem a irretroatividade penal."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A lei processual penal admite interpretação extensiva e aplicação analógica.",
+    "comment": "**Certo.** Art. 3º."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O silêncio do réu pode ser interpretado como confissão tácita.",
+    "comment": "**Errado.** Art. 186, parágrafo único."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A falta de defesa técnica gera nulidade absoluta.",
+    "comment": "**Certo.** Súmula 523 do STF."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A autodefesa é irrenunciável.",
+    "comment": "**Errado.** A técnica é que é indispensável."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A Justiça Militar é ressalva à aplicação do CPP.",
+    "comment": "**Certo.** Art. 1º."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A presunção de inocência impede a prisão preventiva.",
+    "comment": "**Errado.** Cautelares são permitidas."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O art. 3º-A do CPP consagra a estrutura acusatória do processo penal.",
+    "comment": "**Certo.** Pacote Anticrime."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O acusado é obrigado a participar da reprodução simulada dos fatos.",
+    "comment": "**Errado.** Não autoincriminação."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CF/1988; CPP; STF e STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

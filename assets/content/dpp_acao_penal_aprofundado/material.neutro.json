@@ -1,0 +1,359 @@
+{
+ "id": "dpp-acao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "DPP-03"
+ ],
+ "kind": "aprofundado",
+ "title": "Ação penal",
+ "subtitle": "Direito Processual Penal · Ação penal",
+ "minutes": 120,
+ "pdf": "dpp_acao_penal_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra a **espécie** de ação de cada crime, os **prazos** (denúncia 5 e 15 dias; decadência 6 meses, agora **12** na violência doméstica contra a mulher) e as diferenças entre **renúncia, perdão e perempção**. Faça uma tabela comparativa e revise até ficar automático."
+    },
+    {
+     "t": "h2",
+     "text": "1. Espécies"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Titular e peça",
+      "Exemplos"
+     ],
+     "widths": [
+      0.24,
+      0.36,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Pública incondicionada** (regra)",
+       "**MP**, por **denúncia**, sem depender de ninguém",
+       "Homicídio, roubo, tráfico, crimes contra a dignidade sexual (Lei 13.718/2018), lesão leve em violência doméstica contra a mulher (Súm. 542 do STJ), estelionato (Lei 15.397/2026)"
+      ],
+      [
+       "**Pública condicionada à representação**",
+       "MP, mas depende da **representação** do ofendido",
+       "Ameaça (regra), lesão corporal leve e culposa (Lei 9.099/1995, art. 88), perigo de contágio venéreo"
+      ],
+      [
+       "**Pública condicionada à requisição** do Ministro da Justiça",
+       "MP, mas depende da **requisição**",
+       "Crime contra a honra do Presidente da República ou de chefe de governo estrangeiro; crimes de estrangeiro contra brasileiro fora do país"
+      ],
+      [
+       "**Privada exclusiva**",
+       "**Ofendido** (ou representante), por **queixa**",
+       "Crimes contra a honra (regra), dano simples, esbulho sem violência"
+      ],
+      [
+       "**Privada personalíssima**",
+       "Só o ofendido; não há sucessão",
+       "Induzimento a erro essencial no casamento (CP, art. 236)"
+      ],
+      [
+       "**Privada subsidiária da pública**",
+       "Ofendido, quando o MP **não** age no prazo (CF, art. 5º, LIX; CPP, art. 29)",
+       "Qualquer crime de ação pública, havendo **inércia** do MP"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A ação é **pública** salvo quando a lei declara privativa do ofendido (CP, art. 100). Quando a lei silencia, é **incondicionada**.",
+      "Crime contra a honra de **servidor público** em razão das funções: legitimidade **concorrente** do ofendido (queixa) e do MP mediante representação (Súmula 714 do STF).",
+      "A ação privada **subsidiária** só cabe se o MP ficar **inerte**. Se o MP pediu arquivamento ou requisitou diligências, **não** há inércia."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Princípios"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ação pública",
+      "Ação privada"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "**Obrigatoriedade**: presentes os requisitos, o MP **deve** denunciar (mitigada pela transação penal e pelo ANPP)",
+       "**Oportunidade** (conveniência): o ofendido decide se propõe"
+      ],
+      [
+       "**Indisponibilidade**: o MP **não pode desistir** da ação (art. 42) nem do recurso interposto (art. 576)",
+       "**Disponibilidade**: pode desistir (perdão, perempção)"
+      ],
+      [
+       "**Oficialidade** e **autoritariedade**: órgão oficial",
+       "Titular: o particular"
+      ],
+      [
+       "**Divisibilidade** (STF): o MP pode denunciar alguns e prosseguir investigando outros",
+       "**Indivisibilidade** (art. 48): a queixa contra um obriga ao processo de todos; o MP velará por ela"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Representação e requisição"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Representação**: manifestação de vontade do ofendido de ver o autor processado. **Não exige forma** (basta o registro da ocorrência demonstrando a vontade). Pode ser feita ao juiz, ao MP ou à autoridade policial (art. 39).",
+      "**Prazo decadencial** (art. 38): **6 meses** a contar do dia em que o ofendido **soube quem é o autor**. Desde a **Lei 15.438/2026**, nos crimes de **violência doméstica e familiar contra a mulher**, o prazo é de **12 meses** (CP, art. 103, parágrafo único; CPP, art. 38, § 2º). O prazo é **penal**: conta-se o dia do começo e não se prorroga.",
+      "**Retratação** (art. 25): possível **até o oferecimento da denúncia**. Depois, a representação é irretratável.",
+      "**Maria da Penha** (Lei 11.340/2006, art. 16): a renúncia à representação só é admitida **perante o juiz**, em **audiência** designada para esse fim, **antes do recebimento** da denúncia e ouvido o MP.",
+      "Menor de 18 anos ou incapaz: representa o representante legal; se colidirem interesses, curador especial (art. 33). Morto o ofendido, o direito passa ao **cônjuge, ascendente, descendente ou irmão** (CADI, art. 24, § 1º).",
+      "**Requisição do Ministro da Justiça**: ato político, **sem prazo decadencial** (pode ser feita até a extinção da punibilidade) e que **não vincula** o MP."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Denúncia e queixa"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Requisitos** (art. 41): exposição do fato criminoso com todas as circunstâncias, qualificação do acusado (ou esclarecimentos pelos quais se possa identificá-lo), classificação do crime e, quando necessário, o rol de testemunhas.",
+      "**Prazo da denúncia** (art. 46): **5 dias** se o réu estiver **preso** e **15 dias** se **solto**, contados do recebimento do IP pelo MP. Se o MP dispensar o inquérito, o prazo conta da data em que receber as peças de informação.",
+      "**Queixa**: exige **procuração com poderes especiais**, com menção ao fato criminoso (art. 44). O prazo é o **decadencial** de 6 meses (ou 12).",
+      "**Aditamento da queixa** pelo MP: em 3 dias (art. 46, § 2º).",
+      "**Rejeição** (art. 395): inépcia manifesta, falta de **pressuposto processual** ou de **condição da ação**, ou falta de **justa causa**.",
+      "**Condições da ação**: legitimidade, interesse e possibilidade jurídica (doutrina tradicional) e **justa causa** (lastro probatório mínimo)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Extinção da punibilidade na ação privada"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Instituto",
+      "Quando",
+      "Características"
+     ],
+     "widths": [
+      0.18,
+      0.22,
+      0.6
+     ],
+     "rows": [
+      [
+       "**Decadência**",
+       "Antes da queixa",
+       "Perda do direito pelo decurso do prazo (6 meses; 12 na violência doméstica contra a mulher)"
+      ],
+      [
+       "**Renúncia**",
+       "**Antes** da queixa",
+       "**Unilateral** (não precisa de aceitação); expressa ou **tácita** (ato incompatível, como convidar o autor para ser padrinho); a renúncia em favor de um **aproveita a todos** (art. 49). Receber indenização do dano **não** implica renúncia, salvo nos Juizados (Lei 9.099/1995, art. 74, parágrafo único)"
+      ],
+      [
+       "**Perdão**",
+       "**Depois** de iniciada a ação, até o trânsito",
+       "**Bilateral**: precisa ser **aceito** (silêncio em 3 dias = aceitação); concedido a um, aproveita a todos, mas **não produz efeito** em relação a quem o **recusar** (art. 51)"
+      ],
+      [
+       "**Perempção**",
+       "Durante a ação",
+       "Sanção à **negligência** do querelante (art. 60): deixar de dar andamento por **30 dias** seguidos; não habilitação dos sucessores em **60 dias** após a morte; não comparecer a ato a que deva estar presente; não pedir a **condenação** nas alegações finais; extinção da pessoa jurídica sem sucessor"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha",
+     "text": "Renúncia e perdão só existem na ação **privada** (exclusiva ou personalíssima). Na **subsidiária**, se o querelante for negligente, o **MP retoma** a ação como parte principal (art. 29): não há perempção nem perdão que extingam a punibilidade."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Espécie de ação de cada crime e a regra do silêncio da lei (incondicionada).",
+      "Prazos: denúncia 5 e 15; decadência 6 ou 12 meses; perempção 30 e 60 dias.",
+      "Retratação até o oferecimento; na Maria da Penha, só em audiência perante o juiz.",
+      "Renúncia unilateral e anterior; perdão bilateral e posterior.",
+      "Subsidiária só com inércia do MP."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Quando a lei não dispõe sobre a espécie de ação penal, esta será pública incondicionada.",
+    "comment": "**Certo.** CP, art. 100.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O prazo para oferecimento da denúncia contra réu preso é de 15 dias.",
+    "comment": "**Errado.** 5 dias preso; 15 solto (art. 46).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A representação é retratável até o oferecimento da denúncia.",
+    "comment": "**Certo.** Art. 25.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A representação exige forma solene, devendo ser lavrada em termo próprio perante o juiz.",
+    "comment": "**Errado.** Dispensa formalidade.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Nos crimes de violência doméstica e familiar contra a mulher, o prazo decadencial para a representação passou a ser de 12 meses.",
+    "comment": "**Certo.** Lei 15.438/2026.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Na Lei Maria da Penha, a retratação da representação pode ser feita na delegacia, até o oferecimento da denúncia.",
+    "comment": "**Errado.** Só perante o juiz, em audiência, antes do recebimento (art. 16).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A lesão corporal resultante de violência doméstica contra a mulher é processada mediante ação penal pública incondicionada.",
+    "comment": "**Certo.** Súmula 542 do STJ.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O Ministério Público pode desistir da ação penal pública já proposta, se entender que não há provas suficientes.",
+    "comment": "**Errado.** Indisponibilidade (art. 42).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A ação penal privada subsidiária da pública somente é cabível quando há inércia do Ministério Público.",
+    "comment": "**Certo.** Art. 29.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O pedido de arquivamento formulado pelo MP autoriza o ofendido a propor ação penal privada subsidiária.",
+    "comment": "**Errado.** Não há inércia.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A renúncia ao direito de queixa em relação a um dos autores do crime a todos se estenderá.",
+    "comment": "**Certo.** Art. 49.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "O perdão do ofendido independe de aceitação do querelado para extinguir a punibilidade.",
+    "comment": "**Errado.** É bilateral.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Dá-se a perempção quando o querelante deixa de promover o andamento do processo durante 30 dias seguidos.",
+    "comment": "**Certo.** Art. 60, I.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "A requisição do Ministro da Justiça está sujeita ao prazo decadencial de 6 meses e vincula o Ministério Público.",
+    "comment": "**Errado.** Sem prazo; não vincula.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Nos crimes contra a honra de servidor público em razão de suas funções, é concorrente a legitimidade do ofendido e do MP, mediante representação.",
+    "comment": "**Certo.** Súmula 714 do STF.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "A ação penal privada é regida pelo princípio da divisibilidade, podendo o querelante escolher contra qual dos autores oferecer queixa.",
+    "comment": "**Errado.** Indivisibilidade (art. 48).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "A denúncia será rejeitada quando faltar justa causa para o exercício da ação penal.",
+    "comment": "**Certo.** Art. 395, III.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "Os crimes contra a dignidade sexual de vítima maior e capaz são de ação penal pública condicionada à representação.",
+    "comment": "**Errado.** Incondicionada desde a Lei 13.718/2018.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Morto o ofendido, o direito de representação passa ao cônjuge, ascendente, descendente ou irmão.",
+    "comment": "**Certo.** Art. 24, § 1º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Na ação privada subsidiária da pública, a negligência do querelante gera perempção e extinção da punibilidade.",
+    "comment": "**Errado.** O MP retoma a ação como parte principal.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CPP, arts. 24 a 62, 395 e 576 (com a Lei 15.438/2026); CP, arts. 100 a 106; Lei 9.099/1995, arts. 74 e 88; Lei 11.340/2006, art. 16; Lei 13.718/2018; Súmulas 714 do STF e 542 do STJ.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}
