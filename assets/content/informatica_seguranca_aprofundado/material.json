@@ -1,0 +1,358 @@
+{
+ "id": "info-seguranca-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-11"
+ ],
+ "kind": "aprofundado",
+ "title": "Segurança da informação: princípios e conceitos",
+ "subtitle": "Informática · Segurança da informação",
+ "minutes": 100,
+ "pdf": "informatica_seguranca_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra a **correspondência** entre o fato e o princípio violado: o vazamento viola a **confidencialidade**; a alteração de um laudo, a **integridade**; a queda do sistema, a **disponibilidade**. E pergunta que mecanismo garante qual princípio (a assinatura digital garante autenticidade, integridade e não repúdio, **mas não** sigilo)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Princípios"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Princípio",
+      "Garante que",
+      "Ameaçado por"
+     ],
+     "widths": [
+      0.2,
+      0.45,
+      0.35
+     ],
+     "rows": [
+      [
+       "**Confidencialidade** (sigilo)",
+       "Só pessoas **autorizadas** acessam a informação",
+       "Vazamento, espionagem, spyware, acesso indevido"
+      ],
+      [
+       "**Integridade**",
+       "A informação **não é alterada** indevidamente (de forma não autorizada ou acidental)",
+       "Adulteração, vírus que corrompe arquivos"
+      ],
+      [
+       "**Disponibilidade**",
+       "A informação e os sistemas estão **acessíveis** quando necessários",
+       "Ataque de negação de serviço (DoS), ransomware, falta de energia"
+      ],
+      [
+       "**Autenticidade**",
+       "A **origem** e a identidade do autor são verdadeiras",
+       "Falsificação de remetente (spoofing)"
+      ],
+      [
+       "**Não repúdio** (irretratabilidade)",
+       "O autor **não pode negar** a autoria de uma ação ou documento",
+       "Ausência de assinatura e de registros"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Os três primeiros formam a **tríade CID** (em inglês, CIA). Autenticidade e não repúdio completam o grupo mais cobrado. Alguns autores somam **legalidade** (conformidade com a lei), **auditabilidade** e **privacidade**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Ponto-chave",
+     "text": "Mecanismo x princípio: **criptografia** → confidencialidade; **hash** → integridade; **backup** e **redundância** → disponibilidade; **assinatura digital** → autenticidade, integridade e não repúdio; **certificado digital** → autenticidade da chave pública."
+    },
+    {
+     "t": "h2",
+     "text": "2. Risco e seus elementos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Termo",
+      "Significado"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "**Ativo**",
+       "Tudo o que tem valor para a organização: informação, sistemas, equipamentos, pessoas, imagem"
+      ],
+      [
+       "**Vulnerabilidade**",
+       "**Fraqueza** de um ativo que pode ser explorada (software desatualizado, senha fraca, porta destrancada)"
+      ],
+      [
+       "**Ameaça**",
+       "Causa potencial de um incidente (hacker, malware, incêndio, funcionário mal-intencionado)"
+      ],
+      [
+       "**Risco**",
+       "Combinação da **probabilidade** de a ameaça explorar a vulnerabilidade com o **impacto** resultante"
+      ],
+      [
+       "**Incidente**",
+       "Evento indesejado que compromete (ou pode comprometer) a segurança"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Tratamento do risco: **mitigar** (reduzir, com controles), **transferir** (seguro, terceirização), **evitar** (eliminar a atividade) ou **aceitar** (conscientemente). O risco **nunca é zero**: sempre há risco residual."
+    },
+    {
+     "t": "h2",
+     "text": "3. Controles"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Por **natureza**: **físicos** (catracas, cadeados, câmeras, salas-cofre, nobreak), **lógicos** ou técnicos (senhas, firewall, criptografia, antivírus) e **administrativos** (políticas, treinamentos, termos de responsabilidade).",
+      "Por **função**: **preventivos** (impedem: firewall, senha), **detectivos** (identificam: IDS, logs, câmeras) e **corretivos** (restauram: backup, antivírus que remove a praga).",
+      "**Segurança física** importa tanto quanto a lógica: de nada adianta senha forte se o servidor fica em sala aberta.",
+      "**Engenharia social**: explora a **confiança** e o descuido das pessoas (falso técnico ao telefone, phishing). O fator humano é o elo mais fraco; a defesa principal é **conscientização**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Autenticação e controle de acesso"
+    },
+    {
+     "t": "p",
+     "text": "**Identificação** é dizer quem é (login); **autenticação** é provar (senha); **autorização** é definir o que pode fazer (permissões); **auditoria** (accountability) é registrar o que fez."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Fator de autenticação",
+      "Exemplos"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Algo que você sabe**",
+       "Senha, PIN, resposta secreta"
+      ],
+      [
+       "**Algo que você tem**",
+       "Token, celular com código, cartão inteligente, chave de segurança"
+      ],
+      [
+       "**Algo que você é**",
+       "Biometria: digital, face, íris, voz"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Autenticação multifator** (MFA): combina **fatores de tipos diferentes**. Senha + PIN são dois itens do mesmo fator: **não** é MFA. Senha + código no celular é **dois fatores** (2FA).",
+      "**Senha forte**: longa, com letras, números e símbolos, sem dados pessoais; diferente para cada serviço; uso de **gerenciador de senhas**.",
+      "**Princípio do menor privilégio**: cada usuário recebe só as permissões **estritamente necessárias**. **Necessidade de conhecer** (need to know): acesso só ao que a função exige.",
+      "**Segregação de funções**: quem executa não aprova (reduz fraudes).",
+      "Modelos: **DAC** (discricionário: o dono do recurso decide), **MAC** (obrigatório: rótulos de classificação definidos pela organização) e **RBAC** (baseado em **papéis** ou funções)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Gestão da segurança"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Política de Segurança da Informação** (PSI): documento aprovado pela alta direção com diretrizes, responsabilidades e sanções; deve ser **divulgada** a todos e **revisada** periodicamente.",
+      "**ISO/IEC 27001**: requisitos do **sistema de gestão** da segurança da informação (SGSI), com ciclo **PDCA**; é **certificável**. **ISO/IEC 27002**: código de **boas práticas** e controles.",
+      "**Plano de continuidade de negócios** e **plano de recuperação de desastres**: mantêm e restabelecem as atividades críticas.",
+      "**Classificação da informação** (Lei 12.527/2011, LAI): informações sigilosas podem ser **ultrassecretas** (até **25 anos**), **secretas** (até **15 anos**) ou **reservadas** (até **5 anos**). A regra é a publicidade; o sigilo é exceção.",
+      "**LGPD** (Lei 13.709/2018): exige medidas de segurança para proteger dados pessoais contra acessos não autorizados e incidentes."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Qual princípio foi violado em uma situação concreta.",
+      "Qual mecanismo garante qual princípio.",
+      "Ameaça x vulnerabilidade x risco.",
+      "MFA exige fatores de tipos diferentes; menor privilégio.",
+      "Prazos de sigilo da LAI (25, 15 e 5 anos)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O vazamento de dados sigilosos de investigação para pessoas não autorizadas viola a confidencialidade.",
+    "comment": "**Certo.** Sigilo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A indisponibilidade de um sistema causada por ataque de negação de serviço viola a integridade.",
+    "comment": "**Errado.** Viola a disponibilidade.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A alteração não autorizada do conteúdo de um documento oficial compromete sua integridade.",
+    "comment": "**Certo.** Adulteração.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A assinatura digital, por si só, garante a confidencialidade do documento assinado.",
+    "comment": "**Errado.** Garante autenticidade, integridade e não repúdio.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O não repúdio impede que o autor de uma mensagem negue tê-la enviado.",
+    "comment": "**Certo.** Irretratabilidade.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Vulnerabilidade é a causa potencial de um incidente, como a ação de um hacker.",
+    "comment": "**Errado.** Isso é ameaça; vulnerabilidade é a fraqueza.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O risco considera a probabilidade de uma ameaça explorar uma vulnerabilidade e o impacto decorrente.",
+    "comment": "**Certo.** Probabilidade e impacto.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A combinação de senha e PIN caracteriza autenticação multifator.",
+    "comment": "**Errado.** Ambos são algo que se sabe: mesmo fator.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A combinação de senha e impressão digital constitui autenticação de dois fatores.",
+    "comment": "**Certo.** Sabe + é.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O princípio do menor privilégio recomenda conceder aos usuários o máximo de permissões, para evitar interrupções no trabalho.",
+    "comment": "**Errado.** Só as estritamente necessárias.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Câmeras de vigilância e logs de acesso são exemplos de controles detectivos.",
+    "comment": "**Certo.** Identificam eventos.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A engenharia social explora, sobretudo, falhas técnicas em softwares desatualizados.",
+    "comment": "**Errado.** Explora a confiança das pessoas.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "A política de segurança da informação deve ser aprovada pela alta direção e divulgada aos usuários.",
+    "comment": "**Certo.** Diretriz institucional.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "A norma ISO/IEC 27002 estabelece os requisitos certificáveis do sistema de gestão de segurança da informação.",
+    "comment": "**Errado.** Requisitos certificáveis: 27001; a 27002 traz boas práticas.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Pela Lei de Acesso à Informação, a informação classificada como reservada tem prazo máximo de sigilo de cinco anos.",
+    "comment": "**Certo.** 25, 15 e 5.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Com a adoção de controles adequados, é possível eliminar totalmente o risco.",
+    "comment": "**Errado.** Sempre há risco residual.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "O backup contribui para a disponibilidade da informação.",
+    "comment": "**Certo.** Permite recuperar.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "No modelo de controle de acesso discricionário, o acesso é definido exclusivamente por rótulos de classificação impostos pela organização.",
+    "comment": "**Errado.** Isso é o MAC; no DAC, o dono decide.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A autenticidade assegura que a informação provém da fonte anunciada.",
+    "comment": "**Certo.** Origem verdadeira.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Contratar um seguro contra incidentes cibernéticos é exemplo de aceitação do risco.",
+    "comment": "**Errado.** É transferência.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "ABNT NBR ISO/IEC 27001:2022 e 27002:2022; CERT.br, Cartilha de Segurança para Internet; Lei 12.527/2011, art. 24; Lei 13.709/2018, art. 46.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

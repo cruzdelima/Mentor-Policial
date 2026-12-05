@@ -55,6 +55,19 @@ MODULES = [
     'lp_que_se_aprof', 'lp_que_se_resumo',
     'lp_variacao_aprof', 'lp_variacao_resumo',
     'info_virus_aprof', 'info_virus_resumo',
+    'info_cripto_aprof', 'info_cripto_resumo',
+    'info_hardware_aprof', 'info_hardware_resumo',
+    'info_internet_aprof', 'info_internet_resumo',
+    'info_linux_aprof', 'info_linux_resumo',
+    'info_navegadores_aprof', 'info_navegadores_resumo',
+    'info_nuvem_aprof', 'info_nuvem_resumo',
+    'info_planilhas_aprof', 'info_planilhas_resumo',
+    'info_protecao_aprof', 'info_protecao_resumo',
+    'info_redes_aprof', 'info_redes_resumo',
+    'info_seguranca_aprof', 'info_seguranca_resumo',
+    'info_tcpip_aprof', 'info_tcpip_resumo',
+    'info_texto_aprof', 'info_texto_resumo',
+    'info_windows_aprof', 'info_windows_resumo',
     'cont_conceitos_aprof', 'cont_conceitos_resumo',
     'dc_principios_aprof', 'dc_principios_resumo',
     'dc_direitos_aprof', 'dc_direitos_resumo',
@@ -723,7 +736,7 @@ def check(C):
 
 
 if __name__ == '__main__':
-    index = {'version': '2026.12.7', 'materials': []}
+    index = {'version': '2026.12.8', 'materials': []}
     for name in MODULES:
         C = importlib.import_module(name)
         m = C.MATERIAL

@@ -1,0 +1,442 @@
+{
+ "id": "info-redes-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-08"
+ ],
+ "kind": "aprofundado",
+ "title": "Redes de computadores: conceitos, topologias e equipamentos",
+ "subtitle": "Informática · Redes e internet",
+ "minutes": 140,
+ "pdf": "informatica_redes_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra redes com profundidade em concursos policiais (a PF e a PRF têm histórico de itens técnicos). Foque em três comparações: **hub x switch x roteador**, **topologias** (o que acontece quando um cabo ou o nó central falha) e **meios** (par trançado x fibra; monomodo x multimodo)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceitos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Rede de computadores**: dois ou mais dispositivos interligados que trocam dados e compartilham recursos (arquivos, impressoras, internet).",
+      "**Cliente-servidor**: um servidor centraliza serviços e os clientes os solicitam (servidor web, de arquivos, de e-mail).",
+      "**Par a par** (peer-to-peer, P2P): todos os nós são, ao mesmo tempo, clientes e servidores (redes de compartilhamento de arquivos, BitTorrent).",
+      "**Comutação de pacotes** (internet): os dados são divididos em **pacotes**, que podem seguir **caminhos diferentes** e são remontados no destino. **Comutação de circuitos** (telefonia tradicional): um caminho **dedicado** é reservado durante toda a comunicação.",
+      "**Largura de banda**: capacidade de transmissão (bits por segundo). **Latência**: atraso para o dado chegar (o ping mede o tempo de ida e volta)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Modo",
+      "Sentido da comunicação",
+      "Exemplo"
+     ],
+     "widths": [
+      0.2,
+      0.45,
+      0.35
+     ],
+     "rows": [
+      [
+       "**Simplex**",
+       "Um só sentido",
+       "Rádio e TV abertos"
+      ],
+      [
+       "**Half-duplex**",
+       "Os dois sentidos, **um de cada vez**",
+       "Walkie-talkie, rádio da viatura"
+      ],
+      [
+       "**Full-duplex**",
+       "Os dois sentidos **ao mesmo tempo**",
+       "Telefone, switch moderno"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Classificação por abrangência"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Alcance",
+      "Exemplo"
+     ],
+     "widths": [
+      0.16,
+      0.44,
+      0.4
+     ],
+     "rows": [
+      [
+       "**PAN**",
+       "Pessoal: poucos metros",
+       "Fone Bluetooth ligado ao celular"
+      ],
+      [
+       "**LAN**",
+       "Local: sala, prédio, campus",
+       "Rede do posto da PRF; WLAN é a LAN sem fio"
+      ],
+      [
+       "**MAN**",
+       "Metropolitana: uma cidade",
+       "Rede que interliga órgãos de uma cidade"
+      ],
+      [
+       "**WAN**",
+       "Longa distância: países e continentes",
+       "A **internet** é a maior WAN"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Topologias"
+    },
+    {
+     "t": "p",
+     "text": "**Topologia física** é o desenho da ligação dos cabos; **lógica** é o caminho que os dados percorrem. Podem ser diferentes: uma rede com hub tem topologia física em **estrela** e lógica em **barramento**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Topologia",
+      "Como funciona",
+      "Vantagem e desvantagem"
+     ],
+     "widths": [
+      0.16,
+      0.42,
+      0.42
+     ],
+     "rows": [
+      [
+       "**Barramento**",
+       "Todos ligados a um **cabo único**; a transmissão chega a todos",
+       "Barata; uma falha no cabo principal derruba a rede; colisões"
+      ],
+      [
+       "**Anel**",
+       "Cada nó liga-se a dois vizinhos, formando um círculo; dados circulam em um sentido",
+       "Sem colisão; a falha de um nó pode parar o anel"
+      ],
+      [
+       "**Estrela**",
+       "Todos ligados a um **nó central** (switch)",
+       "Falha de um cabo afeta só aquele nó; a falha do **centro** derruba tudo. É a **mais usada** em LANs"
+      ],
+      [
+       "**Malha** (mesh)",
+       "Vários caminhos entre os nós; na malha completa, todos com todos",
+       "Alta **redundância** e tolerância a falhas; cara"
+      ],
+      [
+       "**Árvore** e **híbrida**",
+       "Estrelas interligadas hierarquicamente / combinação de topologias",
+       "Escaláveis; a internet é híbrida"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Meios de transmissão"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Meio",
+      "Características"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "**Par trançado**",
+       "Fios de cobre trançados para reduzir interferência; conector **RJ-45**; até **100 metros** por segmento; **UTP** (sem blindagem, o mais comum) e STP (blindado). Categorias 5e, 6 e 6A (até 10 Gbit/s)"
+      ],
+      [
+       "**Cabo coaxial**",
+       "Núcleo de cobre com malha; usado em TV a cabo e redes antigas"
+      ],
+      [
+       "**Fibra óptica**",
+       "Transmite **luz**; **imune a interferência eletromagnética**; longas distâncias e altíssimas taxas. **Monomodo**: um feixe, núcleo fino, **distâncias maiores** (laser). **Multimodo**: vários feixes, núcleo mais grosso, distâncias menores (LED)"
+      ],
+      [
+       "**Sem fio**",
+       "Ondas de rádio, micro-ondas, infravermelho, satélite"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Wi-Fi** (padrão **IEEE 802.11**): 802.11n (Wi-Fi 4), 802.11ac (Wi-Fi 5), 802.11ax (Wi-Fi 6 e 6E), 802.11be (Wi-Fi 7). Frequências de 2,4 GHz (maior alcance, mais interferência), 5 GHz e 6 GHz (mais velocidade, menor alcance).",
+      "**Segurança do Wi-Fi**: **WEP** (inseguro, obsoleto), WPA, **WPA2** (AES) e **WPA3** (o mais seguro). O **SSID** é o nome da rede.",
+      "**Bluetooth** (IEEE 802.15.1): curto alcance, redes pessoais (PAN).",
+      "**Ethernet** (IEEE 802.3): o padrão das redes locais cabeadas.",
+      "**NFC**: comunicação por aproximação, poucos centímetros (pagamentos por aproximação)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Equipamentos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Equipamento",
+      "Camada (OSI)",
+      "Função"
+     ],
+     "widths": [
+      0.2,
+      0.16,
+      0.64
+     ],
+     "rows": [
+      [
+       "**Repetidor**",
+       "1 (física)",
+       "Regenera o sinal para ampliar o alcance"
+      ],
+      [
+       "**Hub**",
+       "1 (física)",
+       "Concentrador: **repete** o que recebe **para todas as portas** (difusão); um único domínio de colisão; obsoleto"
+      ],
+      [
+       "**Ponte** (bridge)",
+       "2 (enlace)",
+       "Liga e segmenta redes locais, filtrando pelo endereço MAC"
+      ],
+      [
+       "**Switch**",
+       "2 (enlace)",
+       "Comutador: envia o quadro **só para a porta do destino**, com base no **endereço MAC** (tabela). Cada porta é um domínio de colisão; permite full-duplex"
+      ],
+      [
+       "**Roteador**",
+       "3 (rede)",
+       "**Interliga redes diferentes** e escolhe o melhor caminho com base no **endereço IP** (tabela de roteamento). Liga a LAN à internet"
+      ],
+      [
+       "**Modem**",
+       "1 (física)",
+       "Modula e demodula o sinal para o meio do provedor (linha telefônica, cabo, fibra: ONT)"
+      ],
+      [
+       "**Ponto de acesso** (AP)",
+       "2 (enlace)",
+       "Conecta dispositivos sem fio à rede cabeada"
+      ],
+      [
+       "**Gateway**",
+       "Várias",
+       "Porta de saída da rede; pode traduzir protocolos diferentes"
+      ],
+      [
+       "**Placa de rede** (NIC)",
+       "1 e 2",
+       "Interface do computador com a rede; tem **endereço MAC** gravado (48 bits, hexadecimal)"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "O “roteador Wi-Fi” doméstico é, na prática, vários equipamentos em um: roteador, switch de algumas portas, ponto de acesso e, às vezes, modem."
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha",
+     "text": "**Hub** envia para **todos**; **switch** envia para o **destino** (MAC); **roteador** liga **redes diferentes** (IP). Item que diz que o switch usa endereço IP para encaminhar os quadros em uma LAN, ou que o hub isola o tráfego entre as portas, está errado."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Comparação hub x switch x roteador e a camada de cada um.",
+      "Efeito de falhas em cada topologia.",
+      "Fibra: imune a interferência; monomodo alcança distâncias maiores.",
+      "LAN, MAN, WAN e PAN; a internet como WAN.",
+      "Simplex, half-duplex e full-duplex; comutação de pacotes."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O switch encaminha os quadros apenas para a porta em que está conectado o destinatário, com base no endereço MAC.",
+    "comment": "**Certo.** Camada 2.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O hub analisa o endereço de destino e envia os dados apenas ao computador destinatário.",
+    "comment": "**Errado.** O hub repete para todas as portas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O roteador interliga redes distintas e decide o caminho dos pacotes com base no endereço IP.",
+    "comment": "**Certo.** Camada 3.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Na topologia em estrela, a falha do equipamento central não afeta a comunicação entre os demais nós.",
+    "comment": "**Errado.** Derruba toda a rede.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A fibra óptica é imune a interferências eletromagnéticas.",
+    "comment": "**Certo.** Transmite luz.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A fibra multimodo alcança distâncias maiores que a monomodo.",
+    "comment": "**Errado.** A monomodo alcança mais.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O cabo de par trançado utiliza, em regra, conectores RJ-45 e tem limite de cerca de 100 metros por segmento.",
+    "comment": "**Certo.** Padrão Ethernet.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A comunicação half-duplex permite transmissão simultânea nos dois sentidos.",
+    "comment": "**Errado.** Um sentido de cada vez; simultânea é full-duplex.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A internet pode ser classificada como uma rede de longa distância (WAN).",
+    "comment": "**Certo.** A maior delas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O protocolo WEP é o padrão mais seguro para a proteção de redes Wi-Fi atualmente.",
+    "comment": "**Errado.** É obsoleto; o mais seguro é o WPA3.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Na topologia em malha, a existência de múltiplos caminhos entre os nós aumenta a tolerância a falhas.",
+    "comment": "**Certo.** Redundância.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Uma rede que interliga os computadores de um único prédio é classificada como MAN.",
+    "comment": "**Errado.** É LAN.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Na comutação de pacotes, os pacotes de uma mesma mensagem podem seguir rotas diferentes até o destino.",
+    "comment": "**Certo.** Remontados no destino.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "O Bluetooth é tecnologia típica de redes metropolitanas.",
+    "comment": "**Errado.** É típico de PAN.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "O endereço MAC é um identificador da interface de rede, com 48 bits, normalmente representado em hexadecimal.",
+    "comment": "**Certo.** Gravado na placa.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Na arquitetura par a par, apenas um computador central pode atuar como servidor.",
+    "comment": "**Errado.** Todos atuam como clientes e servidores.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Uma rede montada com hub pode ter topologia física em estrela e topologia lógica em barramento.",
+    "comment": "**Certo.** Física e lógica diferem.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "O padrão IEEE 802.3 refere-se às redes locais sem fio.",
+    "comment": "**Errado.** 802.3 é Ethernet (cabo); sem fio é 802.11.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "O ponto de acesso sem fio conecta dispositivos Wi-Fi a uma rede cabeada.",
+    "comment": "**Certo.** Access point.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Na topologia em barramento, a falha no cabo principal não interrompe a comunicação, pois cada nó tem cabo próprio até o centro.",
+    "comment": "**Errado.** Esse é o desenho da estrela; no barramento, a falha no cabo único derruba a rede.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Tanenbaum e Wetherall, Redes de computadores; Kurose e Ross, Redes de computadores e a internet; IEEE 802.3, 802.11 e 802.15.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

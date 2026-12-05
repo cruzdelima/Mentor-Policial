@@ -1,0 +1,470 @@
+{
+ "id": "info-linux-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-03"
+ ],
+ "kind": "aprofundado",
+ "title": "Linux: conceitos e comandos básicos",
+ "subtitle": "Informática · Sistemas operacionais",
+ "minutes": 120,
+ "pdf": "informatica_linux_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca gosta de Linux: cobra **o que cada comando faz**, **permissões** (rwx e a forma numérica) e a **estrutura de diretórios**. Os itens costumam trazer um comando com opções (ls -la, rm -r, chmod 755) e perguntar o resultado. Decore os comandos em pares (cp x mv, rm x rmdir, cat x less) e treine a conta das permissões."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceitos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Linux** é, a rigor, o **kernel** (núcleo), criado por **Linus Torvalds** em 1991. Somado às ferramentas do projeto **GNU**, forma o sistema **GNU/Linux**. É **software livre**, sob a licença **GPL**.",
+      "**Distribuição** (distro): kernel + programas + instalador + gerenciador de pacotes: Ubuntu, Debian, Fedora, Linux Mint, Red Hat, openSUSE, Arch. O **Android** também usa o kernel Linux.",
+      "**Shell**: interpretador de comandos (o mais comum é o **bash**). O **terminal** é o programa que dá acesso ao shell.",
+      "É **multiusuário** e **multitarefa**. Interfaces gráficas (ambientes de desktop): GNOME, KDE Plasma, XFCE, Cinnamon.",
+      "**Diferencia maiúsculas de minúsculas** (case sensitive): Arquivo.txt e arquivo.txt são arquivos diferentes.",
+      "Arquivos que começam com **ponto** (.bashrc) são **ocultos**. A extensão é opcional e não define o tipo para o sistema."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Estrutura de diretórios"
+    },
+    {
+     "t": "p",
+     "text": "Tudo parte de uma única raiz, a **/** (barra **normal**). Não há letras de unidade: discos e pen drives são **montados** em pastas da árvore."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Diretório",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.18,
+      0.82
+     ],
+     "rows": [
+      [
+       "**/**",
+       "Raiz de todo o sistema"
+      ],
+      [
+       "**/bin** e **/sbin**",
+       "Comandos essenciais (sbin: de administração)"
+      ],
+      [
+       "**/boot**",
+       "Arquivos de inicialização e o kernel"
+      ],
+      [
+       "**/dev**",
+       "Arquivos de **dispositivos** (discos: /dev/sda)"
+      ],
+      [
+       "**/etc**",
+       "Arquivos de **configuração** do sistema"
+      ],
+      [
+       "**/home**",
+       "Pastas pessoais dos usuários (/home/ana)"
+      ],
+      [
+       "**/root**",
+       "Pasta pessoal do **superusuário**"
+      ],
+      [
+       "**/tmp**",
+       "Arquivos **temporários**"
+      ],
+      [
+       "**/var**",
+       "Dados variáveis: **logs** (/var/log), filas, cache"
+      ],
+      [
+       "**/usr**",
+       "Programas e bibliotecas instalados para os usuários"
+      ],
+      [
+       "**/mnt** e **/media**",
+       "Pontos de montagem (mídias removíveis em /media)"
+      ],
+      [
+       "**/proc**",
+       "Sistema de arquivos virtual com informações do kernel e dos processos"
+      ],
+      [
+       "**/lib**",
+       "Bibliotecas compartilhadas"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**~** (til): pasta pessoal do usuário. **.** (ponto): diretório atual. **..** (dois pontos): diretório pai.",
+      "Caminho **absoluto** começa com / (/home/ana/docs); **relativo** parte do diretório atual (docs/relatorio.txt)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Usuários e permissões"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**root** é o **superusuário** (administrador), com poderes totais. Prompt do root termina em **#**; do usuário comum, em **$**.",
+      "**sudo** executa um comando com privilégios de outro usuário (em regra, root). **su** troca de usuário.",
+      "Cada arquivo tem **dono** (u), **grupo** (g) e **outros** (o). Para cada um: **r** (read, leitura), **w** (write, escrita) e **x** (execute; em diretório, permite entrar)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Permissão",
+      "Valor"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "r (leitura)",
+       "**4**"
+      ],
+      [
+       "w (escrita)",
+       "**2**"
+      ],
+      [
+       "x (execução)",
+       "**1**"
+      ],
+      [
+       "Exemplo **755**",
+       "rwx (7) para o dono; r-x (5) para grupo e outros"
+      ],
+      [
+       "Exemplo **644**",
+       "rw- (6) para o dono; r-- (4) para grupo e outros"
+      ],
+      [
+       "Exemplo **700**",
+       "Tudo para o dono; nada para os demais"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "No ls -l, a linha **-rwxr-xr--** se lê assim: o primeiro caractere é o tipo (**-** arquivo comum, **d** diretório, **l** link); depois, três trincas: dono rwx, grupo r-x, outros r--. Isso equivale a **754**."
+    },
+    {
+     "t": "h2",
+     "text": "4. Comandos essenciais"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Comando",
+      "Função"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "**pwd**",
+       "Mostra o diretório atual"
+      ],
+      [
+       "**ls**",
+       "Lista o conteúdo; **-l** formato longo; **-a** inclui ocultos; **-h** tamanhos legíveis"
+      ],
+      [
+       "**cd**",
+       "Muda de diretório (cd .. sobe; cd ~ ou cd vai para a pasta pessoal)"
+      ],
+      [
+       "**mkdir** / **rmdir**",
+       "Cria diretório / remove diretório **vazio**"
+      ],
+      [
+       "**cp**",
+       "**Copia** (-r para diretórios)"
+      ],
+      [
+       "**mv**",
+       "**Move ou renomeia**"
+      ],
+      [
+       "**rm**",
+       "Remove arquivos (**-r** recursivo, apaga diretórios com conteúdo; **-f** força). **Não há Lixeira**"
+      ],
+      [
+       "**touch**",
+       "Cria arquivo vazio ou atualiza a data"
+      ],
+      [
+       "**cat**",
+       "Exibe ou concatena o conteúdo de arquivos"
+      ],
+      [
+       "**less** / **more**",
+       "Exibe o conteúdo página a página"
+      ],
+      [
+       "**head** / **tail**",
+       "Primeiras / últimas linhas (10 por padrão; tail -f acompanha logs)"
+      ],
+      [
+       "**grep**",
+       "Procura **texto** dentro de arquivos"
+      ],
+      [
+       "**find**",
+       "Procura **arquivos** pelo nome, tipo ou data"
+      ],
+      [
+       "**chmod**",
+       "Altera **permissões**"
+      ],
+      [
+       "**chown**",
+       "Altera o **dono** (e o grupo)"
+      ],
+      [
+       "**ps** / **top**",
+       "Lista processos / monitora em tempo real"
+      ],
+      [
+       "**kill**",
+       "Envia sinal a um processo (kill -9: encerra à força)"
+      ],
+      [
+       "**df** / **du**",
+       "Espaço livre nas partições / espaço usado por arquivos e pastas"
+      ],
+      [
+       "**tar**, **gzip**, **zip**",
+       "Empacotar e compactar"
+      ],
+      [
+       "**man**",
+       "Manual do comando"
+      ],
+      [
+       "**apt** / **dnf**",
+       "Gerenciadores de pacotes (Debian e Ubuntu / Fedora e Red Hat)"
+      ],
+      [
+       "**ping**, **ifconfig** / **ip**",
+       "Testar conectividade / configurar interfaces de rede"
+      ],
+      [
+       "**passwd**",
+       "Altera a senha"
+      ],
+      [
+       "**history**",
+       "Histórico de comandos"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Redirecionamento**: **>** grava a saída em arquivo (sobrescreve); **>>** acrescenta ao final; **<** usa arquivo como entrada.",
+      "**Pipe** ( | ): envia a saída de um comando para a entrada de outro: ls -l | grep pdf.",
+      "**Curingas**: * (qualquer sequência), ? (um caractere): rm *.tmp.",
+      "**Tab** completa nomes; as setas percorrem o histórico."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha",
+     "text": "**rm** apaga sem Lixeira; **rmdir** só remove diretório **vazio**; **mv** também serve para **renomear**; **grep** busca **conteúdo**, e **find**, **arquivos**."
+    },
+    {
+     "t": "h2",
+     "text": "5. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Função de cada comando e suas opções mais comuns.",
+      "Conta de permissões (755, 644) e leitura do ls -l.",
+      "Árvore de diretórios: /etc configuração, /home usuários, /var/log registros, /dev dispositivos.",
+      "Case sensitive e arquivos ocultos com ponto.",
+      "Linux é livre e pode ser distribuído comercialmente."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No Linux, o diretório /etc armazena principalmente arquivos de configuração do sistema.",
+    "comment": "**Certo.** FHS.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O comando rmdir remove diretórios e todo o seu conteúdo.",
+    "comment": "**Errado.** Só remove diretório vazio; com conteúdo: rm -r.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O comando mv pode ser usado tanto para mover quanto para renomear arquivos.",
+    "comment": "**Certo.** mv antigo novo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O Linux não diferencia letras maiúsculas de minúsculas nos nomes de arquivos.",
+    "comment": "**Errado.** É case sensitive.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Arquivos cujo nome começa com ponto são ocultos e são listados com o comando ls -a.",
+    "comment": "**Certo.** Opção -a.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A permissão 644 concede ao dono do arquivo direito de execução.",
+    "comment": "**Errado.** 6 = rw-: sem execução.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O comando chmod 755 script.sh atribui ao dono leitura, escrita e execução, e aos demais leitura e execução.",
+    "comment": "**Certo.** 7 = rwx; 5 = r-x.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O comando grep é utilizado para localizar arquivos pelo nome na árvore de diretórios.",
+    "comment": "**Errado.** Isso é o find; grep busca conteúdo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O comando pwd exibe o caminho completo do diretório de trabalho atual.",
+    "comment": "**Certo.** print working directory.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "No terminal, o símbolo # no prompt indica, por convenção, sessão de usuário comum.",
+    "comment": "**Errado.** Indica root; o comum usa $.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "No Linux, os dispositivos de hardware são representados por arquivos no diretório /dev.",
+    "comment": "**Certo.** Tudo é arquivo.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Os arquivos apagados com o comando rm são enviados para a Lixeira e podem ser restaurados.",
+    "comment": "**Errado.** rm não usa Lixeira.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Em ls -l, a sequência drwxr-x--- indica um diretório em que outros usuários não têm permissão alguma.",
+    "comment": "**Certo.** d = diretório; última trinca ---.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "O operador > acrescenta a saída de um comando ao final de um arquivo existente, preservando seu conteúdo.",
+    "comment": "**Errado.** > sobrescreve; >> acrescenta.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "O comando cd .. leva ao diretório pai do diretório atual.",
+    "comment": "**Certo.** .. = pai.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "O Linux é software proprietário cuja distribuição comercial é vedada.",
+    "comment": "**Errado.** É livre (GPL); distribuições podem ser comerciais.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "O comando tail exibe, por padrão, as últimas dez linhas de um arquivo.",
+    "comment": "**Certo.** head: as primeiras.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "O diretório /home é a pasta pessoal do superusuário root.",
+    "comment": "**Errado.** A do root é /root; /home guarda as dos usuários comuns.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "O pipe permite encaminhar a saída de um comando para a entrada de outro.",
+    "comment": "**Certo.** Ex.: ls | grep txt.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "No Linux, as unidades de disco são identificadas por letras, como C: e D:.",
+    "comment": "**Errado.** São montadas na árvore a partir da raiz /.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Filesystem Hierarchy Standard 3.0 (Linux Foundation); páginas de manual (man) do GNU coreutils.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

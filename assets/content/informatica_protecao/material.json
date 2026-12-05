@@ -1,0 +1,246 @@
+{
+ "id": "info-protecao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-13"
+ ],
+ "kind": "resumo",
+ "title": "Firewall, antivírus, backup e mecanismos de segurança",
+ "subtitle": "Informática · Segurança da informação",
+ "minutes": 25,
+ "pdf": "informatica_protecao.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Limites do firewall**, **IDS x IPS**, **tipos de backup** e **antivírus**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Firewall**",
+       "Filtra tráfego por regras; não remove malware; não impede executar anexo"
+      ],
+      [
+       "**Tipos**",
+       "Pacotes (cabeçalho); stateful (estado); aplicação/proxy (conteúdo); NGFW; pessoal; WAF"
+      ],
+      [
+       "**DMZ**",
+       "Servidores públicos isolados da rede interna"
+      ],
+      [
+       "**IDS x IPS**",
+       "IDS detecta e alerta (passivo); IPS detecta e bloqueia (ativo)"
+      ],
+      [
+       "**Antimalware**",
+       "Assinatura (conhecidos, base atualizada); heurística (desconhecidos); comportamento; quarentena isola"
+      ],
+      [
+       "**Completo**",
+       "Tudo; desmarca"
+      ],
+      [
+       "**Incremental**",
+       "Desde o último backup; desmarca; restaura com completo + todos"
+      ],
+      [
+       "**Diferencial**",
+       "Desde o último completo; não desmarca; restaura com completo + último"
+      ],
+      [
+       "**Boas práticas**",
+       "3-2-1; cópia offline contra ransomware; testar restauração; RAID não é backup"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Firewall **não é** antivírus.",
+      "IDS **alerta**; IPS **bloqueia**.",
+      "DMZ: **servidores públicos**.",
+      "Incremental: **todos** na restauração.",
+      "Diferencial: **último** na restauração.",
+      "Diferencial **não desmarca**.",
+      "Assinatura: **base atualizada**.",
+      "Ransomware: **cópia offline**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PROTEÇÃO",
+  "rootSub": "Firewall, antivírus, backup",
+  "left": [
+   {
+    "label": "Firewall",
+    "items": [
+     "Regras",
+     "Stateful",
+     "Não é antivírus"
+    ]
+   },
+   {
+    "label": "Rede",
+    "items": [
+     "DMZ",
+     "Proxy",
+     "VPN"
+    ]
+   },
+   {
+    "label": "Intrusão",
+    "items": [
+     "IDS: alerta",
+     "IPS: bloqueia",
+     "Honeypot: isca"
+    ]
+   },
+   {
+    "label": "Antimalware",
+    "items": [
+     "Assinatura",
+     "Heurística",
+     "Quarentena"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Completo",
+    "items": [
+     "Copia tudo",
+     "Desmarca",
+     "Base da rotina"
+    ]
+   },
+   {
+    "label": "Incremental",
+    "items": [
+     "Desde o último",
+     "Desmarca",
+     "Restaura todos"
+    ]
+   },
+   {
+    "label": "Diferencial",
+    "items": [
+     "Desde o completo",
+     "Não desmarca",
+     "Restaura o último"
+    ]
+   },
+   {
+    "label": "Boas práticas",
+    "items": [
+     "Regra 3-2-1",
+     "Cópia offline",
+     "Testar restauração"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O IPS é capaz de bloquear automaticamente o tráfego identificado como malicioso.",
+    "comment": "**Certo.** Prevenção ativa."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O firewall dispensa o uso de antivírus, pois bloqueia qualquer código malicioso.",
+    "comment": "**Errado.** Funções diferentes."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O backup diferencial não desmarca o atributo de arquivamento.",
+    "comment": "**Certo.** Por isso acumula."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O backup incremental copia todos os arquivos, independentemente de alteração.",
+    "comment": "**Errado.** Só os alterados desde o último backup."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A detecção heurística pode identificar variantes de malware ainda não catalogadas.",
+    "comment": "**Certo.** Características típicas."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A DMZ é o segmento onde ficam os computadores dos usuários internos.",
+    "comment": "**Errado.** Ficam os servidores acessíveis de fora."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Com backups diferenciais, a restauração exige o último completo e o último diferencial.",
+    "comment": "**Certo.** Só dois conjuntos."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "RAID e backup são mecanismos equivalentes e intercambiáveis.",
+    "comment": "**Errado.** RAID não protege contra exclusão."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O firewall stateful acompanha o estado das conexões estabelecidas.",
+    "comment": "**Certo.** Inspeção de estado."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O IDS bloqueia as conexões maliciosas antes que alcancem a rede.",
+    "comment": "**Errado.** IDS alerta; quem bloqueia é o IPS."
+   }
+  ]
+ },
+ "sources": [
+  "CERT.br; NIST SP 800-41 e 800-94.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

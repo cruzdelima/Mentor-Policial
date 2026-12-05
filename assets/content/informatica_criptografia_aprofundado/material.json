@@ -1,0 +1,364 @@
+{
+ "id": "info-cripto-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-14"
+ ],
+ "kind": "aprofundado",
+ "title": "Criptografia, assinatura e certificado digital",
+ "subtitle": "Informática · Segurança da informação",
+ "minutes": 120,
+ "pdf": "informatica_criptografia_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "O núcleo do assunto é saber **qual chave** se usa em cada operação. Grave: para **sigilo**, cifra-se com a chave **pública do destinatário**; para **assinar**, usa-se a chave **privada do remetente**. Quase todo item difícil troca essas chaves."
+    },
+    {
+     "t": "h2",
+     "text": "1. Criptografia"
+    },
+    {
+     "t": "p",
+     "text": "**Criptografia** transforma o texto claro em texto **cifrado**, ininteligível para quem não tem a **chave**. A segurança está no **sigilo da chave**, não no do algoritmo (os algoritmos são públicos). **Criptoanálise** é a tentativa de quebrar a cifra; o **ataque de força bruta** testa todas as chaves possíveis, por isso chaves longas são mais seguras."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Simétrica (chave secreta)",
+      "Assimétrica (chave pública)"
+     ],
+     "widths": [
+      0.18,
+      0.41,
+      0.41
+     ],
+     "rows": [
+      [
+       "**Chaves**",
+       "**Uma** chave, a mesma para cifrar e decifrar, compartilhada",
+       "**Par** de chaves: **pública** (divulgada) e **privada** (só do titular)"
+      ],
+      [
+       "**Velocidade**",
+       "**Rápida**: ideal para grandes volumes",
+       "**Lenta**"
+      ],
+      [
+       "**Problema**",
+       "**Distribuir** a chave com segurança",
+       "Garantir que a chave pública é mesmo de quem diz ser (resolvido pelo certificado)"
+      ],
+      [
+       "**Algoritmos**",
+       "**AES** (padrão atual), DES (inseguro), 3DES, RC4 (inseguro), ChaCha20",
+       "**RSA**, **ECC** (curvas elípticas), Diffie-Hellman (troca de chaves), DSA"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "O que uma chave do par cifra, **só a outra** decifra. Na prática, usa-se **criptografia híbrida**: a assimétrica troca com segurança uma chave simétrica de sessão, e a simétrica cifra os dados. É assim que funciona o **TLS** do HTTPS."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sigilo com chaves assimétricas",
+     "text": "Ana quer mandar mensagem sigilosa a Beto: cifra com a chave **pública de Beto**; só a chave **privada de Beto** decifra. Ninguém mais lê, nem a própria Ana depois de cifrar."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Esteganografia** não é criptografia: **esconde** a existência da mensagem (dentro de uma imagem, por exemplo), em vez de torná-la ilegível.",
+      "**Criptografia de disco** (BitLocker, criptografia do celular) protege os dados em repouso; o **TLS**, os dados em trânsito."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Função hash"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Gera um **resumo** (digest) de **tamanho fixo** a partir de dados de qualquer tamanho.",
+      "É de **mão única**: não se recupera a mensagem a partir do hash. **Não é criptografia** (não há chave nem decifração).",
+      "Qualquer alteração mínima na mensagem gera um hash **completamente diferente** (efeito avalanche): por isso garante a **integridade**.",
+      "Algoritmos: **SHA-256** e a família SHA-2 e SHA-3 (seguros); **MD5** e **SHA-1** são considerados **inseguros** (já há colisões conhecidas).",
+      "Usos: conferir a integridade de arquivos baixados, guardar senhas (com “sal”), assinatura digital e **cadeia de custódia** de evidências digitais (o hash da imagem do disco apreendido comprova que nada foi alterado)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Assinatura digital"
+    },
+    {
+     "t": "p",
+     "text": "Como se assina: (1) calcula-se o **hash** do documento; (2) cifra-se o hash com a chave **privada do signatário**. Como se confere: o receptor decifra a assinatura com a chave **pública do signatário**, calcula de novo o hash do documento recebido e compara os dois. Se forem iguais, o documento é **íntegro** e veio de quem tem aquela chave privada."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Garante",
+      "Não garante"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "**Autenticidade** (autoria)",
+       "**Confidencialidade**: o documento assinado continua legível"
+      ],
+      [
+       "**Integridade**",
+       ""
+      ],
+      [
+       "**Não repúdio** (irretratabilidade)",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Para ter sigilo **e** assinatura, assina-se com a privada do remetente **e** cifra-se com a pública do destinatário."
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha",
+     "text": "“A assinatura digital é feita com a chave pública do remetente” — **errado** (é a privada). “O destinatário usa sua chave privada para verificar a assinatura” — **errado** (usa a pública do remetente). Assinatura digital **não** é a imagem da assinatura escaneada."
+    },
+    {
+     "t": "h2",
+     "text": "4. Certificado digital"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Certificado digital** é um documento eletrônico que **vincula uma chave pública a um titular** (pessoa física, jurídica ou servidor), assinado digitalmente por uma **Autoridade Certificadora** (AC), que atesta essa vinculação. É a “identidade digital”.",
+      "Contém: nome do titular, **chave pública** (nunca a privada), período de **validade**, número de série, dados e **assinatura da AC**. Padrão X.509.",
+      "**ICP-Brasil** (MP 2.200-2/2001): infraestrutura de chaves públicas brasileira. A **AC Raiz** é o **ITI** (Instituto Nacional de Tecnologia da Informação); abaixo, as ACs e as **Autoridades de Registro** (AR), que **identificam presencialmente ou por videoconferência** o titular.",
+      "Documentos assinados com certificado ICP-Brasil têm **presunção de veracidade** em relação aos signatários (art. 10, § 1º, da MP 2.200-2/2001).",
+      "**LCR** (lista de certificados revogados): certificados cancelados antes do vencimento (perda, comprometimento da chave privada).",
+      "Tipos: **A1**, gerado e guardado em **software** (no computador), com validade de até 1 ano; **A3**, guardado em **hardware** criptográfico (token USB ou cartão inteligente), de onde a chave privada não sai, com validade maior. Há também certificados em nuvem.",
+      "**Certificado SSL/TLS** de sites: comprova a identidade do servidor e viabiliza o HTTPS."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Assinaturas eletrônicas (Lei 14.063/2020)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Características",
+      "Exemplo"
+     ],
+     "widths": [
+      0.18,
+      0.5,
+      0.32
+     ],
+     "rows": [
+      [
+       "**Simples**",
+       "Identifica o signatário e associa dados a ele",
+       "Login e senha, confirmação por e-mail"
+      ],
+      [
+       "**Avançada**",
+       "Usa certificado **não** ICP-Brasil ou outro meio que garanta vínculo único e detecte alterações",
+       "Assinatura **gov.br** (contas prata e ouro)"
+      ],
+      [
+       "**Qualificada**",
+       "Usa **certificado ICP-Brasil**: o **maior nível** de confiabilidade",
+       "Token ou cartão A3, certificado A1"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Atos de maior relevância, como transferência de imóveis e os previstos em lei, exigem a **qualificada**. Assinatura digital é a técnica criptográfica; assinatura eletrônica é o gênero jurídico."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Qual chave cifra e qual decifra em cada situação.",
+      "Simétrica rápida, problema de distribuição; assimétrica lenta, par de chaves.",
+      "Hash: mão única, tamanho fixo, integridade; MD5 inseguro.",
+      "Assinatura digital: autenticidade, integridade, não repúdio, sem sigilo.",
+      "Certificado contém a chave pública; AC Raiz é o ITI; A1 software, A3 hardware."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na criptografia simétrica, a mesma chave é utilizada para cifrar e decifrar a mensagem.",
+    "comment": "**Certo.** Chave secreta compartilhada.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A criptografia assimétrica é mais rápida que a simétrica, razão pela qual é usada para cifrar grandes volumes de dados.",
+    "comment": "**Errado.** É mais lenta; grandes volumes usam a simétrica.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Para enviar uma mensagem sigilosa, o remetente deve cifrá-la com a chave pública do destinatário.",
+    "comment": "**Certo.** Só a privada do destinatário decifra.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Na assinatura digital, o remetente utiliza a chave pública do destinatário para assinar o documento.",
+    "comment": "**Errado.** Usa a própria chave privada.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Para verificar uma assinatura digital, utiliza-se a chave pública do signatário.",
+    "comment": "**Certo.** Disponível no certificado.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A assinatura digital garante a confidencialidade do documento assinado.",
+    "comment": "**Errado.** Não dá sigilo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A função hash gera um resumo de tamanho fixo, a partir do qual não é possível reconstituir a mensagem original.",
+    "comment": "**Certo.** Mão única.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O MD5 é atualmente recomendado como algoritmo de hash seguro.",
+    "comment": "**Errado.** Inseguro: colisões conhecidas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O certificado digital vincula uma chave pública a seu titular e é assinado por uma autoridade certificadora.",
+    "comment": "**Certo.** Identidade digital.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O certificado digital contém a chave privada do titular, para que terceiros possam verificar suas assinaturas.",
+    "comment": "**Errado.** Contém a pública.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Na ICP-Brasil, a função de autoridade certificadora raiz é exercida pelo ITI.",
+    "comment": "**Certo.** MP 2.200-2/2001.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "O certificado do tipo A3 é armazenado em arquivo no disco rígido do computador.",
+    "comment": "**Errado.** A3: token ou cartão; A1: software.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "A alteração de um único caractere de um arquivo produz um hash totalmente diferente.",
+    "comment": "**Certo.** Efeito avalanche.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "O AES é exemplo de algoritmo de criptografia assimétrica.",
+    "comment": "**Errado.** É simétrico; RSA é assimétrico.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "O protocolo TLS combina criptografia assimétrica, para estabelecer a chave de sessão, e simétrica, para cifrar os dados.",
+    "comment": "**Certo.** Híbrida.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "A esteganografia é espécie de criptografia simétrica.",
+    "comment": "**Errado.** Oculta a existência da mensagem; não é criptografia.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Pela Lei 14.063/2020, a assinatura eletrônica qualificada é a que utiliza certificado digital ICP-Brasil.",
+    "comment": "**Certo.** Maior confiabilidade.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "A assinatura pela plataforma gov.br é classificada como assinatura eletrônica qualificada.",
+    "comment": "**Errado.** É avançada.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A lista de certificados revogados relaciona certificados invalidados antes do fim do prazo de validade.",
+    "comment": "**Certo.** LCR.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Na criptografia assimétrica, o que é cifrado com a chave pública pode ser decifrado com a mesma chave pública.",
+    "comment": "**Errado.** Só com a privada do par.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "MP 2.200-2/2001 (ICP-Brasil), art. 10; Lei 14.063/2020, art. 4º; ITI, Glossário ICP-Brasil; Stallings, Criptografia e segurança de redes; NIST FIPS 180-4 (SHA) e 197 (AES).",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

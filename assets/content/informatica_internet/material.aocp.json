@@ -1,0 +1,306 @@
+{
+ "id": "info-internet-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-06"
+ ],
+ "kind": "resumo",
+ "title": "Internet, intranet e extranet",
+ "subtitle": "Informática · Redes e internet",
+ "minutes": 20,
+ "pdf": "informatica_internet.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Intranet x extranet**, **VPN**, **web x internet**, **DNS** e **URL**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Internet**",
+       "Rede mundial de redes; TCP/IP; origem na ARPANET (1969)"
+      ],
+      [
+       "**Web**",
+       "Serviço da internet (páginas e hiperlinks); HTTP, HTML; não é sinônimo de internet"
+      ],
+      [
+       "**HTTPS**",
+       "HTTP + TLS (cadeado); porta 443; HTTP: 80"
+      ],
+      [
+       "**DNS**",
+       "Traduz nomes em IP"
+      ],
+      [
+       "**IP**",
+       "IPv4: 32 bits; IPv6: 128 bits"
+      ],
+      [
+       "**URL**",
+       "protocolo://host.domínio:porta/caminho"
+      ],
+      [
+       "**Domínios .br**",
+       "gov.br, jus.br, leg.br, mil.br, edu.br; registro no Registro.br"
+      ],
+      [
+       "**Intranet**",
+       "Privada, mesmas tecnologias da internet; pode ser acessada de fora (VPN) e ligada à internet (firewall)"
+      ],
+      [
+       "**Extranet**",
+       "Parte da intranet para parceiros externos autorizados"
+      ],
+      [
+       "**VPN**",
+       "Túnel criptografado sobre rede pública"
+      ],
+      [
+       "**Deep x dark**",
+       "Deep: não indexada; dark: parte dela, via Tor"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Intranet: **mesmos protocolos**.",
+      "Intranet: acesso externo por **VPN**.",
+      "Extranet: **parceiros autorizados**.",
+      "Web ≠ **internet**.",
+      "DNS: **nome → IP**.",
+      "HTTPS: **443**, com TLS.",
+      "IPv4: **32 bits**.",
+      "Deep web: **não indexada**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INTERNET",
+  "rootSub": "Intranet e extranet",
+  "left": [
+   {
+    "label": "Internet",
+    "items": [
+     "Rede de redes",
+     "TCP/IP",
+     "ARPANET"
+    ]
+   },
+   {
+    "label": "Web",
+    "items": [
+     "HTTP e HTML",
+     "Hiperlinks",
+     "Navegador"
+    ]
+   },
+   {
+    "label": "Endereços",
+    "items": [
+     "IP: 32 ou 128",
+     "DNS: nome e IP",
+     "URL"
+    ]
+   },
+   {
+    "label": "Domínios",
+    "items": [
+     "gov.br",
+     "jus.br",
+     "Registro.br"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Intranet",
+    "items": [
+     "Privada",
+     "Mesmas tecnologias",
+     "Acesso por VPN"
+    ]
+   },
+   {
+    "label": "Extranet",
+    "items": [
+     "Parceiros",
+     "Autenticação",
+     "Não é pública"
+    ]
+   },
+   {
+    "label": "Segurança",
+    "items": [
+     "HTTPS: TLS",
+     "Firewall",
+     "VPN: túnel"
+    ]
+   },
+   {
+    "label": "Camadas da web",
+    "items": [
+     "Superfície",
+     "Deep: não indexada",
+     "Dark: Tor"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A intranet utiliza o conjunto de protocolos TCP/IP.",
+    "comment": "**Certo.** Mesmas tecnologias da internet.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A intranet é necessariamente desconectada da internet.",
+    "comment": "**Errado.** Pode estar conectada, com firewall.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O acesso remoto seguro à intranet pode ser feito por meio de VPN.",
+    "comment": "**Certo.** Túnel criptografado.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A extranet é a versão pública da intranet, acessível a qualquer pessoa.",
+    "comment": "**Errado.** Só parceiros autorizados.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O DNS é o serviço que converte nomes de domínio em endereços IP.",
+    "comment": "**Certo.** Resolução de nomes.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "A intranet",
+    "options": [
+     "utiliza as mesmas tecnologias da internet, mas é restrita aos usuários da organização.",
+     "é aberta ao público.",
+     "não usa navegador.",
+     "é necessariamente isolada da internet.",
+     "é sinônimo de extranet."
+    ],
+    "comment": "**Gabarito: A.** Privada, mesmas tecnologias.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "A web é",
+    "options": [
+     "sinônimo de internet.",
+     "um protocolo de e-mail.",
+     "uma rede privada.",
+     "um serviço da internet baseado em páginas e hiperlinks.",
+     "um navegador."
+    ],
+    "comment": "**Gabarito: D.** Web ≠ internet.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "B",
+    "text": "O protocolo HTTPS caracteriza-se por",
+    "options": [
+     "não usar criptografia.",
+     "usar criptografia TLS.",
+     "ser exclusivo de intranets.",
+     "enviar e-mails.",
+     "usar a porta 21."
+    ],
+    "comment": "**Gabarito: B.** HTTP + TLS.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "C",
+    "text": "O IPv6 utiliza endereços de",
+    "options": [
+     "32 bits.",
+     "64 bits.",
+     "128 bits.",
+     "48 bits.",
+     "16 bits."
+    ],
+    "comment": "**Gabarito: C.** Notação hexadecimal.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "E",
+    "text": "A extranet destina-se a",
+    "options": [
+     "qualquer internauta.",
+     "apenas ao administrador.",
+     "redes domésticas.",
+     "transmissão de TV.",
+     "parceiros externos autorizados."
+    ],
+    "comment": "**Gabarito: E.** Com autenticação.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CGI.br; Registro.br.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

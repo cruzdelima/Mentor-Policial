@@ -1,0 +1,246 @@
+{
+ "id": "info-redes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-08"
+ ],
+ "kind": "resumo",
+ "title": "Redes de computadores: conceitos, topologias e equipamentos",
+ "subtitle": "Informática · Redes e internet",
+ "minutes": 25,
+ "pdf": "informatica_redes.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Hub x switch x roteador**, **topologias**, **meios** e **abrangência**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Abrangência**",
+       "PAN (Bluetooth), LAN (prédio), MAN (cidade), WAN (países; internet)"
+      ],
+      [
+       "**Topologias**",
+       "Barramento: cabo único; anel: circular; estrela: nó central (mais usada); malha: redundância"
+      ],
+      [
+       "**Falhas**",
+       "Estrela: cabo afeta 1, centro afeta todos; barramento: cabo principal derruba"
+      ],
+      [
+       "**Par trançado**",
+       "RJ-45; 100 m; UTP sem blindagem"
+      ],
+      [
+       "**Fibra**",
+       "Luz; imune a interferência; monomodo: maior distância"
+      ],
+      [
+       "**Wi-Fi**",
+       "IEEE 802.11; WPA3 mais seguro; WEP inseguro"
+      ],
+      [
+       "**Equipamentos**",
+       "Hub: todas as portas (camada 1); switch: MAC (2); roteador: IP, redes diferentes (3)"
+      ],
+      [
+       "**Comunicação**",
+       "Simplex: um sentido; half: alternado; full: simultâneo"
+      ],
+      [
+       "**Comutação**",
+       "Pacotes: rotas variadas (internet); circuitos: caminho dedicado"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Hub: **todas as portas**.",
+      "Switch: **MAC**.",
+      "Roteador: **IP**, redes diferentes.",
+      "Estrela: centro cai, **tudo cai**.",
+      "Fibra: **imune** a interferência.",
+      "Monomodo: **mais longe**.",
+      "Half: **um de cada vez**.",
+      "Internet: **WAN**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "REDES",
+  "rootSub": "Conceitos e equipamentos",
+  "left": [
+   {
+    "label": "Abrangência",
+    "items": [
+     "PAN, LAN",
+     "MAN",
+     "WAN: internet"
+    ]
+   },
+   {
+    "label": "Topologias",
+    "items": [
+     "Barramento",
+     "Anel e estrela",
+     "Malha"
+    ]
+   },
+   {
+    "label": "Meios",
+    "items": [
+     "Par trançado",
+     "Coaxial",
+     "Fibra óptica"
+    ]
+   },
+   {
+    "label": "Sem fio",
+    "items": [
+     "Wi-Fi: 802.11",
+     "WPA3",
+     "Bluetooth"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Camada 1",
+    "items": [
+     "Hub",
+     "Repetidor",
+     "Modem"
+    ]
+   },
+   {
+    "label": "Camada 2",
+    "items": [
+     "Switch",
+     "Ponte",
+     "Ponto de acesso"
+    ]
+   },
+   {
+    "label": "Camada 3",
+    "items": [
+     "Roteador",
+     "Endereço IP",
+     "Redes diferentes"
+    ]
+   },
+   {
+    "label": "Comunicação",
+    "items": [
+     "Simplex",
+     "Half-duplex",
+     "Full-duplex"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O roteador é o equipamento adequado para interligar uma rede local à internet.",
+    "comment": "**Certo.** Liga redes diferentes."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O switch replica os dados recebidos em todas as suas portas.",
+    "comment": "**Errado.** Isso é o hub."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na topologia em estrela, a falha de um cabo afeta apenas o nó ligado a ele.",
+    "comment": "**Certo.** Os demais seguem."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A fibra óptica sofre forte interferência eletromagnética de motores e cabos elétricos.",
+    "comment": "**Errado.** É imune."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A rede Bluetooth entre um celular e um fone de ouvido é exemplo de PAN.",
+    "comment": "**Certo.** Rede pessoal."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O padrão WPA3 é menos seguro que o WEP.",
+    "comment": "**Errado.** WPA3 é o mais seguro; WEP é obsoleto."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A comunicação full-duplex permite transmitir e receber ao mesmo tempo.",
+    "comment": "**Certo.** Simultânea."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O hub opera na camada de rede do modelo OSI.",
+    "comment": "**Errado.** Opera na camada física."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A fibra monomodo é indicada para distâncias maiores que a multimodo.",
+    "comment": "**Certo.** Feixe único, laser."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A topologia em anel caracteriza-se por um nó central ao qual todos os demais se conectam.",
+    "comment": "**Errado.** Isso é a estrela."
+   }
+  ]
+ },
+ "sources": [
+  "Tanenbaum e Wetherall; Kurose e Ross; IEEE 802.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

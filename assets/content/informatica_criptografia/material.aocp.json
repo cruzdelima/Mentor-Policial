@@ -1,0 +1,302 @@
+{
+ "id": "info-cripto-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-14"
+ ],
+ "kind": "resumo",
+ "title": "Criptografia, assinatura e certificado digital",
+ "subtitle": "Informática · Segurança da informação",
+ "minutes": 25,
+ "pdf": "informatica_criptografia.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Qual chave** em cada operação, **hash**, **o que a assinatura garante** e **certificado**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Simétrica**",
+       "Uma chave; rápida; problema de distribuição; AES, 3DES"
+      ],
+      [
+       "**Assimétrica**",
+       "Par pública e privada; lenta; RSA, ECC"
+      ],
+      [
+       "**Sigilo**",
+       "Cifra com a pública do destinatário; decifra com a privada dele"
+      ],
+      [
+       "**Assinatura**",
+       "Hash cifrado com a privada do remetente; verifica com a pública dele"
+      ],
+      [
+       "**Garante**",
+       "Assinatura: autenticidade, integridade, não repúdio; não sigilo"
+      ],
+      [
+       "**Hash**",
+       "Tamanho fixo, mão única, integridade; SHA-256 seguro; MD5 e SHA-1 inseguros"
+      ],
+      [
+       "**Certificado**",
+       "Liga chave pública ao titular; assinado pela AC; X.509; LCR"
+      ],
+      [
+       "**ICP-Brasil**",
+       "AC Raiz: ITI; AR identifica; presunção de veracidade"
+      ],
+      [
+       "**A1 x A3**",
+       "A1: software, até 1 ano; A3: token ou cartão"
+      ],
+      [
+       "**Lei 14.063**",
+       "Simples; avançada (gov.br); qualificada (ICP-Brasil)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Sigilo: **pública do destinatário**.",
+      "Assinar: **privada do remetente**.",
+      "Verificar: **pública do remetente**.",
+      "Assinatura: **sem sigilo**.",
+      "Hash: **mão única**.",
+      "Certificado: **chave pública**.",
+      "AC Raiz: **ITI**.",
+      "gov.br: **avançada**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CRIPTOGRAFIA",
+  "rootSub": "Assinatura e certificado",
+  "left": [
+   {
+    "label": "Simétrica",
+    "items": [
+     "Uma chave",
+     "Rápida",
+     "AES"
+    ]
+   },
+   {
+    "label": "Assimétrica",
+    "items": [
+     "Par de chaves",
+     "Lenta",
+     "RSA"
+    ]
+   },
+   {
+    "label": "Sigilo",
+    "items": [
+     "Pública do destino",
+     "Privada decifra",
+     "TLS: híbrida"
+    ]
+   },
+   {
+    "label": "Hash",
+    "items": [
+     "Tamanho fixo",
+     "Mão única",
+     "SHA-256"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Assinatura",
+    "items": [
+     "Privada assina",
+     "Pública verifica",
+     "Sem sigilo"
+    ]
+   },
+   {
+    "label": "Certificado",
+    "items": [
+     "Chave pública",
+     "Assinado pela AC",
+     "LCR"
+    ]
+   },
+   {
+    "label": "ICP-Brasil",
+    "items": [
+     "AC Raiz: ITI",
+     "AR identifica",
+     "A1 e A3"
+    ]
+   },
+   {
+    "label": "Lei 14.063",
+    "items": [
+     "Simples",
+     "Avançada: gov.br",
+     "Qualificada"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A assinatura digital utiliza a chave privada do signatário.",
+    "comment": "**Certo.** Verificação com a pública.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O destinatário decifra uma mensagem sigilosa com a chave pública do remetente.",
+    "comment": "**Errado.** Com a própria chave privada.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O hash é utilizado para verificar a integridade de arquivos.",
+    "comment": "**Certo.** Resumo comparável.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A criptografia simétrica utiliza um par de chaves, uma pública e outra privada.",
+    "comment": "**Errado.** Isso é a assimétrica.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O certificado A1 é armazenado em software.",
+    "comment": "**Certo.** A3 em hardware.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "A verificação de uma assinatura digital utiliza",
+    "options": [
+     "a chave privada do verificador.",
+     "a chave pública do signatário.",
+     "a chave privada do signatário.",
+     "uma senha.",
+     "a chave simétrica."
+    ],
+    "comment": "**Gabarito: B.** Pública do signatário.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "A criptografia assimétrica, em comparação com a simétrica, é",
+    "options": [
+     "mais rápida.",
+     "baseada em chave única.",
+     "inadequada para assinatura.",
+     "sem chaves.",
+     "mais lenta."
+    ],
+    "comment": "**Gabarito: E.** Por isso se usa a híbrida.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "O hash é utilizado principalmente para garantir a",
+    "options": [
+     "integridade.",
+     "confidencialidade.",
+     "disponibilidade.",
+     "anonimização.",
+     "compressão."
+    ],
+    "comment": "**Gabarito: A.** Resumo comparável.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "C",
+    "text": "A entidade que identifica o titular antes da emissão do certificado na ICP-Brasil é a",
+    "options": [
+     "AC Raiz.",
+     "LCR.",
+     "Autoridade de Registro.",
+     "Receita Federal.",
+     "Polícia Federal."
+    ],
+    "comment": "**Gabarito: C.** AR identifica; AC emite e assina.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A assinatura feita pela plataforma gov.br é classificada como",
+    "options": [
+     "simples.",
+     "qualificada.",
+     "manuscrita.",
+     "avançada.",
+     "digitalizada."
+    ],
+    "comment": "**Gabarito: D.** Lei 14.063/2020.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "MP 2.200-2/2001; Lei 14.063/2020; ITI.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "id": "info-hardware-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-01"
+ ],
+ "kind": "resumo",
+ "title": "Hardware e software: conceitos básicos",
+ "subtitle": "Informática · Fundamentos",
+ "minutes": 25,
+ "pdf": "informatica_hardware.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Hierarquia de memória**, partes da **CPU**, **periféricos**, **medidas** e **licenças**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**CPU**",
+       "UC: busca e decodifica; ULA: contas e lógica; registradores: os mais rápidos"
+      ],
+      [
+       "**Memórias**",
+       "Registradores > cache > RAM > armazenamento (velocidade e custo); capacidade ao contrário"
+      ],
+      [
+       "**Voláteis**",
+       "Registradores, cache e RAM"
+      ],
+      [
+       "**Não voláteis**",
+       "ROM, HD, SSD, pen drive, mídias ópticas"
+      ],
+      [
+       "**Memória virtual**",
+       "Disco usado como extensão da RAM: mais lenta"
+      ],
+      [
+       "**Firmware**",
+       "BIOS ou UEFI: POST e carga do sistema"
+      ],
+      [
+       "**Periféricos**",
+       "Entrada: teclado, scanner; saída: monitor, impressora; mistos: touch, multifuncional, pen drive"
+      ],
+      [
+       "**Medidas**",
+       "1 byte = 8 bits; múltiplos de 1.024; velocidade em bits (Mbps)"
+      ],
+      [
+       "**Software**",
+       "Básico (SO, driver), aplicativo, utilitário (antivírus, compactador)"
+      ],
+      [
+       "**Licenças**",
+       "Livre: 4 liberdades e pode ser vendido; freeware: grátis e fechado; shareware: avaliação; GPL: copyleft"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Registradores: **os mais rápidos**.",
+      "RAM: **volátil**.",
+      "Virtual: **disco**, mais lenta.",
+      "UC **controla**; ULA **calcula**.",
+      "Byte = **8 bits**.",
+      "Mbps ÷ 8 = **MB/s**.",
+      "Livre **pode ser pago**.",
+      "Freeware: **código fechado**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "HARDWARE E SOFTWARE",
+  "rootSub": "Fundamentos",
+  "left": [
+   {
+    "label": "CPU",
+    "items": [
+     "UC: controla",
+     "ULA: calcula",
+     "Registradores"
+    ]
+   },
+   {
+    "label": "Memórias",
+    "items": [
+     "Cache: SRAM",
+     "RAM: volátil",
+     "ROM: firmware"
+    ]
+   },
+   {
+    "label": "Armazenamento",
+    "items": [
+     "HD: magnético",
+     "SSD: flash",
+     "Virtual: disco"
+    ]
+   },
+   {
+    "label": "Periféricos",
+    "items": [
+     "Entrada",
+     "Saída",
+     "Mistos: touch"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Medidas",
+    "items": [
+     "Byte: 8 bits",
+     "Múltiplos: 1.024",
+     "Mbps: bits"
+    ]
+   },
+   {
+    "label": "Software",
+    "items": [
+     "Básico: SO",
+     "Aplicativo",
+     "Utilitário"
+    ]
+   },
+   {
+    "label": "Tradução",
+    "items": [
+     "Compilador",
+     "Interpretador",
+     "Driver"
+    ]
+   },
+   {
+    "label": "Licenças",
+    "items": [
+     "Livre: 4 liberdades",
+     "Freeware: grátis",
+     "GPL: copyleft"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A memória cache situa-se entre o processador e a memória principal e acelera o acesso a dados usados com frequência.",
+    "comment": "**Certo.** SRAM rápida.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O conteúdo da memória RAM permanece gravado após o desligamento do computador.",
+    "comment": "**Errado.** A RAM é volátil.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A unidade de controle coordena a busca, a decodificação e a execução das instruções.",
+    "comment": "**Certo.** A ULA faz as operações.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A memória virtual, por utilizar o disco, é mais rápida que a RAM.",
+    "comment": "**Errado.** É mais lenta.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A impressora multifuncional é exemplo de periférico de entrada e saída.",
+    "comment": "**Certo.** Imprime (saída) e digitaliza (entrada).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "A memória principal que armazena os programas e os dados em uso, perdendo o conteúdo quando o computador é desligado, é a",
+    "options": [
+     "ROM.",
+     "SSD.",
+     "RAM.",
+     "BIOS.",
+     "memória flash."
+    ],
+    "comment": "**Gabarito: C.** RAM: memória de trabalho, volátil.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "O componente da CPU que busca e decodifica as instruções é a",
+    "options": [
+     "unidade de controle.",
+     "ULA.",
+     "memória cache.",
+     "GPU.",
+     "fonte de alimentação."
+    ],
+    "comment": "**Gabarito: A.** A unidade de controle coordena a execução.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "B",
+    "text": "Diferentemente do HD, o SSD",
+    "options": [
+     "usa pratos magnéticos.",
+     "não possui partes móveis e utiliza memória flash.",
+     "é memória volátil.",
+     "é mais lento.",
+     "só funciona em notebooks."
+    ],
+    "comment": "**Gabarito: B.** SSD: memória flash, sem partes móveis.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "O software distribuído gratuitamente, mas com código-fonte fechado, é denominado",
+    "options": [
+     "software livre.",
+     "copyleft.",
+     "código aberto.",
+     "domínio público.",
+     "freeware."
+    ],
+    "comment": "**Gabarito: E.** Freeware é grátis, não necessariamente livre.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "1 GB corresponde, na convenção binária, a",
+    "options": [
+     "1.000 KB.",
+     "1.000 MB.",
+     "1.024 bytes.",
+     "1.024 MB.",
+     "8.192 MB."
+    ],
+    "comment": "**Gabarito: D.** Cada múltiplo vale 1.024 vezes o anterior.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Tanenbaum, Organização estruturada de computadores; Free Software Foundation.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

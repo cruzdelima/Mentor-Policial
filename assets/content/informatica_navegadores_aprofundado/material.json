@@ -1,0 +1,538 @@
+{
+ "id": "info-navegadores-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-07"
+ ],
+ "kind": "aprofundado",
+ "title": "Navegadores, busca e correio eletrônico",
+ "subtitle": "Informática · Redes e internet",
+ "minutes": 120,
+ "pdf": "informatica_navegadores_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Três blocos que o Cebraspe adora: (1) **navegação anônima**, que protege menos do que o candidato imagina; (2) **Cc x Cco** e **responder x encaminhar**; (3) **POP3 x IMAP**. Os operadores de busca do Google aparecem em itens práticos (“a pesquisa site:gov.br retorna apenas...”)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Navegadores"
+    },
+    {
+     "t": "p",
+     "text": "O **navegador** (browser) é o cliente da web: **Google Chrome**, **Microsoft Edge** (sucessor do Internet Explorer, hoje baseado no motor Chromium), **Mozilla Firefox** (livre) e **Safari** (Apple). Recursos comuns:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Recurso",
+      "O que é"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Abas** (guias)",
+       "Várias páginas na mesma janela"
+      ],
+      [
+       "**Histórico**",
+       "Lista das páginas visitadas"
+      ],
+      [
+       "**Favoritos** (marcadores)",
+       "Endereços salvos pelo usuário"
+      ],
+      [
+       "**Cache**",
+       "Cópias locais de páginas e imagens, para carregar mais rápido"
+      ],
+      [
+       "**Cookies**",
+       "Pequenos arquivos de **texto** gravados pelo site no navegador: guardam preferências, login, carrinho de compras e também servem para **rastreamento**. Não são programas e não executam código"
+      ],
+      [
+       "**Extensões** (complementos)",
+       "Pequenos programas que acrescentam funções (bloqueador de anúncios, gerenciador de senhas)"
+      ],
+      [
+       "**Gerenciador de senhas**",
+       "Guarda e preenche senhas; pode sincronizar entre dispositivos com a conta do usuário"
+      ],
+      [
+       "**Sincronização**",
+       "Favoritos, histórico e senhas na conta (Google, Microsoft, Firefox)"
+      ],
+      [
+       "**Bloqueador de pop-ups**",
+       "Impede janelas automáticas"
+      ],
+      [
+       "**Filtro de phishing**",
+       "Alerta para sites fraudulentos (Navegação Segura do Google, SmartScreen do Edge)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Cadeado** na barra de endereço: conexão **HTTPS** criptografada. Indica que os dados trafegam protegidos, **não** que o site é honesto: sites de phishing também usam HTTPS.",
+      "**Limpar dados de navegação** (Ctrl + Shift + Delete): apaga histórico, cookies, cache e senhas, à escolha."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Navegação privativa"
+    },
+    {
+     "t": "p",
+     "text": "Chrome: **janela anônima**; Edge: **InPrivate**; Firefox: **janela privativa**. Ao **fechar** a janela, o navegador **apaga** o histórico, os cookies, os dados de formulários e o cache daquela sessão."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Protege",
+      "Não protege"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Outras pessoas que usam o **mesmo computador** não veem o histórico",
+       "O **provedor**, o **empregador** ou a escola veem o tráfego"
+      ],
+      [
+       "Cookies não persistem após fechar a janela",
+       "Os **sites** visitados registram o acesso (e o IP)"
+      ],
+      [
+       "Não salva dados digitados em formulários",
+       "**Downloads** e **favoritos** criados **permanecem**"
+      ],
+      [
+       "",
+       "Não protege contra **malware** nem oculta o **endereço IP**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Atalhos comuns (Chrome, Edge e Firefox)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Atalho",
+      "Função"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Ctrl + T**",
+       "Nova aba"
+      ],
+      [
+       "**Ctrl + N**",
+       "Nova janela"
+      ],
+      [
+       "**Ctrl + Shift + N**",
+       "Janela **anônima** (Chrome e Edge)"
+      ],
+      [
+       "**Ctrl + Shift + P**",
+       "Janela **privativa** (Firefox)"
+      ],
+      [
+       "**Ctrl + Shift + T**",
+       "**Reabre** a última aba fechada"
+      ],
+      [
+       "**Ctrl + W**",
+       "Fecha a aba"
+      ],
+      [
+       "**Ctrl + Tab**",
+       "Próxima aba"
+      ],
+      [
+       "**Ctrl + H**",
+       "**Histórico**"
+      ],
+      [
+       "**Ctrl + J**",
+       "**Downloads** (Chrome e Edge)"
+      ],
+      [
+       "**Ctrl + D**",
+       "Adiciona aos **favoritos**"
+      ],
+      [
+       "**Ctrl + L** ou **F6**",
+       "Seleciona a barra de endereço"
+      ],
+      [
+       "**F5** / **Ctrl + F5**",
+       "Recarrega / recarrega ignorando o cache"
+      ],
+      [
+       "**Ctrl + F**",
+       "Localiza texto na página"
+      ],
+      [
+       "**F11**",
+       "Tela cheia"
+      ],
+      [
+       "**Ctrl + +** / **Ctrl + -** / **Ctrl + 0**",
+       "Zoom: aumenta, diminui, restaura"
+      ],
+      [
+       "**Alt + seta esquerda**",
+       "Voltar"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Ferramentas de busca"
+    },
+    {
+     "t": "p",
+     "text": "Buscadores (Google, Bing, DuckDuckGo) usam **robôs** (crawlers) que percorrem a web, **indexam** as páginas e as **ordenam** por relevância. Só aparecem nos resultados as páginas indexadas (por isso a deep web não aparece). Operadores do Google:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Operador",
+      "Efeito",
+      "Exemplo"
+     ],
+     "widths": [
+      0.2,
+      0.42,
+      0.38
+     ],
+     "rows": [
+      [
+       "**\" \"**",
+       "Frase **exata**",
+       "\"polícia rodoviária federal\""
+      ],
+      [
+       "**-**",
+       "**Exclui** o termo",
+       "concurso -municipal"
+      ],
+      [
+       "**site:**",
+       "Resultados **só** do site ou domínio",
+       "edital site:gov.br"
+      ],
+      [
+       "**filetype:**",
+       "Só arquivos do **tipo**",
+       "edital filetype:pdf"
+      ],
+      [
+       "**OR**",
+       "Um termo **ou** outro (em maiúsculas)",
+       "PRF OR PF"
+      ],
+      [
+       "asterisco (*)",
+       "Coringa para palavra desconhecida",
+       "\"maior * do Brasil\""
+      ],
+      [
+       "**intitle:**",
+       "Termo no **título** da página",
+       "intitle:concurso"
+      ],
+      [
+       "**define:**",
+       "Definição",
+       "define:jurisprudência"
+      ],
+      [
+       "**..**",
+       "Intervalo numérico",
+       "edital 2020..2025"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "A pesquisa do Google não diferencia maiúsculas de minúsculas e, em regra, ignora a pontuação. O operador cache: foi descontinuado em 2024."
+    },
+    {
+     "t": "h2",
+     "text": "5. Correio eletrônico"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Endereço: **usuario@dominio** (ex.: ana@prf.gov.br). O que vem depois da @ identifica o **domínio** do servidor de e-mail.",
+      "Acesso por **webmail** (pelo navegador, via HTTPS: Gmail, Outlook.com) ou por **cliente de e-mail** instalado (Outlook, Thunderbird).",
+      "Mensagens são entregues mesmo que o destinatário esteja **desconectado**: ficam na caixa postal do servidor."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Protocolo",
+      "Função",
+      "Portas"
+     ],
+     "widths": [
+      0.16,
+      0.6,
+      0.24
+     ],
+     "rows": [
+      [
+       "**SMTP**",
+       "**Envio** de mensagens (do cliente ao servidor e entre servidores)",
+       "25; 587 (envio autenticado); 465 (SSL)"
+      ],
+      [
+       "**POP3**",
+       "**Recebimento**: **baixa** as mensagens para o dispositivo; em regra, **remove** do servidor (configurável)",
+       "110; 995 (SSL)"
+      ],
+      [
+       "**IMAP**",
+       "**Recebimento** com **sincronização**: as mensagens **ficam no servidor** e o estado (lida, pastas) é igual em todos os dispositivos",
+       "143; 993 (SSL)"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Campo ou ação",
+      "Efeito"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Para**",
+       "Destinatários principais"
+      ],
+      [
+       "**Cc** (com cópia)",
+       "Recebem cópia; **todos veem** quem está em Para e Cc"
+      ],
+      [
+       "**Cco** (cópia oculta, Bcc)",
+       "Recebem cópia **sem que os demais saibam**; um destinatário em Cco não vê os outros de Cco"
+      ],
+      [
+       "**Responder**",
+       "Só ao **remetente**; os **anexos não** vão"
+      ],
+      [
+       "**Responder a todos**",
+       "Ao remetente e aos de **Para e Cc** (não aos de Cco)"
+      ],
+      [
+       "**Encaminhar**",
+       "Envia a mensagem a **outra pessoa**, **com os anexos**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Spam**: mensagem não solicitada, enviada em massa. Filtros antispam movem para a pasta de lixo eletrônico.",
+      "**Anexos** executáveis (.exe, .scr, .bat) são vetores de malware; muitos servidores os bloqueiam.",
+      "A **assinatura digital** do e-mail garante autoria e integridade; a **criptografia**, o sigilo (ver o material de criptografia)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Navegação anônima não esconde o acesso do provedor e preserva downloads e favoritos.",
+      "Cookies são arquivos de texto, não vírus.",
+      "Cco oculta os destinatários; responder não leva os anexos; encaminhar leva.",
+      "POP3 baixa; IMAP sincroniza; SMTP envia.",
+      "site:, filetype:, aspas e sinal de menos nos buscadores."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na navegação anônima do Chrome, o histórico das páginas visitadas não é mantido no computador após o fechamento da janela.",
+    "comment": "**Certo.** Apagado ao fechar.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A navegação anônima impede que o provedor de acesso identifique os sites visitados pelo usuário.",
+    "comment": "**Errado.** O provedor continua vendo o tráfego.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Os arquivos baixados durante uma sessão de navegação privativa permanecem no computador após o encerramento da sessão.",
+    "comment": "**Certo.** Downloads ficam.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Cookies são programas executáveis que se instalam no computador para coletar senhas.",
+    "comment": "**Errado.** São arquivos de texto.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A combinação Ctrl + Shift + T reabre a última aba fechada no Chrome, no Edge e no Firefox.",
+    "comment": "**Certo.** Atalho comum.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A combinação Ctrl + H abre a lista de downloads do navegador.",
+    "comment": "**Errado.** Ctrl + H é histórico; downloads, Ctrl + J.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A pesquisa edital filetype:pdf no Google retorna resultados de arquivos em formato PDF que contenham o termo edital.",
+    "comment": "**Certo.** Operador filetype:.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "No Google, a pesquisa concurso -municipal retorna apenas páginas que contenham obrigatoriamente o termo municipal.",
+    "comment": "**Errado.** O sinal de menos exclui.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O operador site: restringe os resultados a determinado sítio ou domínio.",
+    "comment": "**Certo.** Ex.: site:gov.br.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O cadeado exibido na barra de endereço garante que o site é legítimo e não se trata de golpe.",
+    "comment": "**Errado.** Garante só a conexão criptografada.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "O protocolo SMTP é utilizado para o envio de mensagens de correio eletrônico.",
+    "comment": "**Certo.** POP3 e IMAP recebem.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "O protocolo POP3 mantém as mensagens sincronizadas no servidor, de modo que o estado de leitura seja o mesmo em todos os dispositivos.",
+    "comment": "**Errado.** Isso é o IMAP.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Os destinatários incluídos no campo Cco recebem a mensagem sem que os demais destinatários saibam disso.",
+    "comment": "**Certo.** Cópia oculta.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Ao responder a uma mensagem, os anexos originais são automaticamente reenviados ao remetente.",
+    "comment": "**Errado.** Só o encaminhamento leva anexos.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Ao encaminhar uma mensagem, os anexos originais são enviados ao novo destinatário.",
+    "comment": "**Certo.** Encaminhar leva os anexos.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "A opção Responder a todos envia a resposta também aos destinatários que estavam em cópia oculta.",
+    "comment": "**Errado.** Os de Cco não são vistos e não recebem.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Uma mensagem de correio eletrônico pode ser enviada a destinatário que esteja desconectado da internet.",
+    "comment": "**Certo.** Fica na caixa postal do servidor.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "O acesso ao correio eletrônico depende obrigatoriamente da instalação de um programa cliente, como o Outlook.",
+    "comment": "**Errado.** Há o webmail.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Na pesquisa do Google, o uso de aspas faz o buscador procurar a expressão exata.",
+    "comment": "**Certo.** Frase exata.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "O IMAP utiliza, por padrão, a porta 25.",
+    "comment": "**Errado.** IMAP: 143 ou 993; a 25 é do SMTP.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "Ajuda do Google Chrome, do Microsoft Edge e do Mozilla Firefox (navegação privativa e atalhos); Ajuda da Pesquisa Google; IETF: RFC 5321 (SMTP), RFC 1939 (POP3) e RFC 9051 (IMAP).",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

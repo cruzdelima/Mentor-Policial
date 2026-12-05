@@ -1,0 +1,356 @@
+{
+ "id": "info-nuvem-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-10"
+ ],
+ "kind": "aprofundado",
+ "title": "Computação em nuvem",
+ "subtitle": "Informática · Redes e internet",
+ "minutes": 100,
+ "pdf": "informatica_nuvem_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "As bancas seguem a definição do **NIST** (instituto de padrões dos EUA). Decore as **5 características essenciais**, os **3 modelos de serviço** com um exemplo de cada e os **4 modelos de implantação**. O item típico pergunta em que modelo se encaixa um serviço (o Gmail é SaaS; uma máquina virtual alugada é IaaS)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceito"
+    },
+    {
+     "t": "p",
+     "text": "Computação em nuvem é um modelo que permite acesso **ubíquo, conveniente e sob demanda**, pela rede, a um conjunto **compartilhado** de recursos computacionais configuráveis (redes, servidores, armazenamento, aplicações e serviços), que podem ser **rapidamente provisionados e liberados** com mínimo esforço de gerenciamento ou interação com o provedor (NIST)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Característica essencial",
+      "Significado"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "**Autosserviço sob demanda**",
+       "O cliente contrata e ajusta recursos sozinho, sem interação humana com o provedor"
+      ],
+      [
+       "**Amplo acesso pela rede**",
+       "Acesso pela rede, de dispositivos variados (computador, celular, tablet)"
+      ],
+      [
+       "**Agrupamento de recursos** (pooling)",
+       "Recursos do provedor atendem vários clientes (**multilocatário**); o cliente, em geral, não sabe a localização exata, mas pode escolher a região"
+      ],
+      [
+       "**Elasticidade rápida**",
+       "Recursos **aumentam ou diminuem** conforme a demanda, até automaticamente; parecem ilimitados ao cliente"
+      ],
+      [
+       "**Serviço medido**",
+       "O uso é **monitorado e medido**: paga-se pelo que se usa (**pay-as-you-go**)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Modelos de serviço"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Modelo",
+      "O que o provedor entrega",
+      "Exemplos"
+     ],
+     "widths": [
+      0.16,
+      0.5,
+      0.34
+     ],
+     "rows": [
+      [
+       "**IaaS**",
+       "**Infraestrutura**: máquinas virtuais, armazenamento, redes. O cliente instala e gerencia o **sistema operacional** e as aplicações",
+       "Amazon EC2, Azure Virtual Machines, Google Compute Engine"
+      ],
+      [
+       "**PaaS**",
+       "**Plataforma** para desenvolver e implantar aplicações: o provedor cuida do SO, do ambiente de execução e do banco; o cliente cuida do **código** e dos dados",
+       "Google App Engine, Azure App Service, Heroku"
+      ],
+      [
+       "**SaaS**",
+       "**Software** pronto, usado pelo navegador ou aplicativo; o provedor gerencia tudo",
+       "Gmail, Microsoft 365, Google Docs, Dropbox, Salesforce"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Quanto mais se sobe de IaaS para SaaS, **menos** o cliente gerencia e **menos** controle tem. Há outras siglas de mercado: **DaaS** (desktop), **FaaS** ou **serverless** (funções executadas sob demanda), **BaaS** (backup) e **STaaS** (armazenamento)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Modelos de implantação"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Modelo",
+      "Características"
+     ],
+     "widths": [
+      0.2,
+      0.8
+     ],
+     "rows": [
+      [
+       "**Pública**",
+       "Infraestrutura do **provedor**, aberta ao público em geral; recursos compartilhados entre clientes"
+      ],
+      [
+       "**Privada**",
+       "Uso **exclusivo** de uma organização; pode ficar nas instalações dela (on-premises) ou em terceiro"
+      ],
+      [
+       "**Comunitária**",
+       "Compartilhada por organizações com **interesses comuns** (missão, requisitos de segurança), como órgãos de governo"
+      ],
+      [
+       "**Híbrida**",
+       "Combinação de duas ou mais nuvens (por exemplo, privada e pública) ligadas por tecnologia que permite a portabilidade de dados e aplicações; ex.: usar a pública nos picos de demanda (cloud bursting)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Na prática"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Armazenamento em nuvem**: OneDrive, Google Drive, Dropbox, iCloud. Permite **sincronizar** arquivos entre dispositivos e **compartilhar** por link, com permissões (visualizar, comentar, editar).",
+      "**Sincronização não é backup**: se o arquivo for apagado ou criptografado por ransomware em um dispositivo, a alteração pode ser replicada para a nuvem. Muitos serviços têm **lixeira** e **histórico de versões**, que ajudam na recuperação.",
+      "**Edição colaborativa** em tempo real (Google Docs, Microsoft 365).",
+      "**Virtualização**: um servidor físico executa várias **máquinas virtuais** isoladas, controladas pelo **hipervisor**. É a base técnica da nuvem.",
+      "**Contêineres** (Docker, Kubernetes): isolam aplicações compartilhando o mesmo kernel; mais leves que máquinas virtuais.",
+      "**Computação de borda** (edge): processamento perto de onde os dados são gerados, para reduzir latência."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Vantagens e riscos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Vantagens",
+      "Riscos e cuidados"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Troca de investimento em equipamentos (**CAPEX**) por despesa operacional (**OPEX**)",
+       "**Dependência da conexão** com a internet"
+      ],
+      [
+       "Escalabilidade e elasticidade",
+       "**Aprisionamento** ao fornecedor (lock-in)"
+      ],
+      [
+       "Alta disponibilidade e redundância geográfica",
+       "Privacidade, **localização dos dados** e conformidade (LGPD)"
+      ],
+      [
+       "Acesso de qualquer lugar e atualização automática",
+       "Custos que crescem sem controle"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**Responsabilidade compartilhada**: o provedor protege a infraestrutura da nuvem; o cliente continua responsável pelo que coloca nela (dados, contas, senhas, configurações de acesso). Quanto mais perto do SaaS, mais responsabilidade fica com o provedor, mas **os dados e os acessos são sempre do cliente**."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Classificar o serviço em IaaS, PaaS ou SaaS.",
+      "Reconhecer as características do NIST (elasticidade, serviço medido, autosserviço).",
+      "Diferenciar nuvem pública, privada, comunitária e híbrida.",
+      "Sincronização x backup; dependência de internet; responsabilidade do cliente sobre os dados."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A elasticidade rápida permite aumentar ou reduzir os recursos contratados conforme a demanda.",
+    "comment": "**Certo.** Característica do NIST.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No modelo SaaS, o cliente é responsável por instalar e atualizar o sistema operacional dos servidores.",
+    "comment": "**Errado.** No SaaS, o provedor gerencia tudo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O aluguel de máquinas virtuais, em que o cliente gerencia o sistema operacional, é exemplo de IaaS.",
+    "comment": "**Certo.** Infraestrutura.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O Gmail é exemplo de plataforma como serviço (PaaS).",
+    "comment": "**Errado.** É software como serviço (SaaS).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "No PaaS, o cliente desenvolve e implanta suas aplicações sem gerenciar a infraestrutura subjacente.",
+    "comment": "**Certo.** Plataforma.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A nuvem comunitária é aquela aberta ao público em geral.",
+    "comment": "**Errado.** Isso é a pública; comunitária atende organizações com interesses comuns.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A nuvem híbrida combina duas ou mais nuvens distintas, como uma privada e uma pública.",
+    "comment": "**Certo.** Com portabilidade.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O serviço medido impede a cobrança proporcional ao uso dos recursos.",
+    "comment": "**Errado.** Permite justamente pagar pelo uso.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O agrupamento de recursos permite que o provedor atenda vários clientes com os mesmos recursos físicos.",
+    "comment": "**Certo.** Multilocatário.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A nuvem privada deve, obrigatoriamente, estar fisicamente instalada nas dependências da organização.",
+    "comment": "**Errado.** Pode estar em terceiro.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Serviços de armazenamento em nuvem permitem sincronizar arquivos entre diferentes dispositivos do usuário.",
+    "comment": "**Certo.** OneDrive, Google Drive.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A sincronização com a nuvem equivale a um backup, pois impede a propagação de exclusões feitas no dispositivo.",
+    "comment": "**Errado.** A exclusão pode ser replicada.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "O autosserviço sob demanda permite ao cliente provisionar recursos sem interação humana com o provedor.",
+    "comment": "**Certo.** Painel ou API.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Na computação em nuvem, a segurança dos dados do cliente é responsabilidade exclusiva do provedor.",
+    "comment": "**Errado.** Responsabilidade compartilhada.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "A virtualização é uma das tecnologias que viabilizam a computação em nuvem.",
+    "comment": "**Certo.** Hipervisor e máquinas virtuais.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "A computação em nuvem dispensa conexão de rede para acesso aos recursos.",
+    "comment": "**Errado.** Amplo acesso pela rede é característica essencial.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "A adoção da nuvem permite substituir investimento em equipamentos por despesa proporcional ao uso.",
+    "comment": "**Certo.** CAPEX por OPEX.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "O amplo acesso pela rede restringe o uso da nuvem a computadores de mesa.",
+    "comment": "**Errado.** Dispositivos variados.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "O Microsoft 365, utilizado pelo navegador, é exemplo de software como serviço.",
+    "comment": "**Certo.** SaaS.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Contêineres são máquinas virtuais completas, cada uma com seu próprio kernel.",
+    "comment": "**Errado.** Compartilham o kernel do hospedeiro.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "NIST, Special Publication 800-145, The NIST Definition of Cloud Computing (2011).",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

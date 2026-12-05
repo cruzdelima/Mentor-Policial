@@ -1,7 +1,7 @@
 name: mentor_policial
 description: "Taticum — ciclo básico de estudos para carreiras policiais (Windows e macOS)."
 publish_to: 'none'
-version: 0.13.15+35
+version: 0.13.16+36
 
 environment:
   sdk: ^3.9.0
@@ -119,6 +119,32 @@ flutter:
     - assets/content/direitos_humanos_uso_forca_aprofundado/
     - assets/content/informatica_virus/
     - assets/content/informatica_virus_aprofundado/
+    - assets/content/informatica_criptografia_aprofundado/
+    - assets/content/informatica_criptografia/
+    - assets/content/informatica_hardware_aprofundado/
+    - assets/content/informatica_hardware/
+    - assets/content/informatica_internet_aprofundado/
+    - assets/content/informatica_internet/
+    - assets/content/informatica_linux_aprofundado/
+    - assets/content/informatica_linux/
+    - assets/content/informatica_navegadores_aprofundado/
+    - assets/content/informatica_navegadores/
+    - assets/content/informatica_nuvem_aprofundado/
+    - assets/content/informatica_nuvem/
+    - assets/content/informatica_planilhas_aprofundado/
+    - assets/content/informatica_planilhas/
+    - assets/content/informatica_protecao_aprofundado/
+    - assets/content/informatica_protecao/
+    - assets/content/informatica_redes_aprofundado/
+    - assets/content/informatica_redes/
+    - assets/content/informatica_seguranca_aprofundado/
+    - assets/content/informatica_seguranca/
+    - assets/content/informatica_tcpip_osi_aprofundado/
+    - assets/content/informatica_tcpip_osi/
+    - assets/content/informatica_editores_texto_aprofundado/
+    - assets/content/informatica_editores_texto/
+    - assets/content/informatica_windows_aprofundado/
+    - assets/content/informatica_windows/
     - assets/content/institucional_codigo_disciplinar/
     - assets/content/institucional_codigo_disciplinar_aprofundado/
     - assets/content/institucional_lei_organica/

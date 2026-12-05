@@ -1,0 +1,302 @@
+{
+ "id": "info-seguranca-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-11"
+ ],
+ "kind": "resumo",
+ "title": "Segurança da informação: princípios e conceitos",
+ "subtitle": "Informática · Segurança da informação",
+ "minutes": 20,
+ "pdf": "informatica_seguranca.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Princípio violado**, **mecanismo x princípio**, **risco** e **autenticação**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**CID**",
+       "Confidencialidade (sigilo); integridade (sem alteração); disponibilidade (acessível)"
+      ],
+      [
+       "**Mais dois**",
+       "Autenticidade (origem); não repúdio (não pode negar)"
+      ],
+      [
+       "**Mecanismos**",
+       "Criptografia: sigilo; hash: integridade; backup: disponibilidade; assinatura: autenticidade, integridade e não repúdio"
+      ],
+      [
+       "**Risco**",
+       "Ameaça explora vulnerabilidade; probabilidade x impacto; nunca zero"
+      ],
+      [
+       "**Tratamento**",
+       "Mitigar, transferir (seguro), evitar, aceitar"
+      ],
+      [
+       "**Controles**",
+       "Físicos, lógicos, administrativos; preventivos, detectivos, corretivos"
+      ],
+      [
+       "**Fatores**",
+       "Sabe (senha), tem (token), é (biometria); MFA = tipos diferentes"
+      ],
+      [
+       "**Acesso**",
+       "Menor privilégio; need to know; DAC, MAC, RBAC"
+      ],
+      [
+       "**Gestão**",
+       "PSI da alta direção; 27001 certificável; 27002 boas práticas"
+      ],
+      [
+       "**LAI**",
+       "Ultrassecreta 25; secreta 15; reservada 5 anos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Vazamento: **confidencialidade**.",
+      "Adulteração: **integridade**.",
+      "DoS: **disponibilidade**.",
+      "Assinatura: **não dá sigilo**.",
+      "Senha + PIN: **não é MFA**.",
+      "Vulnerabilidade: **fraqueza**.",
+      "Seguro: **transfere** o risco.",
+      "LAI: **25, 15, 5**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "SEGURANÇA",
+  "rootSub": "Princípios e conceitos",
+  "left": [
+   {
+    "label": "CID",
+    "items": [
+     "Confidencialidade",
+     "Integridade",
+     "Disponibilidade"
+    ]
+   },
+   {
+    "label": "Mais princípios",
+    "items": [
+     "Autenticidade",
+     "Não repúdio",
+     "Legalidade"
+    ]
+   },
+   {
+    "label": "Risco",
+    "items": [
+     "Ameaça",
+     "Vulnerabilidade",
+     "Impacto"
+    ]
+   },
+   {
+    "label": "Tratamento",
+    "items": [
+     "Mitigar",
+     "Transferir",
+     "Aceitar"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Controles",
+    "items": [
+     "Físicos",
+     "Lógicos",
+     "Administrativos"
+    ]
+   },
+   {
+    "label": "Fatores",
+    "items": [
+     "Sabe",
+     "Tem",
+     "É"
+    ]
+   },
+   {
+    "label": "Acesso",
+    "items": [
+     "Menor privilégio",
+     "Need to know",
+     "RBAC"
+    ]
+   },
+   {
+    "label": "Gestão",
+    "items": [
+     "PSI",
+     "ISO 27001",
+     "LAI"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Um ataque de negação de serviço compromete a disponibilidade.",
+    "comment": "**Certo.** Sistema fora do ar.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O hash garante a confidencialidade da mensagem.",
+    "comment": "**Errado.** Garante integridade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Senha e token físico configuram dois fatores de autenticação.",
+    "comment": "**Certo.** Sabe + tem.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Ameaça é a fraqueza explorável de um ativo.",
+    "comment": "**Errado.** Isso é vulnerabilidade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O princípio do menor privilégio limita as permissões ao necessário para a função.",
+    "comment": "**Certo.** Mínimo necessário.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "A alteração indevida de um documento viola a",
+    "options": [
+     "disponibilidade.",
+     "confidencialidade.",
+     "integridade.",
+     "autenticidade.",
+     "legalidade."
+    ],
+    "comment": "**Gabarito: C.** Integridade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "O princípio que impede o autor de negar a autoria de uma mensagem é o",
+    "options": [
+     "não repúdio.",
+     "sigilo.",
+     "disponibilidade.",
+     "menor privilégio.",
+     "need to know."
+    ],
+    "comment": "**Gabarito: A.** Irretratabilidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "São fatores de autenticação do tipo “algo que você é”:",
+    "options": [
+     "senha e PIN.",
+     "token e cartão.",
+     "certificado A1.",
+     "frase secreta.",
+     "impressão digital e reconhecimento facial."
+    ],
+    "comment": "**Gabarito: E.** Biometria.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "O backup contribui principalmente para a",
+    "options": [
+     "confidencialidade.",
+     "disponibilidade.",
+     "autenticidade.",
+     "irretratabilidade.",
+     "legalidade."
+    ],
+    "comment": "**Gabarito: B.** Permite recuperar.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A norma que estabelece os requisitos certificáveis de um sistema de gestão de segurança da informação é a",
+    "options": [
+     "ISO/IEC 27002.",
+     "ISO 9001.",
+     "ISO 14001.",
+     "ISO/IEC 27001.",
+     "ISO 31000."
+    ],
+    "comment": "**Gabarito: D.** 27002: boas práticas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "ISO/IEC 27001 e 27002; CERT.br; Lei 12.527/2011.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

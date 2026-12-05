@@ -1,0 +1,520 @@
+{
+ "id": "info-windows-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-02"
+ ],
+ "kind": "aprofundado",
+ "title": "Windows: arquivos, pastas e atalhos",
+ "subtitle": "Informática · Sistemas operacionais",
+ "minutes": 120,
+ "pdf": "informatica_windows_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra Windows com itens práticos: “ao arrastar o arquivo para outra unidade, ele será movido”, “o arquivo excluído do pen drive vai para a Lixeira”, “o atalho Windows + L encerra a sessão”. Estude com o Windows aberto e **teste cada atalho**: a memória motora ajuda muito na hora da prova."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "h2",
+     "text": "1. Arquivos, pastas e caminhos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Arquivo**: conjunto de dados gravado com um nome. **Pasta** (diretório): contêiner que organiza arquivos e outras pastas (subpastas), em estrutura de **árvore**.",
+      "**Caminho absoluto**: começa na unidade: C:\\Usuarios\\Ana\\Documentos\\relatorio.docx. No Windows, a barra separadora é a **invertida** (\\).",
+      "**Extensão**: sufixo após o último ponto (.docx, .xlsx, .pdf, .exe, .zip, .jpg). Indica o tipo e o programa associado. Por padrão, o Windows **oculta as extensões de tipos conhecidos**; dá para exibi-las no Explorador (Exibir > Mostrar > Extensões de nomes de arquivos).",
+      "**Caracteres proibidos** em nomes: \\ / : * ? \" < > | . Espaços, acentos, hífen e ponto são permitidos.",
+      "O Windows **não diferencia maiúsculas de minúsculas** nos nomes: Relatorio.txt e RELATORIO.txt na mesma pasta são o mesmo arquivo.",
+      "**Nomes reservados**: CON, PRN, AUX, NUL, COM1, LPT1 não podem ser usados como nomes de arquivo."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Sistema de arquivos",
+      "Características"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**NTFS**",
+       "Padrão do Windows: permissões, criptografia (EFS), compactação, cotas, registro (journaling); arquivos muito grandes"
+      ],
+      [
+       "**FAT32**",
+       "Compatível com quase tudo, mas limita cada arquivo a **4 GB**"
+      ],
+      [
+       "**exFAT**",
+       "Para pen drives e cartões: sem o limite de 4 GB por arquivo"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Explorador de Arquivos"
+    },
+    {
+     "t": "p",
+     "text": "O **Explorador de Arquivos** (Windows + **E**) é o gerenciador de arquivos do Windows. Tem **painel de navegação** (à esquerda: Acesso rápido, no Windows 11 chamado de Início, OneDrive, Este Computador, Rede), **barra de endereços**, **caixa de pesquisa** e área de conteúdo. Modos de exibição: ícones (extra grandes a pequenos), **lista**, **detalhes** (mostra data, tipo e tamanho), blocos e conteúdo."
+    },
+    {
+     "t": "h3",
+     "text": "Copiar e mover"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ação",
+      "Resultado"
+     ],
+     "widths": [
+      0.45,
+      0.55
+     ],
+     "rows": [
+      [
+       "Arrastar para pasta da **mesma unidade**",
+       "**Move**"
+      ],
+      [
+       "Arrastar para **outra unidade**",
+       "**Copia**"
+      ],
+      [
+       "Arrastar com **Ctrl** pressionado",
+       "**Copia** sempre"
+      ],
+      [
+       "Arrastar com **Shift** pressionado",
+       "**Move** sempre"
+      ],
+      [
+       "Arrastar com **Alt** (ou Ctrl + Shift)",
+       "Cria **atalho**"
+      ],
+      [
+       "Arrastar com o **botão direito**",
+       "Abre menu: copiar, mover ou criar atalho"
+      ],
+      [
+       "**Ctrl + C** e **Ctrl + V**",
+       "Copia e cola"
+      ],
+      [
+       "**Ctrl + X** e **Ctrl + V**",
+       "Recorta e cola (move)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Renomear**: **F2**. Ao renomear, cuidado com a extensão: trocar .docx por .pdf **não converte** o arquivo.",
+      "**Selecionar**: Ctrl + clique seleciona itens **alternados**; Shift + clique seleciona um **intervalo**; Ctrl + A seleciona **tudo**.",
+      "**Nova pasta**: **Ctrl + Shift + N**.",
+      "**Propriedades**: **Alt + Enter**. Atributos: **somente leitura** e **oculto**.",
+      "**Pesquisa**: aceita curingas (*.pdf) e filtros (tipo:, tamanho:, datamodificação:)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Lixeira"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Arquivos excluídos de **unidades internas** do computador vão para a **Lixeira** e podem ser **restaurados** ao local original.",
+      "**Não vão para a Lixeira**: arquivos excluídos com **Shift + Delete** (exclusão definitiva, com confirmação), os excluídos de **pen drive**, **cartão de memória** e **pastas de rede**, e os **maiores que a capacidade** configurada para a Lixeira.",
+      "A Lixeira tem **tamanho máximo** configurável por unidade. Quando enche, os itens mais antigos são removidos.",
+      "Esvaziar a Lixeira remove os arquivos do sistema, mas o espaço só é sobrescrito com o tempo (por isso há programas de recuperação)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Atalhos (arquivos .lnk)"
+    },
+    {
+     "t": "p",
+     "text": "Um **atalho** é um pequeno arquivo (extensão **.lnk**) que **aponta** para outro arquivo, pasta ou programa. Tem uma **seta** no ícone. **Excluir o atalho não apaga o original**; se o original for excluído ou movido, o atalho fica **quebrado**."
+    },
+    {
+     "t": "h2",
+     "text": "5. Teclas de atalho mais cobradas"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Atalho",
+      "Função"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Windows**",
+       "Abre o menu Iniciar"
+      ],
+      [
+       "**Windows + E**",
+       "Abre o Explorador de Arquivos"
+      ],
+      [
+       "**Windows + D**",
+       "Mostra a área de trabalho (minimiza e restaura tudo)"
+      ],
+      [
+       "**Windows + L**",
+       "**Bloqueia** o computador (não desliga e não encerra os programas)"
+      ],
+      [
+       "**Windows + R**",
+       "Abre o Executar"
+      ],
+      [
+       "**Windows + I**",
+       "Abre as Configurações"
+      ],
+      [
+       "**Windows + X**",
+       "Menu de link rápido (botão direito no Iniciar)"
+      ],
+      [
+       "**Windows + V**",
+       "Histórico da área de transferência"
+      ],
+      [
+       "**Windows + Shift + S**",
+       "Captura de parte da tela (Ferramenta de Captura)"
+      ],
+      [
+       "**Windows + Tab**",
+       "Visão de tarefas e áreas de trabalho virtuais"
+      ],
+      [
+       "**Windows + Ctrl + D**",
+       "Cria nova **área de trabalho virtual**"
+      ],
+      [
+       "**Windows + seta**",
+       "Ajusta (encaixa) a janela na tela"
+      ],
+      [
+       "**Windows + .** (ponto)",
+       "Painel de emojis"
+      ],
+      [
+       "**Alt + Tab**",
+       "Alterna entre as janelas abertas"
+      ],
+      [
+       "**Alt + F4**",
+       "Fecha a janela ou o programa ativo; na área de trabalho, abre o desligar"
+      ],
+      [
+       "**Ctrl + Shift + Esc**",
+       "Abre direto o **Gerenciador de Tarefas**"
+      ],
+      [
+       "**Ctrl + Alt + Del**",
+       "Tela de segurança (bloquear, trocar usuário, sair, Gerenciador de Tarefas)"
+      ],
+      [
+       "**Ctrl + Z / Ctrl + Y**",
+       "Desfazer / refazer"
+      ],
+      [
+       "**F5**",
+       "Atualizar a janela"
+      ],
+      [
+       "**Print Screen**",
+       "Copia a tela inteira para a área de transferência (ou abre a captura, conforme a configuração)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Recursos do sistema"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Configurações** (Windows + I) substituem, aos poucos, o **Painel de Controle**, que ainda existe para opções avançadas.",
+      "**Gerenciador de Tarefas**: processos, desempenho, aplicativos de **inicialização**; permite **finalizar** programa travado.",
+      "**Segurança do Windows** (Microsoft Defender): antivírus, firewall e proteção contra ransomware nativos.",
+      "**BitLocker**: **criptografia de unidade inteira** (edições Pro e superiores). **EFS**: criptografia de arquivos e pastas no NTFS.",
+      "**Windows Update**: atualizações do sistema e de segurança.",
+      "**OneDrive**: armazenamento em nuvem integrado ao Explorador; com “arquivos sob demanda”, o arquivo aparece na pasta mesmo sem estar baixado.",
+      "**Contas**: administrador (instala programas e altera configurações) e padrão (uso comum). O **Controle de Conta de Usuário (UAC)** pede confirmação para ações administrativas.",
+      "**Ponto de restauração**: volta as configurações do sistema a um estado anterior **sem apagar** os arquivos pessoais.",
+      "**Bibliotecas**: reúnem conteúdo de várias pastas em uma visão só, sem mover os arquivos."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "7. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cada alternativa costuma trazer a definição de um termo diferente: identifique o termo pedido e procure a definição exata.",
+      "Sem desconto por erro: elimine as alternativas absurdas e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Arrastar entre unidades **copia**; na mesma unidade, **move**.",
+      "Pen drive e rede **não** usam a Lixeira; Shift + Delete também não.",
+      "Atalho .lnk excluído **não** afeta o original.",
+      "Windows + L **bloqueia**; não faz logoff nem desliga.",
+      "Trocar a extensão **não** converte o formato do arquivo."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No Windows, ao se arrastar um arquivo de uma pasta para outra da mesma unidade, sem pressionar nenhuma tecla, o arquivo é movido.",
+    "comment": "**Certo.** Mesma unidade: move.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Arrastar um arquivo do disco C: para um pen drive, sem pressionar nenhuma tecla, faz que ele seja movido.",
+    "comment": "**Errado.** Para outra unidade, copia.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Arquivos excluídos de um pen drive não são enviados para a Lixeira.",
+    "comment": "**Certo.** Exclusão definitiva.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O atalho Shift + Delete envia o arquivo selecionado para a Lixeira sem pedir confirmação.",
+    "comment": "**Errado.** Exclui definitivamente, sem passar pela Lixeira.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A exclusão de um atalho não afeta o arquivo ao qual ele aponta.",
+    "comment": "**Certo.** O atalho é só um ponteiro (.lnk).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A combinação Windows + L desliga o computador.",
+    "comment": "**Errado.** Bloqueia a sessão.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A tecla F2 permite renomear o item selecionado no Explorador de Arquivos.",
+    "comment": "**Certo.** Atalho clássico.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Os caracteres hífen e sublinhado não podem ser usados em nomes de arquivos no Windows.",
+    "comment": "**Errado.** São permitidos; proibidos: \\ / : * ? \" < > |.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O sistema de arquivos FAT32 não admite arquivos individuais com mais de 4 GB.",
+    "comment": "**Certo.** Limite clássico; NTFS e exFAT superam.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Alterar a extensão de um arquivo de .docx para .pdf converte o documento para o formato PDF.",
+    "comment": "**Errado.** Só muda o nome; não converte.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "No Windows, ao arrastar um arquivo de uma pasta do disco C: para um pen drive, sem pressionar nenhuma tecla, o arquivo será",
+    "options": [
+     "movido.",
+     "excluído.",
+     "copiado.",
+     "compactado.",
+     "convertido em atalho."
+    ],
+    "comment": "**Gabarito: C.** Para outra unidade, o padrão é copiar.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "Arquivos excluídos de qual destes locais NÃO vão para a Lixeira?",
+    "options": [
+     "Pen drive.",
+     "Área de trabalho.",
+     "Pasta Documentos no disco C:.",
+     "Pasta Downloads no disco C:.",
+     "Pasta Imagens no disco interno."
+    ],
+    "comment": "**Gabarito: A.** Mídias removíveis e pastas de rede não usam a Lixeira.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "A combinação de teclas que bloqueia o computador no Windows é",
+    "options": [
+     "Alt + F4.",
+     "Windows + D.",
+     "Ctrl + Alt + Tab.",
+     "Windows + E.",
+     "Windows + L."
+    ],
+    "comment": "**Gabarito: E.** Windows + L bloqueia a sessão.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "Assinale a alternativa que apresenta caractere NÃO permitido em nomes de arquivos do Windows.",
+    "options": [
+     "Hífen (-).",
+     "Interrogação (?).",
+     "Sublinhado (_).",
+     "Ponto (.).",
+     "Espaço."
+    ],
+    "comment": "**Gabarito: B.** Proibidos: \\ / : * ? \" < > |.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "No Explorador de Arquivos, a tecla de atalho para renomear o item selecionado é",
+    "options": [
+     "F1.",
+     "F5.",
+     "F11.",
+     "F2.",
+     "F12."
+    ],
+    "comment": "**Gabarito: D.** F2 renomeia; F5 atualiza.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "C",
+    "text": "A exclusão de um atalho (arquivo .lnk) na área de trabalho",
+    "options": [
+     "apaga o arquivo original.",
+     "move o original para a Lixeira.",
+     "não afeta o arquivo original.",
+     "corrompe o programa associado.",
+     "remove o programa do menu Iniciar."
+    ],
+    "comment": "**Gabarito: C.** O atalho só aponta para o original.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "O sistema de arquivos que limita cada arquivo a 4 GB é o",
+    "options": [
+     "FAT32.",
+     "NTFS.",
+     "exFAT.",
+     "ext4.",
+     "ReFS."
+    ],
+    "comment": "**Gabarito: A.** Limite clássico do FAT32.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "A combinação que abre diretamente o Gerenciador de Tarefas é",
+    "options": [
+     "Ctrl + Esc.",
+     "Alt + Tab.",
+     "Windows + R.",
+     "Ctrl + Alt + F4.",
+     "Ctrl + Shift + Esc."
+    ],
+    "comment": "**Gabarito: E.** Atalho direto.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "O recurso do Windows que criptografa uma unidade de disco inteira é o",
+    "options": [
+     "Windows Defender.",
+     "BitLocker.",
+     "OneDrive.",
+     "Desfragmentador.",
+     "Restauração do Sistema."
+    ],
+    "comment": "**Gabarito: B.** BitLocker: criptografia de unidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "Para selecionar vários arquivos NÃO contíguos no Explorador, o usuário deve clicar nos arquivos mantendo pressionada a tecla",
+    "options": [
+     "Shift.",
+     "Alt.",
+     "Tab.",
+     "Ctrl.",
+     "Windows."
+    ],
+    "comment": "**Gabarito: D.** Ctrl + clique: alternados; Shift + clique: intervalo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Microsoft, Suporte do Windows: atalhos de teclado, Explorador de Arquivos, Lixeira, BitLocker e OneDrive.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

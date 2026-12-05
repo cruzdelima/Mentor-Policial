@@ -1,0 +1,392 @@
+{
+ "id": "info-protecao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-13"
+ ],
+ "kind": "aprofundado",
+ "title": "Firewall, antivírus, backup e mecanismos de segurança",
+ "subtitle": "Informática · Segurança da informação",
+ "minutes": 120,
+ "pdf": "informatica_protecao_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Três temas certos em prova: (1) o que o **firewall** faz e o que ele **não** faz; (2) **IDS x IPS**; (3) **backup incremental x diferencial**, com a pergunta de quantos conjuntos são necessários para restaurar. Para o backup, desenhe a semana em uma linha do tempo."
+    },
+    {
+     "t": "h2",
+     "text": "1. Firewall"
+    },
+    {
+     "t": "p",
+     "text": "**Firewall** é o mecanismo (software, equipamento ou ambos) que **controla o tráfego** entre redes ou entre o computador e a rede, **permitindo ou bloqueando** conexões conforme **regras** (política). Funciona como a portaria de um prédio: confere quem entra e quem sai."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Como decide"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Filtro de pacotes** (stateless)",
+       "Analisa cada pacote **isoladamente** pelo cabeçalho: IP de origem e destino, porta e protocolo"
+      ],
+      [
+       "**Stateful** (inspeção de estado)",
+       "Acompanha o **estado das conexões**: aceita a resposta de uma conexão iniciada de dentro"
+      ],
+      [
+       "**De aplicação** (proxy firewall)",
+       "Analisa o **conteúdo** do protocolo de aplicação (HTTP, e-mail); intermedia a conexão"
+      ],
+      [
+       "**Nova geração** (NGFW)",
+       "Soma inspeção profunda de pacotes, identificação de aplicações, IPS e filtragem de conteúdo"
+      ],
+      [
+       "**Pessoal**",
+       "Instalado no próprio computador (como o Firewall do Windows)"
+      ],
+      [
+       "**WAF**",
+       "Firewall de aplicação web: protege sites contra ataques como injeção de SQL"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O firewall **não** é antivírus: **não** remove malware nem impede que o usuário execute um anexo infectado ou caia em phishing.",
+      "**Não** protege contra ataques que **não passam** por ele (por exemplo, um pen drive infectado ou um ataque interno na mesma rede).",
+      "**DMZ** (zona desmilitarizada): segmento de rede **intermediário** entre a internet e a rede interna, onde ficam os servidores que precisam ser acessados de fora (web, e-mail). Se forem invadidos, a rede interna continua protegida.",
+      "A boa prática é “**negar tudo** e liberar só o necessário”."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Detecção, prevenção e intermediação"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Mecanismo",
+      "Função"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "**IDS**",
+       "Sistema de **detecção** de intrusão: monitora e **alerta** sobre atividades suspeitas (passivo). Pode ser de rede (NIDS) ou de host (HIDS)"
+      ],
+      [
+       "**IPS**",
+       "Sistema de **prevenção** de intrusão: detecta e **bloqueia** automaticamente (ativo), posicionado no caminho do tráfego"
+      ],
+      [
+       "**Proxy**",
+       "Intermediário entre os usuários e a internet: controla o acesso a sites, registra navegação e pode fazer cache"
+      ],
+      [
+       "**Honeypot**",
+       "Sistema-**isca**, propositalmente vulnerável, para atrair e estudar atacantes"
+      ],
+      [
+       "**VPN**",
+       "Túnel criptografado sobre rede pública para acesso seguro à rede interna"
+      ],
+      [
+       "**Antispam**",
+       "Filtra mensagens indesejadas e muitas tentativas de phishing"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "IDS e IPS identificam ataques por **assinatura** (padrões conhecidos) ou por **anomalia** (desvio do comportamento normal, que pode gerar **falsos positivos**)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Antimalware (antivírus)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Detecção por **assinatura**: compara arquivos com uma base de códigos maliciosos conhecidos; exige **atualização** constante da base e não detecta pragas novas.",
+      "Detecção **heurística**: procura características e trechos típicos de malware, o que permite pegar **variantes desconhecidas**.",
+      "Detecção por **comportamento**: observa ações suspeitas em execução (como criptografar muitos arquivos de uma vez).",
+      "**Sandbox**: executa o arquivo suspeito em ambiente isolado para observar o que faz.",
+      "**Quarentena**: isola o arquivo suspeito, sem apagá-lo, impedindo que seja executado.",
+      "Verificação **em tempo real** (ao abrir, baixar ou executar) e **sob demanda** (agendada ou manual).",
+      "Recomenda-se **um só** antivírus com proteção em tempo real: dois ao mesmo tempo podem conflitar."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Backup"
+    },
+    {
+     "t": "p",
+     "text": "**Backup** é a cópia de segurança dos dados, para recuperação em caso de perda, falha, exclusão acidental ou ransomware. O Windows marca os arquivos alterados com o **atributo de arquivamento** (bit de arquivo); os tipos de backup diferem em quais arquivos copiam e se **desmarcam** esse atributo."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "O que copia",
+      "Desmarca?",
+      "Restauração"
+     ],
+     "widths": [
+      0.16,
+      0.4,
+      0.14,
+      0.3
+     ],
+     "rows": [
+      [
+       "**Completo** (normal)",
+       "**Todos** os arquivos selecionados",
+       "**Sim**",
+       "Só o último completo"
+      ],
+      [
+       "**Incremental**",
+       "Os alterados desde o **último backup** (completo ou incremental)",
+       "**Sim**",
+       "Último completo + **todos** os incrementais"
+      ],
+      [
+       "**Diferencial**",
+       "Os alterados desde o **último completo**",
+       "**Não**",
+       "Último completo + **último** diferencial"
+      ],
+      [
+       "**Cópia**",
+       "Todos os selecionados",
+       "Não",
+       "Não interfere na rotina"
+      ],
+      [
+       "**Diário**",
+       "Os alterados **no dia**",
+       "Não",
+       "Complementar"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Exemplo: completo no **domingo** e falha na **quinta**. Com **incrementais** diários (seg a qua), restauram-se o completo + 3 incrementais (backup rápido, restauração mais trabalhosa). Com **diferenciais**, o completo + o diferencial de **quarta** (backup cada dia maior, restauração mais simples)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Regra 3-2-1**: **3** cópias dos dados, em **2** mídias diferentes, sendo **1** fora do local (off-site, como a nuvem).",
+      "Contra **ransomware**, mantenha uma cópia **desconectada** (offline) ou imutável: o malware criptografa também os discos ligados ao computador.",
+      "**Teste a restauração** periodicamente: backup que não restaura não é backup.",
+      "Guarde os backups em local seguro e, se possível, **criptografados**.",
+      "**RAID** e espelhamento aumentam a disponibilidade, mas **não substituem** o backup (uma exclusão é replicada nos discos)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Boas práticas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Atualizações** (patches) do sistema e dos programas corrigem vulnerabilidades: ative a atualização automática.",
+      "Use conta **sem privilégios de administrador** no dia a dia.",
+      "Senhas fortes e únicas, gerenciador de senhas e **verificação em duas etapas**.",
+      "Desconfie de anexos e links; confira o endereço do site; baixe programas de fontes oficiais.",
+      "**Hardening**: desativar serviços e portas desnecessários, reduzindo a superfície de ataque.",
+      "Criptografe dispositivos móveis e mídias removíveis (BitLocker, criptografia do celular)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Firewall filtra tráfego por regras; não é antivírus e não impede a execução de anexos.",
+      "IDS alerta; IPS bloqueia.",
+      "Incremental desmarca e restaura com todos; diferencial não desmarca e restaura com o último.",
+      "Antivírus por assinatura precisa de base atualizada; heurística pega o desconhecido.",
+      "Backup offline contra ransomware; regra 3-2-1."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O firewall controla o tráfego entre redes com base em regras previamente definidas.",
+    "comment": "**Certo.** Permite ou bloqueia.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O firewall pessoal remove automaticamente vírus presentes nos arquivos do computador.",
+    "comment": "**Errado.** Não é antivírus.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O IDS monitora o tráfego e emite alertas sobre atividades suspeitas, sem necessariamente bloqueá-las.",
+    "comment": "**Certo.** Detecção.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O IPS limita-se a registrar as intrusões, sem capacidade de bloqueio.",
+    "comment": "**Errado.** O IPS bloqueia; quem só alerta é o IDS.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A DMZ abriga servidores acessíveis pela internet, separando-os da rede interna.",
+    "comment": "**Certo.** Zona intermediária.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O backup diferencial copia apenas os arquivos alterados desde o último backup incremental.",
+    "comment": "**Errado.** Desde o último completo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O backup incremental copia os arquivos alterados desde o último backup, seja completo ou incremental.",
+    "comment": "**Certo.** E desmarca o atributo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Na restauração de uma rotina com backups diferenciais, são necessários o último completo e todos os diferenciais.",
+    "comment": "**Errado.** Basta o último diferencial.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Na restauração de uma rotina com backups incrementais, são necessários o último completo e todos os incrementais posteriores.",
+    "comment": "**Certo.** Em ordem.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O antivírus baseado exclusivamente em assinaturas detecta com eficiência pragas ainda desconhecidas.",
+    "comment": "**Errado.** Para o desconhecido: heurística.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A quarentena isola o arquivo suspeito sem excluí-lo.",
+    "comment": "**Certo.** Impede a execução.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "O backup completo não altera o atributo de arquivamento dos arquivos copiados.",
+    "comment": "**Errado.** Desmarca o atributo.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Manter uma cópia de backup desconectada do computador é medida eficaz contra ransomware.",
+    "comment": "**Certo.** Offline ou imutável.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "O espelhamento de discos (RAID 1) torna desnecessária a realização de backups.",
+    "comment": "**Errado.** Exclusões são replicadas.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "A regra 3-2-1 recomenda três cópias, em duas mídias diferentes, sendo uma fora do local.",
+    "comment": "**Certo.** Off-site.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "O honeypot é um sistema de produção protegido ao máximo para impedir qualquer acesso de atacantes.",
+    "comment": "**Errado.** É isca, propositalmente vulnerável.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "O filtro de pacotes analisa informações do cabeçalho, como endereços IP e portas.",
+    "comment": "**Certo.** Stateless.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "O firewall impede que o usuário execute um anexo infectado recebido por e-mail.",
+    "comment": "**Errado.** Não age sobre o arquivo executado pelo usuário.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Os backups diferenciais tendem a crescer a cada dia, até o próximo backup completo.",
+    "comment": "**Certo.** Acumulam as alterações.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Recomenda-se instalar dois antivírus com proteção em tempo real simultânea para dobrar a proteção.",
+    "comment": "**Errado.** Podem conflitar.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "CERT.br, Cartilha de Segurança para Internet (fascículos Mecanismos de segurança e Backup); NIST SP 800-41 e SP 800-94.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

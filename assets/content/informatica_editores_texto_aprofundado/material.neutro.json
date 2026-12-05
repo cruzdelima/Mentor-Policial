@@ -1,0 +1,456 @@
+{
+ "id": "info-texto-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-04"
+ ],
+ "kind": "aprofundado",
+ "title": "Editores de texto (Word e Writer)",
+ "subtitle": "Informática · Pacotes de escritório",
+ "minutes": 120,
+ "pdf": "informatica_editores_texto_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra **onde fica cada recurso** (guia do Word, menu do Writer), **o que ele faz** e os **atalhos**, que mudam de um programa para o outro. O ponto mais traiçoeiro: no Word em português, **Ctrl + N** é negrito e **Ctrl + S** é sublinhado; no Writer, **Ctrl + B** é negrito e **Ctrl + S** é salvar."
+    },
+    {
+     "t": "h2",
+     "text": "1. Interface"
+    },
+    {
+     "t": "p",
+     "text": "O **Word** organiza os comandos na **Faixa de Opções** (ribbon), dividida em **guias**; o **Writer** (LibreOffice) usa **menus** tradicionais (Arquivo, Editar, Exibir, Inserir, Formatar, Estilos, Tabela, Formulário, Ferramentas, Janela, Ajuda), e também pode exibir uma interface em abas."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Guia do Word",
+      "Recursos principais"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "**Arquivo**",
+       "Novo, abrir, salvar, salvar como, imprimir, exportar (PDF), informações e opções (modo Backstage)"
+      ],
+      [
+       "**Página Inicial**",
+       "Área de transferência (pincel), fonte, parágrafo, **estilos**, localizar e substituir"
+      ],
+      [
+       "**Inserir**",
+       "Folha de rosto, página em branco, **quebra de página**, tabela, imagens, formas, gráfico, link, comentário, **cabeçalho, rodapé e número de página**, caixa de texto, WordArt, equação, símbolo"
+      ],
+      [
+       "**Design**",
+       "Temas, cores e fontes do documento, **marca d'água**, cor e bordas da página"
+      ],
+      [
+       "**Layout**",
+       "**Margens**, **orientação**, **tamanho**, **colunas**, **quebras** (página e seção), hifenização, recuo e espaçamento"
+      ],
+      [
+       "**Referências**",
+       "**Sumário**, **notas de rodapé** e de fim, citações e bibliografia, legendas, índice remissivo"
+      ],
+      [
+       "**Correspondências**",
+       "**Mala direta**, envelopes e etiquetas"
+      ],
+      [
+       "**Revisão**",
+       "Ortografia e gramática, contagem de palavras, **comentários**, **controlar alterações**, comparar, **restringir edição**"
+      ],
+      [
+       "**Exibir**",
+       "Modos de exibição (leitura, layout de impressão, web, estrutura de tópicos, rascunho), régua, zoom, dividir janela, macros"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Formatação"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Caractere** (fonte): tipo, tamanho, negrito, itálico, sublinhado, tachado, sobrescrito, subscrito, cor, realce, **maiúsculas e minúsculas** (no Word, **Shift + F3** alterna).",
+      "**Parágrafo**: **alinhamento** (esquerda, centro, direita, justificado), **recuos** (primeira linha, deslocamento), **espaçamento** antes, depois e entre linhas, marcadores e numeração, bordas e sombreamento. No Word, um **parágrafo** termina quando se pressiona **Enter**.",
+      "**Shift + Enter**: quebra de **linha** sem criar novo parágrafo (a formatação de parágrafo continua a mesma).",
+      "**Pincel de Formatação**: copia a **formatação** (não o texto) de um trecho para outro. Clique simples aplica uma vez; **duplo clique** mantém o pincel ativo para várias aplicações.",
+      "**Estilos**: conjuntos de formatação com nome (Normal, Título 1, Título 2). Alterar o estilo atualiza todo o texto que o usa. No Writer, a janela de estilos abre com **F11**.",
+      "**Mostrar tudo** (botão ¶ do Word; no Writer, **Ctrl + F10**): exibe marcas de formatação ocultas (parágrafos, espaços, tabulações)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Estrutura do documento"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Quebra de página** (**Ctrl + Enter** no Word e no Writer): começa nova página.",
+      "**Quebra de seção**: divide o documento em partes com **configurações próprias** de página (orientação, margens, colunas, cabeçalho e numeração diferentes). É o recurso para ter uma página em paisagem no meio de um documento em retrato.",
+      "**Cabeçalho e rodapé**: repetem-se em todas as páginas da seção; podem ser diferentes na primeira página e em páginas pares e ímpares.",
+      "**Sumário automático**: gerado a partir dos **estilos de título** (Título 1, Título 2...). Não se atualiza sozinho a cada edição: é preciso **atualizar** o sumário (no Word, botão Atualizar Sumário ou F9).",
+      "**Nota de rodapé** fica no pé da **página**; **nota de fim**, no final do **documento** ou da seção.",
+      "**Colunas** (Layout > Colunas): texto em estilo jornal; **quebra de coluna** força a passagem para a coluna seguinte.",
+      "**Tabelas**: inserir linhas e colunas, **mesclar** e **dividir** células, repetir linha de cabeçalho, converter texto em tabela, classificar e fazer contas simples (=SUM(ABOVE) no Word).",
+      "**Navegador** do Writer (**F5**) e **Painel de Navegação** do Word (Ctrl + L abre a busca): saltam entre títulos, tabelas e imagens."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Revisão, proteção e mala direta"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Controlar Alterações** (Word: Revisão; Writer: Editar > Rastrear alterações): registra inserções e exclusões, com autor, para **aceitar** ou **rejeitar** depois.",
+      "**Comentários**: anotações à margem, sem alterar o texto.",
+      "**Comparar** documentos: mostra as diferenças entre duas versões.",
+      "**Ortografia e gramática**: **F7** (Word e Writer). Sublinhado **vermelho** ondulado = possível erro de ortografia; azul (Word) = gramática.",
+      "**Proteção**: senha para abrir ou para modificar; **restringir edição**; marcar como final.",
+      "**Mala direta**: combina um **documento principal** (carta, etiqueta, envelope) com uma **fonte de dados** (planilha, lista de contatos, banco de dados), gerando uma cópia personalizada para cada registro, por meio de **campos de mesclagem**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Formatos de arquivo"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Formato",
+      "Uso"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "**.docx**",
+       "Padrão do Word desde 2007 (Office Open XML)"
+      ],
+      [
+       "**.doc**",
+       "Formato antigo do Word (97 a 2003)"
+      ],
+      [
+       "**.dotx**",
+       "**Modelo** do Word (.dotm com macros; .docm: documento com macros)"
+      ],
+      [
+       "**.odt**",
+       "Padrão do Writer (**ODF**, OpenDocument, norma ISO); **.ott** é o modelo"
+      ],
+      [
+       "**.rtf** e **.txt**",
+       "Texto formatado simples / texto puro, sem formatação"
+      ],
+      [
+       "**.pdf**",
+       "Formato de documento portátil: Word e Writer **exportam** para PDF nativamente; o Word também abre e edita PDF"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "O Word abre e salva .odt; o Writer abre e salva .docx. Pode haver pequenas perdas de formatação na conversão."
+    },
+    {
+     "t": "h2",
+     "text": "6. Atalhos mais cobrados"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ação",
+      "Word (português)",
+      "Writer"
+     ],
+     "widths": [
+      0.32,
+      0.34,
+      0.34
+     ],
+     "rows": [
+      [
+       "Negrito",
+       "**Ctrl + N**",
+       "**Ctrl + B**"
+      ],
+      [
+       "Itálico",
+       "Ctrl + I",
+       "Ctrl + I"
+      ],
+      [
+       "Sublinhado",
+       "**Ctrl + S**",
+       "**Ctrl + U**"
+      ],
+      [
+       "Salvar",
+       "**Ctrl + B**",
+       "**Ctrl + S**"
+      ],
+      [
+       "Novo documento",
+       "Ctrl + O",
+       "Ctrl + N"
+      ],
+      [
+       "Abrir",
+       "Ctrl + A",
+       "Ctrl + O"
+      ],
+      [
+       "Selecionar tudo",
+       "Ctrl + T",
+       "Ctrl + A"
+      ],
+      [
+       "Imprimir",
+       "Ctrl + P",
+       "Ctrl + P"
+      ],
+      [
+       "Localizar",
+       "Ctrl + L",
+       "Ctrl + F"
+      ],
+      [
+       "Substituir",
+       "Ctrl + U",
+       "Ctrl + H"
+      ],
+      [
+       "Centralizar",
+       "Ctrl + E",
+       "Ctrl + E"
+      ],
+      [
+       "Justificar",
+       "Ctrl + J",
+       "Ctrl + J"
+      ],
+      [
+       "Alinhar à esquerda / direita",
+       "Ctrl + Q / Ctrl + G",
+       "Ctrl + L / Ctrl + R"
+      ],
+      [
+       "Quebra de página",
+       "Ctrl + Enter",
+       "Ctrl + Enter"
+      ],
+      [
+       "Ortografia",
+       "F7",
+       "F7"
+      ],
+      [
+       "Salvar como",
+       "F12",
+       "Ctrl + Shift + S"
+      ],
+      [
+       "Hiperlink",
+       "Ctrl + K",
+       "Ctrl + K"
+      ],
+      [
+       "Desfazer / refazer",
+       "Ctrl + Z / Ctrl + Y",
+       "Ctrl + Z / Ctrl + Y"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "O Word em inglês usa Ctrl + B (bold) para negrito e Ctrl + S para salvar, como o Writer. Se o item não disser a versão, considere o Word em português, que é o cobrado pelas bancas brasileiras."
+    },
+    {
+     "t": "h2",
+     "text": "7. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Atalhos trocados entre Word e Writer (Ctrl + S, Ctrl + N, Ctrl + B).",
+      "Quebra de **seção** x quebra de **página** (orientação diferente exige seção).",
+      "Sumário depende dos **estilos de título** e precisa ser **atualizado**.",
+      "Pincel copia **formatação**, não conteúdo.",
+      "Mala direta: documento principal + fonte de dados."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No Microsoft Word em português, a combinação Ctrl + N aplica negrito ao texto selecionado.",
+    "comment": "**Certo.** No Writer, é Ctrl + B.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No LibreOffice Writer, a combinação Ctrl + S aplica sublinhado ao texto selecionado.",
+    "comment": "**Errado.** No Writer, Ctrl + S salva; sublinhado é Ctrl + U.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Para que apenas uma página de um documento do Word fique em orientação paisagem, é necessário inserir quebras de seção.",
+    "comment": "**Certo.** A orientação é configuração da seção.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O sumário automático do Word é gerado com base no tamanho da fonte dos parágrafos.",
+    "comment": "**Errado.** Baseia-se nos estilos de título.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O Pincel de Formatação copia a formatação de um trecho e a aplica a outro, sem copiar o texto.",
+    "comment": "**Certo.** Duplo clique mantém ativo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A combinação Shift + Enter cria um novo parágrafo.",
+    "comment": "**Errado.** Cria quebra de linha no mesmo parágrafo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A mala direta combina um documento principal com uma fonte de dados para gerar documentos personalizados.",
+    "comment": "**Certo.** Campos de mesclagem.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O formato padrão de documentos do LibreOffice Writer é o .docx.",
+    "comment": "**Errado.** É o .odt (ODF).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Tanto o Word quanto o Writer permitem exportar documentos diretamente para PDF.",
+    "comment": "**Certo.** Recurso nativo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "No Word, os recursos de margens, orientação e colunas ficam na guia Revisão.",
+    "comment": "**Errado.** Ficam na guia Layout.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "O recurso Controlar Alterações registra as modificações feitas no documento, que podem ser aceitas ou rejeitadas posteriormente.",
+    "comment": "**Certo.** Guia Revisão.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A nota de fim é exibida no rodapé da página em que foi inserida a referência.",
+    "comment": "**Errado.** Fica no final do documento ou da seção.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "No Word, a tecla F7 inicia a verificação de ortografia e gramática.",
+    "comment": "**Certo.** Também no Writer.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "A marca d'água é inserida no Word por meio da guia Correspondências.",
+    "comment": "**Errado.** Fica na guia Design.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "A combinação Ctrl + Enter insere quebra de página tanto no Word quanto no Writer.",
+    "comment": "**Certo.** Atalho comum.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Após a inclusão de novos títulos, o sumário automático do Word é atualizado sozinho, sem nenhuma ação do usuário.",
+    "comment": "**Errado.** É preciso atualizar o campo.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "O arquivo com extensão .dotx é um modelo do Word.",
+    "comment": "**Certo.** Base para novos documentos.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "No Writer, a tecla F5 abre a janela de estilos.",
+    "comment": "**Errado.** F5 abre o Navegador; estilos: F11.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "No Word em português, Ctrl + L abre o recurso de localização de texto.",
+    "comment": "**Certo.** No Writer, Ctrl + F.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "O cabeçalho de um documento do Word é necessariamente idêntico em todas as páginas.",
+    "comment": "**Errado.** Pode variar na primeira página, pares, ímpares e por seção.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Suporte do Microsoft 365: atalhos de teclado do Word, quebras de seção, sumário, mala direta; Ajuda do LibreOffice Writer.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

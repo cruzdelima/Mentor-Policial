@@ -1,0 +1,302 @@
+{
+ "id": "info-texto-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-04"
+ ],
+ "kind": "resumo",
+ "title": "Editores de texto (Word e Writer)",
+ "subtitle": "Informática · Pacotes de escritório",
+ "minutes": 25,
+ "pdf": "informatica_editores_texto.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Atalhos** (Word x Writer), **quebras**, **sumário**, **revisão** e **formatos**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Guias do Word**",
+       "Layout: margens, orientação, colunas, quebras; Design: marca d'água; Referências: sumário e notas; Correspondências: mala direta; Revisão: ortografia e alterações"
+      ],
+      [
+       "**Quebras**",
+       "Página: Ctrl + Enter; seção: configurações próprias (paisagem no meio)"
+      ],
+      [
+       "**Sumário**",
+       "Usa estilos de título; precisa ser atualizado"
+      ],
+      [
+       "**Pincel**",
+       "Copia só a formatação; duplo clique fixa"
+      ],
+      [
+       "**Enter x Shift + Enter**",
+       "Novo parágrafo x quebra de linha"
+      ],
+      [
+       "**Notas**",
+       "Rodapé: pé da página; fim: final do documento"
+      ],
+      [
+       "**Mala direta**",
+       "Documento principal + fonte de dados"
+      ],
+      [
+       "**Formatos**",
+       "Word .docx (modelo .dotx); Writer .odt (modelo .ott); ambos exportam PDF"
+      ],
+      [
+       "**Word (PT)**",
+       "Ctrl + N negrito; Ctrl + S sublinhado; Ctrl + B salvar; Ctrl + T tudo; Ctrl + L localizar; F12 salvar como"
+      ],
+      [
+       "**Writer**",
+       "Ctrl + B negrito; Ctrl + U sublinhado; Ctrl + S salvar; Ctrl + A tudo; Ctrl + H substituir; F11 estilos; F5 Navegador"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Word: Ctrl + N = **negrito**.",
+      "Writer: Ctrl + B = **negrito**.",
+      "Word: Ctrl + B = **salvar**.",
+      "Paisagem no meio: **seção**.",
+      "Sumário: **estilos de título**.",
+      "Pincel: **só formatação**.",
+      "Writer salva em **.odt**.",
+      "F7: **ortografia**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "EDITORES DE TEXTO",
+  "rootSub": "Word e Writer",
+  "left": [
+   {
+    "label": "Guias",
+    "items": [
+     "Layout: margens",
+     "Design: marca",
+     "Referências"
+    ]
+   },
+   {
+    "label": "Formatação",
+    "items": [
+     "Fonte e parágrafo",
+     "Estilos",
+     "Pincel"
+    ]
+   },
+   {
+    "label": "Estrutura",
+    "items": [
+     "Quebra de página",
+     "Quebra de seção",
+     "Sumário"
+    ]
+   },
+   {
+    "label": "Revisão",
+    "items": [
+     "F7: ortografia",
+     "Alterações",
+     "Comentários"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Word (PT)",
+    "items": [
+     "Ctrl + N: negrito",
+     "Ctrl + S: sublinhado",
+     "Ctrl + B: salvar"
+    ]
+   },
+   {
+    "label": "Writer",
+    "items": [
+     "Ctrl + B: negrito",
+     "Ctrl + U: sublinhado",
+     "Ctrl + S: salvar"
+    ]
+   },
+   {
+    "label": "Formatos",
+    "items": [
+     ".docx e .dotx",
+     ".odt e .ott",
+     "PDF: exporta"
+    ]
+   },
+   {
+    "label": "Mala direta",
+    "items": [
+     "Principal",
+     "Fonte de dados",
+     "Campos"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No Word em português, Ctrl + B aciona o comando Salvar.",
+    "comment": "**Certo.** Negrito é Ctrl + N.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No Writer, Ctrl + B aciona o comando Salvar.",
+    "comment": "**Errado.** No Writer, Ctrl + B é negrito.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A quebra de seção permite configurar margens e orientação diferentes em partes do mesmo documento.",
+    "comment": "**Certo.** Configuração por seção.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O Pincel de Formatação copia o texto selecionado para a área de transferência.",
+    "comment": "**Errado.** Copia só a formatação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O sumário automático é construído a partir dos estilos de título aplicados ao texto.",
+    "comment": "**Certo.** Título 1, Título 2...",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "No Word em português, o atalho Ctrl + B",
+    "options": [
+     "aplica negrito.",
+     "abre documento.",
+     "salva o documento.",
+     "aplica itálico.",
+     "insere quebra de página."
+    ],
+    "comment": "**Gabarito: C.** No Word em português, Ctrl + B salva; negrito é Ctrl + N.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "A combinação que insere quebra de página no Word e no Writer é",
+    "options": [
+     "Ctrl + Enter.",
+     "Shift + Enter.",
+     "Alt + Enter.",
+     "Ctrl + Shift + N.",
+     "Tab."
+    ],
+    "comment": "**Gabarito: A.** Shift + Enter quebra a linha.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "A nota de fim é exibida",
+    "options": [
+     "no rodapé da página da referência.",
+     "no cabeçalho.",
+     "na margem esquerda.",
+     "em caixa de comentário.",
+     "no final do documento ou da seção."
+    ],
+    "comment": "**Gabarito: E.** Nota de rodapé: pé da página.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "No LibreOffice Writer, o negrito é aplicado com",
+    "options": [
+     "Ctrl + N.",
+     "Ctrl + B.",
+     "Ctrl + G.",
+     "Ctrl + S.",
+     "Ctrl + E."
+    ],
+    "comment": "**Gabarito: B.** Writer: Ctrl + B.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "O arquivo com extensão .dotx é",
+    "options": [
+     "documento do Writer.",
+     "planilha do Excel.",
+     "documento com macros.",
+     "modelo do Word.",
+     "apresentação do PowerPoint."
+    ],
+    "comment": "**Gabarito: D.** Modelo do Word.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Suporte do Microsoft 365 (Word); Ajuda do LibreOffice Writer.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "id": "info-planilhas-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-05"
+ ],
+ "kind": "resumo",
+ "title": "Planilhas eletrônicas (Excel e Calc)",
+ "subtitle": "Informática · Pacotes de escritório",
+ "minutes": 30,
+ "pdf": "informatica_planilhas.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Resultado de fórmulas**, **cópia com $**, **funções** e **erros**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Separadores**",
+       "A1:B3 intervalo (até); A1;B3 união (e) e argumentos"
+      ],
+      [
+       "**Precedência**",
+       "( ) > negação > % > ^ > * / > + - > & > comparação; =-2^2 dá 4"
+      ],
+      [
+       "**Referências**",
+       "A1 relativa; $A$1 absoluta; $A1 e A$1 mistas; F4 alterna (Calc: Shift + F4)"
+      ],
+      [
+       "**Outra planilha**",
+       "Excel Plan2!A1; Calc Planilha2.A1"
+      ],
+      [
+       "**Contagem**",
+       "CONT.NÚM: números; CONT.VALORES: não vazias; CONTAR.VAZIO; CONT.SE: critério"
+      ],
+      [
+       "**Condicionais**",
+       "SE(teste; v; f); SOMASE(int; crit; soma); E exige todos; OU basta um"
+      ],
+      [
+       "**Busca**",
+       "PROCV: 1ª coluna, 0 = exata; PROCH: 1ª linha; PROCX: qualquer direção"
+      ],
+      [
+       "**Estatística**",
+       "MÉDIA ignora vazias e textos; MED mediana; MODO; MAIOR(int; k)"
+      ],
+      [
+       "**Erros**",
+       "#DIV/0! zero; #N/D não achou; #NOME? função errada; #REF! célula excluída; #VALOR! tipo; ###### coluna estreita"
+      ],
+      [
+       "**Alça**",
+       "Sequências (Jan, Fev); Excel: número só copia (Ctrl gera sequência)"
+      ],
+      [
+       "**Dados**",
+       "Filtro oculta; validação restringe; formatação condicional; tabela dinâmica resume"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**:** intervalo; **;** união.",
+      "**$** fixa o que vem depois.",
+      "=2+3*4 = **14**.",
+      "=-2^2 = **4**.",
+      "CONT.VALORES: **não vazias**.",
+      "PROCV sem achar: **#N/D**.",
+      "###### = **coluna estreita**.",
+      "Filtro **oculta**, não apaga."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PLANILHAS",
+  "rootSub": "Excel e Calc",
+  "left": [
+   {
+    "label": "Estrutura",
+    "items": [
+     "Célula: B3",
+     "A1:B3: intervalo",
+     "A1;B3: união"
+    ]
+   },
+   {
+    "label": "Referências",
+    "items": [
+     "Relativa: A1",
+     "Absoluta: $A$1",
+     "Mista: $A1"
+    ]
+   },
+   {
+    "label": "Precedência",
+    "items": [
+     "Negação",
+     "%, ^",
+     "* / + -"
+    ]
+   },
+   {
+    "label": "Erros",
+    "items": [
+     "#DIV/0!",
+     "#REF!",
+     "#N/D"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Contagem",
+    "items": [
+     "CONT.NÚM",
+     "CONT.VALORES",
+     "CONT.SE"
+    ]
+   },
+   {
+    "label": "Condicionais",
+    "items": [
+     "SE",
+     "SOMASE",
+     "E, OU"
+    ]
+   },
+   {
+    "label": "Busca",
+    "items": [
+     "PROCV",
+     "PROCH",
+     "PROCX"
+    ]
+   },
+   {
+    "label": "Dados",
+    "items": [
+     "Filtro: oculta",
+     "Validação",
+     "Dinâmica"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Considerando a planilha de apoio, =CONT.NÚM(A1:B3) retorna 4.",
+    "comment": "**Certo.** Números: 10, 20, 30 e 4.",
+    "context": "**Planilha de apoio**\nA1: 10 · B1: 4\nA2: 20 · B2: texto\nA3: 30 · B3: (vazia)",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Considerando a planilha de apoio, =CONT.VALORES(A1:B3) retorna 6.",
+    "comment": "**Errado.** B3 está vazia: retorna 5.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Considerando a planilha de apoio, =MÉDIA(A1:A3) retorna 20.",
+    "comment": "**Certo.** 60 ÷ 3.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Considerando a planilha de apoio, =A1/B3 retorna 0.",
+    "comment": "**Errado.** B3 vazia: #DIV/0!.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Considerando a planilha de apoio, =SE(A2>B1;\"sim\";\"não\") retorna sim.",
+    "comment": "**Certo.** 20 > 4.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "Na referência mista A$1, ao copiar a fórmula",
+    "options": [
+     "a linha permanece fixa.",
+     "a coluna permanece fixa.",
+     "linha e coluna ficam fixas.",
+     "nada fica fixo.",
+     "a referência é excluída."
+    ],
+    "comment": "**Gabarito: A.** O $ fixa o que vem depois dele: a linha.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "C",
+    "text": "Considere A1 = 4 e A2 = 6. O resultado de =A1+A2/2 é",
+    "options": [
+     "5.",
+     "10.",
+     "7.",
+     "2.",
+     "12."
+    ],
+    "comment": "**Gabarito: C.** Divisão primeiro: 4 + 3.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "D",
+    "text": "O erro #REF! indica",
+    "options": [
+     "divisão por zero.",
+     "função inexistente.",
+     "valor não encontrado.",
+     "referência a célula inválida ou excluída.",
+     "coluna estreita."
+    ],
+    "comment": "**Gabarito: D.** Referência inválida.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "A função que soma apenas os valores que atendem a um critério é",
+    "options": [
+     "CONT.SE.",
+     "SOMASE.",
+     "PROCV.",
+     "MÁXIMO.",
+     "SE."
+    ],
+    "comment": "**Gabarito: B.** SOMASE(intervalo; critério; intervalo_soma).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "E",
+    "text": "O AutoFiltro, aplicado a uma lista de dados,",
+    "options": [
+     "apaga as linhas fora do critério.",
+     "ordena os dados.",
+     "cria gráfico.",
+     "protege a planilha.",
+     "oculta as linhas que não atendem ao critério."
+    ],
+    "comment": "**Gabarito: E.** Oculta, não apaga.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Suporte do Microsoft 365 (Excel); Ajuda do LibreOffice Calc.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

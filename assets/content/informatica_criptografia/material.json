@@ -1,0 +1,250 @@
+{
+ "id": "info-cripto-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-14"
+ ],
+ "kind": "resumo",
+ "title": "Criptografia, assinatura e certificado digital",
+ "subtitle": "Informática · Segurança da informação",
+ "minutes": 25,
+ "pdf": "informatica_criptografia.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Qual chave** em cada operação, **hash**, **o que a assinatura garante** e **certificado**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Simétrica**",
+       "Uma chave; rápida; problema de distribuição; AES, 3DES"
+      ],
+      [
+       "**Assimétrica**",
+       "Par pública e privada; lenta; RSA, ECC"
+      ],
+      [
+       "**Sigilo**",
+       "Cifra com a pública do destinatário; decifra com a privada dele"
+      ],
+      [
+       "**Assinatura**",
+       "Hash cifrado com a privada do remetente; verifica com a pública dele"
+      ],
+      [
+       "**Garante**",
+       "Assinatura: autenticidade, integridade, não repúdio; não sigilo"
+      ],
+      [
+       "**Hash**",
+       "Tamanho fixo, mão única, integridade; SHA-256 seguro; MD5 e SHA-1 inseguros"
+      ],
+      [
+       "**Certificado**",
+       "Liga chave pública ao titular; assinado pela AC; X.509; LCR"
+      ],
+      [
+       "**ICP-Brasil**",
+       "AC Raiz: ITI; AR identifica; presunção de veracidade"
+      ],
+      [
+       "**A1 x A3**",
+       "A1: software, até 1 ano; A3: token ou cartão"
+      ],
+      [
+       "**Lei 14.063**",
+       "Simples; avançada (gov.br); qualificada (ICP-Brasil)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Sigilo: **pública do destinatário**.",
+      "Assinar: **privada do remetente**.",
+      "Verificar: **pública do remetente**.",
+      "Assinatura: **sem sigilo**.",
+      "Hash: **mão única**.",
+      "Certificado: **chave pública**.",
+      "AC Raiz: **ITI**.",
+      "gov.br: **avançada**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CRIPTOGRAFIA",
+  "rootSub": "Assinatura e certificado",
+  "left": [
+   {
+    "label": "Simétrica",
+    "items": [
+     "Uma chave",
+     "Rápida",
+     "AES"
+    ]
+   },
+   {
+    "label": "Assimétrica",
+    "items": [
+     "Par de chaves",
+     "Lenta",
+     "RSA"
+    ]
+   },
+   {
+    "label": "Sigilo",
+    "items": [
+     "Pública do destino",
+     "Privada decifra",
+     "TLS: híbrida"
+    ]
+   },
+   {
+    "label": "Hash",
+    "items": [
+     "Tamanho fixo",
+     "Mão única",
+     "SHA-256"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Assinatura",
+    "items": [
+     "Privada assina",
+     "Pública verifica",
+     "Sem sigilo"
+    ]
+   },
+   {
+    "label": "Certificado",
+    "items": [
+     "Chave pública",
+     "Assinado pela AC",
+     "LCR"
+    ]
+   },
+   {
+    "label": "ICP-Brasil",
+    "items": [
+     "AC Raiz: ITI",
+     "AR identifica",
+     "A1 e A3"
+    ]
+   },
+   {
+    "label": "Lei 14.063",
+    "items": [
+     "Simples",
+     "Avançada: gov.br",
+     "Qualificada"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A assinatura digital utiliza a chave privada do signatário.",
+    "comment": "**Certo.** Verificação com a pública."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O destinatário decifra uma mensagem sigilosa com a chave pública do remetente.",
+    "comment": "**Errado.** Com a própria chave privada."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O hash é utilizado para verificar a integridade de arquivos.",
+    "comment": "**Certo.** Resumo comparável."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A criptografia simétrica utiliza um par de chaves, uma pública e outra privada.",
+    "comment": "**Errado.** Isso é a assimétrica."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O certificado A1 é armazenado em software.",
+    "comment": "**Certo.** A3 em hardware."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A autoridade de registro é a responsável por assinar os certificados na ICP-Brasil.",
+    "comment": "**Errado.** Quem assina é a AC; a AR identifica."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O RSA é algoritmo de criptografia assimétrica.",
+    "comment": "**Certo.** Chave pública."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O hash permite recuperar o conteúdo original da mensagem.",
+    "comment": "**Errado.** Mão única."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A assinatura eletrônica qualificada exige certificado ICP-Brasil.",
+    "comment": "**Certo.** Lei 14.063/2020."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A assinatura digital torna o conteúdo do documento ilegível para terceiros.",
+    "comment": "**Errado.** Não garante sigilo."
+   }
+  ]
+ },
+ "sources": [
+  "MP 2.200-2/2001; Lei 14.063/2020; ITI.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

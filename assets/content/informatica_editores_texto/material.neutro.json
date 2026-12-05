@@ -1,0 +1,251 @@
+{
+ "id": "info-texto-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-04"
+ ],
+ "kind": "resumo",
+ "title": "Editores de texto (Word e Writer)",
+ "subtitle": "Informática · Pacotes de escritório",
+ "minutes": 25,
+ "pdf": "informatica_editores_texto.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Atalhos** (Word x Writer), **quebras**, **sumário**, **revisão** e **formatos**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Guias do Word**",
+       "Layout: margens, orientação, colunas, quebras; Design: marca d'água; Referências: sumário e notas; Correspondências: mala direta; Revisão: ortografia e alterações"
+      ],
+      [
+       "**Quebras**",
+       "Página: Ctrl + Enter; seção: configurações próprias (paisagem no meio)"
+      ],
+      [
+       "**Sumário**",
+       "Usa estilos de título; precisa ser atualizado"
+      ],
+      [
+       "**Pincel**",
+       "Copia só a formatação; duplo clique fixa"
+      ],
+      [
+       "**Enter x Shift + Enter**",
+       "Novo parágrafo x quebra de linha"
+      ],
+      [
+       "**Notas**",
+       "Rodapé: pé da página; fim: final do documento"
+      ],
+      [
+       "**Mala direta**",
+       "Documento principal + fonte de dados"
+      ],
+      [
+       "**Formatos**",
+       "Word .docx (modelo .dotx); Writer .odt (modelo .ott); ambos exportam PDF"
+      ],
+      [
+       "**Word (PT)**",
+       "Ctrl + N negrito; Ctrl + S sublinhado; Ctrl + B salvar; Ctrl + T tudo; Ctrl + L localizar; F12 salvar como"
+      ],
+      [
+       "**Writer**",
+       "Ctrl + B negrito; Ctrl + U sublinhado; Ctrl + S salvar; Ctrl + A tudo; Ctrl + H substituir; F11 estilos; F5 Navegador"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Word: Ctrl + N = **negrito**.",
+      "Writer: Ctrl + B = **negrito**.",
+      "Word: Ctrl + B = **salvar**.",
+      "Paisagem no meio: **seção**.",
+      "Sumário: **estilos de título**.",
+      "Pincel: **só formatação**.",
+      "Writer salva em **.odt**.",
+      "F7: **ortografia**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "EDITORES DE TEXTO",
+  "rootSub": "Word e Writer",
+  "left": [
+   {
+    "label": "Guias",
+    "items": [
+     "Layout: margens",
+     "Design: marca",
+     "Referências"
+    ]
+   },
+   {
+    "label": "Formatação",
+    "items": [
+     "Fonte e parágrafo",
+     "Estilos",
+     "Pincel"
+    ]
+   },
+   {
+    "label": "Estrutura",
+    "items": [
+     "Quebra de página",
+     "Quebra de seção",
+     "Sumário"
+    ]
+   },
+   {
+    "label": "Revisão",
+    "items": [
+     "F7: ortografia",
+     "Alterações",
+     "Comentários"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Word (PT)",
+    "items": [
+     "Ctrl + N: negrito",
+     "Ctrl + S: sublinhado",
+     "Ctrl + B: salvar"
+    ]
+   },
+   {
+    "label": "Writer",
+    "items": [
+     "Ctrl + B: negrito",
+     "Ctrl + U: sublinhado",
+     "Ctrl + S: salvar"
+    ]
+   },
+   {
+    "label": "Formatos",
+    "items": [
+     ".docx e .dotx",
+     ".odt e .ott",
+     "PDF: exporta"
+    ]
+   },
+   {
+    "label": "Mala direta",
+    "items": [
+     "Principal",
+     "Fonte de dados",
+     "Campos"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No Word em português, Ctrl + B aciona o comando Salvar.",
+    "comment": "**Certo.** Negrito é Ctrl + N."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No Writer, Ctrl + B aciona o comando Salvar.",
+    "comment": "**Errado.** No Writer, Ctrl + B é negrito."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A quebra de seção permite configurar margens e orientação diferentes em partes do mesmo documento.",
+    "comment": "**Certo.** Configuração por seção."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O Pincel de Formatação copia o texto selecionado para a área de transferência.",
+    "comment": "**Errado.** Copia só a formatação."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O sumário automático é construído a partir dos estilos de título aplicados ao texto.",
+    "comment": "**Certo.** Título 1, Título 2..."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A mala direta dispensa uma fonte de dados.",
+    "comment": "**Errado.** Combina documento principal e fonte de dados."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O formato .odt é o padrão do LibreOffice Writer.",
+    "comment": "**Certo.** OpenDocument."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "No Word, a guia Correspondências reúne os recursos de sumário e notas de rodapé.",
+    "comment": "**Errado.** Ficam em Referências."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A tecla F7 inicia a verificação ortográfica no Word e no Writer.",
+    "comment": "**Certo.** Atalho comum."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A combinação Shift + Enter insere quebra de página.",
+    "comment": "**Errado.** Insere quebra de linha; página é Ctrl + Enter."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Suporte do Microsoft 365 (Word); Ajuda do LibreOffice Writer.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

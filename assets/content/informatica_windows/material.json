@@ -1,0 +1,246 @@
+{
+ "id": "info-windows-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-02"
+ ],
+ "kind": "resumo",
+ "title": "Windows: arquivos, pastas e atalhos",
+ "subtitle": "Informática · Sistemas operacionais",
+ "minutes": 25,
+ "pdf": "informatica_windows.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Copiar x mover**, **Lixeira**, **atalhos de teclado** e **extensões**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Arrastar**",
+       "Mesma unidade: move; outra unidade: copia; Ctrl: copia; Shift: move; Alt: atalho"
+      ],
+      [
+       "**Lixeira**",
+       "Não vão: Shift + Delete, pen drive, cartão, rede e arquivo maior que a Lixeira"
+      ],
+      [
+       "**Atalho .lnk**",
+       "Aponta para o original; apagar o atalho não apaga o original"
+      ],
+      [
+       "**Nomes**",
+       "Proibidos: \\ / : * ? \" < > |; não diferencia maiúsculas"
+      ],
+      [
+       "**Extensão**",
+       "Indica o tipo; trocar não converte"
+      ],
+      [
+       "**Sistemas**",
+       "NTFS: permissões e criptografia; FAT32: até 4 GB por arquivo; exFAT: pen drives"
+      ],
+      [
+       "**Tecla Windows +**",
+       "E: Explorador; D: área de trabalho; L: bloquear; R: Executar; I: Configurações; V: histórico; Tab: tarefas"
+      ],
+      [
+       "**Outros**",
+       "F2: renomear; Ctrl + Shift + N: nova pasta; Ctrl + Shift + Esc: Gerenciador; Alt + F4: fechar"
+      ],
+      [
+       "**Segurança**",
+       "Defender; BitLocker (unidade); EFS (arquivos); UAC"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Outra unidade: **copia**.",
+      "Ctrl **copia**; Shift **move**.",
+      "Pen drive: **sem Lixeira**.",
+      "Shift + Delete: **definitivo**.",
+      "Windows + L: **bloqueia**.",
+      "F2: **renomear**.",
+      "FAT32: **4 GB** por arquivo.",
+      "Atalho apagado: **original fica**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "WINDOWS",
+  "rootSub": "Arquivos e atalhos",
+  "left": [
+   {
+    "label": "Arquivos",
+    "items": [
+     "Extensão: tipo",
+     "Barra invertida",
+     "Sem maiúsculas"
+    ]
+   },
+   {
+    "label": "Arrastar",
+    "items": [
+     "Mesma: move",
+     "Outra: copia",
+     "Alt: atalho"
+    ]
+   },
+   {
+    "label": "Lixeira",
+    "items": [
+     "Restaura",
+     "Shift + Delete",
+     "Pen drive: não"
+    ]
+   },
+   {
+    "label": "Sistemas",
+    "items": [
+     "NTFS",
+     "FAT32: 4 GB",
+     "exFAT"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Tecla Windows",
+    "items": [
+     "E: Explorador",
+     "L: bloquear",
+     "D: desktop"
+    ]
+   },
+   {
+    "label": "Outros atalhos",
+    "items": [
+     "F2: renomear",
+     "Alt + Tab",
+     "Ctrl + Shift + Esc"
+    ]
+   },
+   {
+    "label": "Segurança",
+    "items": [
+     "Defender",
+     "BitLocker",
+     "UAC"
+    ]
+   },
+   {
+    "label": "Recursos",
+    "items": [
+     "OneDrive",
+     "Restauração",
+     "Bibliotecas"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Arrastar um arquivo com a tecla Shift pressionada para outra unidade faz que ele seja movido.",
+    "comment": "**Certo.** Shift força mover."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Arquivos excluídos de pastas compartilhadas na rede podem ser recuperados na Lixeira do computador local.",
+    "comment": "**Errado.** Não passam pela Lixeira."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Atalhos do Windows são arquivos com extensão .lnk.",
+    "comment": "**Certo.** Ponteiros para o original."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O asterisco pode compor o nome de arquivos no Windows.",
+    "comment": "**Errado.** É caractere proibido."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Windows + E abre o Explorador de Arquivos.",
+    "comment": "**Certo.** Atalho clássico."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Windows + L encerra todos os programas abertos e faz logoff.",
+    "comment": "**Errado.** Apenas bloqueia."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O sistema de arquivos NTFS oferece permissões de acesso e criptografia de arquivos.",
+    "comment": "**Certo.** EFS."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O exFAT limita os arquivos a 4 GB.",
+    "comment": "**Errado.** O limite é do FAT32."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A tecla F2 renomeia o arquivo selecionado.",
+    "comment": "**Certo.** No Explorador."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Ao arrastar um arquivo entre pastas do disco C:, sem tecla alguma, cria-se uma cópia.",
+    "comment": "**Errado.** Na mesma unidade, move."
+   }
+  ]
+ },
+ "sources": [
+  "Microsoft, Suporte do Windows.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

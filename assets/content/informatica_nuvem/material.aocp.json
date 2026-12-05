@@ -1,0 +1,290 @@
+{
+ "id": "info-nuvem-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-10"
+ ],
+ "kind": "resumo",
+ "title": "Computação em nuvem",
+ "subtitle": "Informática · Redes e internet",
+ "minutes": 20,
+ "pdf": "informatica_nuvem.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Características do NIST**, **IaaS, PaaS, SaaS** e **modelos de implantação**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**5 características**",
+       "Autosserviço sob demanda; amplo acesso pela rede; agrupamento de recursos; elasticidade rápida; serviço medido"
+      ],
+      [
+       "**IaaS**",
+       "Infraestrutura (VMs); cliente gerencia SO e aplicações"
+      ],
+      [
+       "**PaaS**",
+       "Plataforma; cliente cuida do código e dos dados"
+      ],
+      [
+       "**SaaS**",
+       "Software pronto (Gmail, Microsoft 365, Google Docs); provedor gerencia tudo"
+      ],
+      [
+       "**Implantação**",
+       "Pública (aberta); privada (exclusiva, pode ser em terceiro); comunitária (interesses comuns); híbrida (combinação)"
+      ],
+      [
+       "**Prática**",
+       "Sincronização não é backup; virtualização é a base; contêiner compartilha kernel"
+      ],
+      [
+       "**Riscos**",
+       "Dependência de internet, lock-in, privacidade; responsabilidade compartilhada"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Elasticidade: **sobe e desce**.",
+      "Serviço medido: **paga pelo uso**.",
+      "IaaS: **máquina virtual**.",
+      "PaaS: **plataforma** de desenvolvimento.",
+      "SaaS: **Gmail**, Microsoft 365.",
+      "Comunitária: **interesses comuns**.",
+      "Privada **pode** ser em terceiro.",
+      "Sincronizar **não é** backup."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "NUVEM",
+  "rootSub": "NIST SP 800-145",
+  "left": [
+   {
+    "label": "Características",
+    "items": [
+     "Autosserviço",
+     "Acesso pela rede",
+     "Pooling"
+    ]
+   },
+   {
+    "label": "Mais duas",
+    "items": [
+     "Elasticidade",
+     "Serviço medido",
+     "Pay-as-you-go"
+    ]
+   },
+   {
+    "label": "Serviço",
+    "items": [
+     "IaaS: VMs",
+     "PaaS: plataforma",
+     "SaaS: software"
+    ]
+   },
+   {
+    "label": "Implantação",
+    "items": [
+     "Pública",
+     "Privada",
+     "Comunitária e híbrida"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Armazenamento",
+    "items": [
+     "OneDrive",
+     "Google Drive",
+     "Compartilhar"
+    ]
+   },
+   {
+    "label": "Base técnica",
+    "items": [
+     "Virtualização",
+     "Hipervisor",
+     "Contêineres"
+    ]
+   },
+   {
+    "label": "Vantagens",
+    "items": [
+     "OPEX",
+     "Escalabilidade",
+     "Disponibilidade"
+    ]
+   },
+   {
+    "label": "Riscos",
+    "items": [
+     "Internet",
+     "Lock-in",
+     "Privacidade"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O serviço medido permite cobrança conforme o uso efetivo dos recursos.",
+    "comment": "**Certo.** Pay-as-you-go.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No IaaS, o provedor é responsável pelas aplicações instaladas pelo cliente.",
+    "comment": "**Errado.** O cliente gerencia SO e aplicações.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O Google Docs é exemplo de SaaS.",
+    "comment": "**Certo.** Software pronto.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A nuvem híbrida é aquela compartilhada por organizações com objetivos comuns.",
+    "comment": "**Errado.** Essa é a comunitária.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A elasticidade permite liberar recursos quando a demanda diminui.",
+    "comment": "**Certo.** Sobe e desce.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "O Google Docs, utilizado pelo navegador, é exemplo de",
+    "options": [
+     "IaaS.",
+     "PaaS.",
+     "nuvem privada.",
+     "SaaS.",
+     "hipervisor."
+    ],
+    "comment": "**Gabarito: D.** Software como serviço.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "A nuvem de uso exclusivo de uma organização é a",
+    "options": [
+     "privada.",
+     "pública.",
+     "comunitária.",
+     "híbrida.",
+     "aberta."
+    ],
+    "comment": "**Gabarito: A.** Pode estar em terceiro.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "O autosserviço sob demanda permite ao cliente",
+    "options": [
+     "acessar sem rede.",
+     "pagar valor fixo.",
+     "provisionar recursos sem interação humana com o provedor.",
+     "escolher o hardware físico.",
+     "dispensar senha."
+    ],
+    "comment": "**Gabarito: C.** Por painel ou API.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "No PaaS, o cliente é responsável por",
+    "options": [
+     "manter o hardware.",
+     "gerenciar o sistema operacional.",
+     "instalar o hipervisor.",
+     "manter a rede física.",
+     "desenvolver o código e cuidar dos dados."
+    ],
+    "comment": "**Gabarito: E.** O provedor cuida da plataforma.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "Na computação em nuvem, a segurança dos dados",
+    "options": [
+     "é exclusiva do provedor.",
+     "é compartilhada entre provedor e cliente.",
+     "é exclusiva do cliente.",
+     "é dispensável.",
+     "cabe ao governo."
+    ],
+    "comment": "**Gabarito: B.** Responsabilidade compartilhada.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "NIST SP 800-145.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "id": "info-linux-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-03"
+ ],
+ "kind": "resumo",
+ "title": "Linux: conceitos e comandos básicos",
+ "subtitle": "Informática · Sistemas operacionais",
+ "minutes": 25,
+ "pdf": "informatica_linux.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Comandos**, **permissões** e **diretórios**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Conceitos**",
+       "Kernel Linux + GNU; livre (GPL); multiusuário; case sensitive; oculto começa com ponto"
+      ],
+      [
+       "**Diretórios**",
+       "/ raiz; /etc configuração; /home usuários; /root do root; /dev dispositivos; /var/log logs; /tmp temporários"
+      ],
+      [
+       "**Usuários**",
+       "root (#) x comum ($); sudo executa como root"
+      ],
+      [
+       "**Permissões**",
+       "r 4, w 2, x 1; dono, grupo, outros; 755 = rwxr-xr-x; 644 = rw-r--r--"
+      ],
+      [
+       "**Navegação**",
+       "pwd, ls (-l, -a), cd (.. pai, ~ pessoal)"
+      ],
+      [
+       "**Arquivos**",
+       "cp copia; mv move e renomeia; rm apaga (sem Lixeira); rmdir só vazio; mkdir; touch"
+      ],
+      [
+       "**Conteúdo**",
+       "cat, less, head, tail; grep busca texto; find busca arquivos"
+      ],
+      [
+       "**Sistema**",
+       "chmod, chown, ps, top, kill, df, du, man, apt"
+      ],
+      [
+       "**Redirecionar**",
+       "> sobrescreve; >> acrescenta; | pipe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Raiz: **/**.",
+      "/etc: **configuração**.",
+      "rm: **sem Lixeira**.",
+      "rmdir: **só vazio**.",
+      "mv **renomeia**.",
+      "grep: **texto**; find: **arquivo**.",
+      "755 = **rwxr-xr-x**.",
+      "# = **root**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LINUX",
+  "rootSub": "Conceitos e comandos",
+  "left": [
+   {
+    "label": "Conceitos",
+    "items": [
+     "Kernel + GNU",
+     "GPL: livre",
+     "Case sensitive"
+    ]
+   },
+   {
+    "label": "Diretórios",
+    "items": [
+     "/etc: config",
+     "/home: usuários",
+     "/dev: dispositivos"
+    ]
+   },
+   {
+    "label": "Usuários",
+    "items": [
+     "root: #",
+     "comum: $",
+     "sudo"
+    ]
+   },
+   {
+    "label": "Permissões",
+    "items": [
+     "r4 w2 x1",
+     "755 e 644",
+     "chmod, chown"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Navegar",
+    "items": [
+     "pwd",
+     "ls -la",
+     "cd .."
+    ]
+   },
+   {
+    "label": "Arquivos",
+    "items": [
+     "cp, mv",
+     "rm -r",
+     "mkdir, rmdir"
+    ]
+   },
+   {
+    "label": "Buscar",
+    "items": [
+     "grep: texto",
+     "find: arquivo",
+     "cat, tail"
+    ]
+   },
+   {
+    "label": "Sistema",
+    "items": [
+     "ps, top, kill",
+     "df, du",
+     "> e |"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O diretório /var/log costuma armazenar os arquivos de registro do sistema.",
+    "comment": "**Certo.** Logs."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O comando cp move o arquivo para o destino indicado.",
+    "comment": "**Errado.** cp copia; mv move."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A permissão 700 concede todos os direitos ao dono e nenhum aos demais.",
+    "comment": "**Certo.** rwx------."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O comando find procura um texto dentro do conteúdo dos arquivos.",
+    "comment": "**Errado.** Isso é o grep."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O comando sudo permite executar um comando com privilégios administrativos.",
+    "comment": "**Certo.** Como root."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "No Linux, todo arquivo precisa ter extensão para que o sistema reconheça seu tipo.",
+    "comment": "**Errado.** Extensão é opcional."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O operador >> acrescenta a saída ao final do arquivo.",
+    "comment": "**Certo.** > sobrescreve."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "rmdir apaga diretórios que contenham arquivos.",
+    "comment": "**Errado.** Só vazios."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O comando ls -a exibe também os arquivos ocultos.",
+    "comment": "**Certo.** Começam com ponto."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O Linux utiliza a barra invertida como separador de diretórios.",
+    "comment": "**Errado.** Usa a barra normal /."
+   }
+  ]
+ },
+ "sources": [
+  "FHS 3.0; páginas de manual do GNU coreutils.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

@@ -64,3 +64,8 @@ ME['info_virus_resumo'] = [
      ["intranet", "VPN", "botnet", "DMZ", "LAN"],
      "Rede de bots (zumbis)."),
 ]
+
+from me_aocp_info_p1 import ME as _p1
+from me_aocp_info_p2 import ME as _p2
+ME.update(_p1)
+ME.update(_p2)

@@ -1,0 +1,419 @@
+{
+ "id": "info-internet-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-06"
+ ],
+ "kind": "aprofundado",
+ "title": "Internet, intranet e extranet",
+ "subtitle": "Informática · Redes e internet",
+ "minutes": 90,
+ "pdf": "informatica_internet_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca adora a diferença entre **internet, intranet e extranet**. O erro clássico do candidato é achar que a intranet é uma rede **isolada** ou que só pode ser acessada **dentro** do prédio. Leia com atenção: intranet é **privada**, mas usa **as mesmas tecnologias** da internet e pode ser acessada de fora, de forma segura."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "h2",
+     "text": "1. Internet e web"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Internet**: rede **mundial** formada pela interligação de milhões de redes, públicas e privadas, que se comunicam pelo conjunto de protocolos **TCP/IP**. Não tem dono: é coordenada de forma descentralizada. Origem: **ARPANET** (EUA, 1969).",
+      "**World Wide Web** (WWW, web): serviço da internet, criado por **Tim Berners-Lee** (1989-1991), de páginas ligadas por **hiperlinks**. Web **não é sinônimo** de internet: e-mail, transferência de arquivos (FTP) e mensagens são outros serviços da internet.",
+      "**HTTP**: protocolo de transferência das páginas. **HTTPS**: HTTP com criptografia (**TLS**), indicado pelo **cadeado**.",
+      "**HTML**: linguagem de marcação das páginas. **Navegador** (browser): programa cliente que solicita e exibe as páginas.",
+      "**Modelo cliente-servidor**: o navegador (cliente) pede; o servidor web responde.",
+      "**Web 2.0**: web colaborativa, com conteúdo gerado pelos usuários (redes sociais, wikis, blogs)."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "A **deep web** é a parte da web **não indexada** pelos buscadores (páginas protegidas por senha, bancos de dados, intranets). A **dark web** é uma pequena parte dela, acessível só com programas específicos (como o **Tor**), com anonimato reforçado. Deep web não é sinônimo de atividade ilícita."
+    },
+    {
+     "t": "h2",
+     "text": "2. Endereços: URL, domínio, DNS e IP"
+    },
+    {
+     "t": "p",
+     "text": "Toda máquina na internet tem um **endereço IP**: no **IPv4**, 32 bits em quatro números de 0 a 255 (ex.: 200.160.2.3); no **IPv6**, 128 bits em notação hexadecimal. Como é difícil decorar números, usam-se **nomes de domínio**, traduzidos em IP pelo **DNS** (Domain Name System), uma espécie de lista telefônica distribuída da internet."
+    },
+    {
+     "t": "p",
+     "text": "A **URL** (localizador uniforme de recursos) indica onde está um recurso:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Parte",
+      "Exemplo: https://www.gov.br:443/prf/pt-br/assuntos"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**Protocolo** (esquema)",
+       "https"
+      ],
+      [
+       "**Host** (nome do servidor)",
+       "www"
+      ],
+      [
+       "**Domínio**",
+       "gov.br (domínio de segundo nível gov sob o domínio de topo br)"
+      ],
+      [
+       "**Porta** (opcional)",
+       "443 (padrão do HTTPS; o HTTP usa 80)"
+      ],
+      [
+       "**Caminho**",
+       "/prf/pt-br/assuntos"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Domínio de topo** (TLD): de país (**.br**, .pt, .ar) ou genérico (.com, .org, .net, .edu).",
+      "No Brasil, os domínios .br são registrados no **Registro.br**, ligado ao **NIC.br** e ao **CGI.br**. Categorias: **.gov.br** (governo), **.jus.br** (Judiciário), **.leg.br** (Legislativo), **.mil.br** (Forças Armadas), **.edu.br** (ensino superior), .com.br, .org.br.",
+      "A URL não diferencia maiúsculas no **domínio**, mas o **caminho** pode diferenciar, dependendo do servidor."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Formas de acesso"
+    },
+    {
+     "t": "p",
+     "text": "O usuário se conecta por meio de um **provedor de acesso** (ISP). Tecnologias: **fibra óptica** (FTTH, a mais rápida e estável das fixas), **cabo** coaxial, **ADSL** (linha telefônica, em desuso; permite falar ao telefone e navegar ao mesmo tempo), **rádio**, **satélite** (inclusive de órbita baixa, para áreas remotas) e **telefonia móvel** (4G, 5G). Em casa, o **roteador** distribui a conexão por cabo e por **Wi-Fi**. **Banda larga** é a conexão de alta velocidade e sempre ativa, em oposição à antiga conexão discada."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Download**: transferir da rede para o seu dispositivo. **Upload**: do seu dispositivo para a rede. Nas conexões residenciais, o upload costuma ser menor (conexão **assimétrica**).",
+      "**Streaming**: reprodução do conteúdo enquanto ele é transmitido, sem baixar o arquivo inteiro antes.",
+      "**Computação em nuvem** e **Internet das Coisas** (IoT, objetos conectados) são usos atuais da internet."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Intranet e extranet"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Internet",
+      "Intranet",
+      "Extranet"
+     ],
+     "widths": [
+      0.16,
+      0.28,
+      0.28,
+      0.28
+     ],
+     "rows": [
+      [
+       "**Acesso**",
+       "Pública, aberta",
+       "**Privada**: só usuários da organização",
+       "Parte da intranet aberta a **parceiros externos autorizados**"
+      ],
+      [
+       "**Tecnologia**",
+       "TCP/IP, HTTP, navegador",
+       "**As mesmas** da internet",
+       "As mesmas, com autenticação"
+      ],
+      [
+       "**Exemplo**",
+       "Sites públicos",
+       "Portal interno de RH, sistemas internos",
+       "Portal de fornecedores, clientes ou de outro órgão parceiro"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A intranet usa **TCP/IP**, servidores web, navegadores, e-mail: é uma “internet particular”.",
+      "A intranet **pode** estar conectada à internet (protegida por **firewall**) e **pode** ser acessada **de fora** da organização por usuários autorizados, em regra por meio de uma **VPN** (rede privada virtual).",
+      "**VPN**: cria um “túnel” **criptografado** através de uma rede pública (a internet), como se o usuário estivesse dentro da rede da organização.",
+      "A extranet **não** é aberta ao público: exige **autenticação** do parceiro.",
+      "Intranet não é sinônimo de rede local (LAN): uma intranet pode abranger várias cidades, interligando unidades distantes."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha",
+     "text": "Itens que dizem que a intranet “não usa os protocolos da internet”, “só pode ser acessada dentro da empresa” ou “é necessariamente desconectada da internet” estão **errados**."
+    },
+    {
+     "t": "h2",
+     "text": "5. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cada alternativa costuma trazer a definição de um termo diferente: identifique o termo pedido e procure a definição exata.",
+      "Sem desconto por erro: elimine as alternativas absurdas e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Diferença entre internet, intranet e extranet; acesso remoto por VPN.",
+      "Web x internet; HTTP x HTTPS; função do DNS.",
+      "Partes da URL e domínios brasileiros.",
+      "Deep web x dark web."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A intranet é uma rede privada que utiliza as mesmas tecnologias e protocolos da internet.",
+    "comment": "**Certo.** TCP/IP, HTTP, navegador.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A intranet de um órgão público não pode ser acessada fora das dependências físicas da instituição.",
+    "comment": "**Errado.** Pode, por VPN, para usuários autorizados.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A extranet permite que parceiros externos autorizados acessem parte da rede privada de uma organização.",
+    "comment": "**Certo.** Com autenticação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Os termos internet e web são sinônimos.",
+    "comment": "**Errado.** A web é um dos serviços da internet.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O DNS traduz nomes de domínio em endereços IP.",
+    "comment": "**Certo.** Lista telefônica da internet.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O protocolo HTTPS dispensa o uso de criptografia, servindo apenas para acelerar o carregamento das páginas.",
+    "comment": "**Errado.** HTTPS = HTTP + TLS.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na URL https://www.gov.br/prf, o trecho https indica o protocolo utilizado.",
+    "comment": "**Certo.** Esquema.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O endereço IPv4 é formado por 128 bits.",
+    "comment": "**Errado.** IPv4: 32 bits; IPv6: 128.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A VPN cria um canal criptografado sobre uma rede pública, permitindo acesso seguro à rede da organização.",
+    "comment": "**Certo.** Túnel.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A extranet é uma rede aberta ao público em geral, sem necessidade de autenticação.",
+    "comment": "**Errado.** Só parceiros autorizados.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "A rede privada de uma organização, que utiliza as mesmas tecnologias e protocolos da internet, é a",
+    "options": [
+     "internet.",
+     "intranet.",
+     "extranet.",
+     "WAN pública.",
+     "deep web."
+    ],
+    "comment": "**Gabarito: B.** Intranet: privada, com TCP/IP, HTTP e navegador.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "Sobre a intranet, é correto afirmar que",
+    "options": [
+     "não utiliza o protocolo TCP/IP.",
+     "não pode estar ligada à internet.",
+     "só funciona sem fio.",
+     "é aberta ao público.",
+     "pode ser acessada remotamente por usuários autorizados, por meio de VPN."
+    ],
+    "comment": "**Gabarito: E.** Acesso externo seguro por VPN.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "A extranet caracteriza-se por",
+    "options": [
+     "permitir que parceiros externos autorizados acessem parte da rede privada.",
+     "ser aberta a qualquer pessoa.",
+     "dispensar autenticação.",
+     "não utilizar navegadores.",
+     "ser sinônimo de internet."
+    ],
+    "comment": "**Gabarito: A.** Parceiros autorizados.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "C",
+    "text": "O serviço que traduz nomes de domínio em endereços IP é o",
+    "options": [
+     "HTTP.",
+     "SMTP.",
+     "DNS.",
+     "FTP.",
+     "DHCP."
+    ],
+    "comment": "**Gabarito: C.** Domain Name System.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "Na URL https://www.gov.br/prf, o elemento https indica",
+    "options": [
+     "o domínio.",
+     "o caminho.",
+     "a porta.",
+     "o protocolo.",
+     "o servidor de e-mail."
+    ],
+    "comment": "**Gabarito: D.** Protocolo (esquema).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "O endereço IPv4 é composto por",
+    "options": [
+     "16 bits.",
+     "32 bits.",
+     "64 bits.",
+     "128 bits.",
+     "256 bits."
+    ],
+    "comment": "**Gabarito: B.** IPv6: 128 bits.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "E",
+    "text": "O mecanismo que cria um canal criptografado sobre uma rede pública, permitindo acesso seguro à rede da organização, é a",
+    "options": [
+     "LAN.",
+     "DMZ.",
+     "deep web.",
+     "intranet.",
+     "VPN."
+    ],
+    "comment": "**Gabarito: E.** Rede privada virtual.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "A parte da web não indexada pelos mecanismos de busca é denominada",
+    "options": [
+     "deep web.",
+     "dark web.",
+     "extranet.",
+     "web 2.0.",
+     "superfície da web."
+    ],
+    "comment": "**Gabarito: A.** A dark web é parte dela.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "C",
+    "text": "O domínio destinado ao Poder Judiciário brasileiro é o",
+    "options": [
+     ".gov.br.",
+     ".leg.br.",
+     ".jus.br.",
+     ".mil.br.",
+     ".org.br."
+    ],
+    "comment": "**Gabarito: C.** Registro.br.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "A porta padrão do protocolo HTTPS é a",
+    "options": [
+     "21.",
+     "25.",
+     "80.",
+     "443.",
+     "110."
+    ],
+    "comment": "**Gabarito: D.** HTTP: 80.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CGI.br, Cartilha de Segurança para Internet; Registro.br (categorias de domínios .br); IETF, RFC 9110 (HTTP).",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

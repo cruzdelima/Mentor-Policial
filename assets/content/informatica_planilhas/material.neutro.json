@@ -1,0 +1,256 @@
+{
+ "id": "info-planilhas-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-05"
+ ],
+ "kind": "resumo",
+ "title": "Planilhas eletrônicas (Excel e Calc)",
+ "subtitle": "Informática · Pacotes de escritório",
+ "minutes": 30,
+ "pdf": "informatica_planilhas.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Resultado de fórmulas**, **cópia com $**, **funções** e **erros**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Separadores**",
+       "A1:B3 intervalo (até); A1;B3 união (e) e argumentos"
+      ],
+      [
+       "**Precedência**",
+       "( ) > negação > % > ^ > * / > + - > & > comparação; =-2^2 dá 4"
+      ],
+      [
+       "**Referências**",
+       "A1 relativa; $A$1 absoluta; $A1 e A$1 mistas; F4 alterna (Calc: Shift + F4)"
+      ],
+      [
+       "**Outra planilha**",
+       "Excel Plan2!A1; Calc Planilha2.A1"
+      ],
+      [
+       "**Contagem**",
+       "CONT.NÚM: números; CONT.VALORES: não vazias; CONTAR.VAZIO; CONT.SE: critério"
+      ],
+      [
+       "**Condicionais**",
+       "SE(teste; v; f); SOMASE(int; crit; soma); E exige todos; OU basta um"
+      ],
+      [
+       "**Busca**",
+       "PROCV: 1ª coluna, 0 = exata; PROCH: 1ª linha; PROCX: qualquer direção"
+      ],
+      [
+       "**Estatística**",
+       "MÉDIA ignora vazias e textos; MED mediana; MODO; MAIOR(int; k)"
+      ],
+      [
+       "**Erros**",
+       "#DIV/0! zero; #N/D não achou; #NOME? função errada; #REF! célula excluída; #VALOR! tipo; ###### coluna estreita"
+      ],
+      [
+       "**Alça**",
+       "Sequências (Jan, Fev); Excel: número só copia (Ctrl gera sequência)"
+      ],
+      [
+       "**Dados**",
+       "Filtro oculta; validação restringe; formatação condicional; tabela dinâmica resume"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**:** intervalo; **;** união.",
+      "**$** fixa o que vem depois.",
+      "=2+3*4 = **14**.",
+      "=-2^2 = **4**.",
+      "CONT.VALORES: **não vazias**.",
+      "PROCV sem achar: **#N/D**.",
+      "###### = **coluna estreita**.",
+      "Filtro **oculta**, não apaga."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PLANILHAS",
+  "rootSub": "Excel e Calc",
+  "left": [
+   {
+    "label": "Estrutura",
+    "items": [
+     "Célula: B3",
+     "A1:B3: intervalo",
+     "A1;B3: união"
+    ]
+   },
+   {
+    "label": "Referências",
+    "items": [
+     "Relativa: A1",
+     "Absoluta: $A$1",
+     "Mista: $A1"
+    ]
+   },
+   {
+    "label": "Precedência",
+    "items": [
+     "Negação",
+     "%, ^",
+     "* / + -"
+    ]
+   },
+   {
+    "label": "Erros",
+    "items": [
+     "#DIV/0!",
+     "#REF!",
+     "#N/D"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Contagem",
+    "items": [
+     "CONT.NÚM",
+     "CONT.VALORES",
+     "CONT.SE"
+    ]
+   },
+   {
+    "label": "Condicionais",
+    "items": [
+     "SE",
+     "SOMASE",
+     "E, OU"
+    ]
+   },
+   {
+    "label": "Busca",
+    "items": [
+     "PROCV",
+     "PROCH",
+     "PROCX"
+    ]
+   },
+   {
+    "label": "Dados",
+    "items": [
+     "Filtro: oculta",
+     "Validação",
+     "Dinâmica"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Considerando a planilha de apoio, =CONT.NÚM(A1:B3) retorna 4.",
+    "comment": "**Certo.** Números: 10, 20, 30 e 4.",
+    "context": "**Planilha de apoio**\nA1: 10 · B1: 4\nA2: 20 · B2: texto\nA3: 30 · B3: (vazia)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Considerando a planilha de apoio, =CONT.VALORES(A1:B3) retorna 6.",
+    "comment": "**Errado.** B3 está vazia: retorna 5."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Considerando a planilha de apoio, =MÉDIA(A1:A3) retorna 20.",
+    "comment": "**Certo.** 60 ÷ 3."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Considerando a planilha de apoio, =A1/B3 retorna 0.",
+    "comment": "**Errado.** B3 vazia: #DIV/0!."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Considerando a planilha de apoio, =SE(A2>B1;\"sim\";\"não\") retorna sim.",
+    "comment": "**Certo.** 20 > 4."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A fórmula =$A1, copiada uma linha abaixo, continua =$A1.",
+    "comment": "**Errado.** A linha é relativa: vira =$A2."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O erro #N/D aparece quando o PROCV não encontra o valor procurado.",
+    "comment": "**Certo.** Valor não disponível."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "No Excel, =2^2*3 retorna 64.",
+    "comment": "**Errado.** Potência primeiro: 4 × 3 = 12."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "No Excel, a referência Plan2!B5 aponta para a célula B5 da planilha Plan2.",
+    "comment": "**Certo.** No Calc, usa-se ponto."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A validação de dados serve para ocultar linhas que não atendem a um critério.",
+    "comment": "**Errado.** Isso é o filtro; validação restringe a digitação."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Suporte do Microsoft 365 (Excel); Ajuda do LibreOffice Calc.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

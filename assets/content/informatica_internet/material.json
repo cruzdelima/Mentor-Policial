@@ -1,0 +1,254 @@
+{
+ "id": "info-internet-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-06"
+ ],
+ "kind": "resumo",
+ "title": "Internet, intranet e extranet",
+ "subtitle": "Informática · Redes e internet",
+ "minutes": 20,
+ "pdf": "informatica_internet.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Intranet x extranet**, **VPN**, **web x internet**, **DNS** e **URL**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Internet**",
+       "Rede mundial de redes; TCP/IP; origem na ARPANET (1969)"
+      ],
+      [
+       "**Web**",
+       "Serviço da internet (páginas e hiperlinks); HTTP, HTML; não é sinônimo de internet"
+      ],
+      [
+       "**HTTPS**",
+       "HTTP + TLS (cadeado); porta 443; HTTP: 80"
+      ],
+      [
+       "**DNS**",
+       "Traduz nomes em IP"
+      ],
+      [
+       "**IP**",
+       "IPv4: 32 bits; IPv6: 128 bits"
+      ],
+      [
+       "**URL**",
+       "protocolo://host.domínio:porta/caminho"
+      ],
+      [
+       "**Domínios .br**",
+       "gov.br, jus.br, leg.br, mil.br, edu.br; registro no Registro.br"
+      ],
+      [
+       "**Intranet**",
+       "Privada, mesmas tecnologias da internet; pode ser acessada de fora (VPN) e ligada à internet (firewall)"
+      ],
+      [
+       "**Extranet**",
+       "Parte da intranet para parceiros externos autorizados"
+      ],
+      [
+       "**VPN**",
+       "Túnel criptografado sobre rede pública"
+      ],
+      [
+       "**Deep x dark**",
+       "Deep: não indexada; dark: parte dela, via Tor"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Intranet: **mesmos protocolos**.",
+      "Intranet: acesso externo por **VPN**.",
+      "Extranet: **parceiros autorizados**.",
+      "Web ≠ **internet**.",
+      "DNS: **nome → IP**.",
+      "HTTPS: **443**, com TLS.",
+      "IPv4: **32 bits**.",
+      "Deep web: **não indexada**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INTERNET",
+  "rootSub": "Intranet e extranet",
+  "left": [
+   {
+    "label": "Internet",
+    "items": [
+     "Rede de redes",
+     "TCP/IP",
+     "ARPANET"
+    ]
+   },
+   {
+    "label": "Web",
+    "items": [
+     "HTTP e HTML",
+     "Hiperlinks",
+     "Navegador"
+    ]
+   },
+   {
+    "label": "Endereços",
+    "items": [
+     "IP: 32 ou 128",
+     "DNS: nome e IP",
+     "URL"
+    ]
+   },
+   {
+    "label": "Domínios",
+    "items": [
+     "gov.br",
+     "jus.br",
+     "Registro.br"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Intranet",
+    "items": [
+     "Privada",
+     "Mesmas tecnologias",
+     "Acesso por VPN"
+    ]
+   },
+   {
+    "label": "Extranet",
+    "items": [
+     "Parceiros",
+     "Autenticação",
+     "Não é pública"
+    ]
+   },
+   {
+    "label": "Segurança",
+    "items": [
+     "HTTPS: TLS",
+     "Firewall",
+     "VPN: túnel"
+    ]
+   },
+   {
+    "label": "Camadas da web",
+    "items": [
+     "Superfície",
+     "Deep: não indexada",
+     "Dark: Tor"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A intranet utiliza o conjunto de protocolos TCP/IP.",
+    "comment": "**Certo.** Mesmas tecnologias da internet."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A intranet é necessariamente desconectada da internet.",
+    "comment": "**Errado.** Pode estar conectada, com firewall."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O acesso remoto seguro à intranet pode ser feito por meio de VPN.",
+    "comment": "**Certo.** Túnel criptografado."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A extranet é a versão pública da intranet, acessível a qualquer pessoa.",
+    "comment": "**Errado.** Só parceiros autorizados."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O DNS é o serviço que converte nomes de domínio em endereços IP.",
+    "comment": "**Certo.** Resolução de nomes."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A web e o e-mail são o mesmo serviço da internet.",
+    "comment": "**Errado.** Serviços distintos."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O IPv6 utiliza endereços de 128 bits.",
+    "comment": "**Certo.** IPv4: 32."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O HTTPS utiliza, por padrão, a porta 80.",
+    "comment": "**Errado.** Usa a 443."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O domínio .gov.br identifica sítios do governo brasileiro.",
+    "comment": "**Certo.** Registro.br."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A dark web corresponde a todo o conteúdo não indexado pelos buscadores.",
+    "comment": "**Errado.** Isso é a deep web; a dark web é só parte dela."
+   }
+  ]
+ },
+ "sources": [
+  "CGI.br; Registro.br.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

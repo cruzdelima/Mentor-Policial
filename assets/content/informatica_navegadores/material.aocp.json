@@ -1,0 +1,294 @@
+{
+ "id": "info-navegadores-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-07"
+ ],
+ "kind": "resumo",
+ "title": "Navegadores, busca e correio eletrônico",
+ "subtitle": "Informática · Redes e internet",
+ "minutes": 25,
+ "pdf": "informatica_navegadores.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Navegação anônima**, **cookies**, **atalhos**, **operadores** e **Cc x Cco**, **POP3 x IMAP**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Privativa**",
+       "Apaga histórico, cookies e formulários ao fechar; não esconde do provedor e dos sites; downloads e favoritos ficam"
+      ],
+      [
+       "**Cookies**",
+       "Arquivos de texto gravados pelo site: preferências, sessão, rastreamento"
+      ],
+      [
+       "**Cadeado**",
+       "Conexão HTTPS; não prova que o site é legítimo"
+      ],
+      [
+       "**Atalhos**",
+       "Ctrl + T aba; Ctrl + Shift + T reabre; Ctrl + Shift + N anônima; Ctrl + H histórico; Ctrl + J downloads; Ctrl + D favorito"
+      ],
+      [
+       "**Busca**",
+       "\" \" exata; - exclui; site: domínio; filetype: tipo; OR; * coringa; intitle:"
+      ],
+      [
+       "**Protocolos**",
+       "SMTP envia (25, 587); POP3 baixa (110, 995); IMAP sincroniza (143, 993)"
+      ],
+      [
+       "**Campos**",
+       "Cc: todos veem; Cco: oculto"
+      ],
+      [
+       "**Ações**",
+       "Responder: sem anexos; Responder a todos: Para e Cc; Encaminhar: com anexos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Anônima: **provedor vê**.",
+      "Downloads **ficam**.",
+      "Cookie: **texto**, não vírus.",
+      "Cco: **oculto**.",
+      "Encaminhar: **com anexos**.",
+      "POP3 **baixa**; IMAP **sincroniza**.",
+      "SMTP: **envio**.",
+      "site: e filetype: **filtram**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "NAVEGAÇÃO E E-MAIL",
+  "rootSub": "Browser, busca, correio",
+  "left": [
+   {
+    "label": "Navegador",
+    "items": [
+     "Histórico",
+     "Cache",
+     "Cookies"
+    ]
+   },
+   {
+    "label": "Privativa",
+    "items": [
+     "Apaga ao fechar",
+     "Provedor vê",
+     "Downloads ficam"
+    ]
+   },
+   {
+    "label": "Atalhos",
+    "items": [
+     "Ctrl + T",
+     "Ctrl + Shift + T",
+     "Ctrl + H, J, D"
+    ]
+   },
+   {
+    "label": "Busca",
+    "items": [
+     "Aspas: exata",
+     "Menos: exclui",
+     "site: e filetype:"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Protocolos",
+    "items": [
+     "SMTP: envia",
+     "POP3: baixa",
+     "IMAP: sincroniza"
+    ]
+   },
+   {
+    "label": "Campos",
+    "items": [
+     "Para",
+     "Cc: visível",
+     "Cco: oculto"
+    ]
+   },
+   {
+    "label": "Ações",
+    "items": [
+     "Responder",
+     "Responder a todos",
+     "Encaminhar"
+    ]
+   },
+   {
+    "label": "Acesso",
+    "items": [
+     "Webmail",
+     "Cliente",
+     "usuario@dominio"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na janela anônima, os favoritos criados durante a sessão permanecem salvos.",
+    "comment": "**Certo.** Favoritos e downloads ficam.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A navegação InPrivate oculta do empregador os sites acessados na rede corporativa.",
+    "comment": "**Errado.** A rede ainda vê o tráfego.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A combinação Ctrl + D adiciona a página atual aos favoritos.",
+    "comment": "**Certo.** Comum aos navegadores.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O operador filetype: restringe os resultados a determinado domínio.",
+    "comment": "**Errado.** Isso é site:; filetype: filtra o tipo de arquivo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O IMAP permite acessar as mesmas mensagens, com o mesmo estado, em vários dispositivos.",
+    "comment": "**Certo.** Sincronização.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "O atalho que abre o histórico nos navegadores Chrome, Edge e Firefox é",
+    "options": [
+     "Ctrl + J.",
+     "Ctrl + H.",
+     "Ctrl + D.",
+     "Ctrl + T.",
+     "Ctrl + N."
+    ],
+    "comment": "**Gabarito: B.** Ctrl + J: downloads.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "Após encerrar a navegação anônima, permanecem no computador",
+    "options": [
+     "o histórico.",
+     "os cookies.",
+     "os dados de formulário.",
+     "o cache da sessão.",
+     "os arquivos baixados."
+    ],
+    "comment": "**Gabarito: E.** Downloads e favoritos ficam.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "O protocolo POP3 é utilizado para",
+    "options": [
+     "receber (baixar) mensagens de e-mail.",
+     "enviar mensagens.",
+     "traduzir nomes.",
+     "transferir páginas web.",
+     "acesso remoto seguro."
+    ],
+    "comment": "**Gabarito: A.** Recebimento.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "D",
+    "text": "A opção Responder a todos envia a resposta",
+    "options": [
+     "só ao remetente.",
+     "a todos, inclusive os de Cco.",
+     "a um novo destinatário.",
+     "ao remetente e aos destinatários em Para e Cc.",
+     "apenas aos de Cco."
+    ],
+    "comment": "**Gabarito: D.** Os de Cco não são incluídos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "A pesquisa relatorio filetype:pdf no Google retorna",
+    "options": [
+     "páginas do site pdf.",
+     "páginas sem PDF.",
+     "arquivos PDF que contenham o termo relatorio.",
+     "apenas imagens.",
+     "resultados em inglês."
+    ],
+    "comment": "**Gabarito: C.** filetype: filtra o tipo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Ajuda do Chrome, Edge e Firefox; Ajuda da Pesquisa Google; RFCs 5321, 1939 e 9051.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

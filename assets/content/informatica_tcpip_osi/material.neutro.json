@@ -1,0 +1,247 @@
+{
+ "id": "info-tcpip-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-09"
+ ],
+ "kind": "resumo",
+ "title": "Protocolos e modelos TCP/IP e OSI",
+ "subtitle": "Informática · Redes e internet",
+ "minutes": 25,
+ "pdf": "informatica_tcpip_osi.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Camadas**, **TCP x UDP**, **portas** e **endereçamento**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**OSI (7)**",
+       "Física (bit), enlace (quadro, MAC), rede (pacote, IP), transporte (segmento), sessão, apresentação (cripto, compressão), aplicação"
+      ],
+      [
+       "**TCP/IP (4)**",
+       "Acesso à rede, internet, transporte, aplicação"
+      ],
+      [
+       "**IP**",
+       "Sem conexão, melhor esforço; IPv4 32 bits; IPv6 128 bits"
+      ],
+      [
+       "**Privados**",
+       "10/8, 172.16/12, 192.168/16; loopback 127.0.0.1"
+      ],
+      [
+       "**Máscara /24**",
+       "255.255.255.0: 254 hosts"
+      ],
+      [
+       "**Apoio**",
+       "NAT: privado para público; DHCP: IP automático; ICMP: ping; ARP: IP para MAC"
+      ],
+      [
+       "**TCP**",
+       "Conexão (handshake), confiável, ordenado; web, e-mail, SSH"
+      ],
+      [
+       "**UDP**",
+       "Sem conexão, rápido; DNS, DHCP, VoIP, streaming"
+      ],
+      [
+       "**Portas**",
+       "FTP 20/21; SSH 22; Telnet 23; SMTP 25; DNS 53; HTTP 80; POP3 110; IMAP 143; HTTPS 443; RDP 3389"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "OSI: **7** camadas.",
+      "Apresentação: **criptografia**.",
+      "TCP: **confiável**.",
+      "UDP: **rápido**, sem conexão.",
+      "DNS: **53**.",
+      "SSH **22** seguro; Telnet **23** não.",
+      "IPv6: **128 bits**.",
+      "ARP: IP → **MAC**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "OSI E TCP/IP",
+  "rootSub": "Protocolos",
+  "left": [
+   {
+    "label": "OSI baixo",
+    "items": [
+     "Física: bit",
+     "Enlace: quadro",
+     "Rede: pacote"
+    ]
+   },
+   {
+    "label": "OSI alto",
+    "items": [
+     "Transporte",
+     "Sessão",
+     "Apresentação"
+    ]
+   },
+   {
+    "label": "TCP/IP",
+    "items": [
+     "Acesso à rede",
+     "Internet",
+     "Transporte e aplicação"
+    ]
+   },
+   {
+    "label": "Endereços",
+    "items": [
+     "IPv4: 32 bits",
+     "IPv6: 128 bits",
+     "Privados: 192.168"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "TCP",
+    "items": [
+     "Handshake",
+     "Confiável",
+     "Web e e-mail"
+    ]
+   },
+   {
+    "label": "UDP",
+    "items": [
+     "Sem conexão",
+     "Rápido",
+     "DNS e VoIP"
+    ]
+   },
+   {
+    "label": "Portas",
+    "items": [
+     "22, 23, 25",
+     "53, 80",
+     "110, 143, 443"
+    ]
+   },
+   {
+    "label": "Apoio",
+    "items": [
+     "DHCP",
+     "ICMP: ping",
+     "ARP: MAC"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O quadro é a unidade de dados da camada de enlace.",
+    "comment": "**Certo.** Bit, quadro, pacote, segmento."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O roteamento é função da camada de transporte.",
+    "comment": "**Errado.** É da camada de rede."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O UDP é preferido em aplicações sensíveis a atraso, como VoIP.",
+    "comment": "**Certo.** Sem retransmissão."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O SSH utiliza a porta 23.",
+    "comment": "**Errado.** SSH: 22; Telnet: 23."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O endereço 10.0.0.5 é privado.",
+    "comment": "**Certo.** Faixa 10/8."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O TCP dispensa o estabelecimento prévio de conexão.",
+    "comment": "**Errado.** Usa o three-way handshake."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O DHCP atribui automaticamente endereços IP aos dispositivos da rede.",
+    "comment": "**Certo.** Também máscara, gateway e DNS."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O modelo TCP/IP clássico possui sete camadas.",
+    "comment": "**Errado.** Quatro (o OSI tem sete)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O ICMP é utilizado pelo comando ping.",
+    "comment": "**Certo.** Mensagens de controle."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O POP3 utiliza a porta 143.",
+    "comment": "**Errado.** POP3: 110; IMAP: 143."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "ISO/IEC 7498-1; RFCs da IETF; IANA.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

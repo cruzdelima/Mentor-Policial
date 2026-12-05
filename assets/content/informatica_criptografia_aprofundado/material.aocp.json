@@ -1,0 +1,448 @@
+{
+ "id": "info-cripto-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-14"
+ ],
+ "kind": "aprofundado",
+ "title": "Criptografia, assinatura e certificado digital",
+ "subtitle": "Informática · Segurança da informação",
+ "minutes": 120,
+ "pdf": "informatica_criptografia_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "O núcleo do assunto é saber **qual chave** se usa em cada operação. Grave: para **sigilo**, cifra-se com a chave **pública do destinatário**; para **assinar**, usa-se a chave **privada do remetente**. Quase todo item difícil troca essas chaves."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "h2",
+     "text": "1. Criptografia"
+    },
+    {
+     "t": "p",
+     "text": "**Criptografia** transforma o texto claro em texto **cifrado**, ininteligível para quem não tem a **chave**. A segurança está no **sigilo da chave**, não no do algoritmo (os algoritmos são públicos). **Criptoanálise** é a tentativa de quebrar a cifra; o **ataque de força bruta** testa todas as chaves possíveis, por isso chaves longas são mais seguras."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Simétrica (chave secreta)",
+      "Assimétrica (chave pública)"
+     ],
+     "widths": [
+      0.18,
+      0.41,
+      0.41
+     ],
+     "rows": [
+      [
+       "**Chaves**",
+       "**Uma** chave, a mesma para cifrar e decifrar, compartilhada",
+       "**Par** de chaves: **pública** (divulgada) e **privada** (só do titular)"
+      ],
+      [
+       "**Velocidade**",
+       "**Rápida**: ideal para grandes volumes",
+       "**Lenta**"
+      ],
+      [
+       "**Problema**",
+       "**Distribuir** a chave com segurança",
+       "Garantir que a chave pública é mesmo de quem diz ser (resolvido pelo certificado)"
+      ],
+      [
+       "**Algoritmos**",
+       "**AES** (padrão atual), DES (inseguro), 3DES, RC4 (inseguro), ChaCha20",
+       "**RSA**, **ECC** (curvas elípticas), Diffie-Hellman (troca de chaves), DSA"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "O que uma chave do par cifra, **só a outra** decifra. Na prática, usa-se **criptografia híbrida**: a assimétrica troca com segurança uma chave simétrica de sessão, e a simétrica cifra os dados. É assim que funciona o **TLS** do HTTPS."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sigilo com chaves assimétricas",
+     "text": "Ana quer mandar mensagem sigilosa a Beto: cifra com a chave **pública de Beto**; só a chave **privada de Beto** decifra. Ninguém mais lê, nem a própria Ana depois de cifrar."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Esteganografia** não é criptografia: **esconde** a existência da mensagem (dentro de uma imagem, por exemplo), em vez de torná-la ilegível.",
+      "**Criptografia de disco** (BitLocker, criptografia do celular) protege os dados em repouso; o **TLS**, os dados em trânsito."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Função hash"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Gera um **resumo** (digest) de **tamanho fixo** a partir de dados de qualquer tamanho.",
+      "É de **mão única**: não se recupera a mensagem a partir do hash. **Não é criptografia** (não há chave nem decifração).",
+      "Qualquer alteração mínima na mensagem gera um hash **completamente diferente** (efeito avalanche): por isso garante a **integridade**.",
+      "Algoritmos: **SHA-256** e a família SHA-2 e SHA-3 (seguros); **MD5** e **SHA-1** são considerados **inseguros** (já há colisões conhecidas).",
+      "Usos: conferir a integridade de arquivos baixados, guardar senhas (com “sal”), assinatura digital e **cadeia de custódia** de evidências digitais (o hash da imagem do disco apreendido comprova que nada foi alterado)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Assinatura digital"
+    },
+    {
+     "t": "p",
+     "text": "Como se assina: (1) calcula-se o **hash** do documento; (2) cifra-se o hash com a chave **privada do signatário**. Como se confere: o receptor decifra a assinatura com a chave **pública do signatário**, calcula de novo o hash do documento recebido e compara os dois. Se forem iguais, o documento é **íntegro** e veio de quem tem aquela chave privada."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Garante",
+      "Não garante"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "**Autenticidade** (autoria)",
+       "**Confidencialidade**: o documento assinado continua legível"
+      ],
+      [
+       "**Integridade**",
+       ""
+      ],
+      [
+       "**Não repúdio** (irretratabilidade)",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Para ter sigilo **e** assinatura, assina-se com a privada do remetente **e** cifra-se com a pública do destinatário."
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha",
+     "text": "“A assinatura digital é feita com a chave pública do remetente” — **errado** (é a privada). “O destinatário usa sua chave privada para verificar a assinatura” — **errado** (usa a pública do remetente). Assinatura digital **não** é a imagem da assinatura escaneada."
+    },
+    {
+     "t": "h2",
+     "text": "4. Certificado digital"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Certificado digital** é um documento eletrônico que **vincula uma chave pública a um titular** (pessoa física, jurídica ou servidor), assinado digitalmente por uma **Autoridade Certificadora** (AC), que atesta essa vinculação. É a “identidade digital”.",
+      "Contém: nome do titular, **chave pública** (nunca a privada), período de **validade**, número de série, dados e **assinatura da AC**. Padrão X.509.",
+      "**ICP-Brasil** (MP 2.200-2/2001): infraestrutura de chaves públicas brasileira. A **AC Raiz** é o **ITI** (Instituto Nacional de Tecnologia da Informação); abaixo, as ACs e as **Autoridades de Registro** (AR), que **identificam presencialmente ou por videoconferência** o titular.",
+      "Documentos assinados com certificado ICP-Brasil têm **presunção de veracidade** em relação aos signatários (art. 10, § 1º, da MP 2.200-2/2001).",
+      "**LCR** (lista de certificados revogados): certificados cancelados antes do vencimento (perda, comprometimento da chave privada).",
+      "Tipos: **A1**, gerado e guardado em **software** (no computador), com validade de até 1 ano; **A3**, guardado em **hardware** criptográfico (token USB ou cartão inteligente), de onde a chave privada não sai, com validade maior. Há também certificados em nuvem.",
+      "**Certificado SSL/TLS** de sites: comprova a identidade do servidor e viabiliza o HTTPS."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Assinaturas eletrônicas (Lei 14.063/2020)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Características",
+      "Exemplo"
+     ],
+     "widths": [
+      0.18,
+      0.5,
+      0.32
+     ],
+     "rows": [
+      [
+       "**Simples**",
+       "Identifica o signatário e associa dados a ele",
+       "Login e senha, confirmação por e-mail"
+      ],
+      [
+       "**Avançada**",
+       "Usa certificado **não** ICP-Brasil ou outro meio que garanta vínculo único e detecte alterações",
+       "Assinatura **gov.br** (contas prata e ouro)"
+      ],
+      [
+       "**Qualificada**",
+       "Usa **certificado ICP-Brasil**: o **maior nível** de confiabilidade",
+       "Token ou cartão A3, certificado A1"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Atos de maior relevância, como transferência de imóveis e os previstos em lei, exigem a **qualificada**. Assinatura digital é a técnica criptográfica; assinatura eletrônica é o gênero jurídico."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cada alternativa costuma trazer a definição de um termo diferente: identifique o termo pedido e procure a definição exata.",
+      "Sem desconto por erro: elimine as alternativas absurdas e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Qual chave cifra e qual decifra em cada situação.",
+      "Simétrica rápida, problema de distribuição; assimétrica lenta, par de chaves.",
+      "Hash: mão única, tamanho fixo, integridade; MD5 inseguro.",
+      "Assinatura digital: autenticidade, integridade, não repúdio, sem sigilo.",
+      "Certificado contém a chave pública; AC Raiz é o ITI; A1 software, A3 hardware."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na criptografia simétrica, a mesma chave é utilizada para cifrar e decifrar a mensagem.",
+    "comment": "**Certo.** Chave secreta compartilhada.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A criptografia assimétrica é mais rápida que a simétrica, razão pela qual é usada para cifrar grandes volumes de dados.",
+    "comment": "**Errado.** É mais lenta; grandes volumes usam a simétrica.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Para enviar uma mensagem sigilosa, o remetente deve cifrá-la com a chave pública do destinatário.",
+    "comment": "**Certo.** Só a privada do destinatário decifra.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Na assinatura digital, o remetente utiliza a chave pública do destinatário para assinar o documento.",
+    "comment": "**Errado.** Usa a própria chave privada.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Para verificar uma assinatura digital, utiliza-se a chave pública do signatário.",
+    "comment": "**Certo.** Disponível no certificado.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A assinatura digital garante a confidencialidade do documento assinado.",
+    "comment": "**Errado.** Não dá sigilo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A função hash gera um resumo de tamanho fixo, a partir do qual não é possível reconstituir a mensagem original.",
+    "comment": "**Certo.** Mão única.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O MD5 é atualmente recomendado como algoritmo de hash seguro.",
+    "comment": "**Errado.** Inseguro: colisões conhecidas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O certificado digital vincula uma chave pública a seu titular e é assinado por uma autoridade certificadora.",
+    "comment": "**Certo.** Identidade digital.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O certificado digital contém a chave privada do titular, para que terceiros possam verificar suas assinaturas.",
+    "comment": "**Errado.** Contém a pública.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "Na criptografia simétrica,",
+    "options": [
+     "usa-se um par de chaves.",
+     "a chave pública decifra.",
+     "a mesma chave cifra e decifra.",
+     "não há chave.",
+     "o processo é mais lento que o assimétrico."
+    ],
+    "comment": "**Gabarito: C.** Chave secreta compartilhada.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "Para enviar mensagem sigilosa a Beto usando criptografia assimétrica, Ana deve cifrá-la com",
+    "options": [
+     "a chave pública de Beto.",
+     "a chave privada de Beto.",
+     "a chave privada de Ana.",
+     "a chave pública de Ana.",
+     "o hash da mensagem."
+    ],
+    "comment": "**Gabarito: A.** Só a privada de Beto decifra.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "Na assinatura digital, o signatário utiliza",
+    "options": [
+     "a chave pública do destinatário.",
+     "a própria chave pública.",
+     "a chave privada do destinatário.",
+     "uma senha compartilhada.",
+     "a própria chave privada."
+    ],
+    "comment": "**Gabarito: E.** Verificação com a pública dele.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "A assinatura digital NÃO garante",
+    "options": [
+     "autenticidade.",
+     "confidencialidade.",
+     "integridade.",
+     "não repúdio.",
+     "vínculo com o signatário."
+    ],
+    "comment": "**Gabarito: B.** O documento continua legível.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "A função hash caracteriza-se por",
+    "options": [
+     "permitir recuperar a mensagem.",
+     "usar par de chaves.",
+     "gerar saída de tamanho variável.",
+     "gerar resumo de tamanho fixo e ser de mão única.",
+     "garantir sigilo."
+    ],
+    "comment": "**Gabarito: D.** Integridade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "C",
+    "text": "O certificado digital contém",
+    "options": [
+     "a chave privada do titular.",
+     "a senha do titular.",
+     "a chave pública do titular e a assinatura da AC.",
+     "o hash de todos os documentos.",
+     "a chave simétrica de sessão."
+    ],
+    "comment": "**Gabarito: C.** Nunca a privada.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "Na ICP-Brasil, a AC Raiz é o",
+    "options": [
+     "ITI.",
+     "Serpro.",
+     "Banco Central.",
+     "CGI.br.",
+     "Registro.br."
+    ],
+    "comment": "**Gabarito: A.** Instituto Nacional de Tecnologia da Informação.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "O certificado digital armazenado em token USB ou cartão inteligente é do tipo",
+    "options": [
+     "A1.",
+     "S1.",
+     "T1.",
+     "SSL.",
+     "A3."
+    ],
+    "comment": "**Gabarito: E.** A1: software.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "É algoritmo de criptografia assimétrica:",
+    "options": [
+     "AES.",
+     "RSA.",
+     "3DES.",
+     "SHA-256.",
+     "MD5."
+    ],
+    "comment": "**Gabarito: B.** AES e 3DES são simétricos; SHA e MD5 são hash.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "Pela Lei 14.063/2020, a assinatura eletrônica que utiliza certificado ICP-Brasil é a",
+    "options": [
+     "simples.",
+     "avançada.",
+     "comum.",
+     "qualificada.",
+     "digitalizada."
+    ],
+    "comment": "**Gabarito: D.** Maior confiabilidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "MP 2.200-2/2001 (ICP-Brasil), art. 10; Lei 14.063/2020, art. 4º; ITI, Glossário ICP-Brasil; Stallings, Criptografia e segurança de redes; NIST FIPS 180-4 (SHA) e 197 (AES).",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

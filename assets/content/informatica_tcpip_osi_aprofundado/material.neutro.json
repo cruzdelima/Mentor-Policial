@@ -1,0 +1,446 @@
+{
+ "id": "info-tcpip-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-09"
+ ],
+ "kind": "aprofundado",
+ "title": "Protocolos e modelos TCP/IP e OSI",
+ "subtitle": "Informática · Redes e internet",
+ "minutes": 130,
+ "pdf": "informatica_tcpip_osi_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra a **camada** de cada protocolo, a diferença **TCP x UDP** e as **portas** conhecidas. Monte uma tabela com protocolo, camada, transporte (TCP ou UDP) e porta, e revise até saber de cor."
+    },
+    {
+     "t": "h2",
+     "text": "1. Modelo OSI"
+    },
+    {
+     "t": "p",
+     "text": "O **OSI** (Open Systems Interconnection) é o modelo de **referência** da ISO, com **7 camadas**. Cada camada presta serviço à de cima e usa o da de baixo. Mnemônico de baixo para cima: **F**ísica, **E**nlace, **R**ede, **T**ransporte, **S**essão, **A**presentação, **A**plicação."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Camada",
+      "Função",
+      "Unidade e exemplos"
+     ],
+     "widths": [
+      0.18,
+      0.47,
+      0.35
+     ],
+     "rows": [
+      [
+       "**7 Aplicação**",
+       "Interface com os programas do usuário",
+       "Dados; HTTP, SMTP, DNS, FTP"
+      ],
+      [
+       "**6 Apresentação**",
+       "Formato dos dados: **tradução**, **criptografia**, **compressão**",
+       "Codificação de caracteres, TLS (em parte)"
+      ],
+      [
+       "**5 Sessão**",
+       "Abre, mantém, sincroniza e encerra **sessões**",
+       "Pontos de verificação (checkpoints)"
+      ],
+      [
+       "**4 Transporte**",
+       "Comunicação **fim a fim**, segmentação, controle de fluxo e de erros",
+       "**Segmento**; TCP, UDP"
+      ],
+      [
+       "**3 Rede**",
+       "**Endereçamento lógico** e **roteamento**",
+       "**Pacote**; IP, ICMP; roteador"
+      ],
+      [
+       "**2 Enlace**",
+       "Endereçamento **físico** (MAC), quadros, detecção de erros no enlace",
+       "**Quadro**; Ethernet, Wi-Fi; switch"
+      ],
+      [
+       "**1 Física**",
+       "Transmissão dos **bits** no meio (sinais elétricos, luz, rádio)",
+       "**Bit**; cabos, conectores; hub"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Modelo TCP/IP"
+    },
+    {
+     "t": "p",
+     "text": "O **TCP/IP** é o modelo **prático** da internet. Na versão clássica, tem **4 camadas**; alguns autores o apresentam com 5 (separando física e enlace)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "TCP/IP",
+      "Corresponde no OSI",
+      "Protocolos"
+     ],
+     "widths": [
+      0.24,
+      0.36,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Aplicação**",
+       "Aplicação, apresentação e sessão (7, 6 e 5)",
+       "HTTP, HTTPS, DNS, SMTP, POP3, IMAP, FTP, SSH, DHCP"
+      ],
+      [
+       "**Transporte**",
+       "Transporte (4)",
+       "TCP, UDP"
+      ],
+      [
+       "**Internet** (rede)",
+       "Rede (3)",
+       "IP, ICMP, (ARP)"
+      ],
+      [
+       "**Acesso à rede** (enlace)",
+       "Enlace e física (2 e 1)",
+       "Ethernet, Wi-Fi"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Camada de rede: IP"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**IP** (Internet Protocol): endereça e roteia os pacotes. É **não orientado à conexão** e **não confiável** (“melhor esforço”): não garante entrega nem ordem; isso fica com o TCP.",
+      "**IPv4**: **32 bits**, quatro octetos decimais de 0 a 255 (192.168.0.10). Cerca de 4,3 bilhões de endereços, já esgotados.",
+      "**IPv6**: **128 bits**, oito grupos hexadecimais separados por dois-pontos; zeros consecutivos podem ser abreviados com **::** (uma única vez).",
+      "**Máscara de sub-rede**: separa a parte de **rede** da parte de **host**. 255.255.255.0 = **/24**: os três primeiros octetos indicam a rede; sobram 256 endereços, dos quais **254** utilizáveis por hosts (o primeiro é o da rede; o último, o de broadcast).",
+      "**Endereços privados** (RFC 1918), não roteáveis na internet: **10.0.0.0/8**, **172.16.0.0/12** e **192.168.0.0/16**. **127.0.0.1** é o **loopback** (a própria máquina, localhost).",
+      "**NAT**: o roteador traduz vários endereços privados em um endereço público, poupando IPv4.",
+      "**DHCP**: atribui **automaticamente** IP, máscara, gateway e DNS aos dispositivos (camada de aplicação, sobre UDP).",
+      "**ICMP**: mensagens de controle e erro; usado pelo **ping** e pelo **traceroute** (tracert).",
+      "**ARP**: descobre o **endereço MAC** correspondente a um IP na rede local."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Camada de transporte: TCP x UDP"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "TCP",
+      "UDP"
+     ],
+     "widths": [
+      0.24,
+      0.38,
+      0.38
+     ],
+     "rows": [
+      [
+       "**Conexão**",
+       "**Orientado à conexão** (three-way handshake: SYN, SYN-ACK, ACK)",
+       "**Sem conexão**"
+      ],
+      [
+       "**Confiabilidade**",
+       "**Confiável**: confirma recebimento, retransmite perdidos, entrega **em ordem**",
+       "Não confiável: não confirma nem reordena"
+      ],
+      [
+       "**Controles**",
+       "Controle de fluxo e de congestionamento",
+       "Nenhum"
+      ],
+      [
+       "**Desempenho**",
+       "Mais **lento**, cabeçalho maior",
+       "Mais **rápido**, cabeçalho menor"
+      ],
+      [
+       "**Usos**",
+       "Web, e-mail, transferência de arquivos, SSH",
+       "**DNS** (consultas), **DHCP**, **VoIP**, **streaming** ao vivo, jogos"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "As **portas** (números de 0 a 65.535) identificam a **aplicação** dentro do host. IP + porta = **socket**. Portas de 0 a 1.023 são as **bem conhecidas**."
+    },
+    {
+     "t": "h2",
+     "text": "5. Protocolos de aplicação e portas"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Protocolo",
+      "Função",
+      "Porta (transporte)"
+     ],
+     "widths": [
+      0.16,
+      0.56,
+      0.28
+     ],
+     "rows": [
+      [
+       "**HTTP**",
+       "Páginas web",
+       "80 (TCP)"
+      ],
+      [
+       "**HTTPS**",
+       "Páginas web com TLS",
+       "443 (TCP)"
+      ],
+      [
+       "**FTP**",
+       "Transferência de arquivos",
+       "**20** (dados) e **21** (controle) (TCP)"
+      ],
+      [
+       "**SSH**",
+       "Acesso remoto **seguro** (criptografado); SFTP e SCP",
+       "22 (TCP)"
+      ],
+      [
+       "**Telnet**",
+       "Acesso remoto **sem criptografia**",
+       "23 (TCP)"
+      ],
+      [
+       "**SMTP**",
+       "Envio de e-mail",
+       "25; 587 (TCP)"
+      ],
+      [
+       "**DNS**",
+       "Resolução de nomes",
+       "**53** (UDP; TCP em transferências de zona)"
+      ],
+      [
+       "**DHCP**",
+       "Configuração automática de IP",
+       "67 e 68 (UDP)"
+      ],
+      [
+       "**POP3** / **IMAP**",
+       "Recebimento de e-mail",
+       "110 / 143 (TCP); com SSL, 995 / 993"
+      ],
+      [
+       "**NTP**",
+       "Sincronização de relógios",
+       "123 (UDP)"
+      ],
+      [
+       "**SNMP**",
+       "Gerenciamento de rede",
+       "161 (UDP)"
+      ],
+      [
+       "**RDP**",
+       "Área de trabalho remota do Windows",
+       "3389 (TCP)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha",
+     "text": "**TLS/SSL** não é protocolo de aplicação “visível”: ele protege outros (HTTPS = HTTP + TLS). **SSH** é seguro; **Telnet** não. **DNS** usa principalmente **UDP**. **DHCP** e **DNS** são da camada de **aplicação**, embora sirvam à rede."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Camada de cada protocolo e de cada equipamento.",
+      "TCP confiável e orientado à conexão; UDP rápido e sem conexão.",
+      "Portas: 20/21, 22, 23, 25, 53, 80, 110, 143, 443.",
+      "Endereços privados, loopback, máscara /24, NAT e DHCP.",
+      "Funções das camadas do OSI (apresentação: criptografia e compressão; sessão: diálogo)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O modelo OSI possui sete camadas, sendo a camada de rede responsável pelo endereçamento lógico e pelo roteamento.",
+    "comment": "**Certo.** Camada 3.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No modelo OSI, a criptografia e a compressão dos dados são atribuições da camada de sessão.",
+    "comment": "**Errado.** São da camada de apresentação.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O TCP é orientado à conexão e garante a entrega ordenada dos dados.",
+    "comment": "**Certo.** Confiável.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O UDP oferece confirmação de recebimento e retransmissão de segmentos perdidos.",
+    "comment": "**Errado.** Não; isso é o TCP.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O protocolo DNS utiliza, em regra, a porta 53.",
+    "comment": "**Certo.** Principalmente sobre UDP.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O protocolo Telnet é recomendado para acesso remoto seguro por criptografar toda a sessão.",
+    "comment": "**Errado.** Telnet não criptografa; o seguro é o SSH.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O FTP utiliza as portas 20 e 21.",
+    "comment": "**Certo.** Dados e controle.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O endereço 192.168.1.10 é um endereço público, roteável na internet.",
+    "comment": "**Errado.** É privado (RFC 1918).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O endereço 127.0.0.1 refere-se à própria máquina (loopback).",
+    "comment": "**Certo.** localhost.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O IPv6 utiliza endereços de 32 bits representados em notação decimal.",
+    "comment": "**Errado.** 128 bits, hexadecimal.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Uma rede com máscara 255.255.255.0 admite até 254 endereços utilizáveis por hosts.",
+    "comment": "**Certo.** 256 menos rede e broadcast.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "O protocolo DHCP é responsável por traduzir nomes de domínio em endereços IP.",
+    "comment": "**Errado.** Isso é o DNS; o DHCP atribui IPs.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "O comando ping utiliza o protocolo ICMP para testar a conectividade entre hosts.",
+    "comment": "**Certo.** Echo request e reply.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "O protocolo ARP tem a função de descobrir o endereço IP a partir do nome do host.",
+    "comment": "**Errado.** Descobre o MAC a partir do IP.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "No modelo TCP/IP clássico, a camada de aplicação engloba funções das camadas de aplicação, apresentação e sessão do OSI.",
+    "comment": "**Certo.** Correspondência.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "O protocolo IP garante a entrega e a ordem dos pacotes.",
+    "comment": "**Errado.** IP é melhor esforço; quem garante é o TCP.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Aplicações de voz sobre IP e transmissões ao vivo costumam usar UDP, pois toleram perdas, mas não atrasos.",
+    "comment": "**Certo.** Rapidez.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "O switch tradicional é equipamento típico da camada de transporte.",
+    "comment": "**Errado.** Camada de enlace (2).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "O NAT permite que vários dispositivos com endereços privados compartilhem um endereço IP público.",
+    "comment": "**Certo.** Economia de IPv4.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "O HTTPS utiliza, por padrão, a porta 8080.",
+    "comment": "**Errado.** Usa a 443.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "ISO/IEC 7498-1; IETF: RFC 791 (IPv4), RFC 8200 (IPv6), RFC 9293 (TCP), RFC 768 (UDP), RFC 1918; IANA, Service Name and Transport Protocol Port Number Registry.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

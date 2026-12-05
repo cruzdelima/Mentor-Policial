@@ -1,5 +1,5 @@
 {
- "version": "2026.12.7",
+ "version": "2026.12.8",
  "materials": [
   {
    "id": "lp-ortografia-02",
@@ -946,6 +946,494 @@
    "questions": 10,
    "version": "0.1.0",
    "status": "Aprovado pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-cripto-02",
+   "folder": "informatica_criptografia_aprofundado",
+   "title": "Criptografia, assinatura e certificado digital",
+   "subtitle": "Informática · Segurança da informação",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-14"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-cripto-01",
+   "folder": "informatica_criptografia",
+   "title": "Criptografia, assinatura e certificado digital",
+   "subtitle": "Informática · Segurança da informação",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-14"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-hardware-02",
+   "folder": "informatica_hardware_aprofundado",
+   "title": "Hardware e software: conceitos básicos",
+   "subtitle": "Informática · Fundamentos",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-01"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-hardware-01",
+   "folder": "informatica_hardware",
+   "title": "Hardware e software: conceitos básicos",
+   "subtitle": "Informática · Fundamentos",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-01"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-internet-02",
+   "folder": "informatica_internet_aprofundado",
+   "title": "Internet, intranet e extranet",
+   "subtitle": "Informática · Redes e internet",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-06"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-internet-01",
+   "folder": "informatica_internet",
+   "title": "Internet, intranet e extranet",
+   "subtitle": "Informática · Redes e internet",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-06"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-linux-02",
+   "folder": "informatica_linux_aprofundado",
+   "title": "Linux: conceitos e comandos básicos",
+   "subtitle": "Informática · Sistemas operacionais",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-03"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "info-linux-01",
+   "folder": "informatica_linux",
+   "title": "Linux: conceitos e comandos básicos",
+   "subtitle": "Informática · Sistemas operacionais",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-03"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "info-navegadores-02",
+   "folder": "informatica_navegadores_aprofundado",
+   "title": "Navegadores, busca e correio eletrônico",
+   "subtitle": "Informática · Redes e internet",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-07"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-navegadores-01",
+   "folder": "informatica_navegadores",
+   "title": "Navegadores, busca e correio eletrônico",
+   "subtitle": "Informática · Redes e internet",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-07"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-nuvem-02",
+   "folder": "informatica_nuvem_aprofundado",
+   "title": "Computação em nuvem",
+   "subtitle": "Informática · Redes e internet",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-10"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-nuvem-01",
+   "folder": "informatica_nuvem",
+   "title": "Computação em nuvem",
+   "subtitle": "Informática · Redes e internet",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-10"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-planilhas-02",
+   "folder": "informatica_planilhas_aprofundado",
+   "title": "Planilhas eletrônicas (Excel e Calc)",
+   "subtitle": "Informática · Pacotes de escritório",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-05"
+   ],
+   "kind": "aprofundado",
+   "minutes": 150,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-planilhas-01",
+   "folder": "informatica_planilhas",
+   "title": "Planilhas eletrônicas (Excel e Calc)",
+   "subtitle": "Informática · Pacotes de escritório",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-05"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-protecao-02",
+   "folder": "informatica_protecao_aprofundado",
+   "title": "Firewall, antivírus, backup e mecanismos de segurança",
+   "subtitle": "Informática · Segurança da informação",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-13"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-protecao-01",
+   "folder": "informatica_protecao",
+   "title": "Firewall, antivírus, backup e mecanismos de segurança",
+   "subtitle": "Informática · Segurança da informação",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-13"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-redes-02",
+   "folder": "informatica_redes_aprofundado",
+   "title": "Redes de computadores: conceitos, topologias e equipamentos",
+   "subtitle": "Informática · Redes e internet",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-08"
+   ],
+   "kind": "aprofundado",
+   "minutes": 140,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "info-redes-01",
+   "folder": "informatica_redes",
+   "title": "Redes de computadores: conceitos, topologias e equipamentos",
+   "subtitle": "Informática · Redes e internet",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-08"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "info-seguranca-02",
+   "folder": "informatica_seguranca_aprofundado",
+   "title": "Segurança da informação: princípios e conceitos",
+   "subtitle": "Informática · Segurança da informação",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-11"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-seguranca-01",
+   "folder": "informatica_seguranca",
+   "title": "Segurança da informação: princípios e conceitos",
+   "subtitle": "Informática · Segurança da informação",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-11"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-tcpip-02",
+   "folder": "informatica_tcpip_osi_aprofundado",
+   "title": "Protocolos e modelos TCP/IP e OSI",
+   "subtitle": "Informática · Redes e internet",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-09"
+   ],
+   "kind": "aprofundado",
+   "minutes": 130,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "info-tcpip-01",
+   "folder": "informatica_tcpip_osi",
+   "title": "Protocolos e modelos TCP/IP e OSI",
+   "subtitle": "Informática · Redes e internet",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-09"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "info-texto-02",
+   "folder": "informatica_editores_texto_aprofundado",
+   "title": "Editores de texto (Word e Writer)",
+   "subtitle": "Informática · Pacotes de escritório",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-04"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-texto-01",
+   "folder": "informatica_editores_texto",
+   "title": "Editores de texto (Word e Writer)",
+   "subtitle": "Informática · Pacotes de escritório",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-04"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-windows-02",
+   "folder": "informatica_windows_aprofundado",
+   "title": "Windows: arquivos, pastas e atalhos",
+   "subtitle": "Informática · Sistemas operacionais",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-02"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-windows-01",
+   "folder": "informatica_windows",
+   "title": "Windows: arquivos, pastas e atalhos",
+   "subtitle": "Informática · Sistemas operacionais",
+   "subjectId": "INFO",
+   "topicIds": [
+    "INFO-02"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
    "variants": [
     "neutro",
     "aocp"

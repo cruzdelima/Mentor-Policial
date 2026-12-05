@@ -1,0 +1,238 @@
+{
+ "id": "info-nuvem-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-10"
+ ],
+ "kind": "resumo",
+ "title": "Computação em nuvem",
+ "subtitle": "Informática · Redes e internet",
+ "minutes": 20,
+ "pdf": "informatica_nuvem.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Características do NIST**, **IaaS, PaaS, SaaS** e **modelos de implantação**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**5 características**",
+       "Autosserviço sob demanda; amplo acesso pela rede; agrupamento de recursos; elasticidade rápida; serviço medido"
+      ],
+      [
+       "**IaaS**",
+       "Infraestrutura (VMs); cliente gerencia SO e aplicações"
+      ],
+      [
+       "**PaaS**",
+       "Plataforma; cliente cuida do código e dos dados"
+      ],
+      [
+       "**SaaS**",
+       "Software pronto (Gmail, Microsoft 365, Google Docs); provedor gerencia tudo"
+      ],
+      [
+       "**Implantação**",
+       "Pública (aberta); privada (exclusiva, pode ser em terceiro); comunitária (interesses comuns); híbrida (combinação)"
+      ],
+      [
+       "**Prática**",
+       "Sincronização não é backup; virtualização é a base; contêiner compartilha kernel"
+      ],
+      [
+       "**Riscos**",
+       "Dependência de internet, lock-in, privacidade; responsabilidade compartilhada"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Elasticidade: **sobe e desce**.",
+      "Serviço medido: **paga pelo uso**.",
+      "IaaS: **máquina virtual**.",
+      "PaaS: **plataforma** de desenvolvimento.",
+      "SaaS: **Gmail**, Microsoft 365.",
+      "Comunitária: **interesses comuns**.",
+      "Privada **pode** ser em terceiro.",
+      "Sincronizar **não é** backup."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "NUVEM",
+  "rootSub": "NIST SP 800-145",
+  "left": [
+   {
+    "label": "Características",
+    "items": [
+     "Autosserviço",
+     "Acesso pela rede",
+     "Pooling"
+    ]
+   },
+   {
+    "label": "Mais duas",
+    "items": [
+     "Elasticidade",
+     "Serviço medido",
+     "Pay-as-you-go"
+    ]
+   },
+   {
+    "label": "Serviço",
+    "items": [
+     "IaaS: VMs",
+     "PaaS: plataforma",
+     "SaaS: software"
+    ]
+   },
+   {
+    "label": "Implantação",
+    "items": [
+     "Pública",
+     "Privada",
+     "Comunitária e híbrida"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Armazenamento",
+    "items": [
+     "OneDrive",
+     "Google Drive",
+     "Compartilhar"
+    ]
+   },
+   {
+    "label": "Base técnica",
+    "items": [
+     "Virtualização",
+     "Hipervisor",
+     "Contêineres"
+    ]
+   },
+   {
+    "label": "Vantagens",
+    "items": [
+     "OPEX",
+     "Escalabilidade",
+     "Disponibilidade"
+    ]
+   },
+   {
+    "label": "Riscos",
+    "items": [
+     "Internet",
+     "Lock-in",
+     "Privacidade"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O serviço medido permite cobrança conforme o uso efetivo dos recursos.",
+    "comment": "**Certo.** Pay-as-you-go."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No IaaS, o provedor é responsável pelas aplicações instaladas pelo cliente.",
+    "comment": "**Errado.** O cliente gerencia SO e aplicações."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O Google Docs é exemplo de SaaS.",
+    "comment": "**Certo.** Software pronto."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A nuvem híbrida é aquela compartilhada por organizações com objetivos comuns.",
+    "comment": "**Errado.** Essa é a comunitária."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A elasticidade permite liberar recursos quando a demanda diminui.",
+    "comment": "**Certo.** Sobe e desce."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A nuvem pública é de uso exclusivo de uma organização.",
+    "comment": "**Errado.** Isso é a privada."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A virtualização é tecnologia de base da computação em nuvem.",
+    "comment": "**Certo.** Hipervisor."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Arquivos apagados em um dispositivo sincronizado jamais são apagados na nuvem.",
+    "comment": "**Errado.** A exclusão pode ser replicada."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "No PaaS, o cliente não gerencia o sistema operacional dos servidores.",
+    "comment": "**Certo.** Cuida do código."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A computação em nuvem elimina qualquer responsabilidade do cliente pela segurança dos seus dados.",
+    "comment": "**Errado.** Responsabilidade compartilhada."
+   }
+  ]
+ },
+ "sources": [
+  "NIST SP 800-145.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

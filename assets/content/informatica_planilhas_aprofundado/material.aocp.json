@@ -1,0 +1,589 @@
+{
+ "id": "info-planilhas-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-05"
+ ],
+ "kind": "aprofundado",
+ "title": "Planilhas eletrônicas (Excel e Calc)",
+ "subtitle": "Informática · Pacotes de escritório",
+ "minutes": 150,
+ "pdf": "informatica_planilhas_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Planilhas são o assunto **mais cobrado** de pacote de escritório. A banca apresenta uma planilha pequena e pergunta o **resultado de uma fórmula** ou o que acontece ao **copiar** uma fórmula para outra célula. Faça as contas no papel e, se puder, confira no Excel ou no Calc."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "h2",
+     "text": "1. Estrutura"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Pasta de trabalho** (Excel, .xlsx) ou **documento de planilha** (Calc, .ods) é o arquivo; cada arquivo tem uma ou mais **planilhas** (abas).",
+      "**Célula**: cruzamento de **coluna** (letras: A, B... Z, AA...) e **linha** (números). Endereço: **B3**.",
+      "Limites atuais do Excel: **1.048.576 linhas** e **16.384 colunas** (até **XFD**). O Calc adotou os mesmos limites nas versões recentes.",
+      "**Intervalo**: **A1:B5** (dois-pontos, “até”) abrange 10 células. **União**: **A1;B5** (ponto e vírgula, “e”) abrange só as duas células.",
+      "No Excel e no Calc em português, os argumentos das funções são separados por **ponto e vírgula** (;) e o decimal é a **vírgula**.",
+      "Toda fórmula começa com **=** (também aceitos + e - no início). Texto em fórmula fica entre **aspas**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Operadores e precedência"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Operador",
+      "Função",
+      "Exemplo"
+     ],
+     "widths": [
+      0.2,
+      0.42,
+      0.38
+     ],
+     "rows": [
+      [
+       "**+ - * /**",
+       "Soma, subtração, multiplicação, divisão",
+       "=A1*2"
+      ],
+      [
+       "**^**",
+       "Potenciação",
+       "=2^3 → 8"
+      ],
+      [
+       "**%**",
+       "Porcentagem",
+       "=200*10% → 20"
+      ],
+      [
+       "**&**",
+       "**Concatena** textos",
+       "=\"PRF\"&\"-\"&\"2027\" → PRF-2027"
+      ],
+      [
+       "**= <> > < >= <=**",
+       "Comparação (resultado VERDADEIRO ou FALSO)",
+       "=A1<>B1"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**Ordem de cálculo**: (1) parênteses; (2) negação (sinal de menos unário); (3) **porcentagem**; (4) **potenciação**; (5) multiplicação e divisão; (6) adição e subtração; (7) concatenação; (8) comparações. Operadores de mesmo nível, da esquerda para a direita."
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha do sinal negativo",
+     "text": "No Excel, **=-2^2** resulta em **4**, porque a negação vem **antes** da potenciação: (-2)² = 4. Já **=0-2^2** resulta em -4. E **=2+3*4** resulta em 14, não em 20."
+    },
+    {
+     "t": "h2",
+     "text": "3. Referências"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Forma",
+      "Ao copiar a fórmula"
+     ],
+     "widths": [
+      0.18,
+      0.2,
+      0.62
+     ],
+     "rows": [
+      [
+       "**Relativa**",
+       "A1",
+       "Linha e coluna se **ajustam** ao deslocamento"
+      ],
+      [
+       "**Absoluta**",
+       "**$A$1**",
+       "Nada muda: a referência fica **fixa**"
+      ],
+      [
+       "**Mista**",
+       "**$A1** ou **A$1**",
+       "Fixa só o que tem o **$** (coluna ou linha)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Exemplo: em **C1** está **=A1+$B$1**. Copiada para **D3** (uma coluna à direita e duas linhas abaixo), vira **=B3+$B$1**. A parte relativa andou; a absoluta, não. A tecla **F4** (Excel) alterna entre os tipos de referência; no Calc, **Shift + F4**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Recortar e colar** (Ctrl + X) uma fórmula **não** ajusta suas referências: ela é movida intacta.",
+      "Referência a **outra planilha**: Excel **=Plan2!A1** (ponto de exclamação); Calc **=Planilha2.A1** ou **=$Planilha2.A1** (ponto).",
+      "Referência a **outro arquivo**: Excel **=[Vendas.xlsx]Plan1!A1**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Funções mais cobradas"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Função",
+      "O que retorna"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**SOMA**(A1:A5)",
+       "Soma dos valores"
+      ],
+      [
+       "**MÉDIA**(A1:A5)",
+       "Média aritmética dos **números** (ignora células vazias e textos)"
+      ],
+      [
+       "**MÁXIMO** / **MÍNIMO**",
+       "Maior / menor valor"
+      ],
+      [
+       "**MAIOR**(int; k) / **MENOR**(int; k)",
+       "O **k-ésimo** maior / menor valor"
+      ],
+      [
+       "**MED** / **MODO**",
+       "Mediana / valor mais frequente"
+      ],
+      [
+       "**CONT.NÚM**",
+       "Quantas células contêm **números**"
+      ],
+      [
+       "**CONT.VALORES**",
+       "Quantas células **não estão vazias** (números, textos, erros)"
+      ],
+      [
+       "**CONTAR.VAZIO**",
+       "Quantas células estão vazias"
+      ],
+      [
+       "**CONT.SE**(int; critério)",
+       "Quantas células atendem ao critério: =CONT.SE(B2:B5;\"Velocidade\")"
+      ],
+      [
+       "**SOMASE**(int; critério; [int_soma])",
+       "Soma os valores que atendem ao critério"
+      ],
+      [
+       "**CONT.SES**, **SOMASES**, **MÉDIASE**",
+       "Versões com um ou mais critérios / média condicional"
+      ],
+      [
+       "**SE**(teste; se_verdadeiro; se_falso)",
+       "Retorna um valor conforme o teste: =SE(C2>150;\"Alta\";\"Baixa\")"
+      ],
+      [
+       "**E** / **OU** / **NÃO**",
+       "Testes lógicos combinados (E exige todos; OU basta um)"
+      ],
+      [
+       "**SEERRO**(valor; se_erro)",
+       "Substitui um erro por outro resultado"
+      ],
+      [
+       "**PROCV**(valor; tabela; coluna; [0 ou FALSO])",
+       "Busca o valor na **primeira coluna** da tabela e retorna a coluna indicada; com 0/FALSO, busca **exata**"
+      ],
+      [
+       "**PROCH**",
+       "Igual ao PROCV, mas busca na **primeira linha**"
+      ],
+      [
+       "**PROCX**",
+       "Busca em qualquer direção e por padrão exata (Excel 2021 e 365; Calc 24.8 ou superior)"
+      ],
+      [
+       "**ÍNDICE** e **CORRESP**",
+       "Combinação clássica de busca: CORRESP acha a posição; ÍNDICE retorna o valor da posição"
+      ],
+      [
+       "**ARRED**(núm; casas)",
+       "Arredonda: =ARRED(2,567;1) → 2,6. **TRUNCAR** corta sem arredondar; **INT** arredonda para baixo"
+      ],
+      [
+       "**HOJE**() / **AGORA**()",
+       "Data atual / data e hora atuais"
+      ],
+      [
+       "**CONCAT** / **CONCATENAR**",
+       "Junta textos (como o &)"
+      ],
+      [
+       "**ESQUERDA**, **DIREITA**, **EXT.TEXTO**, **NÚM.CARACT**",
+       "Extraem partes do texto / contam caracteres"
+      ],
+      [
+       "**MAIÚSCULA**, **MINÚSCULA**, **ARRUMAR**",
+       "Alteram caixa / removem espaços extras"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "No LibreOffice Calc em português, as funções têm, em geral, os mesmos nomes e a mesma sintaxe do Excel (SOMA, MÉDIA, SE, CONT.SE, PROCV). As bancas costumam usar a nomenclatura do Excel."
+    },
+    {
+     "t": "h2",
+     "text": "5. Erros"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Erro",
+      "Causa"
+     ],
+     "widths": [
+      0.18,
+      0.82
+     ],
+     "rows": [
+      [
+       "**#DIV/0!**",
+       "Divisão por **zero** ou por célula vazia"
+      ],
+      [
+       "**#N/D**",
+       "Valor **não disponível**: o PROCV não encontrou o valor buscado"
+      ],
+      [
+       "**#NOME?**",
+       "Nome de função ou de intervalo **não reconhecido** (função digitada errada, texto sem aspas)"
+      ],
+      [
+       "**#REF!**",
+       "Referência **inválida**: a célula referida foi excluída"
+      ],
+      [
+       "**#VALOR!**",
+       "Tipo de dado errado: somar texto com número usando o operador +"
+      ],
+      [
+       "**#NÚM!**",
+       "Número inválido (raiz de negativo, resultado grande demais)"
+      ],
+      [
+       "**#NULO!**",
+       "Interseção vazia entre intervalos"
+      ],
+      [
+       "**######**",
+       "Não é erro de fórmula: a **coluna é estreita** demais para o número (ou a data é negativa)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Referência **circular**: a fórmula depende do próprio resultado (em A1, =A1+1). O programa avisa e, em regra, não calcula."
+    },
+    {
+     "t": "h2",
+     "text": "6. Alça de preenchimento e formatos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A **alça de preenchimento** (canto inferior direito da célula) copia o conteúdo ou **continua sequências**: 1 e 2 selecionados viram 3, 4, 5; **Jan** vira Fev, Mar; **segunda** vira terça; **Item 1** vira Item 2.",
+      "Um **único número** arrastado é **copiado** no Excel (1, 1, 1); com **Ctrl**, vira sequência. No Calc, um número arrastado sozinho já vira sequência (1, 2, 3), e o Ctrl faz copiar.",
+      "Arrastar uma **fórmula** ajusta as referências relativas em cada célula.",
+      "**Formato** não muda o valor: 0,256 formatado como porcentagem com zero casas aparece **26%**, mas o valor guardado continua 0,256.",
+      "Datas são **números de série** (dias contados a partir de 1900, no Excel): por isso dá para subtrair datas."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "7. Dados, gráficos e atalhos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Classificar** (ordem crescente ou decrescente, por um ou mais níveis) e **Filtro** (AutoFiltro: oculta as linhas que não atendem ao critério, **sem apagá-las**).",
+      "**Formatação condicional**: muda a aparência da célula conforme o valor (cores, barras de dados, ícones).",
+      "**Validação de dados**: restringe o que pode ser digitado (lista suspensa, intervalo de números, datas).",
+      "**Congelar painéis**: mantém linhas ou colunas visíveis ao rolar.",
+      "**Tabela dinâmica**: resume grandes volumes de dados (somas, contagens, médias) por categorias, sem fórmulas.",
+      "**Gráficos**: coluna, barra, linha (tendência no tempo), pizza (partes de um todo), dispersão.",
+      "**Mesclar e centralizar** células une várias células em uma; só o conteúdo da **superior esquerda** é mantido.",
+      "Atalhos: **F2** edita a célula; **Ctrl + ;** insere a data atual (Excel); **Ctrl + Home** vai para A1; **Ctrl + setas** saltam até o fim dos dados; **Alt + =** insere AutoSoma (Excel); **Ctrl + Page Down** troca de planilha."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "8. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cada alternativa costuma trazer a definição de um termo diferente: identifique o termo pedido e procure a definição exata.",
+      "Sem desconto por erro: elimine as alternativas absurdas e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Resultado de fórmulas com precedência e funções sobre uma planilha dada.",
+      "Cópia de fórmula com referências relativas, absolutas e mistas.",
+      "Diferença entre CONT.NÚM e CONT.VALORES; entre MÉDIA e MED.",
+      "Significado de cada erro (#DIV/0!, #REF!, #N/D, ######).",
+      "Separadores: dois-pontos (intervalo) e ponto e vírgula (argumentos e união)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No Excel, a fórmula =2+3*4 retorna 14.",
+    "comment": "**Certo.** Multiplicação antes da soma.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O intervalo A1:B3 abrange apenas as células A1 e B3.",
+    "comment": "**Errado.** Abrange 6 células; A1;B3 seria só as duas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Se a célula C1 contém =A1+$B$1 e for copiada para C2, a fórmula em C2 será =A2+$B$1.",
+    "comment": "**Certo.** Só a parte relativa se ajusta.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Na referência mista A$1, a coluna permanece fixa quando a fórmula é copiada.",
+    "comment": "**Errado.** Fixa a linha; a coluna é relativa.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O erro #DIV/0! indica divisão por zero ou por célula vazia.",
+    "comment": "**Certo.** Clássico.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O erro #REF! ocorre quando o nome de uma função é digitado incorretamente.",
+    "comment": "**Errado.** Isso é #NOME?; #REF! é referência inválida.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A função CONT.VALORES conta as células não vazias de um intervalo, inclusive as que contêm texto.",
+    "comment": "**Certo.** CONT.NÚM conta só números.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A exibição de ###### em uma célula indica erro de sintaxe na fórmula.",
+    "comment": "**Errado.** Coluna estreita demais.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O operador & concatena textos no Excel e no Calc.",
+    "comment": "**Certo.** Equivale a CONCAT.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O AutoFiltro exclui definitivamente as linhas que não atendem ao critério escolhido.",
+    "comment": "**Errado.** Apenas as oculta.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "No Excel, o resultado da fórmula =2+3*4 é",
+    "options": [
+     "20.",
+     "24.",
+     "14.",
+     "9.",
+     "11."
+    ],
+    "comment": "**Gabarito: C.** Multiplicação antes da soma: 2 + 12.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "A célula C1 contém =A1*$B$1. Copiada para C3, a fórmula passa a ser",
+    "options": [
+     "=A3*$B$1.",
+     "=A1*$B$3.",
+     "=A3*$B$3.",
+     "=C3*$B$1.",
+     "=A1*$B$1."
+    ],
+    "comment": "**Gabarito: A.** A parte relativa ajusta-se; a absoluta fica fixa.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "O erro exibido quando uma fórmula divide um valor por zero é",
+    "options": [
+     "#N/D.",
+     "#REF!.",
+     "#NOME?.",
+     "#VALOR!.",
+     "#DIV/0!."
+    ],
+    "comment": "**Gabarito: E.** Divisão por zero ou célula vazia.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "A função que conta as células NÃO vazias de um intervalo, incluindo textos, é",
+    "options": [
+     "CONT.NÚM.",
+     "CONT.VALORES.",
+     "CONTAR.VAZIO.",
+     "SOMA.",
+     "MÉDIA."
+    ],
+    "comment": "**Gabarito: B.** CONT.NÚM conta só números.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "O erro #N/D, ao se utilizar o PROCV, indica que",
+    "options": [
+     "a coluna é estreita.",
+     "há divisão por zero.",
+     "a função foi digitada errada.",
+     "o valor procurado não foi encontrado.",
+     "a célula referida foi excluída."
+    ],
+    "comment": "**Gabarito: D.** Valor não disponível.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "A sequência ###### em uma célula indica que",
+    "options": [
+     "a coluna é estreita demais para exibir o número.",
+     "há erro de sintaxe.",
+     "a fórmula é circular.",
+     "o arquivo está corrompido.",
+     "há texto em vez de número."
+    ],
+    "comment": "**Gabarito: A.** Não é erro de fórmula.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "Considere A1 = 10, A2 = 20 e A3 = 30. A fórmula =SE(MÉDIA(A1:A3)>15;\"Sim\";\"Não\") retorna",
+    "options": [
+     "Não.",
+     "20.",
+     "Sim.",
+     "60.",
+     "#VALOR!."
+    ],
+    "comment": "**Gabarito: C.** Média 20 > 15: Sim.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "No Excel, o operador que concatena textos é o",
+    "options": [
+     "+.",
+     "*.",
+     "^.",
+     "%.",
+     "&."
+    ],
+    "comment": "**Gabarito: E.** & junta textos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "O intervalo B2:C4 compreende quantas células?",
+    "options": [
+     "4.",
+     "6.",
+     "8.",
+     "2.",
+     "9."
+    ],
+    "comment": "**Gabarito: B.** 2 colunas × 3 linhas = 6.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "O recurso que restringe os valores que podem ser digitados em uma célula, como uma lista suspensa, é a",
+    "options": [
+     "formatação condicional.",
+     "tabela dinâmica.",
+     "classificação.",
+     "validação de dados.",
+     "congelar painéis."
+    ],
+    "comment": "**Gabarito: D.** Validação de dados.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Suporte do Microsoft 365: operadores de cálculo e precedência, referências, funções e mensagens de erro do Excel; Ajuda do LibreOffice Calc.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

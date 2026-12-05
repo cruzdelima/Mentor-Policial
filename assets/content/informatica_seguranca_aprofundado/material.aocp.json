@@ -1,0 +1,442 @@
+{
+ "id": "info-seguranca-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "INFO-11"
+ ],
+ "kind": "aprofundado",
+ "title": "Segurança da informação: princípios e conceitos",
+ "subtitle": "Informática · Segurança da informação",
+ "minutes": 100,
+ "pdf": "informatica_seguranca_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra a **correspondência** entre o fato e o princípio violado: o vazamento viola a **confidencialidade**; a alteração de um laudo, a **integridade**; a queda do sistema, a **disponibilidade**. E pergunta que mecanismo garante qual princípio (a assinatura digital garante autenticidade, integridade e não repúdio, **mas não** sigilo)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "h2",
+     "text": "1. Princípios"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Princípio",
+      "Garante que",
+      "Ameaçado por"
+     ],
+     "widths": [
+      0.2,
+      0.45,
+      0.35
+     ],
+     "rows": [
+      [
+       "**Confidencialidade** (sigilo)",
+       "Só pessoas **autorizadas** acessam a informação",
+       "Vazamento, espionagem, spyware, acesso indevido"
+      ],
+      [
+       "**Integridade**",
+       "A informação **não é alterada** indevidamente (de forma não autorizada ou acidental)",
+       "Adulteração, vírus que corrompe arquivos"
+      ],
+      [
+       "**Disponibilidade**",
+       "A informação e os sistemas estão **acessíveis** quando necessários",
+       "Ataque de negação de serviço (DoS), ransomware, falta de energia"
+      ],
+      [
+       "**Autenticidade**",
+       "A **origem** e a identidade do autor são verdadeiras",
+       "Falsificação de remetente (spoofing)"
+      ],
+      [
+       "**Não repúdio** (irretratabilidade)",
+       "O autor **não pode negar** a autoria de uma ação ou documento",
+       "Ausência de assinatura e de registros"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Os três primeiros formam a **tríade CID** (em inglês, CIA). Autenticidade e não repúdio completam o grupo mais cobrado. Alguns autores somam **legalidade** (conformidade com a lei), **auditabilidade** e **privacidade**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Ponto-chave",
+     "text": "Mecanismo x princípio: **criptografia** → confidencialidade; **hash** → integridade; **backup** e **redundância** → disponibilidade; **assinatura digital** → autenticidade, integridade e não repúdio; **certificado digital** → autenticidade da chave pública."
+    },
+    {
+     "t": "h2",
+     "text": "2. Risco e seus elementos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Termo",
+      "Significado"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "**Ativo**",
+       "Tudo o que tem valor para a organização: informação, sistemas, equipamentos, pessoas, imagem"
+      ],
+      [
+       "**Vulnerabilidade**",
+       "**Fraqueza** de um ativo que pode ser explorada (software desatualizado, senha fraca, porta destrancada)"
+      ],
+      [
+       "**Ameaça**",
+       "Causa potencial de um incidente (hacker, malware, incêndio, funcionário mal-intencionado)"
+      ],
+      [
+       "**Risco**",
+       "Combinação da **probabilidade** de a ameaça explorar a vulnerabilidade com o **impacto** resultante"
+      ],
+      [
+       "**Incidente**",
+       "Evento indesejado que compromete (ou pode comprometer) a segurança"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Tratamento do risco: **mitigar** (reduzir, com controles), **transferir** (seguro, terceirização), **evitar** (eliminar a atividade) ou **aceitar** (conscientemente). O risco **nunca é zero**: sempre há risco residual."
+    },
+    {
+     "t": "h2",
+     "text": "3. Controles"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Por **natureza**: **físicos** (catracas, cadeados, câmeras, salas-cofre, nobreak), **lógicos** ou técnicos (senhas, firewall, criptografia, antivírus) e **administrativos** (políticas, treinamentos, termos de responsabilidade).",
+      "Por **função**: **preventivos** (impedem: firewall, senha), **detectivos** (identificam: IDS, logs, câmeras) e **corretivos** (restauram: backup, antivírus que remove a praga).",
+      "**Segurança física** importa tanto quanto a lógica: de nada adianta senha forte se o servidor fica em sala aberta.",
+      "**Engenharia social**: explora a **confiança** e o descuido das pessoas (falso técnico ao telefone, phishing). O fator humano é o elo mais fraco; a defesa principal é **conscientização**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Autenticação e controle de acesso"
+    },
+    {
+     "t": "p",
+     "text": "**Identificação** é dizer quem é (login); **autenticação** é provar (senha); **autorização** é definir o que pode fazer (permissões); **auditoria** (accountability) é registrar o que fez."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Fator de autenticação",
+      "Exemplos"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Algo que você sabe**",
+       "Senha, PIN, resposta secreta"
+      ],
+      [
+       "**Algo que você tem**",
+       "Token, celular com código, cartão inteligente, chave de segurança"
+      ],
+      [
+       "**Algo que você é**",
+       "Biometria: digital, face, íris, voz"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Autenticação multifator** (MFA): combina **fatores de tipos diferentes**. Senha + PIN são dois itens do mesmo fator: **não** é MFA. Senha + código no celular é **dois fatores** (2FA).",
+      "**Senha forte**: longa, com letras, números e símbolos, sem dados pessoais; diferente para cada serviço; uso de **gerenciador de senhas**.",
+      "**Princípio do menor privilégio**: cada usuário recebe só as permissões **estritamente necessárias**. **Necessidade de conhecer** (need to know): acesso só ao que a função exige.",
+      "**Segregação de funções**: quem executa não aprova (reduz fraudes).",
+      "Modelos: **DAC** (discricionário: o dono do recurso decide), **MAC** (obrigatório: rótulos de classificação definidos pela organização) e **RBAC** (baseado em **papéis** ou funções)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Gestão da segurança"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Política de Segurança da Informação** (PSI): documento aprovado pela alta direção com diretrizes, responsabilidades e sanções; deve ser **divulgada** a todos e **revisada** periodicamente.",
+      "**ISO/IEC 27001**: requisitos do **sistema de gestão** da segurança da informação (SGSI), com ciclo **PDCA**; é **certificável**. **ISO/IEC 27002**: código de **boas práticas** e controles.",
+      "**Plano de continuidade de negócios** e **plano de recuperação de desastres**: mantêm e restabelecem as atividades críticas.",
+      "**Classificação da informação** (Lei 12.527/2011, LAI): informações sigilosas podem ser **ultrassecretas** (até **25 anos**), **secretas** (até **15 anos**) ou **reservadas** (até **5 anos**). A regra é a publicidade; o sigilo é exceção.",
+      "**LGPD** (Lei 13.709/2018): exige medidas de segurança para proteger dados pessoais contra acessos não autorizados e incidentes."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cada alternativa costuma trazer a definição de um termo diferente: identifique o termo pedido e procure a definição exata.",
+      "Sem desconto por erro: elimine as alternativas absurdas e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Qual princípio foi violado em uma situação concreta.",
+      "Qual mecanismo garante qual princípio.",
+      "Ameaça x vulnerabilidade x risco.",
+      "MFA exige fatores de tipos diferentes; menor privilégio.",
+      "Prazos de sigilo da LAI (25, 15 e 5 anos)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O vazamento de dados sigilosos de investigação para pessoas não autorizadas viola a confidencialidade.",
+    "comment": "**Certo.** Sigilo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A indisponibilidade de um sistema causada por ataque de negação de serviço viola a integridade.",
+    "comment": "**Errado.** Viola a disponibilidade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A alteração não autorizada do conteúdo de um documento oficial compromete sua integridade.",
+    "comment": "**Certo.** Adulteração.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A assinatura digital, por si só, garante a confidencialidade do documento assinado.",
+    "comment": "**Errado.** Garante autenticidade, integridade e não repúdio.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O não repúdio impede que o autor de uma mensagem negue tê-la enviado.",
+    "comment": "**Certo.** Irretratabilidade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Vulnerabilidade é a causa potencial de um incidente, como a ação de um hacker.",
+    "comment": "**Errado.** Isso é ameaça; vulnerabilidade é a fraqueza.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O risco considera a probabilidade de uma ameaça explorar uma vulnerabilidade e o impacto decorrente.",
+    "comment": "**Certo.** Probabilidade e impacto.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A combinação de senha e PIN caracteriza autenticação multifator.",
+    "comment": "**Errado.** Ambos são algo que se sabe: mesmo fator.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A combinação de senha e impressão digital constitui autenticação de dois fatores.",
+    "comment": "**Certo.** Sabe + é.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O princípio do menor privilégio recomenda conceder aos usuários o máximo de permissões, para evitar interrupções no trabalho.",
+    "comment": "**Errado.** Só as estritamente necessárias.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "O vazamento de dados sigilosos para pessoas não autorizadas viola o princípio da",
+    "options": [
+     "disponibilidade.",
+     "confidencialidade.",
+     "integridade.",
+     "autenticidade.",
+     "legalidade."
+    ],
+    "comment": "**Gabarito: B.** Sigilo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "Um ataque de negação de serviço que deixa o sistema fora do ar compromete a",
+    "options": [
+     "confidencialidade.",
+     "integridade.",
+     "autenticidade.",
+     "irretratabilidade.",
+     "disponibilidade."
+    ],
+    "comment": "**Gabarito: E.** DoS atinge a disponibilidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "A assinatura digital garante",
+    "options": [
+     "autenticidade, integridade e não repúdio.",
+     "confidencialidade e disponibilidade.",
+     "apenas confidencialidade.",
+     "apenas disponibilidade.",
+     "sigilo e legalidade."
+    ],
+    "comment": "**Gabarito: A.** Não garante sigilo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "D",
+    "text": "A fraqueza de um ativo que pode ser explorada por uma ameaça denomina-se",
+    "options": [
+     "risco.",
+     "incidente.",
+     "impacto.",
+     "vulnerabilidade.",
+     "controle."
+    ],
+    "comment": "**Gabarito: D.** Ameaça é a causa potencial.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "Constitui autenticação de dois fatores a combinação de",
+    "options": [
+     "senha e PIN.",
+     "senha e frase secreta.",
+     "senha e código gerado em aplicativo no celular.",
+     "dois PINs.",
+     "login e senha."
+    ],
+    "comment": "**Gabarito: C.** Algo que sabe + algo que tem.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "O princípio segundo o qual cada usuário deve ter apenas as permissões estritamente necessárias é o",
+    "options": [
+     "da segregação de funções.",
+     "do menor privilégio.",
+     "da disponibilidade.",
+     "da redundância.",
+     "do não repúdio."
+    ],
+    "comment": "**Gabarito: B.** Menor privilégio.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "E",
+    "text": "Câmeras de vigilância e registros (logs) de acesso são exemplos de controles",
+    "options": [
+     "corretivos.",
+     "preventivos apenas.",
+     "administrativos.",
+     "de criptografia.",
+     "detectivos."
+    ],
+    "comment": "**Gabarito: E.** Identificam eventos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "A técnica que explora a confiança e o descuido das pessoas para obter informações é a",
+    "options": [
+     "engenharia social.",
+     "criptografia.",
+     "virtualização.",
+     "esteganografia.",
+     "redundância."
+    ],
+    "comment": "**Gabarito: A.** Elo humano.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "D",
+    "text": "Pela Lei 12.527/2011, o prazo máximo de sigilo da informação classificada como secreta é de",
+    "options": [
+     "5 anos.",
+     "10 anos.",
+     "25 anos.",
+     "15 anos.",
+     "50 anos."
+    ],
+    "comment": "**Gabarito: D.** Ultrassecreta 25; secreta 15; reservada 5.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "C",
+    "text": "A contratação de seguro contra incidentes de segurança é exemplo de",
+    "options": [
+     "aceitação do risco.",
+     "eliminação do risco.",
+     "transferência do risco.",
+     "mitigação física.",
+     "detecção de intrusão."
+    ],
+    "comment": "**Gabarito: C.** Transfere o impacto financeiro.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "ABNT NBR ISO/IEC 27001:2022 e 27002:2022; CERT.br, Cartilha de Segurança para Internet; Lei 12.527/2011, art. 24; Lei 13.709/2018, art. 46.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}
