@@ -1,5 +1,5 @@
 {
- "version": "2026.12.9",
+ "version": "2026.12.10",
  "materials": [
   {
    "id": "lp-ortografia-02",
@@ -5095,6 +5095,386 @@
    ],
    "kind": "resumo",
    "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-drogas-02",
+   "folder": "lpe_drogas_aprofundado",
+   "title": "Lei de Drogas (Lei 11.343/2006)",
+   "subtitle": "Legislação Penal Especial · Drogas",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-01"
+   ],
+   "kind": "aprofundado",
+   "minutes": 140,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-drogas-01",
+   "folder": "lpe_drogas",
+   "title": "Lei de Drogas (Lei 11.343/2006)",
+   "subtitle": "Legislação Penal Especial · Drogas",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-01"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-armas-02",
+   "folder": "lpe_estatuto_desarmamento_aprofundado",
+   "title": "Estatuto do Desarmamento (Lei 10.826/2003)",
+   "subtitle": "Legislação Penal Especial · Armas",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-02"
+   ],
+   "kind": "aprofundado",
+   "minutes": 130,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-armas-01",
+   "folder": "lpe_estatuto_desarmamento",
+   "title": "Estatuto do Desarmamento (Lei 10.826/2003)",
+   "subtitle": "Legislação Penal Especial · Armas",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-02"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-hediondos-02",
+   "folder": "lpe_hediondos_aprofundado",
+   "title": "Crimes hediondos (Lei 8.072/1990)",
+   "subtitle": "Legislação Penal Especial · Hediondos",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-03"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-hediondos-01",
+   "folder": "lpe_hediondos",
+   "title": "Crimes hediondos (Lei 8.072/1990)",
+   "subtitle": "Legislação Penal Especial · Hediondos",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-03"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-tortura-02",
+   "folder": "lpe_tortura_aprofundado",
+   "title": "Tortura (Lei 9.455/1997)",
+   "subtitle": "Legislação Penal Especial · Tortura",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-04"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-tortura-01",
+   "folder": "lpe_tortura",
+   "title": "Tortura (Lei 9.455/1997)",
+   "subtitle": "Legislação Penal Especial · Tortura",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-04"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-abuso-02",
+   "folder": "lpe_abuso_autoridade_aprofundado",
+   "title": "Abuso de autoridade (Lei 13.869/2019)",
+   "subtitle": "Legislação Penal Especial · Abuso de autoridade",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-05"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-abuso-01",
+   "folder": "lpe_abuso_autoridade",
+   "title": "Abuso de autoridade (Lei 13.869/2019)",
+   "subtitle": "Legislação Penal Especial · Abuso de autoridade",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-05"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-orcrim-02",
+   "folder": "lpe_organizacoes_criminosas_aprofundado",
+   "title": "Organizações criminosas (Lei 12.850/2013)",
+   "subtitle": "Legislação Penal Especial · Crime organizado",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-06"
+   ],
+   "kind": "aprofundado",
+   "minutes": 130,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-orcrim-01",
+   "folder": "lpe_organizacoes_criminosas",
+   "title": "Organizações criminosas (Lei 12.850/2013)",
+   "subtitle": "Legislação Penal Especial · Crime organizado",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-06"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-maria-penha-02",
+   "folder": "lpe_maria_da_penha_aprofundado",
+   "title": "Violência doméstica: Lei Maria da Penha (Lei 11.340/2006)",
+   "subtitle": "Legislação Penal Especial · Violência doméstica",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-07"
+   ],
+   "kind": "aprofundado",
+   "minutes": 140,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-maria-penha-01",
+   "folder": "lpe_maria_da_penha",
+   "title": "Violência doméstica: Lei Maria da Penha (Lei 11.340/2006)",
+   "subtitle": "Legislação Penal Especial · Violência doméstica",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-07"
+   ],
+   "kind": "resumo",
+   "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-interceptacao-02",
+   "folder": "lpe_interceptacao_aprofundado",
+   "title": "Interceptação telefônica e captação ambiental (Lei 9.296/1996)",
+   "subtitle": "Legislação Penal Especial · Interceptação",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-08"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-interceptacao-01",
+   "folder": "lpe_interceptacao",
+   "title": "Interceptação telefônica e captação ambiental (Lei 9.296/1996)",
+   "subtitle": "Legislação Penal Especial · Interceptação",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-08"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-jecrim-02",
+   "folder": "lpe_juizados_criminais_aprofundado",
+   "title": "Juizados Especiais Criminais (Lei 9.099/1995)",
+   "subtitle": "Legislação Penal Especial · Juizados",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-09"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-jecrim-01",
+   "folder": "lpe_juizados_criminais",
+   "title": "Juizados Especiais Criminais (Lei 9.099/1995)",
+   "subtitle": "Legislação Penal Especial · Juizados",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-09"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-ambientais-02",
+   "folder": "lpe_crimes_ambientais_aprofundado",
+   "title": "Crimes ambientais (Lei 9.605/1998)",
+   "subtitle": "Legislação Penal Especial · Meio ambiente",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-12"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-ambientais-01",
+   "folder": "lpe_crimes_ambientais",
+   "title": "Crimes ambientais (Lei 9.605/1998)",
+   "subtitle": "Legislação Penal Especial · Meio ambiente",
+   "subjectId": "LPE",
+   "topicIds": [
+    "LPE-12"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
    "questions": 10,
    "version": "0.1.0",
    "status": "Em revisão pelo autor",

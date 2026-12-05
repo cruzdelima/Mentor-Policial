@@ -1,0 +1,250 @@
+{
+ "id": "lpe-tortura-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-04"
+ ],
+ "kind": "resumo",
+ "title": "Tortura (Lei 9.455/1997)",
+ "subtitle": "Legislação Penal Especial · Tortura",
+ "minutes": 20,
+ "pdf": "lpe_tortura.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Modalidades**, **sujeito ativo**, **omissão**, **penas** e **perda do cargo**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**I, a, b, c**",
+       "Violência ou grave ameaça + sofrimento: para confissão (prova), para crime (crime), por discriminação racial ou religiosa; comum"
+      ],
+      [
+       "**II Castigo**",
+       "Quem tem guarda, poder ou autoridade; sofrimento intenso; próprio"
+      ],
+      [
+       "**§ 1º Preso**",
+       "Sofrimento por ato não previsto em lei"
+      ],
+      [
+       "**Doméstica**",
+       "Lei 15.410/2026: submeter mulher, de forma reiterada, a intenso sofrimento, em violência doméstica"
+      ],
+      [
+       "**Pena**",
+       "Reclusão de 2 a 8"
+      ],
+      [
+       "**§ 2º Omissão**",
+       "Detenção de 1 a 4"
+      ],
+      [
+       "**§ 3º**",
+       "Lesão grave ou gravíssima: 4 a 10; morte: 8 a 16"
+      ],
+      [
+       "**§ 4º**",
+       "Aumento de 1/6 a 1/3: agente público; criança, gestante, PcD, adolescente, maior de 60; sequestro"
+      ],
+      [
+       "**§ 5º**",
+       "Perda do cargo automática; interdição pelo dobro da pena"
+      ],
+      [
+       "**Regras**",
+       "Inafiançável; sem graça, anistia (e indulto); não imprescritível; extraterritorial (vítima brasileira)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Regra: crime **comum**.",
+      "Castigo: crime **próprio**.",
+      "Discriminação: **racial ou religiosa**.",
+      "Pena: **2 a 8**.",
+      "Omissão: **detenção 1 a 4**.",
+      "Morte: **8 a 16**.",
+      "Cargo: perda **automática**.",
+      "**Não** é imprescritível."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "TORTURA",
+  "rootSub": "Lei 9.455/1997",
+  "left": [
+   {
+    "label": "Inciso I",
+    "items": [
+     "Prova",
+     "Crime",
+     "Discriminação"
+    ]
+   },
+   {
+    "label": "Inciso II",
+    "items": [
+     "Castigo",
+     "Guarda ou poder",
+     "Intenso sofrimento"
+    ]
+   },
+   {
+    "label": "Preso",
+    "items": [
+     "§ 1º",
+     "Ato ilegal",
+     "Medida de segurança"
+    ]
+   },
+   {
+    "label": "Doméstica",
+    "items": [
+     "Lei 15.410",
+     "Mulher",
+     "Reiterada"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Penas",
+    "items": [
+     "2 a 8",
+     "Lesão: 4 a 10",
+     "Morte: 8 a 16"
+    ]
+   },
+   {
+    "label": "Omissão",
+    "items": [
+     "Dever de evitar",
+     "Detenção 1 a 4",
+     "Não hedionda"
+    ]
+   },
+   {
+    "label": "Aumentos",
+    "items": [
+     "Agente público",
+     "Criança e idoso",
+     "Sequestro"
+    ]
+   },
+   {
+    "label": "Efeitos",
+    "items": [
+     "Perda do cargo",
+     "Dobro da pena",
+     "Inafiançável"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A tortura-castigo exige que a vítima esteja sob guarda, poder ou autoridade do agente.",
+    "comment": "**Certo.** Crime próprio."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A tortura motivada por discriminação de gênero está expressamente prevista na Lei 9.455/1997.",
+    "comment": "**Errado.** Só racial ou religiosa."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A omissão diante da tortura, por quem tinha o dever de evitá-la, é punida com detenção.",
+    "comment": "**Certo.** 1 a 4 anos."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A tortura com resultado morte é punida com reclusão de 12 a 30 anos.",
+    "comment": "**Errado.** 8 a 16."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A perda do cargo é efeito automático da condenação por tortura.",
+    "comment": "**Certo.** § 5º."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A tortura é imprescritível.",
+    "comment": "**Errado.** Não é."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A pena é aumentada se a tortura for praticada contra gestante.",
+    "comment": "**Certo.** § 4º, II."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A Lei de Tortura não se aplica a fatos ocorridos fora do Brasil.",
+    "comment": "**Errado.** Art. 2º."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A tortura é crime inafiançável.",
+    "comment": "**Certo.** § 6º."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Particulares não podem cometer tortura-prova.",
+    "comment": "**Errado.** Crime comum."
+   }
+  ]
+ },
+ "sources": [
+  "Lei 9.455/1997; CF, art. 5º.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

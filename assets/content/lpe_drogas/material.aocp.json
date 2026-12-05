@@ -1,0 +1,302 @@
+{
+ "id": "lpe-drogas-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-01"
+ ],
+ "kind": "resumo",
+ "title": "Lei de Drogas (Lei 11.343/2006)",
+ "subtitle": "Legislação Penal Especial · Drogas",
+ "minutes": 25,
+ "pdf": "lpe_drogas.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Usuário x traficante**, **privilégio**, **associação** e **aumentos**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Na legislação especial, o AOCP cobra a **letra da lei**: **penas**, **verbos** dos tipos, **vedações** (fiança, graça, anistia, indulto) e as **causas de aumento**. Várias leis mudaram em 2024, 2025 e 2026: confira sempre a redação atual."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Art. 28**",
+       "Advertência, serviços, medida educativa; sem prisão nem flagrante; prescreve em 2 anos"
+      ],
+      [
+       "**Maconha (STF)**",
+       "Ilícito administrativo; até 40 g ou 6 plantas-fêmeas: presunção relativa de usuário; outras drogas: crime"
+      ],
+      [
+       "**Art. 33**",
+       "5 a 15 anos; 18 verbos; crime único; agente disfarçado (§ 1º, IV)"
+      ],
+      [
+       "**§ 3º**",
+       "Uso compartilhado: eventual, sem lucro, relacionamento, juntos: 6 meses a 1 ano"
+      ],
+      [
+       "**§ 4º**",
+       "Redução de 1/6 a 2/3: primário, bons antecedentes, sem dedicação, sem orcrim; SV 59 (aberto) e SV 63 (não hediondo)"
+      ],
+      [
+       "**Outros**",
+       "34 maquinário 3-10; 35 associação (2+, estável) 3-10; 36 financiar 8-20; 37 informante 2-6"
+      ],
+      [
+       "**Art. 40**",
+       "1/6 a 2/3: transnacional, função pública, escolas e transportes, arma, interestadual (Súm. 587), criança"
+      ],
+      [
+       "**Art. 40-A**",
+       "Lei 15.358: em dobro para facções e milícias"
+      ],
+      [
+       "**Regras**",
+       "Inafiançável; sem graça, indulto, anistia, sursis; colaboração 1/3 a 2/3; art. 42 prepondera"
+      ],
+      [
+       "**Processo**",
+       "IP 30 e 90 (dobráveis); laudo preliminar basta para o flagrante; defesa prévia antes do recebimento; ação controlada com autorização"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Usuário: **sem flagrante**.",
+      "Maconha: **40 g ou 6 plantas**.",
+      "Tráfico: **5 a 15**.",
+      "Uso compartilhado: **6 m a 1 a**.",
+      "Privilégio: **não hediondo**.",
+      "Associação: **2 pessoas**.",
+      "Interestadual: **sem cruzar divisa**.",
+      "Facções: **pena em dobro**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI DE DROGAS",
+  "rootSub": "Lei 11.343/2006",
+  "left": [
+   {
+    "label": "Usuário",
+    "items": [
+     "Sem prisão",
+     "Termo circunstanciado",
+     "Maconha: STF"
+    ]
+   },
+   {
+    "label": "Tráfico",
+    "items": [
+     "5 a 15 anos",
+     "18 verbos",
+     "Agente disfarçado"
+    ]
+   },
+   {
+    "label": "Privilégio",
+    "items": [
+     "Primário",
+     "Redução 1/6 a 2/3",
+     "SV 59 e 63"
+    ]
+   },
+   {
+    "label": "Outros crimes",
+    "items": [
+     "Associação: 2",
+     "Financiar: 8 a 20",
+     "Informante: 2 a 6"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Aumentos",
+    "items": [
+     "Transnacional",
+     "Interestadual",
+     "Escolas e ônibus"
+    ]
+   },
+   {
+    "label": "Lei 15.358",
+    "items": [
+     "Art. 40-A",
+     "Pena em dobro",
+     "Facções e milícias"
+    ]
+   },
+   {
+    "label": "Vedações",
+    "items": [
+     "Inafiançável",
+     "Sem graça e indulto",
+     "Sursis vedado"
+    ]
+   },
+   {
+    "label": "Processo",
+    "items": [
+     "IP: 30 e 90",
+     "Laudo preliminar",
+     "Defesa prévia"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O tráfico de drogas é punido com reclusão de 5 a 15 anos e multa.",
+    "comment": "**Certo.** Art. 33.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O porte de maconha para consumo pessoal continua sendo crime, segundo o STF.",
+    "comment": "**Errado.** Ilícito administrativo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A associação para o tráfico pode ser formada por apenas duas pessoas.",
+    "comment": "**Certo.** Art. 35.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O tráfico privilegiado é crime hediondo.",
+    "comment": "**Errado.** SV 63.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O financiamento do tráfico é punido com reclusão de 8 a 20 anos.",
+    "comment": "**Certo.** Art. 36.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "O financiamento ou custeio do tráfico (art. 36) é punido com reclusão de",
+    "options": [
+     "5 a 15 anos.",
+     "8 a 20 anos.",
+     "3 a 10 anos.",
+     "2 a 6 anos.",
+     "10 a 30 anos."
+    ],
+    "comment": "**Gabarito: B.** Art. 36.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "Na fixação da pena dos crimes da Lei de Drogas, preponderam sobre o art. 59 do CP",
+    "options": [
+     "os antecedentes apenas.",
+     "os motivos.",
+     "a idade do réu.",
+     "o local do crime.",
+     "a natureza e a quantidade da droga."
+    ],
+    "comment": "**Gabarito: E.** Art. 42.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "A colaboração voluntária do indiciado ou acusado pode reduzir a pena de",
+    "options": [
+     "1/3 a 2/3.",
+     "1/6 a 1/2.",
+     "metade.",
+     "1/6 a 2/3.",
+     "até 1/3."
+    ],
+    "comment": "**Gabarito: A.** Art. 41.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "C",
+    "text": "O informante que colabora com grupo destinado ao tráfico responde pelo crime do art. 37, punido com reclusão de",
+    "options": [
+     "5 a 15 anos.",
+     "8 a 20 anos.",
+     "2 a 6 anos.",
+     "1 a 3 anos.",
+     "3 a 10 anos."
+    ],
+    "comment": "**Gabarito: C.** Art. 37.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Para a lavratura do auto de prisão em flagrante por tráfico, basta",
+    "options": [
+     "o laudo definitivo.",
+     "a confissão.",
+     "a perícia de DNA.",
+     "o laudo de constatação preliminar da natureza e quantidade da droga.",
+     "o depoimento de duas testemunhas."
+    ],
+    "comment": "**Gabarito: D.** Art. 50, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 11.343/2006; STF; STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

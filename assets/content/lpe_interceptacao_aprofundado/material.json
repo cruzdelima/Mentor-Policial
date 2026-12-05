@@ -1,0 +1,333 @@
+{
+ "id": "lpe-interceptacao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-08"
+ ],
+ "kind": "aprofundado",
+ "title": "Interceptação telefônica e captação ambiental (Lei 9.296/1996)",
+ "subtitle": "Legislação Penal Especial · Interceptação",
+ "minutes": 100,
+ "pdf": "lpe_interceptacao_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "O Cebraspe cobra os **requisitos** (art. 2º: não cabe se o crime for punido só com **detenção**), o **prazo** (15 dias, renováveis), quem pode **pedir** (delegado só na investigação) e a diferença entre **interceptação, escuta e gravação**. A captação ambiental, incluída pelo Pacote Anticrime, também cai."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceitos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Figura",
+      "Quem capta",
+      "Regime"
+     ],
+     "widths": [
+      0.22,
+      0.42,
+      0.36
+     ],
+     "rows": [
+      [
+       "**Interceptação** (stricto sensu)",
+       "**Terceiro**, sem o conhecimento de **nenhum** dos interlocutores",
+       "Lei 9.296/1996: exige **ordem judicial**"
+      ],
+      [
+       "**Escuta telefônica**",
+       "Terceiro, com o conhecimento de **um** dos interlocutores",
+       "Tratada como interceptação: exige ordem judicial"
+      ],
+      [
+       "**Gravação clandestina**",
+       "**Um dos interlocutores**, sem o conhecimento do outro",
+       "Em regra, **lícita** (STF, Tema 237), salvo causa legal de sigilo"
+      ],
+      [
+       "**Quebra de sigilo de dados**",
+       "Acesso aos **registros** (quem ligou, quando, duração), não ao conteúdo",
+       "Ordem judicial; a **CPI** também pode determinar"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "CF, art. 5º, XII",
+     "text": "É inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, **salvo, no último caso**, por **ordem judicial**, nas hipóteses e na forma que a lei estabelecer, para fins de **investigação criminal** ou **instrução processual penal**."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A interceptação é **cláusula de reserva de jurisdição**: **CPI não pode** determiná-la (pode quebrar sigilo de dados telefônicos).",
+      "A lei também se aplica à interceptação do **fluxo de comunicações em sistemas de informática e telemática** (art. 1º, parágrafo único): e-mail e aplicativos em tempo real.",
+      "O acesso aos **dados armazenados** no celular apreendido (mensagens já recebidas) não é interceptação, mas também exige, em regra, **autorização judicial** (STJ). O **espelhamento** do WhatsApp Web pela polícia foi considerado ilícito pelo STJ."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Requisitos e vedações"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Ordem do juiz competente da ação principal**, sob **segredo de justiça** (art. 1º). Juiz incompetente pode gerar nulidade, mas o STF admite a teoria do **juízo aparente** (competência que, à época, parecia correta).",
+      "**Não será admitida** a interceptação quando (art. 2º): (I) **não houver indícios razoáveis** de autoria ou participação; (II) a prova **puder ser feita por outros meios** disponíveis (**subsidiariedade**); (III) o fato investigado constituir infração punida, **no máximo**, com **detenção**.",
+      "Ou seja: cabe só para crimes punidos com **reclusão**. Contravenções e crimes apenados com detenção (ameaça, por exemplo) **não** admitem interceptação como objeto principal.",
+      "O pedido deve descrever com clareza a **situação objeto** da investigação, com a **indicação e qualificação dos investigados**, salvo impossibilidade manifesta, devidamente justificada."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Procedimento"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Aspecto",
+      "Regra"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Quem pede** (art. 3º)",
+       "**Autoridade policial**, na **investigação criminal**; **MP**, na investigação e na **instrução processual**. O texto ainda prevê a decretação **de ofício** pelo juiz, hoje questionada diante da estrutura acusatória (art. 3º-A do CPP)"
+      ],
+      [
+       "**Pedido** (art. 4º)",
+       "Demonstrar a **necessidade** e os **meios** a empregar; **excepcionalmente verbal**, reduzido a termo"
+      ],
+      [
+       "**Decisão**",
+       "O juiz decide em **24 horas** (art. 4º, § 2º), de forma **fundamentada**, sob pena de nulidade"
+      ],
+      [
+       "**Prazo** (art. 5º)",
+       "Não superior a **15 dias**, **renovável por igual tempo**, comprovada a indispensabilidade. O STF admite **sucessivas renovações**, desde que cada decisão seja **motivada** e a complexidade da investigação as justifique (Tema 661)"
+      ],
+      [
+       "**Execução** (art. 6º)",
+       "A **autoridade policial** conduz os procedimentos, dando **ciência ao MP**, que pode acompanhar; pode requisitar serviços das concessionárias"
+      ],
+      [
+       "**Transcrição**",
+       "Não é necessária a transcrição **integral**: bastam os trechos relevantes, assegurado à defesa o acesso à **íntegra** das mídias (STF e STJ)"
+      ],
+      [
+       "**Autos**",
+       "Em **autos apartados**, apensados aos do inquérito ou processo, preservando o sigilo (art. 8º)"
+      ],
+      [
+       "**Inutilização** (art. 9º)",
+       "A gravação que **não interessar** à prova será inutilizada por decisão judicial, facultada a presença do acusado"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Encontro fortuito e uso da prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Serendipidade** (encontro fortuito): durante interceptação regular, descobrem-se **outros crimes** ou **outros autores**. A prova é **válida**, inclusive para crime punido com **detenção**, se houver **conexão** com o crime investigado; sem conexão, serve ao menos como **notícia-crime** para nova investigação.",
+      "A interceptação pode ser usada como **prova emprestada** em processo **administrativo disciplinar** contra os mesmos investigados (Súmula 591 do STJ), desde que autorizada pelo juízo criminal e respeitado o contraditório.",
+      "Interceptação feita **sem ordem judicial** é **prova ilícita**, e contamina as derivadas."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Captação ambiental e crimes"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Captação ambiental** (art. 8º-A, Lei 13.964/2019): captação de sinais **eletromagnéticos, ópticos ou acústicos**, para investigação ou instrução, a requerimento do **delegado** ou do **MP**, autorizada pelo juiz, quando: a prova **não puder ser feita por outros meios** igualmente eficazes; e houver elementos razoáveis de autoria e participação em infrações com **pena máxima superior a 4 anos** ou conexas. Prazo de **15 dias**, renovável.",
+      "A captação feita por **um dos interlocutores**, sem prévio conhecimento da polícia ou do MP, pode ser usada em **matéria de defesa**, quando demonstrada a integridade da gravação.",
+      "**Crime do art. 10** (redação da Lei 13.869/2019): realizar **interceptação** de comunicações telefônicas, de informática ou telemática, promover **escuta ambiental** ou **quebrar segredo da Justiça**, sem autorização judicial ou com objetivos não autorizados em lei: **reclusão de 2 a 4 anos** e multa. Na mesma pena incorre a autoridade judicial que determina a execução com objetivo não autorizado.",
+      "**Art. 10-A**: realizar **captação ambiental** para investigação ou instrução **sem autorização judicial**, quando exigida: **reclusão de 2 a 4 anos** e multa. **Não há crime** se a captação for feita por **um dos interlocutores**. O funcionário que descumpre o sigilo das captações tem a pena aplicada em **dobro**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cabe só para crimes punidos com reclusão; não cabe se houver outro meio de prova.",
+      "Delegado pede só na investigação; MP na investigação e no processo.",
+      "15 dias renováveis, com sucessivas renovações motivadas.",
+      "CPI não intercepta; gravação por interlocutor é lícita.",
+      "Serendipidade válida; prova emprestada para PAD (Súm. 591)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A interceptação telefônica depende de ordem do juiz competente da ação principal e corre sob segredo de justiça.",
+    "comment": "**Certo.** Art. 1º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A CPI pode determinar a interceptação telefônica dos investigados, por ter poderes de investigação próprios das autoridades judiciais.",
+    "comment": "**Errado.** Reserva de jurisdição.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Não será admitida a interceptação quando o fato investigado constituir infração penal punida, no máximo, com pena de detenção.",
+    "comment": "**Certo.** Art. 2º, III.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A interceptação telefônica pode ser autorizada para investigar contravenção penal, se houver indícios de autoria.",
+    "comment": "**Errado.** Só crimes com reclusão.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Não será admitida a interceptação se a prova puder ser feita por outros meios disponíveis.",
+    "comment": "**Certo.** Subsidiariedade.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A autoridade policial pode requerer a interceptação durante a instrução processual penal.",
+    "comment": "**Errado.** Só na investigação; no processo, o MP.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O pedido de interceptação pode, excepcionalmente, ser formulado verbalmente, desde que reduzido a termo.",
+    "comment": "**Certo.** Art. 4º, § 1º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O juiz tem o prazo de 5 dias para decidir sobre o pedido de interceptação.",
+    "comment": "**Errado.** 24 horas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A interceptação não pode exceder 15 dias, renovável por igual tempo, comprovada a indispensabilidade.",
+    "comment": "**Certo.** Art. 5º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Segundo o STF, a interceptação admite uma única renovação, vedadas prorrogações sucessivas.",
+    "comment": "**Errado.** Sucessivas, se motivadas (Tema 661).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A gravação de conversa telefônica feita por um dos interlocutores, sem o conhecimento do outro, é em regra lícita.",
+    "comment": "**Certo.** STF, Tema 237.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A escuta telefônica, feita por terceiro com o consentimento de um dos interlocutores, dispensa autorização judicial.",
+    "comment": "**Errado.** Equipara-se à interceptação.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "A Lei 9.296/1996 aplica-se à interceptação do fluxo de comunicações em sistemas de informática e telemática.",
+    "comment": "**Certo.** Art. 1º, parágrafo único.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "A transcrição integral de todas as conversas interceptadas é requisito de validade da prova.",
+    "comment": "**Errado.** Bastam os trechos relevantes.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "A prova obtida em interceptação regular sobre crime conexo, ainda que punido com detenção, é válida.",
+    "comment": "**Certo.** Serendipidade.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "A interceptação autorizada no processo penal não pode ser utilizada em processo administrativo disciplinar.",
+    "comment": "**Errado.** Pode, como prova emprestada (Súmula 591 do STJ).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "A captação ambiental exige que a infração investigada tenha pena máxima superior a 4 anos ou seja conexa a infração com essa pena.",
+    "comment": "**Certo.** Art. 8º-A.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "A captação ambiental feita por um dos interlocutores configura o crime do art. 10-A da Lei 9.296/1996.",
+    "comment": "**Errado.** Não há crime.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Realizar interceptação telefônica sem autorização judicial é crime punido com reclusão de 2 a 4 anos e multa.",
+    "comment": "**Certo.** Art. 10.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "A gravação que não interessar à prova deve ser mantida nos autos até o trânsito em julgado.",
+    "comment": "**Errado.** Inutilização (art. 9º).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "CF, art. 5º, XII; Lei 9.296/1996 (com as Leis 13.869/2019 e 13.964/2019); STF: Tema 661 e Tema 237; STJ: Súmula 591 e jurisprudência sobre dados de celular e WhatsApp Web.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "id": "lpe-abuso-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-05"
+ ],
+ "kind": "resumo",
+ "title": "Abuso de autoridade (Lei 13.869/2019)",
+ "subtitle": "Legislação Penal Especial · Abuso de autoridade",
+ "minutes": 25,
+ "pdf": "lpe_abuso_autoridade.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Dolo específico**, **hermenêutica**, **efeitos** e **crimes do dia a dia policial**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Na legislação especial, o AOCP cobra a **letra da lei**: **penas**, **verbos** dos tipos, **vedações** (fiança, graça, anistia, indulto) e as **causas de aumento**. Várias leis mudaram em 2024, 2025 e 2026: confira sempre a redação atual."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Sujeito ativo**",
+       "Qualquer agente público, mesmo transitório e sem remuneração"
+      ],
+      [
+       "**Dolo específico**",
+       "Prejudicar, beneficiar, capricho ou satisfação pessoal; sem culpa"
+      ],
+      [
+       "**Hermenêutica**",
+       "Divergência de interpretação ou de avaliação de provas não é crime"
+      ],
+      [
+       "**Ação**",
+       "Pública incondicionada; privada subsidiária"
+      ],
+      [
+       "**Efeitos**",
+       "Indenizar; inabilitação 1 a 5 anos e perda do cargo só com reincidência e motivação"
+      ],
+      [
+       "**Restritivas**",
+       "Prestação de serviços; suspensão do cargo de 1 a 6 meses com perda dos vencimentos"
+      ],
+      [
+       "**Prisão**",
+       "Não comunicar flagrante; nota de culpa em 24 h; exibir preso; interrogar quem calou; não se identificar; interrogatório noturno (salvo flagrante ou consentimento); impedir advogado; celas mistas"
+      ],
+      [
+       "**Investigação**",
+       "Invadir domicílio (não há crime com fundados indícios de flagrante, socorro, desastre); busca após 21 h ou antes das 5 h; prova ilícita; divulgar gravação; atribuir culpa em rede social; negar acesso aos autos"
+      ],
+      [
+       "**Algemas**",
+       "Art. 17 vetado; vale a SV 11"
+      ],
+      [
+       "**Procedimento**",
+       "CPP e Lei 9.099/1995"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Sem dolo específico: **não é crime**.",
+      "Divergência de interpretação: **atípica**.",
+      "Ação: **pública incondicionada**.",
+      "Perda do cargo: **reincidência**.",
+      "Nota de culpa: **24 h**.",
+      "Interrogatório noturno: salvo **flagrante**.",
+      "Busca: entre **5 h e 21 h**.",
+      "Algemas: **SV 11**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ABUSO DE AUTORIDADE",
+  "rootSub": "Lei 13.869/2019",
+  "left": [
+   {
+    "label": "Sujeito",
+    "items": [
+     "Agente público",
+     "Transitório",
+     "Sem remuneração"
+    ]
+   },
+   {
+    "label": "Dolo",
+    "items": [
+     "Prejudicar",
+     "Beneficiar",
+     "Capricho"
+    ]
+   },
+   {
+    "label": "Ação e efeitos",
+    "items": [
+     "Incondicionada",
+     "Indenizar",
+     "Perda: reincidência"
+    ]
+   },
+   {
+    "label": "Restritivas",
+    "items": [
+     "Serviços",
+     "Suspensão 1 a 6 m",
+     "Substitutivas"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Prisão",
+    "items": [
+     "Comunicar flagrante",
+     "Nota de culpa",
+     "Celas mistas"
+    ]
+   },
+   {
+    "label": "Interrogatório",
+    "items": [
+     "Silêncio",
+     "Noturno",
+     "Advogado"
+    ]
+   },
+   {
+    "label": "Domicílio",
+    "items": [
+     "Sem mandado",
+     "21 h às 5 h",
+     "Flagrante: exceção"
+    ]
+   },
+   {
+    "label": "Investigação",
+    "items": [
+     "Prova ilícita",
+     "Rede social",
+     "Acesso aos autos"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O abuso de autoridade exige finalidade específica do agente.",
+    "comment": "**Certo.** Art. 1º, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A divergência na avaliação das provas configura abuso de autoridade.",
+    "comment": "**Errado.** § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A perda do cargo depende de reincidência em crime de abuso de autoridade.",
+    "comment": "**Certo.** Art. 4º, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Os crimes de abuso de autoridade são de ação penal privada.",
+    "comment": "**Errado.** Pública incondicionada.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Interrogar o preso à noite, sem flagrante e sem seu consentimento assistido, é crime.",
+    "comment": "**Certo.** Art. 18.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "Pode ser sujeito ativo de abuso de autoridade",
+    "options": [
+     "apenas o servidor efetivo.",
+     "apenas o policial.",
+     "apenas o juiz.",
+     "qualquer agente público, ainda que transitório e sem remuneração.",
+     "qualquer particular, isoladamente."
+    ],
+    "comment": "**Gabarito: D.** Art. 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "B",
+    "text": "A suspensão do exercício do cargo, como pena restritiva de direitos na Lei 13.869/2019, dura",
+    "options": [
+     "1 a 2 anos.",
+     "1 a 6 meses, com perda dos vencimentos.",
+     "até 30 dias.",
+     "5 anos.",
+     "enquanto durar o processo."
+    ],
+    "comment": "**Gabarito: B.** Art. 5º, II.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "Atribuir culpa ao investigado em rede social, antes de concluídas as apurações e formalizada a acusação, configura",
+    "options": [
+     "liberdade de expressão.",
+     "fato atípico.",
+     "crime contra a honra apenas.",
+     "falta disciplinar.",
+     "crime de abuso de autoridade."
+    ],
+    "comment": "**Gabarito: E.** Art. 38.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "A",
+    "text": "Manter presos de ambos os sexos na mesma cela configura",
+    "options": [
+     "crime de abuso de autoridade.",
+     "infração administrativa.",
+     "fato atípico.",
+     "tortura.",
+     "contravenção."
+    ],
+    "comment": "**Gabarito: A.** Art. 21.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "A inabilitação para cargo público, como efeito da condenação, pode durar de",
+    "options": [
+     "6 meses a 2 anos.",
+     "2 a 8 anos.",
+     "1 a 5 anos.",
+     "5 a 10 anos.",
+     "8 anos fixos."
+    ],
+    "comment": "**Gabarito: C.** Art. 4º, II.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 13.869/2019; SV 11.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

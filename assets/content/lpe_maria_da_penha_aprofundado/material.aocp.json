@@ -1,0 +1,412 @@
+{
+ "id": "lpe-maria-penha-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-07"
+ ],
+ "kind": "aprofundado",
+ "title": "Violência doméstica: Lei Maria da Penha (Lei 11.340/2006)",
+ "subtitle": "Legislação Penal Especial · Violência doméstica",
+ "minutes": 140,
+ "pdf": "lpe_maria_da_penha_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A Lei Maria da Penha mudou **sete vezes** só em 2026, e o policial é quem primeiro atende a ocorrência. A banca cobra: **quem** é protegido (qualquer mulher, sem exigir coabitação), **o que o policial pode fazer** sem o juiz (afastamento do lar e monitoração, nos municípios sem comarca), as **medidas protetivas** e o crime de **descumprimento** (reclusão de 2 a 5 anos, com fiança só pelo juiz)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Na legislação especial, o AOCP cobra a **letra da lei**: **penas**, **verbos** dos tipos, **vedações** (fiança, graça, anistia, indulto) e as **causas de aumento**. Várias leis mudaram em 2024, 2025 e 2026: confira sempre a redação atual."
+    },
+    {
+     "t": "h2",
+     "text": "1. Âmbito de aplicação (art. 5º)"
+    },
+    {
+     "t": "p",
+     "text": "Configura violência doméstica e familiar contra a mulher qualquer ação ou omissão **baseada no gênero** que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Âmbito",
+      "Alcance"
+     ],
+     "widths": [
+      0.28,
+      0.72
+     ],
+     "rows": [
+      [
+       "**Unidade doméstica** (I)",
+       "Espaço de convívio permanente de pessoas, **com ou sem vínculo familiar**, inclusive as esporadicamente agregadas (por exemplo, a empregada doméstica)"
+      ],
+      [
+       "**Família** (II)",
+       "Indivíduos que são ou se consideram aparentados, por laços naturais, afinidade ou vontade expressa"
+      ],
+      [
+       "**Relação íntima de afeto** (III)",
+       "Em que o agressor conviva ou tenha convivido com a ofendida, **independentemente de coabitação** (namoro, ex-namoro). **Súmula 600 do STJ**: não se exige coabitação"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "As relações pessoais independem de **orientação sexual** (parágrafo único): a lei protege a mulher agredida pela companheira.",
+      "**Sujeito passivo**: a **mulher**, incluídas as **mulheres trans e travestis** (STJ e STF). O STF também estendeu a proteção a **casais homoafetivos masculinos** em situação de vulnerabilidade (2025).",
+      "**Sujeito ativo**: homem **ou mulher** (mãe, irmã, companheira).",
+      "A **motivação de gênero** é presumida nas relações domésticas, familiares e de afeto (Lei 14.550/2023): a aplicação da lei independe da causa ou da motivação dos atos de violência e da condição do ofensor ou da ofendida."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Formas de violência (art. 7º)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Forma",
+      "Exemplos"
+     ],
+     "widths": [
+      0.2,
+      0.8
+     ],
+     "rows": [
+      [
+       "**Física**",
+       "Ofensa à integridade ou saúde corporal"
+      ],
+      [
+       "**Psicológica**",
+       "Dano emocional, controle, humilhação, perseguição, isolamento, chantagem, violação da intimidade (crime do CP, art. 147-B)"
+      ],
+      [
+       "**Sexual**",
+       "Constranger a presenciar, manter ou participar de relação sexual não desejada; impedir o uso de contraceptivo; forçar casamento, gravidez, aborto ou prostituição"
+      ],
+      [
+       "**Patrimonial**",
+       "Retenção, subtração ou destruição de objetos, documentos, bens e recursos econômicos"
+      ],
+      [
+       "**Moral**",
+       "Calúnia, difamação ou injúria"
+      ],
+      [
+       "**Vicária** (VI, Lei 15.384/2026)",
+       "Violência contra **familiares, dependentes ou pessoas da rede de apoio** da mulher, com a finalidade de **atingi-la**. O homicídio com essa finalidade é o **vicaricídio** (CP, art. 121-B), crime **hediondo**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Atendimento pela autoridade policial (arts. 10 a 12-D)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A autoridade que tomar conhecimento da violência adotará **de imediato** as providências cabíveis, inclusive diante de **iminência** da agressão e de **descumprimento** de medida protetiva (art. 10). O atendimento deve ser especializado, preferencialmente por **servidoras do sexo feminino** (art. 10-A), evitando a **revitimização**.",
+      "**Art. 11**: garantir **proteção policial**; encaminhar ao **hospital** e ao IML; fornecer **transporte** para abrigo seguro; **acompanhar** a ofendida para retirar seus pertences; informar seus **direitos**. Havendo indícios de **trabalho em condição análoga à de escravo**, a autoridade deve comunicar os órgãos competentes (parágrafo único, Lei 15.455/2026).",
+      "**Art. 12**: ouvir a ofendida e lavrar o **boletim**; tomar a **representação** a termo, se apresentada; colher provas; remeter, em **48 horas**, expediente apartado ao juiz com o **pedido de medidas protetivas**; requisitar **exame de corpo de delito**; ouvir agressor e testemunhas; juntar antecedentes; verificar se o agressor tem **registro ou porte de arma** e comunicar a instituição responsável.",
+      "**Afastamento imediato do lar** (art. 12-C): havendo risco atual ou iminente à vida ou à integridade **física, psicológica, sexual, moral ou patrimonial** da mulher ou de seus dependentes (redação da Lei 15.411/2026), o agressor é afastado pelo **juiz**; pelo **delegado**, quando o município **não** for sede de comarca; ou pelo **policial**, quando o município não for sede de comarca e **não houver delegado** disponível. O juiz é comunicado em **24 horas** e decide, no mesmo prazo, sobre a manutenção, ciente o MP. Enquanto houver risco, **não** se concede liberdade provisória ao preso.",
+      "**Monitoração eletrônica imediata** (art. 12-D, Lei 15.383/2026): havendo o mesmo risco, o agressor fica sujeito de imediato a **monitoração eletrônica**, determinada pelo juiz ou, onde o município não for sede de comarca, pelo **delegado**, que comunica o juiz em 24 horas."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Medidas protetivas de urgência (arts. 18 a 24)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Requeridas pelo MP ou pela ofendida (inclusive por meio da polícia); o juiz decide em **48 horas** e pode concedê-las **de imediato**, independentemente de audiência e de manifestação do MP.",
+      "Desde a Lei 14.550/2023, são concedidas em **cognição sumária**, a partir do **depoimento da ofendida** à autoridade policial ou de suas alegações escritas, e **independem** da tipificação penal da violência, do ajuizamento de ação, da existência de inquérito ou do **registro de boletim de ocorrência**. Vigoram **enquanto persistir o risco**.",
+      "**Medidas que obrigam o agressor** (art. 22): suspensão da **posse** ou restrição do **porte** de armas; **afastamento do lar**; **proibição de aproximação** (com distância mínima), de **contato** e de frequentar lugares; restrição ou suspensão de **visitas** aos dependentes menores; **alimentos** provisionais; comparecimento a **programas de recuperação**; **acompanhamento psicossocial**; e **monitoração eletrônica** com dispositivo que **alerta a vítima** da aproximação (inciso VIII, Lei 15.383/2026, com prioridade quando houve descumprimento anterior ou risco iminente).",
+      "As medidas protetivas de natureza **cível**, inclusive alimentos, constituem **título executivo judicial** de pleno direito, sem necessidade de ação principal (art. 22, § 10, Lei 15.412/2026).",
+      "Há também medidas **à ofendida** (encaminhamento a programas de proteção, recondução ao lar, afastamento sem prejuízo de direitos) e **patrimoniais** (restituição de bens, proibição de venda, caução)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Crime de descumprimento e regras penais"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 24-A",
+     "text": "Descumprir decisão judicial que defere medidas protetivas de urgência: **reclusão de 2 a 5 anos** e multa (Lei 14.994/2024). O crime existe **independentemente** da competência civil ou criminal do juiz que deferiu as medidas. Na prisão em flagrante, **apenas a autoridade judicial** pode conceder **fiança**. A pena aumenta de **1/3 até a metade** se o descumprimento envolver a violação de **zonas de exclusão** monitoradas ou a **remoção, violação ou alteração** do dispositivo de monitoração sem autorização judicial (§ 4º, Lei 15.383/2026)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Retratação** (art. 16): nas ações condicionadas, só **perante o juiz**, em **audiência** designada para esse fim, **antes do recebimento** da denúncia, ouvido o MP. Desde a Lei 15.380/2026, a audiência só é designada se a **vítima manifestar expressamente** a vontade de se retratar, por escrito ou oralmente; não serve para “confirmar” a representação.",
+      "**Prazo decadencial** de **12 meses** para queixa ou representação (art. 16-A, Lei 15.438/2026; CP, art. 103; CPP, art. 38, § 2º).",
+      "**Art. 17**: é vedada a aplicação de pena de **cesta básica** ou outras de prestação pecuniária, bem como a substituição que implique o pagamento **isolado de multa**.",
+      "**Art. 41**: aos crimes praticados com violência doméstica contra a mulher **não se aplica a Lei 9.099/1995** (sem transação penal e sem suspensão condicional do processo, Súmula 536 do STJ), ainda que se trate de contravenção, segundo o STJ.",
+      "**Súmulas do STJ**: **542** (lesão corporal, ainda que leve, é de ação pública **incondicionada**); **588** (violência ou grave ameaça impede a substituição por restritivas de direitos); **589** (não se aplica o princípio da **insignificância**); **600** (dispensa coabitação).",
+      "**Preventiva** (art. 20 da lei e CPP, art. 313, III): cabe para garantir as medidas protetivas, mas não pode ser decretada de ofício após o Pacote Anticrime.",
+      "Competência: **Juizados de Violência Doméstica e Familiar contra a Mulher**, com competência **cível e criminal**; onde não houver, as varas criminais."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Associe cada lei ao seu **número** e aos **pontos-chave**: Drogas (11.343/2006), Desarmamento (10.826/2003), Hediondos (8.072/1990), Tortura (9.455/1997), Abuso de Autoridade (13.869/2019), Organização Criminosa (12.850/2013), Maria da Penha (11.340/2006).",
+      "As alternativas erradas trocam **um número** (penas, quantidade de integrantes, prazos) ou **uma vedação** (hediondo admite fiança? não).",
+      "Atenção às mudanças recentes: Lei Antifacção (15.358/2026), pacote antifeminicídio (14.994/2024) e as novas medidas protetivas.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Coabitação desnecessária; protege mulher trans; agressor pode ser mulher.",
+      "Afastamento pelo delegado ou policial só onde o município não for sede de comarca; juiz decide em 24 horas.",
+      "Protetivas independem de boletim, inquérito ou tipificação; vigoram enquanto houver risco.",
+      "Descumprimento: reclusão 2 a 5; fiança só pelo juiz; aumento por violar a tornozeleira.",
+      "Sem Lei 9.099, sem insignificância, sem cesta básica; retratação só perante o juiz; prazo de 12 meses."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A configuração da violência doméstica em relação íntima de afeto independe de coabitação entre agressor e vítima.",
+    "comment": "**Certo.** Súmula 600 do STJ.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O sujeito ativo da violência doméstica prevista na Lei Maria da Penha deve ser, necessariamente, homem.",
+    "comment": "**Errado.** Pode ser mulher.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A Lei Maria da Penha aplica-se às mulheres trans, segundo a jurisprudência do STJ e do STF.",
+    "comment": "**Certo.** Gênero.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A violência vicária, recentemente incluída na lei, é a praticada exclusivamente contra a própria mulher em ambiente virtual.",
+    "comment": "**Errado.** É contra familiares ou rede de apoio, para atingir a mulher.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Nos municípios que não forem sede de comarca, o delegado pode afastar imediatamente o agressor do lar, comunicando o juiz em 24 horas.",
+    "comment": "**Certo.** Art. 12-C, II.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O policial pode afastar o agressor do lar mesmo em município sede de comarca, sempre que o juiz estiver ausente.",
+    "comment": "**Errado.** Só onde não for sede de comarca e sem delegado disponível.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A autoridade policial deve remeter ao juiz, em 48 horas, expediente apartado com o pedido de medidas protetivas da ofendida.",
+    "comment": "**Certo.** Art. 12, III.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "As medidas protetivas de urgência dependem do prévio registro de boletim de ocorrência e da instauração de inquérito.",
+    "comment": "**Errado.** Independem (Lei 14.550/2023).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "As medidas protetivas vigoram enquanto persistir risco à integridade da ofendida ou de seus dependentes.",
+    "comment": "**Certo.** Art. 19, § 6º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O juiz só pode conceder medidas protetivas após ouvir o Ministério Público.",
+    "comment": "**Errado.** Pode concedê-las de imediato.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "Segundo a Súmula 600 do STJ, para a configuração da violência doméstica em relação íntima de afeto,",
+    "options": [
+     "exige-se coabitação.",
+     "não se exige coabitação entre autor e vítima.",
+     "exige-se casamento.",
+     "exige-se filhos em comum.",
+     "exige-se união estável."
+    ],
+    "comment": "**Gabarito: B.** Art. 5º, III.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "Na Lei Maria da Penha, o sujeito ativo",
+    "options": [
+     "é sempre homem.",
+     "é sempre o cônjuge.",
+     "deve coabitar com a vítima.",
+     "deve ser maior de 21 anos.",
+     "pode ser homem ou mulher."
+    ],
+    "comment": "**Gabarito: E.** Gênero da vítima.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "A violência praticada contra familiares ou pessoas da rede de apoio da mulher, com a finalidade de atingi-la, é denominada",
+    "options": [
+     "violência vicária.",
+     "violência patrimonial.",
+     "violência moral.",
+     "violência institucional.",
+     "violência simbólica."
+    ],
+    "comment": "**Gabarito: A.** Art. 7º, VI (Lei 15.384/2026).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "C",
+    "text": "Em município que não seja sede de comarca, o afastamento imediato do agressor do lar pode ser determinado",
+    "options": [
+     "só pelo juiz.",
+     "pelo MP.",
+     "pelo delegado de polícia, comunicando o juiz em 24 horas.",
+     "pelo conselho tutelar.",
+     "pela vítima."
+    ],
+    "comment": "**Gabarito: C.** Art. 12-C, II.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "A autoridade policial deve remeter ao juiz o expediente com o pedido de medidas protetivas da ofendida no prazo de",
+    "options": [
+     "24 horas.",
+     "72 horas.",
+     "5 dias.",
+     "48 horas.",
+     "10 dias."
+    ],
+    "comment": "**Gabarito: D.** Art. 12, III.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "Desde a Lei 14.550/2023, as medidas protetivas de urgência",
+    "options": [
+     "dependem de boletim de ocorrência.",
+     "independem da tipificação penal, de ação, de inquérito e de registro de boletim.",
+     "dependem de inquérito.",
+     "exigem audiência prévia.",
+     "vigoram por 90 dias."
+    ],
+    "comment": "**Gabarito: B.** Art. 19, § 5º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "E",
+    "text": "O descumprimento de decisão que defere medidas protetivas (art. 24-A) é punido com",
+    "options": [
+     "detenção de 3 meses a 2 anos.",
+     "multa.",
+     "detenção de 1 a 3 anos.",
+     "reclusão de 1 a 4 anos.",
+     "reclusão de 2 a 5 anos e multa."
+    ],
+    "comment": "**Gabarito: E.** Lei 14.994/2024.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "Na prisão em flagrante pelo crime de descumprimento de medida protetiva, a fiança",
+    "options": [
+     "só pode ser concedida pela autoridade judicial.",
+     "pode ser arbitrada pelo delegado.",
+     "é vedada em qualquer caso.",
+     "é concedida pelo MP.",
+     "é obrigatória."
+    ],
+    "comment": "**Gabarito: A.** Art. 24-A, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "C",
+    "text": "Aos crimes praticados com violência doméstica e familiar contra a mulher,",
+    "options": [
+     "aplica-se a transação penal.",
+     "aplica-se a suspensão condicional do processo.",
+     "não se aplica a Lei 9.099/1995.",
+     "aplica-se a pena de cesta básica.",
+     "aplica-se a insignificância."
+    ],
+    "comment": "**Gabarito: C.** Art. 41; Súmula 536 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "A lesão corporal, ainda que leve, praticada contra a mulher no ambiente doméstico, é de ação penal",
+    "options": [
+     "privada.",
+     "condicionada à representação.",
+     "condicionada à requisição.",
+     "pública incondicionada.",
+     "privada subsidiária."
+    ],
+    "comment": "**Gabarito: D.** Súmula 542 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 11.340/2006, arts. 5º, 7º, 10 a 24-A, 41 (com as Leis 14.550/2023, 14.994/2024, 15.125/2025, 15.380/2026, 15.383/2026, 15.384/2026, 15.411/2026, 15.412/2026, 15.438/2026 e 15.455/2026); Súmulas 536, 542, 588, 589 e 600 do STJ.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

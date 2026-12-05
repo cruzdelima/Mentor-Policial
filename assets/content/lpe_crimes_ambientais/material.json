@@ -1,0 +1,250 @@
+{
+ "id": "lpe-ambientais-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-12"
+ ],
+ "kind": "resumo",
+ "title": "Crimes ambientais (Lei 9.605/1998)",
+ "subtitle": "Legislação Penal Especial · Meio ambiente",
+ "minutes": 20,
+ "pdf": "lpe_crimes_ambientais.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Pessoa jurídica**, **regras especiais** e **penas**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Pessoa jurídica**",
+       "Decisão do representante, no interesse ou benefício; sem dupla imputação (RE 548.181); desconsideração"
+      ],
+      [
+       "**Ação**",
+       "Pública incondicionada"
+      ],
+      [
+       "**Restritivas**",
+       "Culposo ou pena < 4 anos; interdição 5 anos (doloso) e 3 (culposo); recolhimento domiciliar"
+      ],
+      [
+       "**PJ**",
+       "Multa; suspensão; interdição; proibição de contratar até 10 anos; liquidação forçada"
+      ],
+      [
+       "**Especiais**",
+       "Sursis até 3 anos; transação com prévia composição; suspensão com laudo de reparação"
+      ],
+      [
+       "**Fauna**",
+       "29 caça e transporte: 6 m a 1 a; 32 maus-tratos: 3 m a 1 a; cão ou gato: reclusão 2 a 5; 34 pesca proibida; 35 explosivos: 1 a 5"
+      ],
+      [
+       "**Flora**",
+       "38 APP: 1 a 3; 41 incêndio: reclusão 2 a 4; 42 balões; 46 madeira sem licença; 50-A desmatar terra pública: 2 a 4"
+      ],
+      [
+       "**Poluição**",
+       "54: reclusão 1 a 4; 60 sem licença: 6 m a 2 a (Lei 15.190/2025)"
+      ],
+      [
+       "**Urbano e administração**",
+       "65 pichação (grafite autorizado não); 66 e 67 funcionário; 69 obstar fiscalização; 69-A laudo falso 3 a 6"
+      ],
+      [
+       "**Competência**",
+       "Estadual em regra; federal se bem da União ou transnacional"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "PJ: **sem dupla imputação**.",
+      "Ação: **incondicionada**.",
+      "Transação: **compor o dano**.",
+      "Sursis: **até 3 anos**.",
+      "Cão ou gato: **2 a 5**.",
+      "Incêndio: **2 a 4**.",
+      "Grafite autorizado: **atípico**.",
+      "Competência: **estadual**, em regra."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CRIMES AMBIENTAIS",
+  "rootSub": "Lei 9.605/1998",
+  "left": [
+   {
+    "label": "Pessoa jurídica",
+    "items": [
+     "Interesse ou benefício",
+     "Sem dupla imputação",
+     "Desconsideração"
+    ]
+   },
+   {
+    "label": "Penas",
+    "items": [
+     "Restritivas",
+     "Interdição",
+     "Contratar: 10 anos"
+    ]
+   },
+   {
+    "label": "Processo",
+    "items": [
+     "Incondicionada",
+     "Transação: compor",
+     "Suspensão: laudo"
+    ]
+   },
+   {
+    "label": "Sursis",
+    "items": [
+     "Até 3 anos",
+     "Atenuantes",
+     "Insignificância rara"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Fauna",
+    "items": [
+     "Caça: art. 29",
+     "Maus-tratos",
+     "Cão e gato: 2 a 5"
+    ]
+   },
+   {
+    "label": "Flora",
+    "items": [
+     "APP: art. 38",
+     "Incêndio: 2 a 4",
+     "Madeira: art. 46"
+    ]
+   },
+   {
+    "label": "Poluição",
+    "items": [
+     "Art. 54",
+     "Tóxicos: art. 56",
+     "Sem licença"
+    ]
+   },
+   {
+    "label": "Urbano",
+    "items": [
+     "Pichação",
+     "Grafite",
+     "Laudo falso"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A pessoa jurídica pode ser condenada por crime ambiental sem que a pessoa física seja denunciada.",
+    "comment": "**Certo.** RE 548.181."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Os crimes ambientais são de ação penal privada.",
+    "comment": "**Errado.** Pública incondicionada."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Nos crimes ambientais, o sursis cabe para penas de até 3 anos.",
+    "comment": "**Certo.** Art. 16."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Maus-tratos contra gato são punidos com detenção de 3 meses a 1 ano.",
+    "comment": "**Errado.** Reclusão de 2 a 5 anos."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Transportar carvão vegetal sem licença válida é crime ambiental.",
+    "comment": "**Certo.** Art. 46."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A transação penal ambiental dispensa a composição do dano.",
+    "comment": "**Errado.** Exige prévia composição."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O incêndio em floresta é punido com reclusão.",
+    "comment": "**Certo.** Art. 41."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O grafite autorizado configura pichação.",
+    "comment": "**Errado.** Não é crime."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Obstar a ação fiscalizadora do Poder Público em matéria ambiental é crime.",
+    "comment": "**Certo.** Art. 69."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Todo crime ambiental é de competência federal.",
+    "comment": "**Errado.** Em regra, estadual."
+   }
+  ]
+ },
+ "sources": [
+  "Lei 9.605/1998; STF.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

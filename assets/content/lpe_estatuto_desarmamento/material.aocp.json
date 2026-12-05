@@ -1,0 +1,302 @@
+{
+ "id": "lpe-armas-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-02"
+ ],
+ "kind": "resumo",
+ "title": "Estatuto do Desarmamento (Lei 10.826/2003)",
+ "subtitle": "Legislação Penal Especial · Armas",
+ "minutes": 25,
+ "pdf": "lpe_estatuto_desarmamento.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Posse x porte**, **penas** e **jurisprudência**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Na legislação especial, o AOCP cobra a **letra da lei**: **penas**, **verbos** dos tipos, **vedações** (fiança, graça, anistia, indulto) e as **causas de aumento**. Várias leis mudaram em 2024, 2025 e 2026: confira sempre a redação atual."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Crime",
+      "Pena e pontos-chave"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**12 Posse (permitido)**",
+       "Detenção 1 a 3; casa ou trabalho; registro vencido: administrativo (STJ)"
+      ],
+      [
+       "**13 Omissão de cautela**",
+       "Detenção 1 a 2; culposo; empresa: comunicar em 24 h"
+      ],
+      [
+       "**14 Porte (permitido)**",
+       "Reclusão 2 a 4; inafiançabilidade inconstitucional"
+      ],
+      [
+       "**15 Disparo**",
+       "Reclusão 2 a 4; lugar habitado ou via pública; subsidiário"
+      ],
+      [
+       "**16 Restrito**",
+       "Reclusão 3 a 6; § 1º: numeração raspada, explosivo, venda a criança"
+      ],
+      [
+       "**16, § 2º Proibido**",
+       "Reclusão 4 a 12; hediondo"
+      ],
+      [
+       "**17 Comércio ilegal**",
+       "Reclusão 6 a 12; hediondo; agente disfarçado"
+      ],
+      [
+       "**18 Tráfico internacional**",
+       "Reclusão 8 a 16; hediondo; Justiça Federal"
+      ],
+      [
+       "**Aumentos**",
+       "19: metade (restrito ou proibido nos 17 e 18); 20: metade (agente de segurança ou reincidente específico); 21-A: 2/3 (Lei 15.358)"
+      ],
+      [
+       "**Jurisprudência**",
+       "Desmuniciada: crime; inapta por laudo: atípica; munição pequena isolada: insignificância possível"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Casa ou trabalho: **posse**.",
+      "Fora: **porte**.",
+      "Posse: **detenção 1 a 3**.",
+      "Porte: **reclusão 2 a 4**.",
+      "Restrito: **3 a 6**.",
+      "Proibido: **4 a 12**, hediondo.",
+      "Comércio: **6 a 12**.",
+      "Desmuniciada: **crime**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "DESARMAMENTO",
+  "rootSub": "Lei 10.826/2003",
+  "left": [
+   {
+    "label": "Registro",
+    "items": [
+     "Posse em casa",
+     "Sinarm",
+     "25 anos"
+    ]
+   },
+   {
+    "label": "Porte",
+    "items": [
+     "Regra: proibido",
+     "PRF: art. 6º",
+     "Autorização PF"
+    ]
+   },
+   {
+    "label": "Permitido",
+    "items": [
+     "Posse: 1 a 3",
+     "Porte: 2 a 4",
+     "Disparo: 2 a 4"
+    ]
+   },
+   {
+    "label": "Restrito",
+    "items": [
+     "3 a 6 anos",
+     "Numeração raspada",
+     "Explosivo"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Hediondos",
+    "items": [
+     "Proibido: 4 a 12",
+     "Comércio: 6 a 12",
+     "Tráfico: 8 a 16"
+    ]
+   },
+   {
+    "label": "Aumentos",
+    "items": [
+     "Art. 19: metade",
+     "Art. 20: metade",
+     "Art. 21-A: 2/3"
+    ]
+   },
+   {
+    "label": "STF",
+    "items": [
+     "ADI 3112",
+     "Fiança cabe",
+     "Liberdade provisória"
+    ]
+   },
+   {
+    "label": "STJ",
+    "items": [
+     "Desmuniciada: crime",
+     "Inapta: atípica",
+     "Registro vencido"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A posse irregular de arma de uso permitido é punida com detenção de 1 a 3 anos.",
+    "comment": "**Certo.** Art. 12.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Portar arma de uso permitido em via pública configura posse irregular.",
+    "comment": "**Errado.** É porte (art. 14).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A omissão de cautela é crime culposo.",
+    "comment": "**Certo.** Art. 13.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O porte de arma desmuniciada é atípico.",
+    "comment": "**Errado.** Perigo abstrato.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O comércio ilegal de arma de fogo é crime hediondo.",
+    "comment": "**Certo.** Lei 8.072/1990.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "E",
+    "text": "O disparo de arma de fogo em via pública (art. 15)",
+    "options": [
+     "é sempre absorvido pela lesão.",
+     "é contravenção.",
+     "é inafiançável.",
+     "exige resultado lesivo.",
+     "é crime subsidiário, afastado se a finalidade for outro crime."
+    ],
+    "comment": "**Gabarito: E.** Subsidiariedade expressa.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "O tráfico internacional de arma de fogo (art. 18) é punido com reclusão de",
+    "options": [
+     "8 a 16 anos.",
+     "4 a 8 anos.",
+     "6 a 12 anos.",
+     "2 a 4 anos.",
+     "10 a 20 anos."
+    ],
+    "comment": "**Gabarito: A.** Hediondo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "Segundo o STJ, manter em casa arma de uso permitido com registro vencido configura",
+    "options": [
+     "porte ilegal.",
+     "posse irregular.",
+     "infração administrativa.",
+     "omissão de cautela.",
+     "crime hediondo."
+    ],
+    "comment": "**Gabarito: C.** APn 686.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Se o laudo atestar que a arma é absolutamente inapta para disparar, o porte é",
+    "options": [
+     "crime consumado.",
+     "atípico.",
+     "tentado.",
+     "contravenção.",
+     "crime de perigo concreto."
+    ],
+    "comment": "**Gabarito: B.** Crime impossível.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "O registro de arma de fogo autoriza o proprietário a",
+    "options": [
+     "portá-la em qualquer lugar.",
+     "transportá-la carregada.",
+     "emprestá-la.",
+     "mantê-la no interior da residência ou local de trabalho, se titular ou responsável legal.",
+     "vendê-la livremente."
+    ],
+    "comment": "**Gabarito: D.** Registro x porte.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 10.826/2003; STF; STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

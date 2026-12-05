@@ -1,0 +1,302 @@
+{
+ "id": "lpe-jecrim-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-09"
+ ],
+ "kind": "resumo",
+ "title": "Juizados Especiais Criminais (Lei 9.099/1995)",
+ "subtitle": "Legislação Penal Especial · Juizados",
+ "minutes": 20,
+ "pdf": "lpe_juizados_criminais.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Conceito**, **TCO**, **composição**, **transação** e **suspensão do processo**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Na legislação especial, o AOCP cobra a **letra da lei**: **penas**, **verbos** dos tipos, **vedações** (fiança, graça, anistia, indulto) e as **causas de aumento**. Várias leis mudaram em 2024, 2025 e 2026: confira sempre a redação atual."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Menor potencial**",
+       "Contravenções e crimes com pena máxima até 2 anos"
+      ],
+      [
+       "**Competência**",
+       "Lugar da prática (atividade)"
+      ],
+      [
+       "**Não se aplica**",
+       "Violência doméstica contra a mulher; Justiça Militar"
+      ],
+      [
+       "**TCO**",
+       "Sem inquérito; compromisso de comparecer: sem flagrante e sem fiança; PM e PRF podem lavrar (STF)"
+      ],
+      [
+       "**Composição**",
+       "Homologada: irrecorrível, título executivo; renúncia na privada e na condicionada"
+      ],
+      [
+       "**Transação**",
+       "MP propõe restritiva ou multa; vedada: condenado a prisão por crime, benefício em 5 anos, circunstâncias"
+      ],
+      [
+       "**Efeitos**",
+       "Sem reincidência e sem antecedentes; SV 35: sem coisa julgada material"
+      ],
+      [
+       "**Sumaríssimo**",
+       "Denúncia oral; sem citação por edital; apelação 10 dias com razões; Turma Recursal; sem REsp (Súm. 203)"
+      ],
+      [
+       "**Suspensão (89)**",
+       "Pena mínima até 1 ano; 2 a 4 anos; não processado nem condenado; reparação, lugares, comarca, comparecimento mensal"
+      ],
+      [
+       "**Súmulas**",
+       "723 STF e 243 STJ (concurso e continuidade); 696 STF (PGJ); 337 STJ (desclassificação)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Menor potencial: **máx. 2 anos**.",
+      "TCO: **sem flagrante**.",
+      "Composição: **irrecorrível**.",
+      "Transação: **5 anos**.",
+      "Transação: **sem reincidência**.",
+      "Suspensão: **mín. 1 ano**.",
+      "Período de prova: **2 a 4 anos**.",
+      "Maria da Penha: **sem 9.099**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "JECRIM",
+  "rootSub": "Lei 9.099/1995",
+  "left": [
+   {
+    "label": "Conceito",
+    "items": [
+     "Contravenções",
+     "Máx. 2 anos",
+     "Lugar da prática"
+    ]
+   },
+   {
+    "label": "TCO",
+    "items": [
+     "Sem inquérito",
+     "Sem flagrante",
+     "Sem fiança"
+    ]
+   },
+   {
+    "label": "Composição",
+    "items": [
+     "Título executivo",
+     "Renúncia",
+     "Irrecorrível"
+    ]
+   },
+   {
+    "label": "Transação",
+    "items": [
+     "Restritiva ou multa",
+     "5 anos",
+     "SV 35"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Sumaríssimo",
+    "items": [
+     "Denúncia oral",
+     "Sem edital",
+     "Apelação 10 dias"
+    ]
+   },
+   {
+    "label": "Suspensão",
+    "items": [
+     "Mínima 1 ano",
+     "2 a 4 anos",
+     "Condições"
+    ]
+   },
+   {
+    "label": "Súmulas",
+    "items": [
+     "723 e 243",
+     "696",
+     "337"
+    ]
+   },
+   {
+    "label": "Exclusões",
+    "items": [
+     "Maria da Penha",
+     "Justiça Militar",
+     "CTB: álcool e racha"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A contravenção penal é infração de menor potencial ofensivo.",
+    "comment": "**Certo.** Art. 61.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Crimes com pena máxima de 3 anos são de menor potencial ofensivo.",
+    "comment": "**Errado.** Até 2 anos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A transação penal não gera reincidência.",
+    "comment": "**Certo.** Art. 76, § 4º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A homologação da transação penal faz coisa julgada material.",
+    "comment": "**Errado.** SV 35.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A suspensão condicional do processo exige pena mínima igual ou inferior a 1 ano.",
+    "comment": "**Certo.** Art. 89.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "A apelação no procedimento sumaríssimo deve ser interposta no prazo de",
+    "options": [
+     "10 dias, com as razões.",
+     "5 dias.",
+     "15 dias.",
+     "3 dias.",
+     "30 dias."
+    ],
+    "comment": "**Gabarito: A.** Art. 82.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "A Lei 9.099/1995 NÃO se aplica",
+    "options": [
+     "às contravenções.",
+     "aos crimes de trânsito em geral.",
+     "aos crimes com pena máxima de 2 anos.",
+     "aos crimes de violência doméstica e familiar contra a mulher.",
+     "aos crimes de ação privada."
+    ],
+    "comment": "**Gabarito: D.** Lei 11.340/2006, art. 41.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "B",
+    "text": "A sentença que homologa a composição civil dos danos é",
+    "options": [
+     "apelável.",
+     "irrecorrível e tem eficácia de título executivo.",
+     "nula.",
+     "provisória.",
+     "recorrível ao STJ."
+    ],
+    "comment": "**Gabarito: B.** Art. 74.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "Será obrigatoriamente revogada a suspensão condicional do processo se o beneficiário",
+    "options": [
+     "mudar de emprego.",
+     "for processado por contravenção.",
+     "faltar uma vez.",
+     "casar-se.",
+     "vier a ser processado por outro crime."
+    ],
+    "comment": "**Gabarito: E.** Art. 89, § 3º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "Segundo a Súmula 696 do STF, se o MP se recusar a propor a suspensão do processo e o juiz discordar,",
+    "options": [
+     "o juiz concede de ofício.",
+     "o processo é arquivado.",
+     "o juiz remete a questão ao Procurador-Geral.",
+     "o réu recorre ao STJ.",
+     "a vítima decide."
+    ],
+    "comment": "**Gabarito: C.** Art. 28 do CPP, por analogia.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 9.099/1995; súmulas do STF e do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -164,6 +164,16 @@ MODULES = [
     'dpp_cautelares_aprof', 'dpp_cautelares_resumo',
     'dpp_garantias_aprof', 'dpp_garantias_resumo',
     'dpp_competencia_aprof', 'dpp_competencia_resumo',
+    'lpe_drogas_aprof', 'lpe_drogas_resumo',
+    'lpe_armas_aprof', 'lpe_armas_resumo',
+    'lpe_hediondos_aprof', 'lpe_hediondos_resumo',
+    'lpe_tortura_aprof', 'lpe_tortura_resumo',
+    'lpe_abuso_aprof', 'lpe_abuso_resumo',
+    'lpe_orcrim_aprof', 'lpe_orcrim_resumo',
+    'lpe_maria_penha_aprof', 'lpe_maria_penha_resumo',
+    'lpe_interceptacao_aprof', 'lpe_interceptacao_resumo',
+    'lpe_jecrim_aprof', 'lpe_jecrim_resumo',
+    'lpe_ambientais_aprof', 'lpe_ambientais_resumo',
     'rlm_proposicoes_aprof', 'rlm_proposicoes_resumo',
     'rlm_tabela_aprof', 'rlm_tabela_resumo',
     'rlm_equivalencias_aprof', 'rlm_equivalencias_resumo',
@@ -746,7 +756,7 @@ def check(C):
 
 
 if __name__ == '__main__':
-    index = {'version': '2026.12.9', 'materials': []}
+    index = {'version': '2026.12.10', 'materials': []}
     for name in MODULES:
         C = importlib.import_module(name)
         m = C.MATERIAL

@@ -1,0 +1,250 @@
+{
+ "id": "lpe-maria-penha-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-07"
+ ],
+ "kind": "resumo",
+ "title": "Violência doméstica: Lei Maria da Penha (Lei 11.340/2006)",
+ "subtitle": "Legislação Penal Especial · Violência doméstica",
+ "minutes": 25,
+ "pdf": "lpe_maria_da_penha.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Âmbito**, **atuação policial**, **protetivas** e **art. 24-A**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Âmbito**",
+       "Unidade doméstica, família, relação íntima de afeto (sem coabitação, Súm. 600); independe de orientação sexual"
+      ],
+      [
+       "**Sujeitos**",
+       "Passivo: mulher (inclusive trans); ativo: homem ou mulher"
+      ],
+      [
+       "**Formas**",
+       "Física, psicológica, sexual, patrimonial, moral e vicária (Lei 15.384/2026)"
+      ],
+      [
+       "**Polícia**",
+       "Proteção, hospital, transporte, retirada de pertences; pedido de protetivas ao juiz em 48 h; verificar armas"
+      ],
+      [
+       "**Afastamento (12-C)**",
+       "Juiz; delegado (município sem comarca); policial (sem comarca e sem delegado); juiz decide em 24 h"
+      ],
+      [
+       "**Monitoração (12-D)**",
+       "Imediata, pelo juiz ou delegado (município sem comarca)"
+      ],
+      [
+       "**Protetivas**",
+       "Juiz em 48 h, de imediato; independem de BO, inquérito ou tipificação; enquanto houver risco; cíveis são título executivo"
+      ],
+      [
+       "**Art. 22**",
+       "Armas, afastamento, aproximação e contato, visitas, alimentos, programas, psicossocial, monitoração"
+      ],
+      [
+       "**Art. 24-A**",
+       "Reclusão 2 a 5; fiança só pelo juiz; + 1/3 a 1/2 se violar zona ou tornozeleira"
+      ],
+      [
+       "**Regras**",
+       "Retratação só perante o juiz e se a vítima pedir; 12 meses para representar; sem cesta básica; sem 9.099; Súm. 542, 588, 589"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Coabitação: **dispensável**.",
+      "Agressora pode ser **mulher**.",
+      "Delegado afasta: **sem comarca**.",
+      "Protetiva: **sem BO**.",
+      "Descumprir: **2 a 5 anos**.",
+      "Fiança: **só o juiz**.",
+      "Lesão leve: **incondicionada**.",
+      "Representação: **12 meses**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "MARIA DA PENHA",
+  "rootSub": "Lei 11.340/2006",
+  "left": [
+   {
+    "label": "Âmbito",
+    "items": [
+     "Doméstico",
+     "Família",
+     "Afeto sem coabitar"
+    ]
+   },
+   {
+    "label": "Formas",
+    "items": [
+     "Física e sexual",
+     "Psicológica e moral",
+     "Patrimonial e vicária"
+    ]
+   },
+   {
+    "label": "Polícia",
+    "items": [
+     "Proteção imediata",
+     "48 h ao juiz",
+     "Verificar armas"
+    ]
+   },
+   {
+    "label": "Sem comarca",
+    "items": [
+     "Delegado afasta",
+     "Policial afasta",
+     "Monitoração"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Protetivas",
+    "items": [
+     "Sem BO",
+     "Enquanto há risco",
+     "Título executivo"
+    ]
+   },
+   {
+    "label": "Art. 24-A",
+    "items": [
+     "2 a 5 anos",
+     "Fiança: juiz",
+     "Tornozeleira"
+    ]
+   },
+   {
+    "label": "Vedações",
+    "items": [
+     "Sem 9.099",
+     "Sem cesta básica",
+     "Sem insignificância"
+    ]
+   },
+   {
+    "label": "Ação",
+    "items": [
+     "Lesão: incondicionada",
+     "Retratação: juiz",
+     "12 meses"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A Lei Maria da Penha protege a mulher agredida pela própria companheira.",
+    "comment": "**Certo.** Independe de orientação sexual."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O afastamento do agressor do lar é ato exclusivo do juiz.",
+    "comment": "**Errado.** Delegado e policial, onde não houver comarca."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "As medidas protetivas independem de registro de boletim de ocorrência.",
+    "comment": "**Certo.** Lei 14.550/2023."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O descumprimento de medida protetiva admite fiança arbitrada pelo delegado.",
+    "comment": "**Errado.** Só pelo juiz."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O prazo decadencial para representação nos crimes de violência doméstica contra a mulher é de 12 meses.",
+    "comment": "**Certo.** Lei 15.438/2026."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A transação penal é cabível nos crimes de violência doméstica contra a mulher com pena máxima de 2 anos.",
+    "comment": "**Errado.** Art. 41; Súmula 536."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A violência vicária atinge familiares ou pessoas próximas da mulher com o fim de atingi-la.",
+    "comment": "**Certo.** Art. 7º, VI."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O princípio da insignificância aplica-se às lesões leves praticadas no âmbito doméstico.",
+    "comment": "**Errado.** Súmula 589."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A monitoração eletrônica pode ser determinada pelo delegado em município que não seja sede de comarca.",
+    "comment": "**Certo.** Art. 12-D."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "As medidas protetivas têm prazo máximo de 90 dias.",
+    "comment": "**Errado.** Vigoram enquanto persistir o risco."
+   }
+  ]
+ },
+ "sources": [
+  "Lei 11.340/2006; súmulas do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

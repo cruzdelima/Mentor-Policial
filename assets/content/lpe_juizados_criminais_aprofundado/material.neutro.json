@@ -1,0 +1,304 @@
+{
+ "id": "lpe-jecrim-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-09"
+ ],
+ "kind": "aprofundado",
+ "title": "Juizados Especiais Criminais (Lei 9.099/1995)",
+ "subtitle": "Legislação Penal Especial · Juizados",
+ "minutes": 110,
+ "pdf": "lpe_juizados_criminais_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Para o policial rodoviário, a Lei 9.099 aparece na lavratura do **termo circunstanciado** (lesão culposa leve sem os agravantes do CTB, desacato, ameaça). A banca cobra o **conceito** de menor potencial ofensivo (pena máxima de **2 anos**), as **vedações** da transação e os requisitos da **suspensão condicional do processo** (pena **mínima** de até **1 ano**)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceitos e princípios"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 61",
+     "text": "Consideram-se **infrações penais de menor potencial ofensivo** as **contravenções penais** e os **crimes** a que a lei comine **pena máxima não superior a 2 anos**, cumulada ou não com multa (inclusive os que tenham procedimento especial)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Critérios** (art. 62): **oralidade, simplicidade, informalidade, economia processual e celeridade**, buscando, sempre que possível, a **reparação dos danos** sofridos pela vítima e a aplicação de **pena não privativa de liberdade**.",
+      "**Competência territorial** (art. 63): o lugar em que foi **praticada** a infração (teoria da **atividade**).",
+      "**Conexão** com crime comum: os processos podem ser reunidos no juízo comum ou no júri, observados os institutos da **transação** e da **composição civil** (art. 60, parágrafo único).",
+      "**Não se aplica**: aos crimes de **violência doméstica e familiar contra a mulher** (Lei 11.340/2006, art. 41) e no âmbito da **Justiça Militar** (art. 90-A).",
+      "**Juizados Federais** (Lei 10.259/2001): mesmo conceito de menor potencial ofensivo para os crimes da competência federal."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Fase policial: termo circunstanciado"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A **autoridade policial** que tomar conhecimento da ocorrência lavra **termo circunstanciado** (TCO) e o encaminha **imediatamente** ao Juizado, com o autor do fato e a vítima, providenciando as requisições dos exames periciais necessários (art. 69). **Não** se instaura inquérito.",
+      "Ao autor do fato que, após a lavratura do termo, for **imediatamente encaminhado** ao Juizado ou assumir o **compromisso** de a ele comparecer, **não se imporá prisão em flagrante**, nem se exigirá **fiança** (art. 69, parágrafo único). Se recusar o compromisso, lavra-se o auto de prisão.",
+      "Em caso de violência doméstica (não contra a mulher, que segue a Lei Maria da Penha), o juiz pode determinar o **afastamento do lar** como cautelar.",
+      "O STF entende que a lavratura do TCO **não** é atividade privativa da polícia judiciária: pode ser feita por outros órgãos de segurança, como a **PM** e a **PRF**, conforme a regulamentação (ADI 3807 e outras).",
+      "No CTB, a lesão corporal culposa no trânsito segue a Lei 9.099, **salvo** se o condutor estiver sob efeito de **álcool**, participando de **racha** ou a **50 km/h** acima da velocidade máxima: nesses casos, instaura-se **inquérito** (CTB, art. 291, §§ 1º e 2º)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Audiência preliminar"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Instituto",
+      "Regras"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Composição civil dos danos** (arts. 72 a 74)",
+       "Acordo entre autor e vítima sobre a **reparação**, homologado pelo juiz por sentença **irrecorrível**, com eficácia de **título executivo**. Nos crimes de **ação privada** ou **pública condicionada**, o acordo homologado acarreta a **renúncia** ao direito de queixa ou representação (extinção da punibilidade). Na ação **incondicionada**, não impede a ação penal"
+      ],
+      [
+       "**Representação** (art. 75)",
+       "Sem acordo, a vítima pode representar **verbalmente** na audiência; se não o fizer, o prazo **decadencial** continua correndo"
+      ],
+      [
+       "**Transação penal** (art. 76)",
+       "Havendo representação (ou sendo a ação incondicionada), e não sendo caso de arquivamento, o **MP** pode propor a **aplicação imediata** de pena **restritiva de direitos** ou **multa**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Vedações da transação** (art. 76, § 2º): (I) autor **condenado**, pela prática de **crime**, à **pena privativa de liberdade**, por sentença definitiva; (II) ter sido **beneficiado** anteriormente, no prazo de **5 anos**, por transação; (III) antecedentes, conduta social, personalidade, motivos e circunstâncias não indicarem ser suficiente a medida.",
+      "**Efeitos**: a pena aplicada na transação **não gera reincidência**, é registrada **apenas** para impedir novo benefício em 5 anos, **não consta** de certidão de antecedentes e **não tem efeitos civis** (§§ 4º e 6º).",
+      "**Súmula Vinculante 35**: a homologação da transação **não faz coisa julgada material**; descumpridas suas cláusulas, retoma-se a situação anterior, possibilitando ao MP a continuidade da persecução (denúncia ou requisição de inquérito).",
+      "Da sentença que homologa a transação cabe **apelação** (art. 76, § 5º)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Procedimento sumaríssimo"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Sem transação, o MP oferece **denúncia oral** (art. 77), dispensado o inquérito; o exame de corpo de delito pode ser suprido por **boletim médico** ou prova equivalente. Se o caso for **complexo**, as peças vão ao **juízo comum** (§ 2º).",
+      "**Citação**: pessoal, no próprio Juizado ou por mandado. **Não** se admite citação por **edital**: não encontrado o acusado, o processo segue para o **juízo comum** (art. 66, parágrafo único).",
+      "**Audiência de instrução e julgamento** (art. 81): **defesa preliminar oral**, **recebimento** ou não da denúncia, oitiva da vítima e das testemunhas, **interrogatório** (ao final), **debates orais** e **sentença**, que dispensa relatório.",
+      "**Recursos**: **apelação** em **10 dias**, já com as **razões**, julgada por **Turma Recursal** de juízes de primeiro grau (art. 82); **embargos de declaração** em **5 dias** (art. 83). Contra decisão de Turma Recursal não cabe recurso especial ao STJ (Súmula 203 do STJ), mas cabe recurso extraordinário ao STF (Súmula 640 do STF)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Suspensão condicional do processo (art. 89)"
+    },
+    {
+     "t": "p",
+     "text": "Nos crimes em que a **pena mínima** cominada for **igual ou inferior a 1 ano**, abrangidos **ou não** pela Lei 9.099, o MP, ao oferecer a denúncia, pode propor a suspensão do processo por **2 a 4 anos**, desde que o acusado **não esteja sendo processado** nem tenha sido **condenado** por **outro crime**, presentes os requisitos do **sursis** (CP, art. 77)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Condições obrigatórias** (§ 1º): **reparação do dano**, salvo impossibilidade; **proibição de frequentar** determinados lugares; **proibição de ausentar-se da comarca** sem autorização do juiz; **comparecimento pessoal e obrigatório** a juízo, **mensalmente**. O juiz pode impor outras.",
+      "**Revogação obrigatória**: se o beneficiário vier a ser **processado por outro crime** ou não efetuar, sem motivo justificado, a **reparação** do dano. **Facultativa**: se for processado por **contravenção** ou descumprir **qualquer outra condição**.",
+      "**Prescrição** não corre durante a suspensão. Expirado o prazo **sem revogação**, o juiz declara **extinta a punibilidade**.",
+      "**Súmula 723 do STF** e **243 do STJ**: no **crime continuado** e no **concurso** de crimes, considera-se a pena mínima com o **aumento mínimo** ou a **soma**: se ultrapassar 1 ano, não cabe.",
+      "**Súmula 696 do STF**: se o MP se recusar a propor e o juiz discordar, remete a questão ao **Procurador-Geral** (art. 28 do CPP, por analogia).",
+      "**Súmula 337 do STJ**: cabe a suspensão na **desclassificação** do crime e na **procedência parcial** da pretensão punitiva."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha",
+     "text": "Transação: pena **máxima** até **2 anos** (menor potencial ofensivo). Suspensão do processo: pena **mínima** até **1 ano**, para qualquer crime. Não confunda as **vedações** de 5 anos (transação) com os requisitos da suspensão (não estar sendo processado nem ter sido condenado)."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Menor potencial: contravenções e crimes com pena máxima até 2 anos.",
+      "TCO e compromisso de comparecer: sem flagrante e sem fiança.",
+      "Composição civil homologada: renúncia na ação privada e na condicionada.",
+      "Transação: não gera reincidência; SV 35; vedada a quem a obteve nos 5 anos anteriores.",
+      "Suspensão: pena mínima até 1 ano; 2 a 4 anos; não se aplica à violência doméstica contra a mulher."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Consideram-se infrações de menor potencial ofensivo as contravenções e os crimes com pena máxima não superior a 2 anos.",
+    "comment": "**Certo.** Art. 61.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Os crimes com procedimento especial estão excluídos do conceito de menor potencial ofensivo.",
+    "comment": "**Errado.** Incluem-se, pela redação atual do art. 61.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A competência do Juizado Especial Criminal é determinada pelo lugar em que foi praticada a infração.",
+    "comment": "**Certo.** Art. 63.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Nas infrações de menor potencial ofensivo, a autoridade policial deve instaurar inquérito policial.",
+    "comment": "**Errado.** Lavra termo circunstanciado.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Ao autor do fato que assumir o compromisso de comparecer ao Juizado não se imporá prisão em flagrante nem se exigirá fiança.",
+    "comment": "**Certo.** Art. 69.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A lavratura do termo circunstanciado é atividade privativa da polícia judiciária, segundo o STF.",
+    "comment": "**Errado.** Outros órgãos podem lavrar.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na ação penal pública condicionada, o acordo de composição civil homologado acarreta a renúncia ao direito de representação.",
+    "comment": "**Certo.** Art. 74.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A sentença que homologa a composição civil dos danos é recorrível por apelação.",
+    "comment": "**Errado.** É irrecorrível.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A transação penal não é cabível se o autor tiver sido beneficiado pelo mesmo instituto nos 5 anos anteriores.",
+    "comment": "**Certo.** Art. 76, § 2º, II.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A pena aplicada em transação penal gera reincidência.",
+    "comment": "**Errado.** Não gera (§ 4º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Segundo a Súmula Vinculante 35, descumpridas as cláusulas da transação, o MP pode retomar a persecução penal.",
+    "comment": "**Certo.** Não faz coisa julgada material.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Não sendo encontrado o acusado no Juizado, procede-se à sua citação por edital.",
+    "comment": "**Errado.** Remete-se ao juízo comum.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "No procedimento sumaríssimo, a apelação deve ser interposta em 10 dias, já acompanhada das razões.",
+    "comment": "**Certo.** Art. 82.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Contra acórdão de Turma Recursal cabe recurso especial ao STJ.",
+    "comment": "**Errado.** Súmula 203 do STJ.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "A suspensão condicional do processo é cabível nos crimes com pena mínima igual ou inferior a 1 ano, ainda que não sejam de menor potencial ofensivo.",
+    "comment": "**Certo.** Art. 89.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "O período de prova da suspensão condicional do processo varia de 1 a 2 anos.",
+    "comment": "**Errado.** 2 a 4 anos.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Será revogada obrigatoriamente a suspensão se o beneficiário vier a ser processado por outro crime.",
+    "comment": "**Certo.** Art. 89, § 3º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "Durante a suspensão condicional do processo, corre normalmente o prazo prescricional.",
+    "comment": "**Errado.** A prescrição não corre (§ 6º).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Segundo o STJ, a suspensão condicional do processo não cabe quando a soma das penas mínimas, no concurso de crimes, ultrapassar 1 ano.",
+    "comment": "**Certo.** Súmula 243.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "A Lei 9.099/1995 aplica-se aos crimes praticados com violência doméstica e familiar contra a mulher, se a pena máxima for de até 2 anos.",
+    "comment": "**Errado.** Art. 41 da Lei Maria da Penha.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CF, art. 98, I; Lei 9.099/1995, arts. 60 a 92; Lei 10.259/2001; CTB, art. 291; Lei 11.340/2006, art. 41; Súmulas Vinculante 35, 640, 696 e 723 do STF; Súmulas 203, 243 e 337 do STJ; STF, ADI 3807.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

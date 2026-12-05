@@ -1,0 +1,251 @@
+{
+ "id": "lpe-jecrim-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-09"
+ ],
+ "kind": "resumo",
+ "title": "Juizados Especiais Criminais (Lei 9.099/1995)",
+ "subtitle": "Legislação Penal Especial · Juizados",
+ "minutes": 20,
+ "pdf": "lpe_juizados_criminais.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Conceito**, **TCO**, **composição**, **transação** e **suspensão do processo**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Menor potencial**",
+       "Contravenções e crimes com pena máxima até 2 anos"
+      ],
+      [
+       "**Competência**",
+       "Lugar da prática (atividade)"
+      ],
+      [
+       "**Não se aplica**",
+       "Violência doméstica contra a mulher; Justiça Militar"
+      ],
+      [
+       "**TCO**",
+       "Sem inquérito; compromisso de comparecer: sem flagrante e sem fiança; PM e PRF podem lavrar (STF)"
+      ],
+      [
+       "**Composição**",
+       "Homologada: irrecorrível, título executivo; renúncia na privada e na condicionada"
+      ],
+      [
+       "**Transação**",
+       "MP propõe restritiva ou multa; vedada: condenado a prisão por crime, benefício em 5 anos, circunstâncias"
+      ],
+      [
+       "**Efeitos**",
+       "Sem reincidência e sem antecedentes; SV 35: sem coisa julgada material"
+      ],
+      [
+       "**Sumaríssimo**",
+       "Denúncia oral; sem citação por edital; apelação 10 dias com razões; Turma Recursal; sem REsp (Súm. 203)"
+      ],
+      [
+       "**Suspensão (89)**",
+       "Pena mínima até 1 ano; 2 a 4 anos; não processado nem condenado; reparação, lugares, comarca, comparecimento mensal"
+      ],
+      [
+       "**Súmulas**",
+       "723 STF e 243 STJ (concurso e continuidade); 696 STF (PGJ); 337 STJ (desclassificação)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Menor potencial: **máx. 2 anos**.",
+      "TCO: **sem flagrante**.",
+      "Composição: **irrecorrível**.",
+      "Transação: **5 anos**.",
+      "Transação: **sem reincidência**.",
+      "Suspensão: **mín. 1 ano**.",
+      "Período de prova: **2 a 4 anos**.",
+      "Maria da Penha: **sem 9.099**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "JECRIM",
+  "rootSub": "Lei 9.099/1995",
+  "left": [
+   {
+    "label": "Conceito",
+    "items": [
+     "Contravenções",
+     "Máx. 2 anos",
+     "Lugar da prática"
+    ]
+   },
+   {
+    "label": "TCO",
+    "items": [
+     "Sem inquérito",
+     "Sem flagrante",
+     "Sem fiança"
+    ]
+   },
+   {
+    "label": "Composição",
+    "items": [
+     "Título executivo",
+     "Renúncia",
+     "Irrecorrível"
+    ]
+   },
+   {
+    "label": "Transação",
+    "items": [
+     "Restritiva ou multa",
+     "5 anos",
+     "SV 35"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Sumaríssimo",
+    "items": [
+     "Denúncia oral",
+     "Sem edital",
+     "Apelação 10 dias"
+    ]
+   },
+   {
+    "label": "Suspensão",
+    "items": [
+     "Mínima 1 ano",
+     "2 a 4 anos",
+     "Condições"
+    ]
+   },
+   {
+    "label": "Súmulas",
+    "items": [
+     "723 e 243",
+     "696",
+     "337"
+    ]
+   },
+   {
+    "label": "Exclusões",
+    "items": [
+     "Maria da Penha",
+     "Justiça Militar",
+     "CTB: álcool e racha"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A contravenção penal é infração de menor potencial ofensivo.",
+    "comment": "**Certo.** Art. 61."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Crimes com pena máxima de 3 anos são de menor potencial ofensivo.",
+    "comment": "**Errado.** Até 2 anos."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A transação penal não gera reincidência.",
+    "comment": "**Certo.** Art. 76, § 4º."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A homologação da transação penal faz coisa julgada material.",
+    "comment": "**Errado.** SV 35."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A suspensão condicional do processo exige pena mínima igual ou inferior a 1 ano.",
+    "comment": "**Certo.** Art. 89."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "No Juizado, admite-se citação por edital.",
+    "comment": "**Errado.** Remete ao juízo comum."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A apelação no Juizado é julgada por Turma Recursal.",
+    "comment": "**Certo.** Art. 82."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A composição civil impede a ação penal pública incondicionada.",
+    "comment": "**Errado.** Só a privada e a condicionada."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A lavratura de termo circunstanciado substitui o inquérito nas infrações de menor potencial ofensivo.",
+    "comment": "**Certo.** Art. 69."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O período de prova da suspensão do processo é de 1 a 3 anos.",
+    "comment": "**Errado.** 2 a 4 anos."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Lei 9.099/1995; súmulas do STF e do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

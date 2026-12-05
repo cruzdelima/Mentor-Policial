@@ -1,0 +1,302 @@
+{
+ "id": "lpe-hediondos-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-03"
+ ],
+ "kind": "resumo",
+ "title": "Crimes hediondos (Lei 8.072/1990)",
+ "subtitle": "Legislação Penal Especial · Hediondos",
+ "minutes": 20,
+ "pdf": "lpe_hediondos.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Está no rol?** e **quais as consequências**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Na legislação especial, o AOCP cobra a **letra da lei**: **penas**, **verbos** dos tipos, **vedações** (fiança, graça, anistia, indulto) e as **causas de aumento**. Várias leis mudaram em 2024, 2025 e 2026: confira sempre a redação atual."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Sistema**",
+       "Legal, rol taxativo; consumados ou tentados; equiparados: TTT"
+      ],
+      [
+       "**Vida**",
+       "Homicídio qualificado ou por grupo de extermínio; feminicídio; vicaricídio; lesão gravíssima ou seguida de morte contra agentes"
+      ],
+      [
+       "**Patrimônio**",
+       "Roubo com restrição de liberdade, arma de fogo, lesão grave ou morte; extorsão qualificada; extorsão mediante sequestro; furto com explosivo"
+      ],
+      [
+       "**Sexuais e outros**",
+       "Estupro; estupro de vulnerável; 218-B; epidemia com morte; art. 273; crimes contra crianças (Lei 14.811)"
+      ],
+      [
+       "**Parágrafo único**",
+       "Genocídio; arma de uso proibido; comércio e tráfico de armas; orcrim para hediondo; CPM; ECA; domínio social estruturado"
+      ],
+      [
+       "**Não são**",
+       "Tráfico privilegiado (SV 63); associação para o tráfico; roubo simples; homicídio simples comum"
+      ],
+      [
+       "**Vedações**",
+       "Anistia, graça, indulto, fiança; liberdade provisória sem fiança cabe"
+      ],
+      [
+       "**Regime**",
+       "Fechado obrigatório: inconstitucional (HC 111.840)"
+      ],
+      [
+       "**Temporária**",
+       "30 + 30 dias"
+      ],
+      [
+       "**Progressão (2026)**",
+       "70% primário; 75% com morte, comando, milícia, feminicídio; 80% reincidente; 85% reincidente com morte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Rol **taxativo**.",
+      "Tentado também é **hediondo**.",
+      "Roubo com **arma de fogo**: hediondo.",
+      "Furto com **explosivo**: hediondo.",
+      "Associação para o tráfico: **não**.",
+      "Temporária: **30 + 30**.",
+      "Primário: **70%**.",
+      "Regime fechado obrigatório: **inconstitucional**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "HEDIONDOS",
+  "rootSub": "Lei 8.072/1990",
+  "left": [
+   {
+    "label": "Sistema",
+    "items": [
+     "Legal",
+     "Rol taxativo",
+     "TTT equiparados"
+    ]
+   },
+   {
+    "label": "Vida",
+    "items": [
+     "Homicídio qualificado",
+     "Feminicídio",
+     "Vicaricídio"
+    ]
+   },
+   {
+    "label": "Patrimônio",
+    "items": [
+     "Roubo com arma",
+     "Latrocínio",
+     "Furto com explosivo"
+    ]
+   },
+   {
+    "label": "Parágrafo único",
+    "items": [
+     "Arma proibida",
+     "Orcrim hedionda",
+     "Antifacção"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Não são",
+    "items": [
+     "Tráfico privilegiado",
+     "Associação tráfico",
+     "Roubo simples"
+    ]
+   },
+   {
+    "label": "Vedações",
+    "items": [
+     "Anistia e graça",
+     "Indulto",
+     "Fiança"
+    ]
+   },
+   {
+    "label": "Prisão",
+    "items": [
+     "Temporária 30 + 30",
+     "Regime pelo CP",
+     "Apelar: fundamentar"
+    ]
+   },
+   {
+    "label": "Progressão",
+    "items": [
+     "70% primário",
+     "75% com morte",
+     "80% e 85%"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O latrocínio tentado é crime hediondo.",
+    "comment": "**Certo.** Consumado ou tentado.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O roubo majorado pelo concurso de pessoas é crime hediondo.",
+    "comment": "**Errado.** Não está no rol.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A extorsão mediante sequestro é hedionda em sua forma simples.",
+    "comment": "**Certo.** Inciso IV.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O tráfico privilegiado é hediondo.",
+    "comment": "**Errado.** SV 63.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O comércio ilegal de arma de fogo é crime hediondo.",
+    "comment": "**Certo.** Parágrafo único, III.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "NÃO é hediondo:",
+    "options": [
+     "latrocínio.",
+     "estupro de vulnerável.",
+     "associação para o tráfico.",
+     "extorsão mediante sequestro.",
+     "feminicídio."
+    ],
+    "comment": "**Gabarito: C.** Art. 35 da Lei de Drogas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Os crimes hediondos são considerados como tais",
+    "options": [
+     "consumados ou tentados.",
+     "só consumados.",
+     "só se praticados com violência.",
+     "só se cometidos por reincidente.",
+     "só após o trânsito."
+    ],
+    "comment": "**Gabarito: A.** Art. 1º, caput.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "O reincidente em crime hediondo com resultado morte progride, após a Lei 15.358/2026, com",
+    "options": [
+     "40%.",
+     "50%.",
+     "60%.",
+     "70%.",
+     "85%, vedado o livramento condicional."
+    ],
+    "comment": "**Gabarito: E.** Art. 112, VIII.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Os crimes de domínio social estruturado, criados pela Lei 15.358/2026, são punidos com reclusão de",
+    "options": [
+     "8 a 16 anos.",
+     "20 a 40 anos.",
+     "12 a 30 anos.",
+     "4 a 12 anos.",
+     "6 a 20 anos."
+    ],
+    "comment": "**Gabarito: B.** Hediondos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "O livramento condicional nos crimes hediondos exige o cumprimento de",
+    "options": [
+     "1/3 da pena.",
+     "1/2 da pena.",
+     "1/6 da pena.",
+     "mais de 2/3, se não reincidente específico.",
+     "3/4 da pena."
+    ],
+    "comment": "**Gabarito: D.** CP, art. 83, V.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 8.072/1990; LEP, art. 112; STF.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

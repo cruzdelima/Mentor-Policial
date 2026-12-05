@@ -1,0 +1,302 @@
+{
+ "id": "lpe-orcrim-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-06"
+ ],
+ "kind": "resumo",
+ "title": "Organizações criminosas (Lei 12.850/2013)",
+ "subtitle": "Legislação Penal Especial · Crime organizado",
+ "minutes": 25,
+ "pdf": "lpe_organizacoes_criminosas.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Números**, **colaboração**, **ação controlada x infiltração** e **leis novas**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Na legislação especial, o AOCP cobra a **letra da lei**: **penas**, **verbos** dos tipos, **vedações** (fiança, graça, anistia, indulto) e as **causas de aumento**. Várias leis mudaram em 2024, 2025 e 2026: confira sempre a redação atual."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Orcrim**",
+       "4+; estrutura; divisão de tarefas; pena máxima > 4 anos ou transnacional"
+      ],
+      [
+       "**Comparar**",
+       "Associação criminosa (CP 288): 3+; milícia (288-A): 4 a 8; facção (Lei 15.358): 3+, violência e controle territorial"
+      ],
+      [
+       "**Art. 2º**",
+       "Promover, constituir, financiar, integrar: 3 a 8, em concurso; obstruir investigação: mesmas penas"
+      ],
+      [
+       "**Aumentos**",
+       "Arma de fogo: até metade; comando: agravante; 1/6 a 2/3: criança, funcionário público, exterior, transnacional"
+      ],
+      [
+       "**Funcionário**",
+       "Afastamento cautelar; perda do cargo e interdição por 8 anos"
+      ],
+      [
+       "**Lei 15.245**",
+       "Obstrução (21-A) e conspiração (21-B): 4 a 12, presídio federal"
+      ],
+      [
+       "**Colaboração**",
+       "Perdão, até 2/3, substituição; após sentença: até metade; juiz não negocia; delegado pode (ADI 5508); não condena sozinha"
+      ],
+      [
+       "**Ação controlada**",
+       "Comunicação prévia ao juiz"
+      ],
+      [
+       "**Infiltração**",
+       "Autorização judicial; 6 meses renováveis; virtual até 720 dias"
+      ],
+      [
+       "**Outros**",
+       "Dados cadastrais sem ordem judicial; instrução com preso: 120 dias"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Orcrim: **4 pessoas**.",
+      "Associação e facção: **3**.",
+      "Pena: **3 a 8**.",
+      "Interdição: **8 anos**.",
+      "Colaboração: até **2/3**.",
+      "Ação controlada: **comunica**.",
+      "Infiltração: **autoriza**.",
+      "Obstrução: **4 a 12**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ORGANIZAÇÃO CRIMINOSA",
+  "rootSub": "Lei 12.850/2013",
+  "left": [
+   {
+    "label": "Conceito",
+    "items": [
+     "4 ou mais",
+     "Divisão de tarefas",
+     "Pena máx. > 4"
+    ]
+   },
+   {
+    "label": "Crime",
+    "items": [
+     "3 a 8 anos",
+     "Concurso material",
+     "Obstruir: idem"
+    ]
+   },
+   {
+    "label": "Aumentos",
+    "items": [
+     "Arma: metade",
+     "Comando",
+     "1/6 a 2/3"
+    ]
+   },
+   {
+    "label": "Leis novas",
+    "items": [
+     "Obstrução 4 a 12",
+     "Conspiração",
+     "Facção: 3"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Colaboração",
+    "items": [
+     "Perdão",
+     "Até 2/3",
+     "Delegado pode"
+    ]
+   },
+   {
+    "label": "Limites",
+    "items": [
+     "Juiz não negocia",
+     "Não condena só",
+     "Sem silêncio"
+    ]
+   },
+   {
+    "label": "Ação controlada",
+    "items": [
+     "Retardar",
+     "Comunicar juiz",
+     "Sigilo"
+    ]
+   },
+   {
+    "label": "Infiltração",
+    "items": [
+     "Autorização",
+     "6 meses",
+     "Virtual: 720 dias"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A associação criminosa do CP exige 3 ou mais pessoas.",
+    "comment": "**Certo.** Art. 288.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A organização criminosa exige prática de infrações com pena máxima igual ou inferior a 4 anos.",
+    "comment": "**Errado.** Superior a 4.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O emprego de arma de fogo aumenta a pena até a metade.",
+    "comment": "**Certo.** § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A colaboração premiada pode resultar em redução de até 1/3 da pena, no máximo.",
+    "comment": "**Errado.** Até 2/3.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A ação controlada exige prévia comunicação ao juiz.",
+    "comment": "**Certo.** Art. 8º, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "A associação criminosa do art. 288 do CP exige",
+    "options": [
+     "3 ou mais pessoas.",
+     "4 ou mais pessoas.",
+     "2 pessoas.",
+     "5 pessoas.",
+     "estrutura hierárquica."
+    ],
+    "comment": "**Gabarito: A.** Diferente da orcrim (4).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "Na colaboração premiada, o juiz pode conceder perdão judicial, reduzir a pena em até",
+    "options": [
+     "1/3.",
+     "1/2.",
+     "3/4.",
+     "2/3, ou substituí-la por restritiva de direitos.",
+     "1/6."
+    ],
+    "comment": "**Gabarito: D.** Art. 4º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "Nenhuma sentença condenatória será proferida com fundamento",
+    "options": [
+     "em perícia.",
+     "em testemunhas.",
+     "apenas nas declarações do colaborador.",
+     "em documentos.",
+     "em interceptação."
+    ],
+    "comment": "**Gabarito: C.** Art. 4º, § 16.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "A infiltração virtual de agentes não pode exceder",
+    "options": [
+     "30 dias.",
+     "90 dias.",
+     "6 meses.",
+     "1 ano.",
+     "720 dias."
+    ],
+    "comment": "**Gabarito: E.** Art. 10-A.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "A pena do crime de organização criminosa aumenta até a metade se houver",
+    "options": [
+     "participação de idoso.",
+     "emprego de arma de fogo.",
+     "prática noturna.",
+     "uso de celular.",
+     "reincidência."
+    ],
+    "comment": "**Gabarito: B.** Art. 2º, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 12.850/2013; Leis 15.245/2025 e 15.358/2026; STF, ADI 5508.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

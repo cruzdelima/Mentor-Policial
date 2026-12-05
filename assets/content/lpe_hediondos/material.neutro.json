@@ -1,0 +1,251 @@
+{
+ "id": "lpe-hediondos-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-03"
+ ],
+ "kind": "resumo",
+ "title": "Crimes hediondos (Lei 8.072/1990)",
+ "subtitle": "Legislação Penal Especial · Hediondos",
+ "minutes": 20,
+ "pdf": "lpe_hediondos.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Está no rol?** e **quais as consequências**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Sistema**",
+       "Legal, rol taxativo; consumados ou tentados; equiparados: TTT"
+      ],
+      [
+       "**Vida**",
+       "Homicídio qualificado ou por grupo de extermínio; feminicídio; vicaricídio; lesão gravíssima ou seguida de morte contra agentes"
+      ],
+      [
+       "**Patrimônio**",
+       "Roubo com restrição de liberdade, arma de fogo, lesão grave ou morte; extorsão qualificada; extorsão mediante sequestro; furto com explosivo"
+      ],
+      [
+       "**Sexuais e outros**",
+       "Estupro; estupro de vulnerável; 218-B; epidemia com morte; art. 273; crimes contra crianças (Lei 14.811)"
+      ],
+      [
+       "**Parágrafo único**",
+       "Genocídio; arma de uso proibido; comércio e tráfico de armas; orcrim para hediondo; CPM; ECA; domínio social estruturado"
+      ],
+      [
+       "**Não são**",
+       "Tráfico privilegiado (SV 63); associação para o tráfico; roubo simples; homicídio simples comum"
+      ],
+      [
+       "**Vedações**",
+       "Anistia, graça, indulto, fiança; liberdade provisória sem fiança cabe"
+      ],
+      [
+       "**Regime**",
+       "Fechado obrigatório: inconstitucional (HC 111.840)"
+      ],
+      [
+       "**Temporária**",
+       "30 + 30 dias"
+      ],
+      [
+       "**Progressão (2026)**",
+       "70% primário; 75% com morte, comando, milícia, feminicídio; 80% reincidente; 85% reincidente com morte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Rol **taxativo**.",
+      "Tentado também é **hediondo**.",
+      "Roubo com **arma de fogo**: hediondo.",
+      "Furto com **explosivo**: hediondo.",
+      "Associação para o tráfico: **não**.",
+      "Temporária: **30 + 30**.",
+      "Primário: **70%**.",
+      "Regime fechado obrigatório: **inconstitucional**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "HEDIONDOS",
+  "rootSub": "Lei 8.072/1990",
+  "left": [
+   {
+    "label": "Sistema",
+    "items": [
+     "Legal",
+     "Rol taxativo",
+     "TTT equiparados"
+    ]
+   },
+   {
+    "label": "Vida",
+    "items": [
+     "Homicídio qualificado",
+     "Feminicídio",
+     "Vicaricídio"
+    ]
+   },
+   {
+    "label": "Patrimônio",
+    "items": [
+     "Roubo com arma",
+     "Latrocínio",
+     "Furto com explosivo"
+    ]
+   },
+   {
+    "label": "Parágrafo único",
+    "items": [
+     "Arma proibida",
+     "Orcrim hedionda",
+     "Antifacção"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Não são",
+    "items": [
+     "Tráfico privilegiado",
+     "Associação tráfico",
+     "Roubo simples"
+    ]
+   },
+   {
+    "label": "Vedações",
+    "items": [
+     "Anistia e graça",
+     "Indulto",
+     "Fiança"
+    ]
+   },
+   {
+    "label": "Prisão",
+    "items": [
+     "Temporária 30 + 30",
+     "Regime pelo CP",
+     "Apelar: fundamentar"
+    ]
+   },
+   {
+    "label": "Progressão",
+    "items": [
+     "70% primário",
+     "75% com morte",
+     "80% e 85%"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O latrocínio tentado é crime hediondo.",
+    "comment": "**Certo.** Consumado ou tentado."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O roubo majorado pelo concurso de pessoas é crime hediondo.",
+    "comment": "**Errado.** Não está no rol."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A extorsão mediante sequestro é hedionda em sua forma simples.",
+    "comment": "**Certo.** Inciso IV."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O tráfico privilegiado é hediondo.",
+    "comment": "**Errado.** SV 63."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O comércio ilegal de arma de fogo é crime hediondo.",
+    "comment": "**Certo.** Parágrafo único, III."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Os crimes hediondos admitem indulto.",
+    "comment": "**Errado.** Vedado."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A temporária, nos crimes hediondos, é de 30 dias, prorrogáveis por igual período.",
+    "comment": "**Certo.** Art. 2º, § 4º."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O regime inicial fechado é obrigatório para os crimes hediondos, segundo o STF.",
+    "comment": "**Errado.** Inconstitucional."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O feminicídio praticado por primário exige 75% da pena para a progressão, vedado o livramento, após a Lei 15.358/2026.",
+    "comment": "**Certo.** Art. 112, VI."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O estupro de vulnerável não integra o rol dos crimes hediondos.",
+    "comment": "**Errado.** Inciso VI."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Lei 8.072/1990; LEP, art. 112; STF.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "id": "lpe-interceptacao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-08"
+ ],
+ "kind": "resumo",
+ "title": "Interceptação telefônica e captação ambiental (Lei 9.296/1996)",
+ "subtitle": "Legislação Penal Especial · Interceptação",
+ "minutes": 20,
+ "pdf": "lpe_interceptacao.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Requisitos**, **legitimados**, **prazo** e **conceitos**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Na legislação especial, o AOCP cobra a **letra da lei**: **penas**, **verbos** dos tipos, **vedações** (fiança, graça, anistia, indulto) e as **causas de aumento**. Várias leis mudaram em 2024, 2025 e 2026: confira sempre a redação atual."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Conceitos**",
+       "Interceptação: terceiro, ninguém sabe; escuta: um sabe (exige ordem); gravação: interlocutor (lícita)"
+      ],
+      [
+       "**Ordem**",
+       "Juiz competente da ação principal; segredo de justiça; CPI não pode"
+      ],
+      [
+       "**Vedações**",
+       "Sem indícios; outro meio de prova; crime punido só com detenção"
+      ],
+      [
+       "**Quem pede**",
+       "Delegado: investigação; MP: investigação e instrução"
+      ],
+      [
+       "**Decisão**",
+       "24 h; fundamentada; pedido verbal excepcional"
+      ],
+      [
+       "**Prazo**",
+       "15 dias, renovável; sucessivas renovações motivadas (Tema 661)"
+      ],
+      [
+       "**Execução**",
+       "Polícia conduz, ciência ao MP; autos apartados; transcrição parcial basta"
+      ],
+      [
+       "**Serendipidade**",
+       "Válida se conexo; senão, notícia-crime; PAD: Súm. 591"
+      ],
+      [
+       "**Captação ambiental**",
+       "Delegado ou MP; outro meio inviável; pena máx. > 4 anos; 15 dias"
+      ],
+      [
+       "**Crimes**",
+       "Art. 10 e 10-A: reclusão 2 a 4; interlocutor não comete crime; sigilo violado: pena em dobro"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Só com **reclusão**.",
+      "Último **recurso**.",
+      "Delegado: **só no IP**.",
+      "Juiz decide em **24 h**.",
+      "Prazo: **15 + 15**, sucessivos.",
+      "CPI **não intercepta**.",
+      "Gravação por interlocutor: **lícita**.",
+      "Ambiental: pena **> 4 anos**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INTERCEPTAÇÃO",
+  "rootSub": "Lei 9.296/1996",
+  "left": [
+   {
+    "label": "Conceitos",
+    "items": [
+     "Interceptação",
+     "Escuta",
+     "Gravação"
+    ]
+   },
+   {
+    "label": "Requisitos",
+    "items": [
+     "Ordem judicial",
+     "Indícios",
+     "Reclusão"
+    ]
+   },
+   {
+    "label": "Quem pede",
+    "items": [
+     "Delegado: IP",
+     "MP: IP e processo",
+     "Juiz: 24 h"
+    ]
+   },
+   {
+    "label": "Prazo",
+    "items": [
+     "15 dias",
+     "Renovável",
+     "Tema 661"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Execução",
+    "items": [
+     "Polícia conduz",
+     "Ciência ao MP",
+     "Autos apartados"
+    ]
+   },
+   {
+    "label": "Prova",
+    "items": [
+     "Serendipidade",
+     "Súmula 591",
+     "Sem ordem: ilícita"
+    ]
+   },
+   {
+    "label": "Ambiental",
+    "items": [
+     "Art. 8º-A",
+     "Pena > 4 anos",
+     "Defesa"
+    ]
+   },
+   {
+    "label": "Crimes",
+    "items": [
+     "Art. 10",
+     "Art. 10-A",
+     "2 a 4 anos"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A interceptação não cabe para crimes punidos apenas com detenção.",
+    "comment": "**Certo.** Art. 2º, III.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O delegado pode requerer a interceptação no curso do processo penal.",
+    "comment": "**Errado.** Só na investigação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O prazo da interceptação é de 15 dias, renovável.",
+    "comment": "**Certo.** Art. 5º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A CPI pode autorizar interceptação telefônica.",
+    "comment": "**Errado.** Reserva de jurisdição.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A gravação de conversa por um dos interlocutores dispensa ordem judicial.",
+    "comment": "**Certo.** Tema 237.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "A interceptação feita por terceiro, com o conhecimento de um dos interlocutores, denomina-se",
+    "options": [
+     "gravação clandestina.",
+     "captação ambiental.",
+     "escuta telefônica.",
+     "quebra de sigilo.",
+     "espelhamento."
+    ],
+    "comment": "**Gabarito: C.** Exige ordem judicial.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "A Lei 9.296/1996 aplica-se também à interceptação do fluxo de comunicações",
+    "options": [
+     "em sistemas de informática e telemática.",
+     "por cartas.",
+     "por telegramas.",
+     "presenciais.",
+     "apenas em telefones fixos."
+    ],
+    "comment": "**Gabarito: A.** Art. 1º, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "A gravação que não interessar à prova será",
+    "options": [
+     "divulgada.",
+     "arquivada para sempre.",
+     "enviada à vítima.",
+     "entregue à imprensa.",
+     "inutilizada por decisão judicial."
+    ],
+    "comment": "**Gabarito: E.** Art. 9º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Segundo a Súmula 591 do STJ, a interceptação autorizada no processo criminal",
+    "options": [
+     "não pode ser usada fora dele.",
+     "pode ser usada como prova emprestada em processo administrativo disciplinar.",
+     "depende de nova autorização do STF.",
+     "só serve à defesa.",
+     "é nula no PAD."
+    ],
+    "comment": "**Gabarito: B.** Prova emprestada.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Não será admitida a interceptação se",
+    "options": [
+     "o crime for punido com reclusão.",
+     "houver indícios de autoria.",
+     "o investigado for servidor.",
+     "a prova puder ser feita por outros meios disponíveis.",
+     "o pedido for escrito."
+    ],
+    "comment": "**Gabarito: D.** Art. 2º, II.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 9.296/1996; STF; STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

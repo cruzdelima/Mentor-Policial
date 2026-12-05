@@ -1,7 +1,7 @@
 name: mentor_policial
 description: "Taticum — ciclo básico de estudos para carreiras policiais (Windows e macOS)."
 publish_to: 'none'
-version: 0.13.17+37
+version: 0.13.18+38
 
 environment:
   sdk: ^3.9.0
@@ -223,6 +223,26 @@ flutter:
     - assets/content/lingua_espanhola_aprofundado/
     - assets/content/lingua_inglesa/
     - assets/content/lingua_inglesa_aprofundado/
+    - assets/content/lpe_abuso_autoridade/
+    - assets/content/lpe_abuso_autoridade_aprofundado/
+    - assets/content/lpe_crimes_ambientais/
+    - assets/content/lpe_crimes_ambientais_aprofundado/
+    - assets/content/lpe_drogas/
+    - assets/content/lpe_drogas_aprofundado/
+    - assets/content/lpe_estatuto_desarmamento/
+    - assets/content/lpe_estatuto_desarmamento_aprofundado/
+    - assets/content/lpe_hediondos/
+    - assets/content/lpe_hediondos_aprofundado/
+    - assets/content/lpe_interceptacao/
+    - assets/content/lpe_interceptacao_aprofundado/
+    - assets/content/lpe_juizados_criminais/
+    - assets/content/lpe_juizados_criminais_aprofundado/
+    - assets/content/lpe_maria_da_penha/
+    - assets/content/lpe_maria_da_penha_aprofundado/
+    - assets/content/lpe_organizacoes_criminosas/
+    - assets/content/lpe_organizacoes_criminosas_aprofundado/
+    - assets/content/lpe_tortura/
+    - assets/content/lpe_tortura_aprofundado/
     - assets/content/penal_militar_acao_extincao/
     - assets/content/penal_militar_acao_extincao_aprofundado/
     - assets/content/penal_militar_administracao/

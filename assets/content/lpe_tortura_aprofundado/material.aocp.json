@@ -1,0 +1,397 @@
+{
+ "id": "lpe-tortura-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-04"
+ ],
+ "kind": "aprofundado",
+ "title": "Tortura (Lei 9.455/1997)",
+ "subtitle": "Legislação Penal Especial · Tortura",
+ "minutes": 90,
+ "pdf": "lpe_tortura_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A lei é curta e muito cobrada de policiais. Itens frequentes: a tortura **pode** ser praticada por **particular** (crime comum), salvo a tortura-castigo e a contra preso; a **discriminação** que a lei menciona é só **racial ou religiosa**; a **perda do cargo** é **automática**; e a **omissão** tem pena **menor** (detenção). Novidade de 2026: a tortura no contexto de **violência doméstica** contra a mulher."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Na legislação especial, o AOCP cobra a **letra da lei**: **penas**, **verbos** dos tipos, **vedações** (fiança, graça, anistia, indulto) e as **causas de aumento**. Várias leis mudaram em 2024, 2025 e 2026: confira sempre a redação atual."
+    },
+    {
+     "t": "h2",
+     "text": "1. Fundamentos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "CF, art. 5º, III: ninguém será submetido a **tortura** nem a tratamento desumano ou degradante. Inciso XLIII: a tortura é **inafiançável** e insuscetível de **graça ou anistia**, e é **equiparada a hediondo**.",
+      "Diferentemente da Convenção da ONU (que exige agente público), a lei brasileira trata a tortura, em regra, como **crime comum**: qualquer pessoa pode praticá-la.",
+      "**Bem jurídico**: a **dignidade da pessoa humana** e a integridade física e mental."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Modalidades do art. 1º (reclusão de 2 a 8 anos)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Modalidade",
+      "Conduta",
+      "Sujeito ativo"
+     ],
+     "widths": [
+      0.22,
+      0.56,
+      0.22
+     ],
+     "rows": [
+      [
+       "**Tortura-prova** (I, a)",
+       "Constranger alguém com **violência ou grave ameaça**, causando **sofrimento físico ou mental**, para obter **informação, declaração ou confissão** da vítima ou de terceira pessoa",
+       "Comum"
+      ],
+      [
+       "**Tortura-crime** (I, b)",
+       "O mesmo constrangimento para provocar **ação ou omissão de natureza criminosa** (a vítima é forçada a cometer crime; contravenção não basta)",
+       "Comum"
+      ],
+      [
+       "**Tortura-discriminação** (I, c)",
+       "O mesmo constrangimento em razão de **discriminação racial ou religiosa** (a lei não menciona orientação sexual, gênero ou outras)",
+       "Comum"
+      ],
+      [
+       "**Tortura-castigo** (II)",
+       "Submeter alguém, **sob sua guarda, poder ou autoridade**, com violência ou grave ameaça, a **intenso** sofrimento físico ou mental, como forma de aplicar **castigo pessoal** ou **medida de caráter preventivo**",
+       "**Próprio**: quem tem guarda, poder ou autoridade sobre a vítima (pais, tutores, carcereiros)"
+      ],
+      [
+       "**Tortura do preso** (§ 1º)",
+       "Submeter **pessoa presa** ou sujeita a **medida de segurança** a sofrimento físico ou mental, por intermédio da prática de ato **não previsto em lei** ou não resultante de medida legal",
+       "Em regra, agente público, mas a doutrina admite particular"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Nas modalidades do inciso I, o crime é **formal**: consuma-se com o **sofrimento** causado, ainda que o torturador **não obtenha** a confissão ou a conduta pretendida.",
+      "Na tortura-castigo, exige-se sofrimento **intenso**; castigos moderados podem configurar **maus-tratos** (CP, art. 136).",
+      "O § 1º **não** exige violência ou grave ameaça nem finalidade específica: basta impor sofrimento ao preso por ato ilegal (por exemplo, deixá-lo sem alimentação ou em cela insalubre como forma de punição)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Tortura no contexto de violência doméstica (Lei 15.410/2026)"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Nova modalidade (Lei Bárbara Penna)",
+     "text": "A Lei 15.410/2026 incluiu na Lei de Tortura a conduta de **submeter mulher, de forma reiterada**, a **intenso sofrimento físico ou mental**, no contexto de **violência doméstica e familiar**. A pena é a do art. 1º (**reclusão de 2 a 8 anos**), com regime inicial fechado. Distingue-se da lesão corporal e da **violência psicológica** (CP, art. 147-B) pela **reiteração** e pela **intensidade** do sofrimento."
+    },
+    {
+     "t": "h2",
+     "text": "4. Omissão, qualificadoras e aumentos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Dispositivo",
+      "Regra"
+     ],
+     "widths": [
+      0.22,
+      0.78
+     ],
+     "rows": [
+      [
+       "**§ 2º Omissão**",
+       "Quem se **omite** em face dessas condutas, quando tinha o **dever de evitá-las ou apurá-las**: **detenção de 1 a 4 anos**. Pena **bem menor** que a do torturador; por isso, a doutrina entende que essa modalidade **não** é equiparada a hedionda e não tem regime fechado inicial obrigatório"
+      ],
+      [
+       "**§ 3º Qualificadoras**",
+       "Se resulta **lesão corporal grave ou gravíssima**: reclusão de **4 a 10 anos**; se resulta **morte**: reclusão de **8 a 16 anos** (preterdoloso; se a morte for querida, há homicídio qualificado pela tortura, CP, art. 121, § 2º, III)"
+      ],
+      [
+       "**§ 4º Aumento de 1/6 a 1/3**",
+       "Se o crime é cometido por **agente público**; contra **criança, gestante, pessoa com deficiência, adolescente ou maior de 60 anos**; ou mediante **sequestro**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Efeitos e regras"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Perda do cargo** (§ 5º): a condenação acarreta a **perda do cargo, função ou emprego público** e a **interdição** para seu exercício pelo **dobro do prazo** da pena aplicada. É efeito **automático** (não precisa ser motivado na sentença), segundo o STJ.",
+      "**Vedações** (§ 6º): o crime é **inafiançável** e insuscetível de **graça ou anistia** (o indulto também é vedado pela CF e pela Lei 8.072/1990).",
+      "**Regime** (§ 7º): o condenado iniciará o cumprimento em regime **fechado**, salvo na omissão (§ 2º). Há forte entendimento, à luz do HC 111.840 do STF, de que o regime deve ser fixado pelas regras do CP.",
+      "**Extraterritorialidade** (art. 2º): a lei aplica-se ainda que o crime não tenha sido cometido no Brasil, sendo a **vítima brasileira** ou encontrando-se o agente em local sob **jurisdição brasileira**.",
+      "**Competência**: em regra, Justiça **Estadual**; será **Federal** se praticada por servidor federal no exercício da função ou nas hipóteses do art. 109 da CF. Praticada por **militar em serviço**, a tortura é **crime militar por extensão** (CPM, art. 9º, II, com a Lei 13.491/2017), julgado pela Justiça Militar.",
+      "**Prescrição**: a tortura **não** é imprescritível no Brasil (imprescritíveis são o racismo e a ação de grupos armados contra a ordem constitucional)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Associe cada lei ao seu **número** e aos **pontos-chave**: Drogas (11.343/2006), Desarmamento (10.826/2003), Hediondos (8.072/1990), Tortura (9.455/1997), Abuso de Autoridade (13.869/2019), Organização Criminosa (12.850/2013), Maria da Penha (11.340/2006).",
+      "As alternativas erradas trocam **um número** (penas, quantidade de integrantes, prazos) ou **uma vedação** (hediondo admite fiança? não).",
+      "Atenção às mudanças recentes: Lei Antifacção (15.358/2026), pacote antifeminicídio (14.994/2024) e as novas medidas protetivas.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Crime comum, salvo tortura-castigo (próprio).",
+      "Discriminação: só racial ou religiosa.",
+      "Formal: consuma-se com o sofrimento, ainda que sem a confissão.",
+      "Omissão: detenção de 1 a 4; qualificadoras 4-10 e 8-16; aumento de 1/6 a 1/3.",
+      "Perda do cargo automática, pelo dobro da pena; não é imprescritível."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O crime de tortura, na modalidade tortura-prova, pode ser praticado por particular.",
+    "comment": "**Certo.** Crime comum.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A tortura-discriminação abrange o constrangimento motivado por orientação sexual.",
+    "comment": "**Errado.** A lei menciona só discriminação racial ou religiosa.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A tortura-prova consuma-se com o sofrimento imposto à vítima, ainda que o agente não obtenha a confissão pretendida.",
+    "comment": "**Certo.** Crime formal.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A tortura-castigo pode ser praticada por qualquer pessoa, independentemente de vínculo com a vítima.",
+    "comment": "**Errado.** Exige guarda, poder ou autoridade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Constranger alguém, mediante violência, a praticar crime, causando-lhe sofrimento físico, configura tortura.",
+    "comment": "**Certo.** Tortura-crime.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Constranger alguém a praticar contravenção penal, com sofrimento físico, configura a tortura-crime.",
+    "comment": "**Errado.** Exige ação de natureza criminosa.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Submeter pessoa presa a sofrimento físico ou mental, por ato não previsto em lei, configura tortura.",
+    "comment": "**Certo.** § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Quem se omite diante da tortura, tendo o dever de evitá-la, responde com as mesmas penas do torturador.",
+    "comment": "**Errado.** Detenção de 1 a 4 anos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Se da tortura resulta morte, a pena é de reclusão de 8 a 16 anos.",
+    "comment": "**Certo.** § 3º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A pena da tortura não sofre aumento quando praticada por agente público.",
+    "comment": "**Errado.** Aumenta de 1/6 a 1/3.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "D",
+    "text": "Constranger alguém, com violência ou grave ameaça, causando sofrimento físico ou mental, com o fim de obter confissão, configura",
+    "options": [
+     "constrangimento ilegal.",
+     "lesão corporal.",
+     "abuso de autoridade.",
+     "tortura-prova.",
+     "maus-tratos."
+    ],
+    "comment": "**Gabarito: D.** Art. 1º, I, a.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "A tortura-discriminação, prevista na Lei 9.455/1997, abrange a motivação",
+    "options": [
+     "racial ou religiosa.",
+     "de gênero.",
+     "política.",
+     "por orientação sexual.",
+     "econômica."
+    ],
+    "comment": "**Gabarito: A.** Art. 1º, I, c.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "C",
+    "text": "A tortura-castigo (art. 1º, II) caracteriza-se por",
+    "options": [
+     "ser praticada por qualquer pessoa.",
+     "dispensar sofrimento intenso.",
+     "exigir que a vítima esteja sob guarda, poder ou autoridade do agente.",
+     "exigir finalidade de obter confissão.",
+     "ser crime culposo."
+    ],
+    "comment": "**Gabarito: C.** Crime próprio.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "Quem se omite em face da tortura, quando tinha o dever de evitá-la ou apurá-la, responde com pena de",
+    "options": [
+     "reclusão de 2 a 8 anos.",
+     "reclusão de 4 a 10 anos.",
+     "multa.",
+     "reclusão de 8 a 16 anos.",
+     "detenção de 1 a 4 anos."
+    ],
+    "comment": "**Gabarito: E.** § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "B",
+    "text": "Se da tortura resulta morte, a pena é de reclusão de",
+    "options": [
+     "4 a 10 anos.",
+     "8 a 16 anos.",
+     "12 a 30 anos.",
+     "6 a 20 anos.",
+     "20 a 40 anos."
+    ],
+    "comment": "**Gabarito: B.** § 3º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "D",
+    "text": "A pena da tortura aumenta de 1/6 a 1/3 se o crime é cometido",
+    "options": [
+     "à noite.",
+     "por motivo fútil.",
+     "em concurso de pessoas.",
+     "por agente público.",
+     "com arma branca."
+    ],
+    "comment": "**Gabarito: D.** § 4º, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "A condenação por tortura acarreta a perda do cargo e a interdição para seu exercício pelo",
+    "options": [
+     "dobro do prazo da pena aplicada.",
+     "prazo de 5 anos.",
+     "prazo de 8 anos.",
+     "triplo da pena.",
+     "prazo da pena."
+    ],
+    "comment": "**Gabarito: A.** § 5º; efeito automático.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "C",
+    "text": "Sobre a tortura, é correto afirmar que",
+    "options": [
+     "é imprescritível.",
+     "admite fiança.",
+     "é inafiançável e insuscetível de graça ou anistia.",
+     "admite indulto.",
+     "é sempre crime próprio."
+    ],
+    "comment": "**Gabarito: C.** § 6º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "E",
+    "text": "A Lei 9.455/1997 aplica-se ao crime cometido fora do Brasil quando",
+    "options": [
+     "o agente for estrangeiro.",
+     "houver tratado específico.",
+     "o crime for no mar.",
+     "a vítima for estrangeira.",
+     "a vítima for brasileira ou o agente estiver em local sob jurisdição brasileira."
+    ],
+    "comment": "**Gabarito: E.** Art. 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "B",
+    "text": "A Lei 15.410/2026 incluiu como tortura a conduta de submeter mulher a intenso sofrimento físico ou mental",
+    "options": [
+     "uma única vez, em público.",
+     "de forma reiterada, no contexto de violência doméstica e familiar.",
+     "apenas por meio digital.",
+     "apenas no ambiente de trabalho.",
+     "somente se houver lesão grave."
+    ],
+    "comment": "**Gabarito: B.** Lei Bárbara Penna.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CF, art. 5º, III, XLII a XLIV; Lei 9.455/1997 (com a Lei 15.410/2026); Lei 8.072/1990, art. 2º; Decreto 40/1991; STF, HC 111.840; jurisprudência do STJ (perda do cargo automática).",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

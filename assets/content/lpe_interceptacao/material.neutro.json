@@ -1,0 +1,251 @@
+{
+ "id": "lpe-interceptacao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "LPE-08"
+ ],
+ "kind": "resumo",
+ "title": "Interceptação telefônica e captação ambiental (Lei 9.296/1996)",
+ "subtitle": "Legislação Penal Especial · Interceptação",
+ "minutes": 20,
+ "pdf": "lpe_interceptacao.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Requisitos**, **legitimados**, **prazo** e **conceitos**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Conceitos**",
+       "Interceptação: terceiro, ninguém sabe; escuta: um sabe (exige ordem); gravação: interlocutor (lícita)"
+      ],
+      [
+       "**Ordem**",
+       "Juiz competente da ação principal; segredo de justiça; CPI não pode"
+      ],
+      [
+       "**Vedações**",
+       "Sem indícios; outro meio de prova; crime punido só com detenção"
+      ],
+      [
+       "**Quem pede**",
+       "Delegado: investigação; MP: investigação e instrução"
+      ],
+      [
+       "**Decisão**",
+       "24 h; fundamentada; pedido verbal excepcional"
+      ],
+      [
+       "**Prazo**",
+       "15 dias, renovável; sucessivas renovações motivadas (Tema 661)"
+      ],
+      [
+       "**Execução**",
+       "Polícia conduz, ciência ao MP; autos apartados; transcrição parcial basta"
+      ],
+      [
+       "**Serendipidade**",
+       "Válida se conexo; senão, notícia-crime; PAD: Súm. 591"
+      ],
+      [
+       "**Captação ambiental**",
+       "Delegado ou MP; outro meio inviável; pena máx. > 4 anos; 15 dias"
+      ],
+      [
+       "**Crimes**",
+       "Art. 10 e 10-A: reclusão 2 a 4; interlocutor não comete crime; sigilo violado: pena em dobro"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Só com **reclusão**.",
+      "Último **recurso**.",
+      "Delegado: **só no IP**.",
+      "Juiz decide em **24 h**.",
+      "Prazo: **15 + 15**, sucessivos.",
+      "CPI **não intercepta**.",
+      "Gravação por interlocutor: **lícita**.",
+      "Ambiental: pena **> 4 anos**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INTERCEPTAÇÃO",
+  "rootSub": "Lei 9.296/1996",
+  "left": [
+   {
+    "label": "Conceitos",
+    "items": [
+     "Interceptação",
+     "Escuta",
+     "Gravação"
+    ]
+   },
+   {
+    "label": "Requisitos",
+    "items": [
+     "Ordem judicial",
+     "Indícios",
+     "Reclusão"
+    ]
+   },
+   {
+    "label": "Quem pede",
+    "items": [
+     "Delegado: IP",
+     "MP: IP e processo",
+     "Juiz: 24 h"
+    ]
+   },
+   {
+    "label": "Prazo",
+    "items": [
+     "15 dias",
+     "Renovável",
+     "Tema 661"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Execução",
+    "items": [
+     "Polícia conduz",
+     "Ciência ao MP",
+     "Autos apartados"
+    ]
+   },
+   {
+    "label": "Prova",
+    "items": [
+     "Serendipidade",
+     "Súmula 591",
+     "Sem ordem: ilícita"
+    ]
+   },
+   {
+    "label": "Ambiental",
+    "items": [
+     "Art. 8º-A",
+     "Pena > 4 anos",
+     "Defesa"
+    ]
+   },
+   {
+    "label": "Crimes",
+    "items": [
+     "Art. 10",
+     "Art. 10-A",
+     "2 a 4 anos"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A interceptação não cabe para crimes punidos apenas com detenção.",
+    "comment": "**Certo.** Art. 2º, III."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O delegado pode requerer a interceptação no curso do processo penal.",
+    "comment": "**Errado.** Só na investigação."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O prazo da interceptação é de 15 dias, renovável.",
+    "comment": "**Certo.** Art. 5º."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A CPI pode autorizar interceptação telefônica.",
+    "comment": "**Errado.** Reserva de jurisdição."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A gravação de conversa por um dos interlocutores dispensa ordem judicial.",
+    "comment": "**Certo.** Tema 237."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A captação ambiental cabe para qualquer infração penal.",
+    "comment": "**Errado.** Pena máxima superior a 4 anos."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A polícia conduz a interceptação, dando ciência ao MP.",
+    "comment": "**Certo.** Art. 6º."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A interceptação deferida por decisão sem fundamentação é válida.",
+    "comment": "**Errado.** Nulidade."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A interceptação pode ser usada como prova emprestada em processo disciplinar.",
+    "comment": "**Certo.** Súmula 591 do STJ."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O juiz tem 48 horas para decidir sobre o pedido de interceptação.",
+    "comment": "**Errado.** 24 horas."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Lei 9.296/1996; STF; STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}
