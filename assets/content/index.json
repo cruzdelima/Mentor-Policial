@@ -1,5 +1,5 @@
 {
- "version": "2026.12.10",
+ "version": "2026.12.11",
  "materials": [
   {
    "id": "lp-ortografia-02",
@@ -2860,6 +2860,114 @@
    ]
   },
   {
+   "id": "da-8112-02",
+   "folder": "administrativo_lei_8112_aprofundado",
+   "title": "Lei 8.112/1990: regime jurídico dos servidores federais",
+   "subtitle": "Direito Administrativo · Servidores públicos",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-05"
+   ],
+   "kind": "aprofundado",
+   "minutes": 170,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "da-8112-01",
+   "folder": "administrativo_lei_8112",
+   "title": "Lei 8.112/1990: regime jurídico dos servidores federais",
+   "subtitle": "Direito Administrativo · Servidores públicos",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-05"
+   ],
+   "kind": "resumo",
+   "minutes": 30,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "da-9784-02",
+   "folder": "administrativo_lei_9784_aprofundado",
+   "title": "Processo administrativo federal (Lei 9.784/1999)",
+   "subtitle": "Direito Administrativo · Processo administrativo",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-12"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "da-9784-01",
+   "folder": "administrativo_lei_9784",
+   "title": "Processo administrativo federal (Lei 9.784/1999)",
+   "subtitle": "Direito Administrativo · Processo administrativo",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-12"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "da-bens-02",
+   "folder": "administrativo_bens_publicos_aprofundado",
+   "title": "Bens públicos",
+   "subtitle": "Direito Administrativo · Bens públicos",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-14"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "da-bens-01",
+   "folder": "administrativo_bens_publicos",
+   "title": "Bens públicos",
+   "subtitle": "Direito Administrativo · Bens públicos",
+   "subjectId": "DA",
+   "topicIds": [
+    "DA-14"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
    "id": "inst-organizacao-cbmpe-02",
    "folder": "institucional_organizacao_cbmpe_aprofundado",
    "title": "Organização Básica do CBMPE (Lei 15.187/2013)",
@@ -3391,6 +3499,78 @@
    "variants": [
     "neutro",
     "aocp"
+   ]
+  },
+  {
+   "id": "dh-teoria-02",
+   "folder": "direitos_humanos_teoria_geral_aprofundado",
+   "title": "Teoria geral dos direitos humanos",
+   "subtitle": "Direitos Humanos · Teoria geral",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-01"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "dh-teoria-01",
+   "folder": "direitos_humanos_teoria_geral",
+   "title": "Teoria geral dos direitos humanos",
+   "subtitle": "Direitos Humanos · Teoria geral",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-01"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "dh-sistemas-02",
+   "folder": "direitos_humanos_sistemas_aprofundado",
+   "title": "Sistemas global e interamericano de proteção",
+   "subtitle": "Direitos Humanos · Sistemas de proteção",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-05"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
+   ]
+  },
+  {
+   "id": "dh-sistemas-01",
+   "folder": "direitos_humanos_sistemas",
+   "title": "Sistemas global e interamericano de proteção",
+   "subtitle": "Direitos Humanos · Sistemas de proteção",
+   "subjectId": "DH",
+   "topicIds": [
+    "DH-05"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro"
    ]
   },
   {

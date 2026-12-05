@@ -1,7 +1,7 @@
 name: mentor_policial
 description: "Taticum — ciclo básico de estudos para carreiras policiais (Windows e macOS)."
 publish_to: 'none'
-version: 0.13.18+38
+version: 0.13.19+39
 
 environment:
   sdk: ^3.9.0
@@ -25,6 +25,8 @@ flutter:
     - assets/content/administrativo_agentes_aprofundado/
     - assets/content/administrativo_atos/
     - assets/content/administrativo_atos_aprofundado/
+    - assets/content/administrativo_bens_publicos/
+    - assets/content/administrativo_bens_publicos_aprofundado/
     - assets/content/administrativo_controle/
     - assets/content/administrativo_controle_aprofundado/
     - assets/content/administrativo_estado/
@@ -35,6 +37,10 @@ flutter:
     - assets/content/administrativo_intervencao_aprofundado/
     - assets/content/administrativo_lai_lgpd/
     - assets/content/administrativo_lai_lgpd_aprofundado/
+    - assets/content/administrativo_lei_8112/
+    - assets/content/administrativo_lei_8112_aprofundado/
+    - assets/content/administrativo_lei_9784/
+    - assets/content/administrativo_lei_9784_aprofundado/
     - assets/content/administrativo_licitacoes/
     - assets/content/administrativo_licitacoes_aprofundado/
     - assets/content/administrativo_militares_pe/
@@ -141,6 +147,10 @@ flutter:
     - assets/content/direitos_humanos_pidcp_aprofundado/
     - assets/content/direitos_humanos_sanjose/
     - assets/content/direitos_humanos_sanjose_aprofundado/
+    - assets/content/direitos_humanos_sistemas/
+    - assets/content/direitos_humanos_sistemas_aprofundado/
+    - assets/content/direitos_humanos_teoria_geral/
+    - assets/content/direitos_humanos_teoria_geral_aprofundado/
     - assets/content/direitos_humanos_tortura/
     - assets/content/direitos_humanos_tortura_aprofundado/
     - assets/content/direitos_humanos_uso_forca/

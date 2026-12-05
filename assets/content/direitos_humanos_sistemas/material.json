@@ -1,0 +1,246 @@
+{
+ "id": "dh-sistemas-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "DH-05"
+ ],
+ "kind": "resumo",
+ "title": "Sistemas global e interamericano de proteção",
+ "subtitle": "Direitos Humanos · Sistemas de proteção",
+ "minutes": 20,
+ "pdf": "direitos_humanos_sistemas.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**ONU**, **TPI**, **Comissão** e **Corte Interamericana**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Conselho de DH**",
+       "2006; 47 Estados; Assembleia Geral; substituiu a Comissão de DH; RPU e relatores especiais"
+      ],
+      [
+       "**ACNUDH**",
+       "Criado em 1993 (Viena)"
+      ],
+      [
+       "**Comitês**",
+       "Relatórios obrigatórios; petições se aceitas; recomendações"
+      ],
+      [
+       "**CIJ x TPI**",
+       "CIJ: Estados; TPI: pessoas"
+      ],
+      [
+       "**TPI**",
+       "Roma 1998, vigor 2002, Haia; complementar; genocídio, humanidade, guerra, agressão; imprescritíveis; entrega"
+      ],
+      [
+       "**CIDH**",
+       "Washington; 7 membros, 4 anos; OEA e Convenção; recomendações e cautelares"
+      ],
+      [
+       "**Petição**",
+       "Qualquer pessoa; esgotamento; 6 meses; sem litispendência"
+      ],
+      [
+       "**Corte IDH**",
+       "San José; 7 juízes, 6 anos; só Estados e CIDH acionam; sentença inapelável; sem homologação"
+      ],
+      [
+       "**Brasil**",
+       "Corte aceita em 10/12/1998; 1ª condenação: Ximenes Lopes (2006)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Conselho de DH: **2006**.",
+      "RPU: **todos os Estados**.",
+      "TPI: **pessoas**, complementar.",
+      "Entrega: **não é extradição**.",
+      "CIDH: **qualquer pessoa**.",
+      "Prazo: **6 meses**.",
+      "Corte: **só Estados e CIDH**.",
+      "Brasil: **10/12/1998**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "SISTEMAS DE PROTEÇÃO",
+  "rootSub": "Global e interamericano",
+  "left": [
+   {
+    "label": "ONU",
+    "items": [
+     "Assembleia Geral",
+     "Conselho de DH",
+     "ACNUDH"
+    ]
+   },
+   {
+    "label": "Conselho de DH",
+    "items": [
+     "2006",
+     "47 Estados",
+     "RPU"
+    ]
+   },
+   {
+    "label": "Comitês",
+    "items": [
+     "Relatórios",
+     "Petições",
+     "Recomendações"
+    ]
+   },
+   {
+    "label": "TPI",
+    "items": [
+     "Roma 1998",
+     "Complementar",
+     "Pessoas"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "OEA",
+    "items": [
+     "Carta 1948",
+     "Declaração 1948",
+     "San José 1969"
+    ]
+   },
+   {
+    "label": "Comissão",
+    "items": [
+     "7 membros",
+     "Petições",
+     "Cautelares"
+    ]
+   },
+   {
+    "label": "Corte IDH",
+    "items": [
+     "7 juízes",
+     "Estados e CIDH",
+     "Inapelável"
+    ]
+   },
+   {
+    "label": "Brasil",
+    "items": [
+     "10/12/1998",
+     "Ximenes Lopes",
+     "Brasil Verde"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A Revisão Periódica Universal é mecanismo do Conselho de Direitos Humanos da ONU.",
+    "comment": "**Certo.** RPU."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O Conselho de Direitos Humanos da ONU foi criado em 1948, junto com a DUDH.",
+    "comment": "**Errado.** 2006."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O TPI julga pessoas físicas pelos crimes de genocídio, contra a humanidade, de guerra e de agressão.",
+    "comment": "**Certo.** Estatuto de Roma."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O TPI tem primazia sobre as jurisdições nacionais.",
+    "comment": "**Errado.** É complementar."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Entidade não governamental legalmente reconhecida pode apresentar petição à Comissão Interamericana.",
+    "comment": "**Certo.** Art. 44."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O indivíduo pode submeter diretamente um caso à Corte Interamericana.",
+    "comment": "**Errado.** Só Estados e Comissão."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A Corte Interamericana é composta por sete juízes.",
+    "comment": "**Certo.** Mandato de 6 anos."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O prazo para petição à Comissão Interamericana é de dois anos da decisão interna definitiva.",
+    "comment": "**Errado.** 6 meses."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O caso Ximenes Lopes foi a primeira condenação do Brasil pela Corte Interamericana.",
+    "comment": "**Certo.** 2006."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A sentença da Corte Interamericana admite recurso ao plenário da OEA.",
+    "comment": "**Errado.** Definitiva e inapelável."
+   }
+  ]
+ },
+ "sources": [
+  "Carta da ONU; Estatuto de Roma; Convenção Americana; Decreto 4.463/2002.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

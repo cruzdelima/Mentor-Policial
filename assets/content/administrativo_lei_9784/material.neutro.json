@@ -1,0 +1,255 @@
+{
+ "id": "da-9784-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-12"
+ ],
+ "kind": "resumo",
+ "title": "Processo administrativo federal (Lei 9.784/1999)",
+ "subtitle": "Direito Administrativo · Processo administrativo",
+ "minutes": 20,
+ "pdf": "administrativo_lei_9784.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Delegação**, **prazos**, **motivação**, **decadência** e **recursos**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Âmbito**",
+       "Federal direta e indireta; Legislativo e Judiciário em função administrativa; subsidiária (art. 69; Súm. 633 STJ)"
+      ],
+      [
+       "**Administrado**",
+       "Vista e cópias; alegações; advogado facultativo; capaz: 18 anos"
+      ],
+      [
+       "**Delegação**",
+       "Parcial, a não subordinados; publicada; revogável. Não: normativos, recursos, exclusiva (CE-NO-RE)"
+      ],
+      [
+       "**Avocação**",
+       "Temporária, excepcional, motivada; de inferior"
+      ],
+      [
+       "**Impedimento x suspeição**",
+       "Interesse, perito, testemunha, litígio x amizade íntima ou inimizade notória"
+      ],
+      [
+       "**Prazos**",
+       "Geral 5 dias (até o dobro); intimação 3 dias úteis; parecer 15; alegações finais 10; decidir 30 (+30)"
+      ],
+      [
+       "**Contagem**",
+       "Exclui o começo, inclui o fim; contínuos; prorroga para dia útil"
+      ],
+      [
+       "**Motivação**",
+       "Obrigatória ao negar direitos, impor sanções, licitação, recursos, anular ou revogar; aliunde permitida"
+      ],
+      [
+       "**Decadência**",
+       "5 anos para anular ato favorável, salvo má-fé"
+      ],
+      [
+       "**Recurso**",
+       "10 dias; à autoridade que decidiu (reconsidera em 5); 3 instâncias; sem caução (SV 21); devolutivo; pode agravar"
+      ],
+      [
+       "**Revisão**",
+       "A qualquer tempo, fatos novos; sem agravamento"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Não delega: **CE-NO-RE**.",
+      "Prazo geral: **5 dias**.",
+      "Intimação: **3 dias úteis**.",
+      "Decidir: **30 dias**.",
+      "Recurso: **10 dias**.",
+      "Instâncias: **3**.",
+      "Decadência: **5 anos**.",
+      "Revisão: **não agrava**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI 9.784/1999",
+  "rootSub": "Processo administrativo",
+  "left": [
+   {
+    "label": "Âmbito",
+    "items": [
+     "Federal",
+     "Função administrativa",
+     "Subsidiária"
+    ]
+   },
+   {
+    "label": "Competência",
+    "items": [
+     "Irrenunciável",
+     "Delegação parcial",
+     "Avocação"
+    ]
+   },
+   {
+    "label": "Não delega",
+    "items": [
+     "Normativos",
+     "Recursos",
+     "Exclusiva"
+    ]
+   },
+   {
+    "label": "Imparcialidade",
+    "items": [
+     "Impedimento",
+     "Suspeição",
+     "Falta grave"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Prazos",
+    "items": [
+     "Atos: 5 dias",
+     "Intimação: 3 úteis",
+     "Decisão: 30"
+    ]
+   },
+   {
+    "label": "Motivação",
+    "items": [
+     "Sanções",
+     "Recursos",
+     "Anulação"
+    ]
+   },
+   {
+    "label": "Invalidação",
+    "items": [
+     "Anular",
+     "Revogar",
+     "Decadência 5 anos"
+    ]
+   },
+   {
+    "label": "Recurso",
+    "items": [
+     "10 dias",
+     "3 instâncias",
+     "Pode agravar"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A edição de atos de caráter normativo não pode ser objeto de delegação.",
+    "comment": "**Certo.** Art. 13, I."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A delegação de competência é irrevogável.",
+    "comment": "**Errado.** Revogável a qualquer tempo."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O interessado tem 10 dias para recorrer, salvo disposição legal específica.",
+    "comment": "**Certo.** Art. 59."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A exigência de depósito prévio para recurso administrativo é constitucional.",
+    "comment": "**Errado.** SV 21."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O parecer obrigatório deve ser emitido no prazo máximo de 15 dias.",
+    "comment": "**Certo.** Art. 42."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A decadência para anular ato favorável ao administrado é de 10 anos.",
+    "comment": "**Errado.** 5 anos."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A inimizade notória do servidor com o interessado configura suspeição.",
+    "comment": "**Certo.** Art. 20."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O recurso administrativo não pode resultar em agravamento da situação do recorrente.",
+    "comment": "**Errado.** Pode, com ciência prévia (art. 64)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A motivação pode consistir em declaração de concordância com pareceres anteriores.",
+    "comment": "**Certo.** Art. 50, § 1º."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Os prazos do processo administrativo federal são contados apenas em dias úteis.",
+    "comment": "**Errado.** São contínuos (art. 66)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Lei 9.784/1999; Súmulas Vinculantes 3 e 21.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

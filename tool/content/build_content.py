@@ -106,6 +106,9 @@ MODULES = [
     'da_lai_lgpd_aprof', 'da_lai_lgpd_resumo',
     'da_processo_pe_aprof', 'da_processo_pe_resumo', 'da_servidores_pe_aprof', 'da_servidores_pe_resumo',
     'da_militares_pe_aprof', 'da_militares_pe_resumo',
+    'da_8112_aprof', 'da_8112_resumo',
+    'da_9784_aprof', 'da_9784_resumo',
+    'da_bens_aprof', 'da_bens_resumo',
     'inst_organizacao_cbmpe_aprof', 'inst_organizacao_cbmpe_resumo', 'inst_codigo_disciplinar_aprof', 'inst_codigo_disciplinar_resumo',
     'inst_lei_organica_aprof', 'inst_lei_organica_resumo',
     'dh_cf88_aprof', 'dh_cf88_resumo',
@@ -119,6 +122,8 @@ MODULES = [
     'dh_deficiencia_aprof', 'dh_deficiencia_resumo',
     'dh_pidcp_aprof', 'dh_pidcp_resumo',
     'dh_uso_forca_aprof', 'dh_uso_forca_resumo',
+    'dh_teoria_aprof', 'dh_teoria_resumo',
+    'dh_sistemas_aprof', 'dh_sistemas_resumo',
     'dpm_aplicacao_aprof', 'dpm_aplicacao_resumo',
     'dpm_crime_militar_aprof', 'dpm_crime_militar_resumo',
     'dpm_imputabilidade_aprof', 'dpm_imputabilidade_resumo',
@@ -756,7 +761,7 @@ def check(C):
 
 
 if __name__ == '__main__':
-    index = {'version': '2026.12.10', 'materials': []}
+    index = {'version': '2026.12.11', 'materials': []}
     for name in MODULES:
         C = importlib.import_module(name)
         m = C.MATERIAL

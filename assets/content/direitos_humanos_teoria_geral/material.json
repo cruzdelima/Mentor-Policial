@@ -1,0 +1,254 @@
+{
+ "id": "dh-teoria-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DH",
+ "topicIds": [
+  "DH-01"
+ ],
+ "kind": "resumo",
+ "title": "Teoria geral dos direitos humanos",
+ "subtitle": "Direitos Humanos · Teoria geral",
+ "minutes": 20,
+ "pdf": "direitos_humanos_teoria_geral.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Características**, **dimensões** e **hierarquia dos tratados**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Fundamento**",
+       "Dignidade da pessoa humana (CF, art. 1º, III)"
+      ],
+      [
+       "**Características**",
+       "Universais, inerentes, indivisíveis, interdependentes, históricos, inalienáveis, imprescritíveis, irrenunciáveis, relativos; vedação ao retrocesso"
+      ],
+      [
+       "**1ª dimensão**",
+       "Liberdade; civis e políticos; abstenção"
+      ],
+      [
+       "**2ª dimensão**",
+       "Igualdade; sociais; prestações (México 1917, Weimar 1919)"
+      ],
+      [
+       "**3ª dimensão**",
+       "Fraternidade; paz, meio ambiente, desenvolvimento"
+      ],
+      [
+       "**Jellinek**",
+       "Passivo, negativo, positivo, ativo"
+      ],
+      [
+       "**Viena (1993)**",
+       "Universalidade, indivisibilidade, interdependência; Alto Comissariado"
+      ],
+      [
+       "**Hierarquia**",
+       "§ 3º (3/5, dois turnos): emenda; demais DH: supralegal; outros tratados: lei"
+      ],
+      [
+       "**SV 25**",
+       "Ilícita a prisão do depositário infiel"
+      ],
+      [
+       "**IDC**",
+       "PGR suscita no STJ; grave violação; vai à Justiça Federal"
+      ],
+      [
+       "**Eficácia horizontal**",
+       "Vincula particulares"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Não são **absolutos**.",
+      "Dimensões **se somam**.",
+      "1ª: **liberdade**.",
+      "2ª: **igualdade**.",
+      "3ª: **fraternidade**.",
+      "§ 3º: **emenda**.",
+      "Sem rito: **supralegal**.",
+      "IDC: **PGR no STJ**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "TEORIA GERAL",
+  "rootSub": "Direitos humanos",
+  "left": [
+   {
+    "label": "Fundamento",
+    "items": [
+     "Dignidade",
+     "Art. 1º, III",
+     "Universalismo"
+    ]
+   },
+   {
+    "label": "Características",
+    "items": [
+     "Universais",
+     "Indivisíveis",
+     "Relativos"
+    ]
+   },
+   {
+    "label": "Dimensões",
+    "items": [
+     "Liberdade",
+     "Igualdade",
+     "Fraternidade"
+    ]
+   },
+   {
+    "label": "Jellinek",
+    "items": [
+     "Negativo",
+     "Positivo",
+     "Ativo"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Marcos",
+    "items": [
+     "1789",
+     "DUDH 1948",
+     "Viena 1993"
+    ]
+   },
+   {
+    "label": "Tratados",
+    "items": [
+     "Emenda (3/5)",
+     "Supralegal",
+     "SV 25"
+    ]
+   },
+   {
+    "label": "IDC",
+    "items": [
+     "PGR",
+     "STJ",
+     "Justiça Federal"
+    ]
+   },
+   {
+    "label": "Eficácia",
+    "items": [
+     "Imediata",
+     "Horizontal",
+     "Convencionalidade"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Os direitos humanos são relativos, podendo ser ponderados em caso de colisão.",
+    "comment": "**Certo.** Limitabilidade."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As dimensões de direitos humanos se sucedem, de modo que a nova substitui a anterior.",
+    "comment": "**Errado.** Somam-se."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Os direitos de segunda dimensão relacionam-se ao valor igualdade.",
+    "comment": "**Certo.** Sociais."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O direito à paz é classicamente associado à primeira dimensão.",
+    "comment": "**Errado.** 3ª (ou 5ª, para Bonavides)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Tratado de direitos humanos aprovado pelo rito do art. 5º, § 3º, da CF equivale a emenda constitucional.",
+    "comment": "**Certo.** EC 45/2004."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Os tratados de direitos humanos não aprovados pelo rito especial têm status de lei ordinária.",
+    "comment": "**Errado.** Supralegal."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito.",
+    "comment": "**Certo.** SV 25."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O incidente de deslocamento de competência é decidido pelo STF.",
+    "comment": "**Errado.** Pelo STJ."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A Declaração de Viena de 1993 afirmou que os direitos humanos são universais, indivisíveis e interdependentes.",
+    "comment": "**Certo.** Viena."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Na teoria de Jellinek, o status negativo corresponde ao direito de exigir prestações do Estado.",
+    "comment": "**Errado.** É o positivo."
+   }
+  ]
+ },
+ "sources": [
+  "CF; RE 466.343; SV 25; Declaração de Viena (1993).",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

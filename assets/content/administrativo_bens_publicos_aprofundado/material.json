@@ -1,0 +1,346 @@
+{
+ "id": "da-bens-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DA",
+ "topicIds": [
+  "DA-14"
+ ],
+ "kind": "aprofundado",
+ "title": "Bens públicos",
+ "subtitle": "Direito Administrativo · Bens públicos",
+ "minutes": 80,
+ "pdf": "administrativo_bens_publicos_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Assunto curto e com cobrança previsível: a **classificação** do Código Civil (a rodovia federal é bem de **uso comum do povo**; a viatura da PRF é de **uso especial**), a **afetação** e a **desafetação**, os atributos do regime (bens públicos **não** são usucapidos) e a diferença entre **autorização, permissão e concessão de uso**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceito"
+    },
+    {
+     "t": "p",
+     "text": "**Bens públicos** são os do domínio nacional pertencentes às **pessoas jurídicas de direito público interno** (União, Estados, DF, Municípios, autarquias e fundações públicas); todos os outros são **particulares**, seja qual for a pessoa a que pertencerem (Código Civil, art. 98)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Os bens das **empresas públicas e sociedades de economia mista** são, em regra, **privados**. Mas os bens **afetados à prestação de serviço público** recebem proteção semelhante (por exemplo, impenhorabilidade dos bens dos Correios, segundo o STF).",
+      "Os bens podem ser **móveis ou imóveis**, **corpóreos ou incorpóreos** (marcas, créditos)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Classificação (Código Civil, art. 99)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Conceito",
+      "Exemplos"
+     ],
+     "widths": [
+      0.2,
+      0.42,
+      0.38
+     ],
+     "rows": [
+      [
+       "**Uso comum do povo**",
+       "Destinados ao uso **indistinto** de todos",
+       "**Rios, mares, estradas e rodovias**, ruas, praças, praias"
+      ],
+      [
+       "**Uso especial**",
+       "Destinados a **serviço ou estabelecimento** da Administração, inclusive das autarquias",
+       "**Edifícios de repartições**, postos da PRF, viaturas, escolas e hospitais públicos, terras indígenas"
+      ],
+      [
+       "**Dominicais** (dominiais)",
+       "Constituem o **patrimônio** das pessoas jurídicas de direito público, como objeto de direito **pessoal ou real**, sem destinação pública específica",
+       "**Terras devolutas**, prédios desocupados, terrenos sem uso, créditos"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Afetação** é a destinação do bem a uma finalidade pública (uso comum ou especial); **desafetação** é a retirada dessa destinação, tornando-o **dominical**. Podem ocorrer por **lei**, **ato administrativo** ou **fato** (por exemplo, um prédio que desaba).",
+      "Bens de uso comum podem ter uso **gratuito ou retribuído** (pedágio, zona azul), conforme a lei (CC, art. 103)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Regime jurídico"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Atributo",
+      "Significado"
+     ],
+     "widths": [
+      0.26,
+      0.74
+     ],
+     "rows": [
+      [
+       "**Inalienabilidade** (relativa)",
+       "Bens de **uso comum** e de **uso especial** são **inalienáveis** enquanto conservarem essa qualificação (CC, art. 100). Os **dominicais** podem ser **alienados**, observadas as exigências da lei (art. 101)"
+      ],
+      [
+       "**Impenhorabilidade**",
+       "Não se sujeitam a penhora: as dívidas judiciais da Fazenda são pagas por **precatórios** ou **RPV** (CF, art. 100)"
+      ],
+      [
+       "**Imprescritibilidade**",
+       "**Não** estão sujeitos a **usucapião** (CF, arts. 183, § 3º, e 191, parágrafo único; CC, art. 102; Súmula 340 do STF), inclusive os **dominicais**"
+      ],
+      [
+       "**Não onerabilidade**",
+       "Não podem ser dados em **garantia** (penhor, hipoteca, anticrese)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Alienação** (Lei 14.133/2021, art. 76): exige **interesse público** justificado e **avaliação** prévia. Para **imóveis** da administração direta, autárquica e fundacional, exige **autorização legislativa** e **licitação** na modalidade **leilão** (com dispensas, como doação a outro órgão público, permuta, venda a outro órgão, legitimação de posse). Para **móveis**, avaliação e **leilão** (com dispensas).",
+      "**Ocupação irregular** de bem público por particular é **mera detenção**: não gera posse, não permite usucapião nem **indenização** por benfeitorias (Súmula 619 do STJ)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Uso privativo por particulares"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Instituto",
+      "Natureza",
+      "Características"
+     ],
+     "widths": [
+      0.22,
+      0.22,
+      0.56
+     ],
+     "rows": [
+      [
+       "**Autorização de uso**",
+       "Ato **unilateral, discricionário e precário**",
+       "No **interesse predominante do particular**; sem licitação, em regra (por exemplo, fechar uma rua para uma festa, instalar um palanque)"
+      ],
+      [
+       "**Permissão de uso**",
+       "Ato **unilateral, discricionário e precário**",
+       "Com **interesse público** relevante; pode exigir licitação conforme o caso (banca de jornal, quiosque, feira)"
+      ],
+      [
+       "**Concessão de uso**",
+       "**Contrato** administrativo",
+       "**Estável**, por prazo determinado, normalmente precedido de **licitação**; não pode ser revogado livremente (restaurante em aeroporto, lanchonete em repartição)"
+      ],
+      [
+       "**Concessão de direito real de uso**",
+       "Direito **real**, transmissível",
+       "Para fins específicos de regularização fundiária, urbanização, cultivo (Decreto-Lei 271/1967)"
+      ],
+      [
+       "**Cessão de uso**",
+       "Entre entes ou órgãos públicos",
+       "Transferência gratuita da posse para outro órgão ou entidade"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Bens da União e dos Estados"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Bens da União** (CF, art. 20): os que lhe pertencem e os que lhe forem atribuídos; as **terras devolutas indispensáveis** à defesa das fronteiras, das fortificações, das vias federais de comunicação e à preservação ambiental; os **lagos, rios** e correntes de água em terrenos de seu domínio, ou que **banhem mais de um Estado** ou sirvam de limite com outros países; as **ilhas** fluviais e lacustres nas zonas limítrofes com outros países e as ilhas oceânicas e costeiras (ressalvadas as sedes de municípios); os **recursos da plataforma continental** e da **zona econômica exclusiva**; o **mar territorial**; os **terrenos de marinha** e seus acrescidos; os **potenciais de energia hidráulica**; os **recursos minerais**, inclusive do subsolo; as **cavidades naturais subterrâneas** e os sítios arqueológicos e pré-históricos; as **terras tradicionalmente ocupadas pelos índios**.",
+      "**Faixa de fronteira**: até **150 km** de largura ao longo das fronteiras terrestres, fundamental para a defesa do território; sua ocupação e utilização são reguladas em lei (CF, art. 20, § 2º).",
+      "**Bens dos Estados** (CF, art. 26): águas superficiais ou subterrâneas (ressalvadas as da União); áreas nas ilhas oceânicas e costeiras sob seu domínio; ilhas fluviais e lacustres não pertencentes à União; **terras devolutas** não compreendidas entre as da União.",
+      "As **rodovias federais**, patrulhadas pela PRF, são bens de **uso comum do povo** da União; o **DNIT** é a autarquia que as administra, e a exploração pode ser **concedida** à iniciativa privada (cobrança de pedágio)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Classificação: rodovia é uso comum; repartição é uso especial; terra devoluta é dominical.",
+      "Inalienabilidade relativa: dominicais podem ser alienados, com as exigências legais.",
+      "Nenhum bem público, nem o dominical, pode ser usucapido.",
+      "Autorização e permissão: unilaterais e precárias; concessão: contrato.",
+      "Ocupação irregular: detenção, sem indenização (Súmula 619)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "São públicos os bens pertencentes às pessoas jurídicas de direito público interno.",
+    "comment": "**Certo.** CC, art. 98.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Os bens das sociedades de economia mista são, em regra, bens públicos.",
+    "comment": "**Errado.** São privados, em regra.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "As rodovias federais são bens públicos de uso comum do povo.",
+    "comment": "**Certo.** CC, art. 99, I.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O edifício onde funciona uma delegacia da PRF é bem dominical.",
+    "comment": "**Errado.** É bem de uso especial.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "As terras devolutas não afetadas a fim público são exemplo de bens dominicais.",
+    "comment": "**Certo.** Patrimônio disponível.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Os bens de uso especial podem ser alienados livremente, desde que haja avaliação prévia.",
+    "comment": "**Errado.** São inalienáveis enquanto afetados; exigem desafetação.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A desafetação transforma o bem de uso comum ou especial em bem dominical.",
+    "comment": "**Certo.** Retira a destinação pública.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Os bens públicos dominicais podem ser adquiridos por usucapião.",
+    "comment": "**Errado.** Nenhum bem público é usucapível.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Os bens públicos são impenhoráveis, sendo os débitos judiciais da Fazenda pagos por precatório ou requisição de pequeno valor.",
+    "comment": "**Certo.** CF, art. 100.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Os bens públicos podem ser dados em hipoteca para garantir empréstimos do ente público.",
+    "comment": "**Errado.** Não onerabilidade.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A alienação de imóveis da administração direta exige, em regra, autorização legislativa, avaliação prévia e licitação na modalidade leilão.",
+    "comment": "**Certo.** Lei 14.133/2021, art. 76.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A ocupação irregular de bem público gera direito à indenização pelas benfeitorias realizadas de boa-fé.",
+    "comment": "**Errado.** Súmula 619 do STJ.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "A autorização de uso de bem público é ato unilateral, discricionário e precário.",
+    "comment": "**Certo.** Interesse predominante do particular.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "A permissão de uso de bem público tem natureza contratual e não pode ser revogada antes do prazo.",
+    "comment": "**Errado.** Ato unilateral e precário.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "A concessão de uso de bem público tem natureza contratual.",
+    "comment": "**Certo.** Mais estável.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "O uso de bem de uso comum do povo é sempre gratuito.",
+    "comment": "**Errado.** Pode ser retribuído (CC, art. 103).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Os rios que banham mais de um Estado são bens da União.",
+    "comment": "**Certo.** CF, art. 20, III.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "Os recursos minerais do subsolo pertencem ao proprietário do solo.",
+    "comment": "**Errado.** São bens da União (CF, art. 20, IX).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A faixa de até 150 km ao longo das fronteiras terrestres é considerada fundamental para a defesa do território nacional.",
+    "comment": "**Certo.** CF, art. 20, § 2º.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "As terras devolutas pertencem, em sua totalidade, à União.",
+    "comment": "**Errado.** Só as indispensáveis às finalidades do art. 20; as demais, aos Estados.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "CF, arts. 20, 26, 100, 183 e 191; Código Civil, arts. 98 a 103; Lei 14.133/2021, art. 76; Decreto-Lei 271/1967; Súmulas 340 do STF e 619 do STJ.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}
