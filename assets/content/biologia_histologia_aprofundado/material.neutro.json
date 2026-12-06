@@ -1,0 +1,340 @@
+{
+ "id": "bio-histologia-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "BIO-04"
+ ],
+ "kind": "aprofundado",
+ "title": "Histologia",
+ "subtitle": "Biologia · Tecidos",
+ "minutes": 75,
+ "pdf": "biologia_histologia_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Monte uma **tabela de comparação** dos tecidos: o **epitelial** tem células **justapostas**, pouca substância entre elas e **não tem vasos**; o **conjuntivo** tem muita **matriz extracelular**; o **muscular** contrai; o **nervoso** conduz impulsos. Nos músculos, a diferença entre **liso**, **esquelético** e **cardíaco** (controle voluntário, núcleos e estrias) cai sempre."
+    },
+    {
+     "t": "h2",
+     "text": "1. Diferenciação celular"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Todas as células do corpo vêm do **zigoto** e têm o **mesmo DNA**; elas se tornam diferentes porque **ativam genes diferentes** (diferenciação).",
+      "**Tecido**: conjunto de células semelhantes, com a mesma origem e função, e o material entre elas (matriz extracelular).",
+      "O corpo humano tem **quatro tecidos básicos**: **epitelial, conjuntivo, muscular e nervoso**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Tecido epitelial"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Células **justapostas** (muito unidas), com **pouca matriz**; é **avascular** (nutre-se por difusão a partir do conjuntivo); tem grande capacidade de **regeneração**.",
+      "**Revestimento**: cobre superfícies (pele, boca, intestino, vasos). Classifica-se pelo número de camadas (**simples** ou **estratificado**) e pela forma das células (pavimentosas, cúbicas, prismáticas). A **epiderme** é estratificada e **queratinizada** (proteção contra perda de água).",
+      "**Glandular**: forma glândulas. **Exócrinas** liberam secreção por **ductos** para fora ou para cavidades (sudoríparas, salivares). **Endócrinas** liberam **hormônios** no **sangue** (tireoide, hipófise). **Mistas**: **pâncreas** (suco pancreático e insulina).",
+      "A **pele** tem epiderme (epitelial) e **derme** (conjuntiva, com vasos, nervos, glândulas e folículos). Nas **queimaduras**, a profundidade define o grau: **1º grau** só a epiderme; **2º grau** epiderme e parte da derme (bolhas); **3º grau** toda a espessura da pele."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Tecido conjuntivo"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Características",
+      "Função"
+     ],
+     "widths": [
+      0.22,
+      0.43,
+      0.35
+     ],
+     "rows": [
+      [
+       "**Propriamente dito**",
+       "Fibroblastos, fibras de **colágeno** e elásticas",
+       "Une e sustenta; forma tendões e ligamentos"
+      ],
+      [
+       "**Adiposo**",
+       "Células cheias de **gordura**",
+       "Reserva de energia, isolante térmico, amortecimento"
+      ],
+      [
+       "**Cartilaginoso**",
+       "Condrócitos; matriz flexível; **sem vasos**",
+       "Sustentação flexível (orelha, nariz, articulações); regenera-se mal"
+      ],
+      [
+       "**Ósseo**",
+       "Osteócitos; matriz **calcificada** (fosfato de cálcio + colágeno); vascularizado",
+       "Sustentação, proteção, reserva de cálcio; a **medula vermelha** produz as células do sangue"
+      ],
+      [
+       "**Sanguíneo**",
+       "Plasma + **hemácias**, **leucócitos** e **plaquetas**",
+       "Transporte, defesa e coagulação"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Hemácias** (glóbulos vermelhos): transportam **O2** pela **hemoglobina**; nos mamíferos são **anucleadas**; vivem cerca de **120 dias**.",
+      "**Leucócitos** (glóbulos brancos): **defesa** (neutrófilos e macrófagos fagocitam; linfócitos produzem anticorpos).",
+      "**Plaquetas**: fragmentos celulares que atuam na **coagulação** (com proteínas do plasma, formam o coágulo de fibrina).",
+      "Osso: **osteoblastos** formam matriz, **osteoclastos** a reabsorvem, **osteócitos** a mantêm. A **vitamina D** e o **cálcio** são essenciais."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Tecido muscular"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Células",
+      "Controle",
+      "Onde"
+     ],
+     "widths": [
+      0.2,
+      0.32,
+      0.2,
+      0.28
+     ],
+     "rows": [
+      [
+       "**Liso**",
+       "Fusiformes, **um núcleo**, **sem estrias**",
+       "**Involuntário**",
+       "Vísceras, vasos, útero"
+      ],
+      [
+       "**Estriado esquelético**",
+       "Longas, **multinucleadas**, **com estrias**",
+       "**Voluntário**",
+       "Músculos ligados aos ossos"
+      ],
+      [
+       "**Estriado cardíaco**",
+       "Ramificadas, 1 ou 2 núcleos, estrias e **discos intercalares**",
+       "**Involuntário**",
+       "Coração"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A **contração** resulta do deslizamento das proteínas **actina e miosina**, com gasto de **ATP** e participação do **cálcio**.",
+      "O músculo cardíaco contrai-se de forma **rítmica e autônoma** (marcapasso natural)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Tecido nervoso"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Neurônio**: **dendritos** (recebem estímulos), **corpo celular** (núcleo) e **axônio** (conduz o impulso para longe do corpo celular).",
+      "A **bainha de mielina** isola o axônio e **acelera** o impulso (condução saltatória).",
+      "O **impulso nervoso** é elétrico (despolarização da membrana pela entrada de Na⁺) e passa de um neurônio a outro na **sinapse**, por meio de **neurotransmissores** (acetilcolina, dopamina, serotonina, noradrenalina).",
+      "**Células da glia** (neuróglia): sustentam, nutrem, defendem e produzem mielina.",
+      "Neurônios maduros praticamente **não se dividem**, o que explica a gravidade das lesões na **medula espinhal**."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Tecidos vegetais (noção)",
+     "text": "**Meristemas** (crescimento), **epiderme** e **súber** (revestimento), **parênquimas** (fotossíntese e reserva), **colênquima** e **esclerênquima** (sustentação), **xilema** (conduz água e sais, seiva bruta) e **floema** (conduz seiva elaborada, com açúcares)."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Epitelial: células **unidas**, **sem vasos**.",
+      "Glândula **exócrina** tem ducto; **endócrina** lança no sangue; pâncreas é **misto**.",
+      "Conjuntivo: muita **matriz**; inclui **osso**, **cartilagem**, **gordura** e **sangue**.",
+      "Cartilagem: **sem vasos**; osso: **vascularizado**.",
+      "Liso: involuntário, sem estrias; esquelético: voluntário, multinucleado; cardíaco: involuntário, estriado.",
+      "Neurônio: dendrito → corpo → **axônio**; mielina **acelera**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Todas as células somáticas de um indivíduo têm o mesmo DNA; a diferenciação resulta da ativação de genes diferentes.",
+    "comment": "**Certo.** Expressão gênica.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O tecido epitelial é ricamente vascularizado.",
+    "comment": "**Errado.** É avascular.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A epiderme é um epitélio estratificado queratinizado.",
+    "comment": "**Certo.** Proteção.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "As glândulas exócrinas liberam suas secreções por meio de ductos.",
+    "comment": "**Certo.** Ex.: sudoríparas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "As glândulas endócrinas liberam hormônios por ductos diretamente no intestino.",
+    "comment": "**Errado.** Liberam no sangue.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "O pâncreas é uma glândula mista.",
+    "comment": "**Certo.** Suco pancreático e insulina.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na queimadura de 2º grau, há lesão da epiderme e de parte da derme, com formação de bolhas.",
+    "comment": "**Certo.** Profundidade.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A queimadura de 1º grau atinge toda a espessura da pele.",
+    "comment": "**Errado.** Só a epiderme.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O tecido conjuntivo caracteriza-se pela abundante matriz extracelular.",
+    "comment": "**Certo.** Fibras e substância fundamental.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A cartilagem é ricamente vascularizada, o que favorece sua rápida regeneração.",
+    "comment": "**Errado.** É avascular e regenera mal.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A medula óssea vermelha produz as células do sangue.",
+    "comment": "**Certo.** Hematopoese.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "C",
+    "text": "As hemácias dos mamíferos são anucleadas e transportam oxigênio.",
+    "comment": "**Certo.** Hemoglobina.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "E",
+    "text": "As plaquetas são responsáveis pelo transporte de oxigênio.",
+    "comment": "**Errado.** Atuam na coagulação.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "C",
+    "text": "Os leucócitos atuam na defesa do organismo.",
+    "comment": "**Certo.** Fagocitose e anticorpos.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "E",
+    "text": "O músculo liso é de contração voluntária.",
+    "comment": "**Errado.** Involuntária.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "O músculo estriado esquelético tem células multinucleadas e contração voluntária.",
+    "comment": "**Certo.** Esquelético.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "E",
+    "text": "O músculo cardíaco é liso e de contração voluntária.",
+    "comment": "**Errado.** Estriado e involuntário.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "C",
+    "text": "A contração muscular depende das proteínas actina e miosina.",
+    "comment": "**Certo.** Deslizamento.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A bainha de mielina aumenta a velocidade de condução do impulso nervoso.",
+    "comment": "**Certo.** Condução saltatória.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Os dendritos conduzem o impulso nervoso para longe do corpo celular.",
+    "comment": "**Errado.** Quem faz isso é o axônio.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "AMABIS, J. M.; MARTHO, G. R. Biologia Moderna. Moderna.",
+  "JUNQUEIRA, L. C.; CARNEIRO, J. Histologia Básica. Guanabara Koogan.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

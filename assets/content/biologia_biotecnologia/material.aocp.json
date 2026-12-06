@@ -1,0 +1,308 @@
+{
+ "id": "bio-biotecnologia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "CBMPE26_TEN:biotecnologia"
+ ],
+ "kind": "resumo",
+ "title": "Biotecnologia",
+ "subtitle": "Biologia · Biotecnologia",
+ "minutes": 13,
+ "pdf": "biologia_biotecnologia.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Conceitos** e **aplicações** da biotecnologia."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Biologia, o AOCP cobra **conceitos e associações**: organela e função, tecido e característica, órgão e sistema, doença e forma de transmissão, bioma e vegetação. As alternativas erradas trocam **uma palavra-chave** (mitocôndria por cloroplasto, artéria por veia, vírus por bactéria)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "DNA recombinante",
+       "DNA de origens diferentes unido"
+      ],
+      [
+       "Ferramentas",
+       "Enzima de restrição (corta), ligase (cola), plasmídeo (vetor)"
+      ],
+      [
+       "Transgênico",
+       "Recebeu gene de outra espécie (insulina em bactéria)"
+      ],
+      [
+       "PCR",
+       "Amplifica DNA"
+      ],
+      [
+       "Eletroforese",
+       "Separa por tamanho; menores andam mais"
+      ],
+      [
+       "Perfil de DNA",
+       "Regiões variáveis; gêmeos univitelinos iguais"
+      ],
+      [
+       "Paternidade",
+       "Metade de cada genitor"
+      ],
+      [
+       "DNA mitocondrial",
+       "Herança materna"
+      ],
+      [
+       "Clone",
+       "Cópia genética; Dolly (transferência nuclear)"
+      ],
+      [
+       "Células-tronco",
+       "Embrionárias pluripotentes; adultas restritas; iPS"
+      ],
+      [
+       "Vacinas",
+       "Recombinantes, vetor viral, RNA mensageiro"
+      ],
+      [
+       "Lei 11.105/2005",
+       "CTNBio; embriões não utilizados; clonagem humana proibida"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "PCR **copia**; eletroforese **separa**.",
+      "Transgênico ≠ clone.",
+      "Mitocondrial: **da mãe**.",
+      "Dolly: núcleo de célula **somática**.",
+      "Embrionária: **pluripotente**.",
+      "Clonagem humana: **proibida**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "BIOTECNOLOGIA",
+  "rootSub": "DNA a serviço da vida",
+  "left": [
+   {
+    "label": "Engenharia",
+    "items": [
+     "Enzima de restrição",
+     "Ligase",
+     "Plasmídeo"
+    ]
+   },
+   {
+    "label": "Transgênicos",
+    "items": [
+     "Insulina",
+     "Soja e milho",
+     "Código universal"
+    ]
+   },
+   {
+    "label": "Laboratório",
+    "items": [
+     "PCR",
+     "Eletroforese",
+     "Sequenciamento"
+    ]
+   },
+   {
+    "label": "Forense",
+    "items": [
+     "Perfil de DNA",
+     "Paternidade",
+     "Vítimas"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Clonagem",
+    "items": [
+     "Dolly",
+     "Transferência nuclear",
+     "Terapêutica"
+    ]
+   },
+   {
+    "label": "Células-tronco",
+    "items": [
+     "Embrionárias",
+     "Adultas",
+     "iPS"
+    ]
+   },
+   {
+    "label": "Saúde",
+    "items": [
+     "Terapia gênica",
+     "Vacinas de mRNA",
+     "Insulina"
+    ]
+   },
+   {
+    "label": "Ética",
+    "items": [
+     "Lei 11.105/2005",
+     "CTNBio",
+     "Biossegurança"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A PCR é usada para amplificar fragmentos de DNA.",
+    "comment": "**Certo.** Cópias.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A eletroforese serve para multiplicar o DNA.",
+    "comment": "**Errado.** Separa fragmentos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Organismos transgênicos recebem genes de outras espécies.",
+    "comment": "**Certo.** Definição.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Gêmeos fraternos têm o mesmo perfil de DNA.",
+    "comment": "**Errado.** Só univitelinos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O DNA mitocondrial é transmitido pela mãe.",
+    "comment": "**Certo.** Herança materna.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "A eletroforese é utilizada para",
+    "options": [
+     "copiar DNA.",
+     "cortar DNA.",
+     "separar fragmentos de DNA por tamanho.",
+     "produzir clones.",
+     "fixar nitrogênio."
+    ],
+    "comment": "**Gabarito: C.** Campo elétrico.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Plasmídeos são",
+    "options": [
+     "moléculas circulares de DNA de bactérias, usadas como vetores.",
+     "proteínas do sangue.",
+     "organelas vegetais.",
+     "vírus de RNA.",
+     "enzimas digestivas."
+    ],
+    "comment": "**Gabarito: A.** Vetores.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "O clone é um indivíduo",
+    "options": [
+     "que recebeu gene de outra espécie.",
+     "estéril.",
+     "obtido apenas por fecundação.",
+     "sempre transgênico.",
+     "geneticamente idêntico a outro."
+    ],
+    "comment": "**Gabarito: E.** Cópia genética.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "As vacinas de RNA mensageiro atuam",
+    "options": [
+     "inserindo DNA viral no núcleo.",
+     "levando as células a produzir uma proteína do patógeno.",
+     "contendo anticorpos prontos.",
+     "matando o vírus diretamente.",
+     "substituindo os linfócitos."
+    ],
+    "comment": "**Gabarito: B.** Resposta imune.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "O exame de DNA em teste de paternidade baseia-se no fato de o filho",
+    "options": [
+     "receber todo o DNA do pai.",
+     "receber todo o DNA da mãe.",
+     "ter DNA idêntico ao do pai.",
+     "receber metade do material genético de cada genitor.",
+     "não herdar DNA nuclear."
+    ],
+    "comment": "**Gabarito: D.** Alelos de cada genitor.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 11.105/2005; Amabis e Martho.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

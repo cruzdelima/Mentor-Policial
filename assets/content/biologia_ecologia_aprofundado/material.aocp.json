@@ -1,0 +1,474 @@
+{
+ "id": "bio-ecologia-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "CBMPE26_TEN:ecologia-e-ciencias-ambientais"
+ ],
+ "kind": "aprofundado",
+ "title": "Ecologia e ciências ambientais",
+ "subtitle": "Biologia · Ecologia",
+ "minutes": 110,
+ "pdf": "biologia_ecologia_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Os itens mais cobrados: **habitat** (onde vive) x **nicho** (como vive), a perda de energia em cada **nível trófico** (cerca de 10% passa adiante), o **ciclo do carbono e do nitrogênio**, as **relações ecológicas** (harmônicas e desarmônicas), as características dos **biomas** e as causas do **efeito estufa** e da **eutrofização**. Pernambuco tem **Mata Atlântica** e **Caatinga**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Biologia, o AOCP cobra **conceitos e associações**: organela e função, tecido e característica, órgão e sistema, doença e forma de transmissão, bioma e vegetação. As alternativas erradas trocam **uma palavra-chave** (mitocôndria por cloroplasto, artéria por veia, vírus por bactéria)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceitos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**População**: indivíduos da **mesma espécie** numa área. **Comunidade** (biocenose): **populações de espécies diferentes**. **Ecossistema**: comunidade + **fatores abióticos** (luz, água, temperatura, solo). **Biosfera**: o conjunto dos ecossistemas.",
+      "**Habitat**: o **lugar** onde a espécie vive (o “endereço”). **Nicho ecológico**: o **modo de vida** (o que come, quando, como se reproduz; a “profissão”).",
+      "Duas espécies com o **mesmo nicho** no mesmo lugar entram em **competição** e uma tende a excluir a outra."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Energia e matéria"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Produtores** (autótrofos: plantas, algas) → **consumidores** primários (herbívoros), secundários, terciários → **decompositores** (bactérias e fungos), que devolvem os nutrientes ao ambiente.",
+      "**Cadeia alimentar**: sequência linear; **teia alimentar**: várias cadeias interligadas (mais estável).",
+      "**Fluxo de energia** é **unidirecional** e **diminui** a cada nível: apenas cerca de **10%** passa ao nível seguinte (o resto é gasto na respiração e perdido como calor). Por isso as cadeias são curtas. A **matéria**, ao contrário, **circula** (ciclos).",
+      "**Pirâmide de energia**: nunca invertida. Pirâmides de **números** e de **biomassa** podem ser invertidas (uma árvore com muitos insetos).",
+      "**Bioacumulação** (magnificação trófica): substâncias não degradáveis (mercúrio, DDT) **acumulam-se** e atingem concentrações **maiores** nos **últimos níveis** da cadeia."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ciclo",
+      "Pontos-chave"
+     ],
+     "widths": [
+      0.2,
+      0.8
+     ],
+     "rows": [
+      [
+       "**Carbono**",
+       "Fotossíntese **retira** CO2 do ar; respiração, decomposição e **queima de combustíveis fósseis e de florestas** **devolvem**"
+      ],
+      [
+       "**Nitrogênio**",
+       "O N2 do ar só é usado após **fixação** por bactérias (como as das raízes de **leguminosas**, em simbiose) → amônia → **nitrificação** (nitritos, nitratos) → absorção pelas plantas; **desnitrificação** devolve N2 ao ar"
+      ],
+      [
+       "**Água**",
+       "Evaporação, transpiração, condensação, precipitação, infiltração e escoamento"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Relações ecológicas, populações e sucessão"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Relação",
+      "Tipo",
+      "Exemplo"
+     ],
+     "widths": [
+      0.22,
+      0.28,
+      0.5
+     ],
+     "rows": [
+      [
+       "**Mutualismo**",
+       "Harmônica, obrigatória",
+       "Liquens (alga + fungo); bactérias fixadoras e leguminosas"
+      ],
+      [
+       "**Protocooperação**",
+       "Harmônica, não obrigatória",
+       "Pássaro-palito e crocodilo"
+      ],
+      [
+       "**Comensalismo**",
+       "Harmônica (um ganha, outro indiferente)",
+       "Rêmora e tubarão"
+      ],
+      [
+       "**Inquilinismo**",
+       "Harmônica",
+       "Bromélias e orquídeas (epífitas) sobre árvores"
+      ],
+      [
+       "**Predação**",
+       "Desarmônica",
+       "Onça e capivara"
+      ],
+      [
+       "**Parasitismo**",
+       "Desarmônica",
+       "Carrapato, lombriga, vírus"
+      ],
+      [
+       "**Competição**",
+       "Desarmônica (intra ou interespecífica)",
+       "Disputa por alimento ou território"
+      ],
+      [
+       "**Amensalismo**",
+       "Desarmônica",
+       "Fungo que produz antibiótico"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Dinâmica de populações**: crescimento por **natalidade** e **imigração**; redução por **mortalidade** e **emigração**. A **resistência do meio** (predadores, doenças, falta de recursos) limita o crescimento à **capacidade de suporte**.",
+      "**Sucessão ecológica**: ocupação gradual de uma área. **Primária**: em local **nunca habitado** (rocha nua; pioneiros como **liquens**). **Secundária**: em área antes ocupada (após incêndio ou desmatamento). Tende a uma **comunidade clímax**, com maior biodiversidade e biomassa."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Biomas brasileiros"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Bioma",
+      "Características"
+     ],
+     "widths": [
+      0.2,
+      0.8
+     ],
+     "rows": [
+      [
+       "**Amazônia**",
+       "Maior bioma do país; floresta úmida, alta biodiversidade, solos pobres; ameaçada por desmatamento e queimadas"
+      ],
+      [
+       "**Cerrado**",
+       "Savana; árvores tortuosas de casca grossa (adaptadas ao **fogo**); “berço das águas”; muito ocupado pelo agronegócio"
+      ],
+      [
+       "**Caatinga**",
+       "**Exclusivamente brasileira**; clima semiárido; plantas **xerófitas** (cactos, folhas reduzidas ou espinhos, perda de folhas na seca)"
+      ],
+      [
+       "**Mata Atlântica**",
+       "Floresta úmida costeira; **mais devastada** (restam poucos remanescentes); alta biodiversidade e endemismo"
+      ],
+      [
+       "**Pantanal**",
+       "Maior planície alagável; ciclos de cheia e seca; grande concentração de fauna"
+      ],
+      [
+       "**Pampa**",
+       "Campos do Rio Grande do Sul; vegetação rasteira; pecuária"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Problemas ambientais"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Efeito estufa**: fenômeno **natural** essencial à vida; a **intensificação** por gases como **CO2** (combustíveis fósseis, desmatamento), **metano** (gado, aterros) e óxido nitroso provoca o **aquecimento global** e as **mudanças climáticas** (eventos extremos, elevação do nível do mar).",
+      "**Camada de ozônio** (outro fenômeno): filtra radiação **ultravioleta**; foi destruída por **CFCs**, hoje controlados pelo Protocolo de Montreal.",
+      "**Desmatamento e queimadas**: perda de biodiversidade, emissão de CO2, **erosão** e **assoreamento** de rios.",
+      "**Poluição**: do ar (inversão térmica nas cidades, chuva ácida), da água (esgoto, **eutrofização**), do solo (lixões, agrotóxicos). **Microplásticos**: fragmentos de plástico menores que 5 mm, presentes em oceanos, alimentos e até no corpo humano.",
+      "**Espécies exóticas invasoras** e a **caça e tráfico** de animais silvestres também ameaçam a biodiversidade."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: efeito estufa x camada de ozônio",
+     "text": "**Efeito estufa** é a retenção de **calor** (infravermelho) por gases como o CO2; sua intensificação causa **aquecimento**. O **buraco na camada de ozônio** deixa passar mais **ultravioleta** (câncer de pele) e foi causado sobretudo por **CFCs**. São problemas **diferentes**."
+    },
+    {
+     "t": "h2",
+     "text": "6. Conservação, saneamento e legislação"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Serviços ecossistêmicos**: benefícios que a natureza presta (polinização, regulação do clima, água limpa, controle de erosão).",
+      "**Recuperação**: reflorestamento com espécies nativas, corredores ecológicos, recuperação de matas ciliares; **tecnologias ambientais**: energia solar e eólica, tratamento de efluentes, reciclagem, compostagem.",
+      "**Saneamento básico**: abastecimento de água, **esgotamento sanitário**, manejo de **resíduos sólidos** e drenagem de águas pluviais. O **novo marco do saneamento** (Lei 14.026/2020) fixa a meta de universalização até **2033** (99% com água e 90% com coleta e tratamento de esgoto).",
+      "**Constituição, art. 225**: todos têm direito ao **meio ambiente ecologicamente equilibrado**, bem de uso comum do povo, cabendo ao poder público e à coletividade defendê-lo para as presentes e futuras gerações.",
+      "**Leis**: **9.605/1998** (crimes e infrações ambientais); **9.985/2000** (SNUC: unidades de **proteção integral**, como parques e reservas biológicas, e de **uso sustentável**, como APAs e reservas extrativistas); **12.305/2010** (Política Nacional de Resíduos Sólidos: fim dos lixões, logística reversa); **12.651/2012** (Código Florestal: **Áreas de Preservação Permanente**, como matas ciliares, e **Reserva Legal**)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "7. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Faça **tabelas de associação** e revise-as: organela × função, hormônio × glândula × efeito, doença × agente × transmissão.",
+      "Desconfie de alternativas com **generalizações** (“todos os seres vivos”, “sempre”, “apenas”): em Biologia há muitas exceções.",
+      "Nas questões de ecologia e saúde, leia o enunciado procurando o **conceito** pedido (nicho x habitat, endemia x epidemia, vacina x soro).",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Habitat = **endereço**; nicho = **profissão**.",
+      "Energia: **unidirecional**, cerca de **10%** passa adiante; matéria **circula**.",
+      "Bioacumulação: maior no **topo** da cadeia.",
+      "Fixação do N2: **bactérias** (leguminosas).",
+      "Caatinga: **só no Brasil**; Mata Atlântica: **mais devastada**.",
+      "Efeito estufa ≠ camada de ozônio; Código Florestal: **APP** e **Reserva Legal**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Ecossistema é o conjunto formado pela comunidade e pelos fatores abióticos do ambiente.",
+    "comment": "**Certo.** Bióticos + abióticos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Nicho ecológico corresponde ao local físico onde a espécie vive.",
+    "comment": "**Errado.** Isso é habitat; nicho é o modo de vida.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Os decompositores devolvem ao ambiente os nutrientes da matéria orgânica.",
+    "comment": "**Certo.** Bactérias e fungos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Em uma cadeia alimentar, a quantidade de energia disponível diminui a cada nível trófico.",
+    "comment": "**Certo.** ≈ 10% passa adiante.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "A pirâmide de energia pode ser invertida.",
+    "comment": "**Errado.** Nunca é invertida.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Substâncias não biodegradáveis tendem a se acumular em maiores concentrações nos últimos níveis tróficos.",
+    "comment": "**Certo.** Magnificação trófica.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A fotossíntese retira gás carbônico da atmosfera.",
+    "comment": "**Certo.** Ciclo do carbono.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "As plantas absorvem diretamente o nitrogênio gasoso (N2) do ar.",
+    "comment": "**Errado.** Dependem da fixação por bactérias.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A associação entre leguminosas e bactérias fixadoras de nitrogênio é um mutualismo.",
+    "comment": "**Certo.** Benefício mútuo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O parasitismo é uma relação ecológica harmônica.",
+    "comment": "**Errado.** Desarmônica.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "O conjunto formado pela comunidade e pelos fatores abióticos de uma região é o",
+    "options": [
+     "população.",
+     "habitat.",
+     "ecossistema.",
+     "nicho.",
+     "bioma isolado."
+    ],
+    "comment": "**Gabarito: C.** Bióticos + abióticos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "O papel ou modo de vida de uma espécie no ecossistema é o seu",
+    "options": [
+     "nicho ecológico.",
+     "habitat.",
+     "bioma.",
+     "ecótono.",
+     "biótopo."
+    ],
+    "comment": "**Gabarito: A.** Profissão.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "Em uma cadeia alimentar, a energia",
+    "options": [
+     "aumenta a cada nível.",
+     "circula indefinidamente.",
+     "é totalmente transferida.",
+     "volta aos produtores.",
+     "diminui a cada nível trófico."
+    ],
+    "comment": "**Gabarito: E.** ≈ 10% passa adiante.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "A concentração de mercúrio tende a ser maior",
+    "options": [
+     "nos produtores.",
+     "nos consumidores do topo da cadeia.",
+     "nos decompositores.",
+     "na água do rio.",
+     "no fitoplâncton."
+    ],
+    "comment": "**Gabarito: B.** Bioacumulação.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "A fixação do nitrogênio atmosférico é realizada principalmente por",
+    "options": [
+     "fungos.",
+     "animais.",
+     "plantas sem auxílio.",
+     "bactérias, algumas associadas às raízes de leguminosas.",
+     "vírus."
+    ],
+    "comment": "**Gabarito: D.** Mutualismo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "A relação entre a alga e o fungo que formam o líquen é de",
+    "options": [
+     "mutualismo.",
+     "parasitismo.",
+     "predação.",
+     "competição.",
+     "amensalismo."
+    ],
+    "comment": "**Gabarito: A.** Benefício mútuo obrigatório.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "A sucessão ecológica que ocorre em uma área de floresta após um incêndio é",
+    "options": [
+     "primária.",
+     "clímax.",
+     "secundária.",
+     "inexistente.",
+     "abiótica."
+    ],
+    "comment": "**Gabarito: C.** Área antes ocupada.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "O bioma brasileiro de clima semiárido, com plantas xerófitas, exclusivo do Brasil, é a",
+    "options": [
+     "Amazônia.",
+     "Mata Atlântica.",
+     "Pampa.",
+     "Pantanal.",
+     "Caatinga."
+    ],
+    "comment": "**Gabarito: E.** Exclusivo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "A intensificação do efeito estufa está associada principalmente ao aumento da concentração de",
+    "options": [
+     "ozônio na estratosfera.",
+     "gás carbônico e metano.",
+     "nitrogênio.",
+     "argônio.",
+     "oxigênio."
+    ],
+    "comment": "**Gabarito: B.** Combustíveis fósseis e desmatamento.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "A lei que institui o Código Florestal, com Áreas de Preservação Permanente e Reserva Legal, é a",
+    "options": [
+     "Lei 9.605/1998.",
+     "Lei 9.985/2000.",
+     "Lei 12.305/2010.",
+     "Lei 12.651/2012.",
+     "Lei 14.026/2020."
+    ],
+    "comment": "**Gabarito: D.** Código Florestal.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "BRASIL. CF, art. 225; Leis 9.605/1998, 9.985/2000, 12.305/2010, 12.651/2012 e 14.026/2020.",
+  "IBGE. Biomas e sistema costeiro-marinho do Brasil.",
+  "AMABIS, J. M.; MARTHO, G. R. Biologia Moderna. Moderna.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

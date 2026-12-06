@@ -8646,6 +8646,310 @@
    ]
   },
   {
+   "id": "bio-citologia-02",
+   "folder": "biologia_citologia_aprofundado",
+   "title": "Citologia",
+   "subtitle": "Biologia · Células",
+   "subjectId": "BIO",
+   "topicIds": [
+    "BIO-01"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "bio-citologia-01",
+   "folder": "biologia_citologia",
+   "title": "Citologia",
+   "subtitle": "Biologia · Células",
+   "subjectId": "BIO",
+   "topicIds": [
+    "BIO-01"
+   ],
+   "kind": "resumo",
+   "minutes": 16,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "bio-bioquimica-02",
+   "folder": "biologia_bioquimica_aprofundado",
+   "title": "Bioquímica: proteínas, lipídios e ácidos nucleicos",
+   "subtitle": "Biologia · Moléculas da vida",
+   "subjectId": "BIO",
+   "topicIds": [
+    "BIO-02"
+   ],
+   "kind": "aprofundado",
+   "minutes": 85,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "bio-bioquimica-01",
+   "folder": "biologia_bioquimica",
+   "title": "Bioquímica: proteínas, lipídios e ácidos nucleicos",
+   "subtitle": "Biologia · Moléculas da vida",
+   "subjectId": "BIO",
+   "topicIds": [
+    "BIO-02"
+   ],
+   "kind": "resumo",
+   "minutes": 16,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "bio-histologia-02",
+   "folder": "biologia_histologia_aprofundado",
+   "title": "Histologia",
+   "subtitle": "Biologia · Tecidos",
+   "subjectId": "BIO",
+   "topicIds": [
+    "BIO-04"
+   ],
+   "kind": "aprofundado",
+   "minutes": 75,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "bio-histologia-01",
+   "folder": "biologia_histologia",
+   "title": "Histologia",
+   "subtitle": "Biologia · Tecidos",
+   "subjectId": "BIO",
+   "topicIds": [
+    "BIO-04"
+   ],
+   "kind": "resumo",
+   "minutes": 14,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "bio-biotecnologia-02",
+   "folder": "biologia_biotecnologia_aprofundado",
+   "title": "Biotecnologia",
+   "subtitle": "Biologia · Biotecnologia",
+   "subjectId": "BIO",
+   "topicIds": [
+    "CBMPE26_TEN:biotecnologia"
+   ],
+   "kind": "aprofundado",
+   "minutes": 60,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "bio-biotecnologia-01",
+   "folder": "biologia_biotecnologia",
+   "title": "Biotecnologia",
+   "subtitle": "Biologia · Biotecnologia",
+   "subjectId": "BIO",
+   "topicIds": [
+    "CBMPE26_TEN:biotecnologia"
+   ],
+   "kind": "resumo",
+   "minutes": 13,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "bio-evolucao-02",
+   "folder": "biologia_evolucao_aprofundado",
+   "title": "Evolução e classificação dos seres vivos",
+   "subtitle": "Biologia · Evolução e diversidade",
+   "subjectId": "BIO",
+   "topicIds": [
+    "CBMPE26_TEN:evolucao-e-classificacao-dos-seres-vivos"
+   ],
+   "kind": "aprofundado",
+   "minutes": 75,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "bio-evolucao-01",
+   "folder": "biologia_evolucao",
+   "title": "Evolução e classificação dos seres vivos",
+   "subtitle": "Biologia · Evolução e diversidade",
+   "subjectId": "BIO",
+   "topicIds": [
+    "CBMPE26_TEN:evolucao-e-classificacao-dos-seres-vivos"
+   ],
+   "kind": "resumo",
+   "minutes": 14,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "bio-fisiologia-02",
+   "folder": "biologia_fisiologia_aprofundado",
+   "title": "Fisiologia humana",
+   "subtitle": "Biologia · Corpo humano",
+   "subjectId": "BIO",
+   "topicIds": [
+    "BIO-06"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "bio-fisiologia-01",
+   "folder": "biologia_fisiologia",
+   "title": "Fisiologia humana",
+   "subtitle": "Biologia · Corpo humano",
+   "subjectId": "BIO",
+   "topicIds": [
+    "BIO-06"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "bio-ecologia-02",
+   "folder": "biologia_ecologia_aprofundado",
+   "title": "Ecologia e ciências ambientais",
+   "subtitle": "Biologia · Ecologia",
+   "subjectId": "BIO",
+   "topicIds": [
+    "CBMPE26_TEN:ecologia-e-ciencias-ambientais"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "bio-ecologia-01",
+   "folder": "biologia_ecologia",
+   "title": "Ecologia e ciências ambientais",
+   "subtitle": "Biologia · Ecologia",
+   "subjectId": "BIO",
+   "topicIds": [
+    "CBMPE26_TEN:ecologia-e-ciencias-ambientais"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "bio-saude-02",
+   "folder": "biologia_saude_aprofundado",
+   "title": "Saúde e qualidade de vida das populações humanas",
+   "subtitle": "Biologia · Saúde",
+   "subjectId": "BIO",
+   "topicIds": [
+    "CBMPE26_TEN:saude-e-qualidade-de-vida-das-populacoes-humanas"
+   ],
+   "kind": "aprofundado",
+   "minutes": 85,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "bio-saude-01",
+   "folder": "biologia_saude",
+   "title": "Saúde e qualidade de vida das populações humanas",
+   "subtitle": "Biologia · Saúde",
+   "subjectId": "BIO",
+   "topicIds": [
+    "CBMPE26_TEN:saude-e-qualidade-de-vida-das-populacoes-humanas"
+   ],
+   "kind": "resumo",
+   "minutes": 16,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
    "id": "ger-etica-02",
    "folder": "etica_servico_publico_aprofundado",
    "title": "Ética e moral; ética no serviço público",

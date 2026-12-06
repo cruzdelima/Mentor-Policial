@@ -1,0 +1,308 @@
+{
+ "id": "bio-saude-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "CBMPE26_TEN:saude-e-qualidade-de-vida-das-populacoes-humanas"
+ ],
+ "kind": "resumo",
+ "title": "Saúde e qualidade de vida das populações humanas",
+ "subtitle": "Biologia · Saúde",
+ "minutes": 16,
+ "pdf": "biologia_saude.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Doença × agente × transmissão** e **conceitos de saúde pública**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Biologia, o AOCP cobra **conceitos e associações**: organela e função, tecido e característica, órgão e sistema, doença e forma de transmissão, bioma e vegetação. As alternativas erradas trocam **uma palavra-chave** (mitocôndria por cloroplasto, artéria por veia, vírus por bactéria)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "IDH",
+       "Saúde, educação e renda; 0 a 1"
+      ],
+      [
+       "Mortalidade infantil",
+       "Menores de 1 ano por mil nascidos vivos"
+      ],
+      [
+       "Endemia / epidemia / pandemia",
+       "Constante / aumento / mundial"
+      ],
+      [
+       "Saúde Única",
+       "Humana + animal + ambiental"
+      ],
+      [
+       "Aedes aegypti",
+       "Dengue, zika, chikungunya (vírus)"
+      ],
+      [
+       "Protozoários",
+       "Malária (Anopheles), Chagas (barbeiro), leishmaniose"
+      ],
+      [
+       "Esquistossomose",
+       "Verme; caramujo; água doce"
+      ],
+      [
+       "Leptospirose",
+       "Bactéria; urina de rato; enchentes"
+      ],
+      [
+       "Bactérias",
+       "Tuberculose (BCG), hanseníase, tétano, sífilis"
+      ],
+      [
+       "Drogas",
+       "Depressoras, estimulantes, perturbadoras"
+      ],
+      [
+       "IMC",
+       "kg/m²; ≥ 30 obesidade"
+      ],
+      [
+       "Primeiros socorros",
+       "RCP 100 a 120/min; compressão direta; água corrente"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Vírus: **sem** antibiótico.",
+      "Barbeiro: **Chagas**.",
+      "Caramujo: **esquistossomose**.",
+      "Enchente: **leptospirose**.",
+      "Álcool: **depressor**.",
+      "Queimadura: **sem gelo**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "SAÚDE",
+  "rootSub": "Qualidade de vida",
+  "left": [
+   {
+    "label": "Indicadores",
+    "items": [
+     "IDH",
+     "Mortalidade infantil",
+     "Esperança de vida"
+    ]
+   },
+   {
+    "label": "Epidemiologia",
+    "items": [
+     "Endemia",
+     "Epidemia",
+     "Pandemia"
+    ]
+   },
+   {
+    "label": "Vírus",
+    "items": [
+     "Dengue (Aedes)",
+     "Febre amarela",
+     "Raiva"
+    ]
+   },
+   {
+    "label": "Protozoários",
+    "items": [
+     "Malária",
+     "Chagas",
+     "Leishmaniose"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Bactérias",
+    "items": [
+     "Leptospirose",
+     "Tuberculose",
+     "Tétano"
+    ]
+   },
+   {
+    "label": "Vermes",
+    "items": [
+     "Esquistossomose",
+     "Caramujo",
+     "Saneamento"
+    ]
+   },
+   {
+    "label": "ISTs e drogas",
+    "items": [
+     "HIV e sífilis",
+     "HPV: vacina",
+     "Dependência"
+    ]
+   },
+   {
+    "label": "Socorro",
+    "items": [
+     "RCP",
+     "Hemorragia",
+     "Queimaduras"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A febre amarela pode ser prevenida por vacina.",
+    "comment": "**Certo.** Vacinação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A doença de Chagas é transmitida pelo mosquito Aedes aegypti.",
+    "comment": "**Errado.** Pelo barbeiro.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A leptospirose é causada por bactéria.",
+    "comment": "**Certo.** Leptospira.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A esquistossomose é causada por um protozoário transmitido por mosquito.",
+    "comment": "**Errado.** Verme; caramujo e água.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Epidemia é o aumento de casos acima do esperado em uma região.",
+    "comment": "**Certo.** Definição.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "E",
+    "text": "A doença transmitida pelo mosquito Aedes aegypti é a",
+    "options": [
+     "malária.",
+     "Chagas.",
+     "esquistossomose.",
+     "tuberculose.",
+     "dengue."
+    ],
+    "comment": "**Gabarito: E.** Arbovirose.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "A tuberculose é prevenida pela vacina",
+    "options": [
+     "BCG.",
+     "antirrábica.",
+     "contra HPV.",
+     "tríplice viral.",
+     "contra febre amarela."
+    ],
+    "comment": "**Gabarito: A.** BCG.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "A abordagem que integra saúde humana, animal e ambiental chama-se",
+    "options": [
+     "Saúde da Família.",
+     "Atenção Básica.",
+     "Saúde Única.",
+     "Vigilância Sanitária.",
+     "Epidemiologia Clínica."
+    ],
+    "comment": "**Gabarito: C.** One Health.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Antibióticos são eficazes contra",
+    "options": [
+     "vírus.",
+     "bactérias.",
+     "todos os parasitas.",
+     "fungos e vírus.",
+     "príons."
+    ],
+    "comment": "**Gabarito: B.** Não tratam viroses.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Na RCP de adultos, a frequência recomendada de compressões torácicas é de",
+    "options": [
+     "30 a 50 por minuto.",
+     "60 a 80 por minuto.",
+     "80 a 90 por minuto.",
+     "100 a 120 por minuto.",
+     "150 a 180 por minuto."
+    ],
+    "comment": "**Gabarito: D.** Diretrizes.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Ministério da Saúde; PNUD; AHA.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

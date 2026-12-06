@@ -1,0 +1,257 @@
+{
+ "id": "bio-biotecnologia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "CBMPE26_TEN:biotecnologia"
+ ],
+ "kind": "resumo",
+ "title": "Biotecnologia",
+ "subtitle": "Biologia · Biotecnologia",
+ "minutes": 13,
+ "pdf": "biologia_biotecnologia.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Conceitos** e **aplicações** da biotecnologia."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "DNA recombinante",
+       "DNA de origens diferentes unido"
+      ],
+      [
+       "Ferramentas",
+       "Enzima de restrição (corta), ligase (cola), plasmídeo (vetor)"
+      ],
+      [
+       "Transgênico",
+       "Recebeu gene de outra espécie (insulina em bactéria)"
+      ],
+      [
+       "PCR",
+       "Amplifica DNA"
+      ],
+      [
+       "Eletroforese",
+       "Separa por tamanho; menores andam mais"
+      ],
+      [
+       "Perfil de DNA",
+       "Regiões variáveis; gêmeos univitelinos iguais"
+      ],
+      [
+       "Paternidade",
+       "Metade de cada genitor"
+      ],
+      [
+       "DNA mitocondrial",
+       "Herança materna"
+      ],
+      [
+       "Clone",
+       "Cópia genética; Dolly (transferência nuclear)"
+      ],
+      [
+       "Células-tronco",
+       "Embrionárias pluripotentes; adultas restritas; iPS"
+      ],
+      [
+       "Vacinas",
+       "Recombinantes, vetor viral, RNA mensageiro"
+      ],
+      [
+       "Lei 11.105/2005",
+       "CTNBio; embriões não utilizados; clonagem humana proibida"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "PCR **copia**; eletroforese **separa**.",
+      "Transgênico ≠ clone.",
+      "Mitocondrial: **da mãe**.",
+      "Dolly: núcleo de célula **somática**.",
+      "Embrionária: **pluripotente**.",
+      "Clonagem humana: **proibida**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "BIOTECNOLOGIA",
+  "rootSub": "DNA a serviço da vida",
+  "left": [
+   {
+    "label": "Engenharia",
+    "items": [
+     "Enzima de restrição",
+     "Ligase",
+     "Plasmídeo"
+    ]
+   },
+   {
+    "label": "Transgênicos",
+    "items": [
+     "Insulina",
+     "Soja e milho",
+     "Código universal"
+    ]
+   },
+   {
+    "label": "Laboratório",
+    "items": [
+     "PCR",
+     "Eletroforese",
+     "Sequenciamento"
+    ]
+   },
+   {
+    "label": "Forense",
+    "items": [
+     "Perfil de DNA",
+     "Paternidade",
+     "Vítimas"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Clonagem",
+    "items": [
+     "Dolly",
+     "Transferência nuclear",
+     "Terapêutica"
+    ]
+   },
+   {
+    "label": "Células-tronco",
+    "items": [
+     "Embrionárias",
+     "Adultas",
+     "iPS"
+    ]
+   },
+   {
+    "label": "Saúde",
+    "items": [
+     "Terapia gênica",
+     "Vacinas de mRNA",
+     "Insulina"
+    ]
+   },
+   {
+    "label": "Ética",
+    "items": [
+     "Lei 11.105/2005",
+     "CTNBio",
+     "Biossegurança"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A PCR é usada para amplificar fragmentos de DNA.",
+    "comment": "**Certo.** Cópias."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A eletroforese serve para multiplicar o DNA.",
+    "comment": "**Errado.** Separa fragmentos."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Organismos transgênicos recebem genes de outras espécies.",
+    "comment": "**Certo.** Definição."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Gêmeos fraternos têm o mesmo perfil de DNA.",
+    "comment": "**Errado.** Só univitelinos."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O DNA mitocondrial é transmitido pela mãe.",
+    "comment": "**Certo.** Herança materna."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A clonagem gera indivíduos geneticamente diferentes do doador do núcleo.",
+    "comment": "**Errado.** Idênticos (exceto DNA mitocondrial)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Células-tronco embrionárias podem originar quase todos os tecidos.",
+    "comment": "**Certo.** Pluripotentes."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "As enzimas de restrição unem fragmentos de DNA.",
+    "comment": "**Errado.** Cortam; a ligase une."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A CTNBio foi criada pela Lei de Biossegurança.",
+    "comment": "**Certo.** Lei 11.105/2005."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O código genético é diferente em cada espécie, o que impede a transgenia.",
+    "comment": "**Errado.** É quase universal."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Lei 11.105/2005; Amabis e Martho.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

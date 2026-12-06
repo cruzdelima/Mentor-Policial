@@ -1,0 +1,308 @@
+{
+ "id": "bio-citologia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "BIO-01"
+ ],
+ "kind": "resumo",
+ "title": "Citologia",
+ "subtitle": "Biologia · Células",
+ "minutes": 16,
+ "pdf": "biologia_citologia.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Organela × função**, **osmose** e **mitose × meiose**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Biologia, o AOCP cobra **conceitos e associações**: organela e função, tecido e característica, órgão e sistema, doença e forma de transmissão, bioma e vegetação. As alternativas erradas trocam **uma palavra-chave** (mitocôndria por cloroplasto, artéria por veia, vírus por bactéria)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Procarionte",
+       "Sem núcleo e sem organelas membranosas (bactérias)"
+      ],
+      [
+       "Eucarionte",
+       "Núcleo e organelas (fungos, plantas, animais)"
+      ],
+      [
+       "Vegetal",
+       "Parede, cloroplastos, vacúolo central"
+      ],
+      [
+       "Passivo",
+       "Difusão e osmose; sem ATP"
+      ],
+      [
+       "Ativo",
+       "Bomba de Na/K; com ATP"
+      ],
+      [
+       "Osmose",
+       "Água para o meio mais concentrado"
+      ],
+      [
+       "Ribossomo / RER",
+       "Proteínas"
+      ],
+      [
+       "REL / Golgi",
+       "Lipídios e desintoxicação / secreção"
+      ],
+      [
+       "Lisossomo",
+       "Digestão intracelular"
+      ],
+      [
+       "Mitocôndria / cloroplasto",
+       "Respiração (ATP) / fotossíntese"
+      ],
+      [
+       "Fermentação",
+       "Sem O2; 2 ATP; alcoólica ou lática"
+      ],
+      [
+       "Mitose x meiose",
+       "2 iguais (crescimento) x 4 haploides (gametas)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Vírus: **acelular**.",
+      "Hemácia em água pura: **estoura**.",
+      "Mitocôndria: **ATP**.",
+      "O2 da fotossíntese vem da **água**.",
+      "Humanos: 2n = **46**; gametas n = **23**.",
+      "Meiose: **variabilidade**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CITOLOGIA",
+  "rootSub": "A célula",
+  "left": [
+   {
+    "label": "Tipos",
+    "items": [
+     "Procarionte",
+     "Eucarionte",
+     "Vírus: acelular"
+    ]
+   },
+   {
+    "label": "Membrana",
+    "items": [
+     "Mosaico fluido",
+     "Difusão e osmose",
+     "Bomba Na/K"
+    ]
+   },
+   {
+    "label": "Síntese",
+    "items": [
+     "Ribossomo",
+     "RER e REL",
+     "Golgi"
+    ]
+   },
+   {
+    "label": "Digestão",
+    "items": [
+     "Lisossomo",
+     "Fagocitose",
+     "Peroxissomo"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Energia",
+    "items": [
+     "Mitocôndria",
+     "Cloroplasto",
+     "ATP"
+    ]
+   },
+   {
+    "label": "Processos",
+    "items": [
+     "Respiração",
+     "Fermentação",
+     "Fotossíntese"
+    ]
+   },
+   {
+    "label": "Núcleo",
+    "items": [
+     "Cromatina",
+     "Nucléolo",
+     "46 cromossomos"
+    ]
+   },
+   {
+    "label": "Divisão",
+    "items": [
+     "Mitose: 2",
+     "Meiose: 4",
+     "Crossing-over"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "As bactérias são organismos procariontes.",
+    "comment": "**Certo.** Sem núcleo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As células animais possuem parede celular de celulose.",
+    "comment": "**Errado.** Só as vegetais.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A mitocôndria é a organela responsável pela respiração celular.",
+    "comment": "**Certo.** ATP.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Os cloroplastos estão presentes nas células animais.",
+    "comment": "**Errado.** Só em vegetais e algas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na osmose, a água atravessa a membrana em direção ao meio mais concentrado.",
+    "comment": "**Certo.** Hipertônico.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "E",
+    "text": "Os vírus são considerados",
+    "options": [
+     "procariontes.",
+     "eucariontes.",
+     "protozoários.",
+     "fungos.",
+     "acelulares."
+    ],
+    "comment": "**Gabarito: E.** Sem célula.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "B",
+    "text": "A síntese de proteínas ocorre nos",
+    "options": [
+     "lisossomos.",
+     "ribossomos.",
+     "vacúolos.",
+     "centríolos.",
+     "peroxissomos."
+    ],
+    "comment": "**Gabarito: B.** Tradução.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "D",
+    "text": "A fermentação, comparada à respiração aeróbia, produz",
+    "options": [
+     "mais ATP.",
+     "a mesma quantidade de ATP.",
+     "ATP apenas nas mitocôndrias.",
+     "menos ATP.",
+     "oxigênio."
+    ],
+    "comment": "**Gabarito: D.** 2 ATP.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "A",
+    "text": "Na osmose, a água passa",
+    "options": [
+     "do meio menos concentrado para o mais concentrado.",
+     "do meio mais concentrado para o menos concentrado.",
+     "com gasto de ATP.",
+     "apenas em células vegetais.",
+     "somente por fagocitose."
+    ],
+    "comment": "**Gabarito: A.** Hipotônico → hipertônico.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "A mitose está relacionada",
+    "options": [
+     "à formação de gametas.",
+     "à redução do número de cromossomos.",
+     "ao crescimento e à regeneração.",
+     "ao crossing-over.",
+     "à fecundação."
+    ],
+    "comment": "**Gabarito: C.** Células iguais.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Amabis e Martho; Lopes e Rosso.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

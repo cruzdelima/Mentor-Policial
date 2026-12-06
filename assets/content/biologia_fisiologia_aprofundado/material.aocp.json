@@ -1,0 +1,446 @@
+{
+ "id": "bio-fisiologia-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "BIO-06"
+ ],
+ "kind": "aprofundado",
+ "title": "Fisiologia humana",
+ "subtitle": "Biologia · Corpo humano",
+ "minutes": 120,
+ "pdf": "biologia_fisiologia_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É o maior assunto de Biologia. Priorize as **associações** que a banca troca: onde começa a digestão de cada nutriente, o caminho do sangue (**artérias saem** do coração; **veias chegam**), **vacina** (imunidade ativa) x **soro** (passiva), **insulina** x **glucagon**, **simpático** x **parassimpático**. Muitos conceitos aparecem no atendimento pré-hospitalar do bombeiro."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Biologia, o AOCP cobra **conceitos e associações**: organela e função, tecido e característica, órgão e sistema, doença e forma de transmissão, bioma e vegetação. As alternativas erradas trocam **uma palavra-chave** (mitocôndria por cloroplasto, artéria por veia, vírus por bactéria)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Sistema digestório"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Local",
+      "Secreção / enzima",
+      "Ação"
+     ],
+     "widths": [
+      0.2,
+      0.35,
+      0.45
+     ],
+     "rows": [
+      [
+       "**Boca**",
+       "Saliva: **amilase** (ptialina)",
+       "Inicia a digestão do **amido**"
+      ],
+      [
+       "**Estômago**",
+       "Suco gástrico: **HCl** e **pepsina**",
+       "Inicia a digestão das **proteínas** (pH ácido, ≈ 2)"
+      ],
+      [
+       "**Duodeno**",
+       "**Bile** (do fígado, guardada na vesícula) e suco **pancreático** (amilase, tripsina, **lipase**)",
+       "Bile **emulsiona** gorduras (não é enzima); digestão de amido, proteínas e lipídios"
+      ],
+      [
+       "**Intestino delgado**",
+       "Suco entérico",
+       "Termina a digestão e **absorve** os nutrientes (vilosidades)"
+      ],
+      [
+       "**Intestino grosso**",
+       "—",
+       "Absorve **água** e sais; forma as fezes; flora bacteriana (vitamina K)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O **fígado** produz a bile, armazena **glicogênio**, desintoxica o sangue e produz proteínas do plasma.",
+      "**Movimentos peristálticos** (músculo liso) empurram o alimento pelo tubo digestório."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Sistema respiratório"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Caminho do ar: fossas nasais → faringe → laringe (com a **epiglote**, que fecha a passagem durante a deglutição) → traqueia → brônquios → bronquíolos → **alvéolos**, onde ocorre a **hematose** (troca de gases por **difusão**: O2 entra no sangue e CO2 sai).",
+      "**Inspiração**: o **diafragma** **contrai** e desce, o volume torácico aumenta e a pressão diminui: o ar entra. **Expiração**: o diafragma relaxa.",
+      "O controle é feito pelo **bulbo**, que responde principalmente ao aumento de **CO2** (e da acidez) no sangue.",
+      "O **monóxido de carbono** liga-se à hemoglobina (carboxiemoglobina) e impede o transporte de O2: na fumaça de incêndio, é a principal causa de morte."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Sistema circulatório"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Coração com **4 cavidades** (2 átrios e 2 ventrículos), sem mistura de sangue arterial e venoso. Circulação **dupla e fechada**.",
+      "**Pequena circulação** (pulmonar): ventrículo **direito** → artéria pulmonar (sangue **pobre** em O2) → pulmões → veias pulmonares (sangue **rico** em O2) → átrio **esquerdo**.",
+      "**Grande circulação** (sistêmica): ventrículo **esquerdo** (parede mais espessa) → **aorta** → corpo → veias cavas → átrio **direito**.",
+      "**Artérias** levam sangue **do coração** para o corpo (paredes grossas, pulsam, maior pressão); **veias** trazem sangue **ao coração** (têm **válvulas**); **capilares** fazem as trocas com os tecidos.",
+      "**Pressão arterial**: sistólica (contração) e diastólica (relaxamento); cerca de 120 × 80 mmHg em adultos.",
+      "Hemorragia **arterial**: sangue vermelho vivo, em **jatos**; **venosa**: vermelho-escuro, fluxo **contínuo**."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: artéria pulmonar",
+     "text": "A **artéria pulmonar** transporta sangue **venoso** (pobre em O2), e as **veias pulmonares** transportam sangue **arterial**. O que define artéria e veia é o **sentido** (sai ou chega ao coração), não o teor de oxigênio."
+    },
+    {
+     "t": "h2",
+     "text": "4. Defesa e excreção"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Imunidade inata**: barreiras (pele, mucosas), fagócitos, inflamação, febre. **Adaptativa**: **linfócitos B** (produzem **anticorpos**) e **linfócitos T** (os T auxiliares, CD4, são o alvo do **HIV**); gera **memória**.",
+      "**Vacina**: contém antígenos (agente atenuado, inativado ou partes dele); estimula o organismo a produzir anticorpos e memória: imunização **ativa**, **preventiva** e **duradoura**.",
+      "**Soro**: contém **anticorpos prontos** (produzidos em outro animal): imunização **passiva**, **imediata** e **temporária**; usado no **tratamento** (soro antiofídico, antitetânico, antirrábico).",
+      "**Excreção**: os **rins** filtram o sangue nos **néfrons** (glomérulo → filtração; túbulos → reabsorção de água, glicose e sais; secreção) e eliminam a **ureia** na urina. O **ADH** (antidiurético) aumenta a reabsorção de água."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Sistemas nervoso e endócrino"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Sistema nervoso central (SNC)**: **encéfalo** (cérebro: pensamento e movimentos voluntários; **cerebelo**: equilíbrio e coordenação; **bulbo**: respiração e batimentos) e **medula espinhal**. **Periférico (SNP)**: nervos e gânglios.",
+      "**Ato reflexo**: resposta rápida e involuntária coordenada pela **medula**, sem passar pelo cérebro (retirar a mão de algo quente; reflexo patelar).",
+      "**Autônomo**: **simpático** (situações de luta ou fuga: acelera o coração, dilata pupilas e brônquios; noradrenalina) e **parassimpático** (repouso: desacelera o coração, estimula a digestão; acetilcolina)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Glândula",
+      "Hormônio",
+      "Efeito"
+     ],
+     "widths": [
+      0.22,
+      0.3,
+      0.48
+     ],
+     "rows": [
+      [
+       "**Hipófise**",
+       "GH, TSH, ACTH, FSH, LH, ADH, ocitocina",
+       "“Glândula mestra”: controla outras glândulas; crescimento; parto e leite"
+      ],
+      [
+       "**Tireoide**",
+       "**T3 e T4** (com **iodo**)",
+       "Metabolismo; falta de iodo → **bócio**"
+      ],
+      [
+       "**Pâncreas**",
+       "**Insulina** e **glucagon**",
+       "Insulina **baixa** a glicemia; glucagon **eleva**. Diabetes: falta ou resistência à insulina"
+      ],
+      [
+       "**Suprarrenais**",
+       "**Adrenalina**, cortisol",
+       "Resposta ao estresse e ao perigo"
+      ],
+      [
+       "**Gônadas**",
+       "Testosterona; estrógeno e progesterona",
+       "Caracteres sexuais; ciclo menstrual e gestação"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Locomoção, reprodução e embriologia"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Esqueleto**: sustentação, proteção (crânio, costelas), movimento, reserva de cálcio e produção de células do sangue. Adulto: **206 ossos**.",
+      "Músculos esqueléticos movem os ossos por meio dos **tendões**; ossos unem-se pelas **articulações** e **ligamentos**.",
+      "**Gametogênese**: espermatogênese (testículos; espermatozoides produzidos continuamente) e ovulogênese (ovários). **Fecundação** normalmente na **tuba uterina**; o embrião se implanta no **útero** (nidação).",
+      "**Embriologia**: zigoto → clivagens → **mórula** → **blástula** (blastocisto) → **gástrula**, com três **folhetos germinativos**: **ectoderme** (pele e **sistema nervoso**), **mesoderme** (músculos, ossos, sangue, coração, rins) e **endoderme** (revestimento do tubo digestório e respiratório).",
+      "**Anexos embrionários** em humanos: âmnio (bolsa d’água, proteção), cório, saco vitelino, alantoide e **placenta** (trocas entre mãe e feto)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "7. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Faça **tabelas de associação** e revise-as: organela × função, hormônio × glândula × efeito, doença × agente × transmissão.",
+      "Desconfie de alternativas com **generalizações** (“todos os seres vivos”, “sempre”, “apenas”): em Biologia há muitas exceções.",
+      "Nas questões de ecologia e saúde, leia o enunciado procurando o **conceito** pedido (nicho x habitat, endemia x epidemia, vacina x soro).",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Amido: boca; proteína: **estômago**; gordura: **duodeno** (bile emulsiona); absorção: **delgado**.",
+      "Hematose nos **alvéolos**; bulbo controla a respiração pelo **CO2**.",
+      "Artéria **sai** do coração; veia **chega**; artéria pulmonar leva sangue **venoso**.",
+      "Vacina: **ativa** e preventiva; soro: **passiva** e imediata.",
+      "Reflexo: **medula**; simpático acelera; parassimpático relaxa.",
+      "Insulina **baixa** a glicose; ectoderme forma o **sistema nervoso**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A digestão do amido inicia-se na boca, pela ação da amilase salivar.",
+    "comment": "**Certo.** Ptialina.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A bile é uma enzima que digere as gorduras.",
+    "comment": "**Errado.** Emulsiona; não é enzima.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A pepsina atua no estômago, em meio ácido, iniciando a digestão das proteínas.",
+    "comment": "**Certo.** Suco gástrico.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "A maior parte da absorção de nutrientes ocorre no intestino delgado.",
+    "comment": "**Certo.** Vilosidades.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "O intestino grosso é o principal local de digestão das proteínas.",
+    "comment": "**Errado.** Absorve água e sais.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "A hematose ocorre nos alvéolos pulmonares, por difusão.",
+    "comment": "**Certo.** Trocas gasosas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "Na inspiração, o diafragma relaxa e sobe.",
+    "comment": "**Errado.** Contrai e desce.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "O aumento da concentração de CO2 no sangue estimula o bulbo a aumentar a frequência respiratória.",
+    "comment": "**Certo.** Controle respiratório.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A artéria pulmonar transporta sangue pobre em oxigênio do coração aos pulmões.",
+    "comment": "**Certo.** Sangue venoso.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "As veias levam o sangue do coração para os tecidos.",
+    "comment": "**Errado.** Trazem ao coração.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "A digestão das proteínas inicia-se",
+    "options": [
+     "na boca.",
+     "no estômago, pela pepsina.",
+     "no intestino grosso.",
+     "no esôfago.",
+     "no fígado."
+    ],
+    "comment": "**Gabarito: B.** Meio ácido.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "D",
+    "text": "A bile, produzida pelo fígado,",
+    "options": [
+     "digere proteínas.",
+     "é uma enzima que digere amido.",
+     "é produzida pelo pâncreas.",
+     "emulsiona as gorduras.",
+     "absorve a água."
+    ],
+    "comment": "**Gabarito: D.** Não é enzima.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "As trocas gasosas entre o ar e o sangue ocorrem nos",
+    "options": [
+     "alvéolos pulmonares.",
+     "brônquios.",
+     "laringe.",
+     "traqueia.",
+     "diafragma."
+    ],
+    "comment": "**Gabarito: A.** Hematose.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "O vaso que transporta sangue pobre em oxigênio do coração para os pulmões é a",
+    "options": [
+     "aorta.",
+     "veia cava.",
+     "veia pulmonar.",
+     "artéria coronária.",
+     "artéria pulmonar."
+    ],
+    "comment": "**Gabarito: E.** Pequena circulação.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "A hemorragia caracterizada por sangue vermelho vivo, saindo em jatos, é",
+    "options": [
+     "venosa.",
+     "capilar.",
+     "arterial.",
+     "interna sempre.",
+     "linfática."
+    ],
+    "comment": "**Gabarito: C.** Pressão alta.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "A aplicação de soro antiofídico confere imunidade",
+    "options": [
+     "ativa e duradoura.",
+     "passiva e imediata.",
+     "ativa e preventiva.",
+     "natural permanente.",
+     "por memória imunológica."
+    ],
+    "comment": "**Gabarito: B.** Anticorpos prontos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "A unidade funcional dos rins é o",
+    "options": [
+     "néfron.",
+     "alvéolo.",
+     "neurônio.",
+     "glomérulo isolado sem túbulos.",
+     "ureter."
+    ],
+    "comment": "**Gabarito: A.** Filtração e reabsorção.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "D",
+    "text": "Ao tocar em uma superfície quente, retira-se a mão antes de sentir dor. Essa resposta é um ato",
+    "options": [
+     "voluntário coordenado pelo cerebelo.",
+     "hormonal.",
+     "consciente do córtex.",
+     "reflexo coordenado pela medula espinhal.",
+     "comandado pela hipófise."
+    ],
+    "comment": "**Gabarito: D.** Arco reflexo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "E",
+    "text": "O hormônio que reduz a taxa de glicose no sangue é a",
+    "options": [
+     "adrenalina.",
+     "glucagon.",
+     "tiroxina.",
+     "ocitocina.",
+     "insulina."
+    ],
+    "comment": "**Gabarito: E.** Pâncreas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "C",
+    "text": "O sistema nervoso origina-se do folheto embrionário",
+    "options": [
+     "endoderme.",
+     "mesoderme.",
+     "ectoderme.",
+     "cório.",
+     "âmnio."
+    ],
+    "comment": "**Gabarito: C.** Folheto externo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "AMABIS, J. M.; MARTHO, G. R. Biologia Moderna. Moderna.",
+  "LOPES, S.; ROSSO, S. Bio. Saraiva.",
+  "GUYTON, A. C.; HALL, J. E. Tratado de Fisiologia Médica.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

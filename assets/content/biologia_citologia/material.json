@@ -1,0 +1,256 @@
+{
+ "id": "bio-citologia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "BIO-01"
+ ],
+ "kind": "resumo",
+ "title": "Citologia",
+ "subtitle": "Biologia · Células",
+ "minutes": 16,
+ "pdf": "biologia_citologia.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Organela × função**, **osmose** e **mitose × meiose**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Procarionte",
+       "Sem núcleo e sem organelas membranosas (bactérias)"
+      ],
+      [
+       "Eucarionte",
+       "Núcleo e organelas (fungos, plantas, animais)"
+      ],
+      [
+       "Vegetal",
+       "Parede, cloroplastos, vacúolo central"
+      ],
+      [
+       "Passivo",
+       "Difusão e osmose; sem ATP"
+      ],
+      [
+       "Ativo",
+       "Bomba de Na/K; com ATP"
+      ],
+      [
+       "Osmose",
+       "Água para o meio mais concentrado"
+      ],
+      [
+       "Ribossomo / RER",
+       "Proteínas"
+      ],
+      [
+       "REL / Golgi",
+       "Lipídios e desintoxicação / secreção"
+      ],
+      [
+       "Lisossomo",
+       "Digestão intracelular"
+      ],
+      [
+       "Mitocôndria / cloroplasto",
+       "Respiração (ATP) / fotossíntese"
+      ],
+      [
+       "Fermentação",
+       "Sem O2; 2 ATP; alcoólica ou lática"
+      ],
+      [
+       "Mitose x meiose",
+       "2 iguais (crescimento) x 4 haploides (gametas)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Vírus: **acelular**.",
+      "Hemácia em água pura: **estoura**.",
+      "Mitocôndria: **ATP**.",
+      "O2 da fotossíntese vem da **água**.",
+      "Humanos: 2n = **46**; gametas n = **23**.",
+      "Meiose: **variabilidade**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CITOLOGIA",
+  "rootSub": "A célula",
+  "left": [
+   {
+    "label": "Tipos",
+    "items": [
+     "Procarionte",
+     "Eucarionte",
+     "Vírus: acelular"
+    ]
+   },
+   {
+    "label": "Membrana",
+    "items": [
+     "Mosaico fluido",
+     "Difusão e osmose",
+     "Bomba Na/K"
+    ]
+   },
+   {
+    "label": "Síntese",
+    "items": [
+     "Ribossomo",
+     "RER e REL",
+     "Golgi"
+    ]
+   },
+   {
+    "label": "Digestão",
+    "items": [
+     "Lisossomo",
+     "Fagocitose",
+     "Peroxissomo"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Energia",
+    "items": [
+     "Mitocôndria",
+     "Cloroplasto",
+     "ATP"
+    ]
+   },
+   {
+    "label": "Processos",
+    "items": [
+     "Respiração",
+     "Fermentação",
+     "Fotossíntese"
+    ]
+   },
+   {
+    "label": "Núcleo",
+    "items": [
+     "Cromatina",
+     "Nucléolo",
+     "46 cromossomos"
+    ]
+   },
+   {
+    "label": "Divisão",
+    "items": [
+     "Mitose: 2",
+     "Meiose: 4",
+     "Crossing-over"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "As bactérias são organismos procariontes.",
+    "comment": "**Certo.** Sem núcleo."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As células animais possuem parede celular de celulose.",
+    "comment": "**Errado.** Só as vegetais."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A mitocôndria é a organela responsável pela respiração celular.",
+    "comment": "**Certo.** ATP."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Os cloroplastos estão presentes nas células animais.",
+    "comment": "**Errado.** Só em vegetais e algas."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na osmose, a água atravessa a membrana em direção ao meio mais concentrado.",
+    "comment": "**Certo.** Hipertônico."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O transporte ativo dispensa o uso de energia.",
+    "comment": "**Errado.** Usa ATP."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A fermentação lática pode ocorrer nos músculos durante esforço intenso.",
+    "comment": "**Certo.** Sem O2 suficiente."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A meiose produz duas células idênticas à célula-mãe.",
+    "comment": "**Errado.** Quatro haploides."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A mitose está relacionada ao crescimento e à regeneração dos tecidos.",
+    "comment": "**Certo.** Células iguais."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Os lisossomos produzem proteínas.",
+    "comment": "**Errado.** Fazem digestão intracelular."
+   }
+  ]
+ },
+ "sources": [
+  "Amabis e Martho; Lopes e Rosso.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "id": "bio-fisiologia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "BIO-06"
+ ],
+ "kind": "resumo",
+ "title": "Fisiologia humana",
+ "subtitle": "Biologia · Corpo humano",
+ "minutes": 20,
+ "pdf": "biologia_fisiologia.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Associações** entre órgão, função e substância."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Digestão",
+       "Amido: boca; proteína: estômago; gordura: duodeno"
+      ],
+      [
+       "Bile",
+       "Fígado; emulsiona gorduras; não é enzima"
+      ],
+      [
+       "Absorção",
+       "Delgado (nutrientes); grosso (água)"
+      ],
+      [
+       "Respiração",
+       "Hematose nos alvéolos; diafragma contrai na inspiração"
+      ],
+      [
+       "Controle",
+       "Bulbo; estímulo principal: CO2"
+      ],
+      [
+       "Coração",
+       "4 cavidades; circulação dupla e fechada"
+      ],
+      [
+       "Vasos",
+       "Artéria sai; veia chega (válvulas); capilar troca"
+      ],
+      [
+       "Vacina x soro",
+       "Ativa e preventiva x passiva e imediata"
+      ],
+      [
+       "Rim",
+       "Néfron: filtração e reabsorção; ADH retém água"
+      ],
+      [
+       "Nervoso",
+       "Cerebelo: equilíbrio; bulbo: vital; reflexo: medula"
+      ],
+      [
+       "Autônomo",
+       "Simpático acelera; parassimpático relaxa"
+      ],
+      [
+       "Hormônios",
+       "Insulina baixa glicose; glucagon eleva; T3/T4 com iodo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Pepsina: **estômago**.",
+      "Artéria pulmonar: sangue **venoso**.",
+      "Soro: anticorpos **prontos**.",
+      "HIV: linfócito **T CD4**.",
+      "Reflexo: **medula**.",
+      "Ectoderme: **sistema nervoso**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "FISIOLOGIA",
+  "rootSub": "Corpo humano",
+  "left": [
+   {
+    "label": "Digestão",
+    "items": [
+     "Amilase",
+     "Pepsina",
+     "Bile e lipase"
+    ]
+   },
+   {
+    "label": "Respiração",
+    "items": [
+     "Alvéolos",
+     "Diafragma",
+     "Bulbo e CO2"
+    ]
+   },
+   {
+    "label": "Circulação",
+    "items": [
+     "4 cavidades",
+     "Artérias saem",
+     "Veias chegam"
+    ]
+   },
+   {
+    "label": "Defesa",
+    "items": [
+     "Linfócitos B e T",
+     "Vacina: ativa",
+     "Soro: passivo"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Excreção",
+    "items": [
+     "Rim",
+     "Néfron",
+     "ADH"
+    ]
+   },
+   {
+    "label": "Nervoso",
+    "items": [
+     "Cérebro",
+     "Cerebelo e bulbo",
+     "Reflexo"
+    ]
+   },
+   {
+    "label": "Endócrino",
+    "items": [
+     "Hipófise",
+     "Insulina",
+     "Tireoide"
+    ]
+   },
+   {
+    "label": "Reprodução",
+    "items": [
+     "Fecundação",
+     "Folhetos",
+     "Placenta"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O fígado produz a bile.",
+    "comment": "**Certo.** Armazenada na vesícula."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A absorção de água ocorre exclusivamente no estômago.",
+    "comment": "**Errado.** Principalmente nos intestinos."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O ventrículo esquerdo bombeia o sangue para a aorta.",
+    "comment": "**Certo.** Grande circulação."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As artérias possuem válvulas para impedir o refluxo do sangue.",
+    "comment": "**Errado.** Válvulas são típicas das veias."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O cerebelo está relacionado ao equilíbrio e à coordenação motora.",
+    "comment": "**Certo.** Cerebelo."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O soro é usado para prevenção a longo prazo.",
+    "comment": "**Errado.** Tratamento imediato e temporário."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O glucagon eleva a glicemia.",
+    "comment": "**Certo.** Hiperglicemiante."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A hematose ocorre nos brônquios.",
+    "comment": "**Errado.** Nos alvéolos."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O sistema simpático acelera os batimentos cardíacos.",
+    "comment": "**Certo.** Luta ou fuga."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A fecundação humana ocorre normalmente no útero.",
+    "comment": "**Errado.** Na tuba uterina."
+   }
+  ]
+ },
+ "sources": [
+  "Amabis e Martho; Lopes e Rosso.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

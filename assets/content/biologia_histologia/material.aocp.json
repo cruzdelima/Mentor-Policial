@@ -1,0 +1,308 @@
+{
+ "id": "bio-histologia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "BIO-04"
+ ],
+ "kind": "resumo",
+ "title": "Histologia",
+ "subtitle": "Biologia · Tecidos",
+ "minutes": 14,
+ "pdf": "biologia_histologia.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Características** de cada tecido e os **três músculos**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Biologia, o AOCP cobra **conceitos e associações**: organela e função, tecido e característica, órgão e sistema, doença e forma de transmissão, bioma e vegetação. As alternativas erradas trocam **uma palavra-chave** (mitocôndria por cloroplasto, artéria por veia, vírus por bactéria)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Epitelial",
+       "Células unidas; avascular; revestimento e glândulas"
+      ],
+      [
+       "Glândulas",
+       "Exócrina (ducto), endócrina (sangue), mista (pâncreas)"
+      ],
+      [
+       "Pele",
+       "Epiderme (epitelial) + derme (conjuntivo)"
+      ],
+      [
+       "Queimaduras",
+       "1º epiderme; 2º + parte da derme (bolhas); 3º toda a pele"
+      ],
+      [
+       "Conjuntivo",
+       "Muita matriz; tendões, gordura, cartilagem, osso, sangue"
+      ],
+      [
+       "Cartilagem x osso",
+       "Sem vasos x vascularizado e calcificado"
+      ],
+      [
+       "Sangue",
+       "Hemácias (O2), leucócitos (defesa), plaquetas (coagulação)"
+      ],
+      [
+       "Liso",
+       "Involuntário, sem estrias, 1 núcleo"
+      ],
+      [
+       "Esquelético",
+       "Voluntário, estriado, multinucleado"
+      ],
+      [
+       "Cardíaco",
+       "Involuntário, estriado, discos intercalares"
+      ],
+      [
+       "Neurônio",
+       "Dendrito → corpo → axônio"
+      ],
+      [
+       "Mielina / sinapse",
+       "Acelera / neurotransmissores"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Epitélio **sem vasos**.",
+      "Pâncreas: glândula **mista**.",
+      "Bolha: queimadura de **2º grau**.",
+      "Sangue é **conjuntivo**.",
+      "Coração: estriado e **involuntário**.",
+      "Axônio **leva** o impulso."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "HISTOLOGIA",
+  "rootSub": "Tecidos humanos",
+  "left": [
+   {
+    "label": "Epitelial",
+    "items": [
+     "Células unidas",
+     "Sem vasos",
+     "Revestimento"
+    ]
+   },
+   {
+    "label": "Glândulas",
+    "items": [
+     "Exócrinas",
+     "Endócrinas",
+     "Mistas"
+    ]
+   },
+   {
+    "label": "Conjuntivo",
+    "items": [
+     "Fibras",
+     "Adiposo",
+     "Cartilagem"
+    ]
+   },
+   {
+    "label": "Osso e sangue",
+    "items": [
+     "Matriz calcificada",
+     "Hemácias",
+     "Plaquetas"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Liso",
+    "items": [
+     "Involuntário",
+     "Sem estrias",
+     "Vísceras"
+    ]
+   },
+   {
+    "label": "Esquelético",
+    "items": [
+     "Voluntário",
+     "Estriado",
+     "Multinucleado"
+    ]
+   },
+   {
+    "label": "Cardíaco",
+    "items": [
+     "Involuntário",
+     "Estriado",
+     "Discos"
+    ]
+   },
+   {
+    "label": "Nervoso",
+    "items": [
+     "Neurônio",
+     "Mielina",
+     "Sinapse"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O tecido epitelial não possui vasos sanguíneos.",
+    "comment": "**Certo.** Avascular.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As glândulas sudoríparas são endócrinas.",
+    "comment": "**Errado.** Exócrinas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O sangue é considerado um tecido conjuntivo.",
+    "comment": "**Certo.** Matriz líquida (plasma).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O osso é um tecido avascular.",
+    "comment": "**Errado.** Vascularizado.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A queimadura de 3º grau atinge toda a espessura da pele.",
+    "comment": "**Certo.** Mais profunda.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "As glândulas sudoríparas são",
+    "options": [
+     "endócrinas.",
+     "mistas.",
+     "nervosas.",
+     "exócrinas.",
+     "musculares."
+    ],
+    "comment": "**Gabarito: D.** Ducto.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "As plaquetas atuam na",
+    "options": [
+     "coagulação.",
+     "respiração.",
+     "digestão.",
+     "contração muscular.",
+     "produção de anticorpos."
+    ],
+    "comment": "**Gabarito: A.** Coágulo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "O músculo das paredes do intestino é do tipo",
+    "options": [
+     "estriado esquelético.",
+     "cardíaco.",
+     "liso.",
+     "estriado voluntário.",
+     "esquelético multinucleado."
+    ],
+    "comment": "**Gabarito: C.** Involuntário.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "O sangue é classificado como tecido",
+    "options": [
+     "epitelial.",
+     "muscular.",
+     "nervoso.",
+     "glandular.",
+     "conjuntivo."
+    ],
+    "comment": "**Gabarito: E.** Matriz líquida.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "A transmissão do impulso de um neurônio a outro ocorre na",
+    "options": [
+     "mielina.",
+     "sinapse.",
+     "cartilagem.",
+     "derme.",
+     "medula óssea."
+    ],
+    "comment": "**Gabarito: B.** Neurotransmissores.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Amabis e Martho.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

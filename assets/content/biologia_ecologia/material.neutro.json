@@ -1,0 +1,257 @@
+{
+ "id": "bio-ecologia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "CBMPE26_TEN:ecologia-e-ciencias-ambientais"
+ ],
+ "kind": "resumo",
+ "title": "Ecologia e ciências ambientais",
+ "subtitle": "Biologia · Ecologia",
+ "minutes": 20,
+ "pdf": "biologia_ecologia.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Conceitos**, **fluxo de energia**, **relações**, **biomas** e **problemas ambientais**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Níveis",
+       "População, comunidade, ecossistema, biosfera"
+      ],
+      [
+       "Habitat x nicho",
+       "Endereço x profissão"
+      ],
+      [
+       "Energia",
+       "Unidirecional; ~10% por nível; pirâmide nunca invertida"
+      ],
+      [
+       "Bioacumulação",
+       "Maior no topo (mercúrio, DDT)"
+      ],
+      [
+       "Ciclo do N",
+       "Fixação por bactérias; nitrificação; desnitrificação"
+      ],
+      [
+       "Harmônicas",
+       "Mutualismo, protocooperação, comensalismo, inquilinismo"
+      ],
+      [
+       "Desarmônicas",
+       "Predação, parasitismo, competição, amensalismo"
+      ],
+      [
+       "Sucessão",
+       "Primária (rocha nua) x secundária (após distúrbio)"
+      ],
+      [
+       "Biomas",
+       "Caatinga só no Brasil; Mata Atlântica mais devastada"
+      ],
+      [
+       "Clima",
+       "Efeito estufa (CO2, CH4) ≠ camada de ozônio (CFC)"
+      ],
+      [
+       "Saneamento",
+       "Água, esgoto, resíduos, drenagem; meta 2033"
+      ],
+      [
+       "Leis",
+       "9.605 crimes; 9.985 SNUC; 12.305 resíduos; 12.651 Código Florestal"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Energia **flui**; matéria **circula**.",
+      "Leguminosa + bactéria: **mutualismo**.",
+      "Liquens: **pioneiros**.",
+      "Pernambuco: **Mata Atlântica** e **Caatinga**.",
+      "Microplástico: **< 5 mm**.",
+      "Mata ciliar: **APP**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ECOLOGIA",
+  "rootSub": "Ambiente e vida",
+  "left": [
+   {
+    "label": "Conceitos",
+    "items": [
+     "Ecossistema",
+     "Habitat",
+     "Nicho"
+    ]
+   },
+   {
+    "label": "Energia",
+    "items": [
+     "Produtores",
+     "10% por nível",
+     "Decompositores"
+    ]
+   },
+   {
+    "label": "Ciclos",
+    "items": [
+     "Carbono",
+     "Nitrogênio",
+     "Água"
+    ]
+   },
+   {
+    "label": "Relações",
+    "items": [
+     "Mutualismo",
+     "Parasitismo",
+     "Competição"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Biomas",
+    "items": [
+     "Amazônia, Cerrado",
+     "Caatinga",
+     "Mata Atlântica"
+    ]
+   },
+   {
+    "label": "Problemas",
+    "items": [
+     "Efeito estufa",
+     "Desmatamento",
+     "Microplásticos"
+    ]
+   },
+   {
+    "label": "Saneamento",
+    "items": [
+     "Água e esgoto",
+     "Resíduos",
+     "Meta 2033"
+    ]
+   },
+   {
+    "label": "Leis",
+    "items": [
+     "Art. 225 CF",
+     "SNUC",
+     "Código Florestal"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "População é o conjunto de indivíduos da mesma espécie que vivem em uma área.",
+    "comment": "**Certo.** Definição."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A matéria flui em sentido único nos ecossistemas, sem reciclagem.",
+    "comment": "**Errado.** A matéria circula; a energia flui."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Os liquens são organismos pioneiros na sucessão primária.",
+    "comment": "**Certo.** Rocha nua."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A relação entre onça e capivara é de mutualismo.",
+    "comment": "**Errado.** Predação."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O metano emitido pela pecuária contribui para o efeito estufa.",
+    "comment": "**Certo.** Gás de efeito estufa."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A Mata Atlântica é exclusiva do Brasil, assim como a Caatinga.",
+    "comment": "**Errado.** Só a Caatinga é exclusiva."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A eutrofização reduz o oxigênio disponível na água.",
+    "comment": "**Certo.** Decomposição das algas."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A Lei 9.605/1998 instituiu o Código Florestal.",
+    "comment": "**Errado.** Trata dos crimes ambientais; o Código é a Lei 12.651/2012."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Microplásticos são fragmentos de plástico com menos de 5 mm.",
+    "comment": "**Certo.** Poluição."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Os parques nacionais são unidades de conservação de uso sustentável.",
+    "comment": "**Errado.** Proteção integral."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Legislação ambiental; IBGE; Amabis e Martho.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

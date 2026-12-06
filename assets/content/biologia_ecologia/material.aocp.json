@@ -1,0 +1,308 @@
+{
+ "id": "bio-ecologia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "CBMPE26_TEN:ecologia-e-ciencias-ambientais"
+ ],
+ "kind": "resumo",
+ "title": "Ecologia e ciências ambientais",
+ "subtitle": "Biologia · Ecologia",
+ "minutes": 20,
+ "pdf": "biologia_ecologia.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Conceitos**, **fluxo de energia**, **relações**, **biomas** e **problemas ambientais**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Biologia, o AOCP cobra **conceitos e associações**: organela e função, tecido e característica, órgão e sistema, doença e forma de transmissão, bioma e vegetação. As alternativas erradas trocam **uma palavra-chave** (mitocôndria por cloroplasto, artéria por veia, vírus por bactéria)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Níveis",
+       "População, comunidade, ecossistema, biosfera"
+      ],
+      [
+       "Habitat x nicho",
+       "Endereço x profissão"
+      ],
+      [
+       "Energia",
+       "Unidirecional; ~10% por nível; pirâmide nunca invertida"
+      ],
+      [
+       "Bioacumulação",
+       "Maior no topo (mercúrio, DDT)"
+      ],
+      [
+       "Ciclo do N",
+       "Fixação por bactérias; nitrificação; desnitrificação"
+      ],
+      [
+       "Harmônicas",
+       "Mutualismo, protocooperação, comensalismo, inquilinismo"
+      ],
+      [
+       "Desarmônicas",
+       "Predação, parasitismo, competição, amensalismo"
+      ],
+      [
+       "Sucessão",
+       "Primária (rocha nua) x secundária (após distúrbio)"
+      ],
+      [
+       "Biomas",
+       "Caatinga só no Brasil; Mata Atlântica mais devastada"
+      ],
+      [
+       "Clima",
+       "Efeito estufa (CO2, CH4) ≠ camada de ozônio (CFC)"
+      ],
+      [
+       "Saneamento",
+       "Água, esgoto, resíduos, drenagem; meta 2033"
+      ],
+      [
+       "Leis",
+       "9.605 crimes; 9.985 SNUC; 12.305 resíduos; 12.651 Código Florestal"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Energia **flui**; matéria **circula**.",
+      "Leguminosa + bactéria: **mutualismo**.",
+      "Liquens: **pioneiros**.",
+      "Pernambuco: **Mata Atlântica** e **Caatinga**.",
+      "Microplástico: **< 5 mm**.",
+      "Mata ciliar: **APP**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ECOLOGIA",
+  "rootSub": "Ambiente e vida",
+  "left": [
+   {
+    "label": "Conceitos",
+    "items": [
+     "Ecossistema",
+     "Habitat",
+     "Nicho"
+    ]
+   },
+   {
+    "label": "Energia",
+    "items": [
+     "Produtores",
+     "10% por nível",
+     "Decompositores"
+    ]
+   },
+   {
+    "label": "Ciclos",
+    "items": [
+     "Carbono",
+     "Nitrogênio",
+     "Água"
+    ]
+   },
+   {
+    "label": "Relações",
+    "items": [
+     "Mutualismo",
+     "Parasitismo",
+     "Competição"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Biomas",
+    "items": [
+     "Amazônia, Cerrado",
+     "Caatinga",
+     "Mata Atlântica"
+    ]
+   },
+   {
+    "label": "Problemas",
+    "items": [
+     "Efeito estufa",
+     "Desmatamento",
+     "Microplásticos"
+    ]
+   },
+   {
+    "label": "Saneamento",
+    "items": [
+     "Água e esgoto",
+     "Resíduos",
+     "Meta 2033"
+    ]
+   },
+   {
+    "label": "Leis",
+    "items": [
+     "Art. 225 CF",
+     "SNUC",
+     "Código Florestal"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "População é o conjunto de indivíduos da mesma espécie que vivem em uma área.",
+    "comment": "**Certo.** Definição.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A matéria flui em sentido único nos ecossistemas, sem reciclagem.",
+    "comment": "**Errado.** A matéria circula; a energia flui.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Os liquens são organismos pioneiros na sucessão primária.",
+    "comment": "**Certo.** Rocha nua.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A relação entre onça e capivara é de mutualismo.",
+    "comment": "**Errado.** Predação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O metano emitido pela pecuária contribui para o efeito estufa.",
+    "comment": "**Certo.** Gás de efeito estufa.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "Os organismos que devolvem os nutrientes ao ambiente decompondo a matéria orgânica são os",
+    "options": [
+     "produtores.",
+     "decompositores.",
+     "herbívoros.",
+     "predadores.",
+     "parasitas."
+    ],
+    "comment": "**Gabarito: B.** Bactérias e fungos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "O bioma brasileiro mais devastado, com pequena área remanescente, é a",
+    "options": [
+     "Caatinga.",
+     "Amazônia.",
+     "Pampa.",
+     "Pantanal.",
+     "Mata Atlântica."
+    ],
+    "comment": "**Gabarito: E.** Ocupação litorânea.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "A relação entre predador e presa é",
+    "options": [
+     "desarmônica.",
+     "harmônica.",
+     "mutualística.",
+     "comensal.",
+     "inquilinismo."
+    ],
+    "comment": "**Gabarito: A.** Um ganha, outro perde.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "D",
+    "text": "A eutrofização é causada pelo excesso de",
+    "options": [
+     "oxigênio.",
+     "peixes.",
+     "luz.",
+     "nutrientes como nitrogênio e fósforo.",
+     "areia."
+    ],
+    "comment": "**Gabarito: D.** Algas proliferam.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "A lei que dispõe sobre a Política Nacional de Resíduos Sólidos é a",
+    "options": [
+     "Lei 9.605/1998.",
+     "Lei 12.651/2012.",
+     "Lei 12.305/2010.",
+     "Lei 9.985/2000.",
+     "Lei 11.105/2005."
+    ],
+    "comment": "**Gabarito: C.** PNRS.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Legislação ambiental; IBGE; Amabis e Martho.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

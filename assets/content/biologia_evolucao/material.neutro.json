@@ -1,0 +1,257 @@
+{
+ "id": "bio-evolucao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "CBMPE26_TEN:evolucao-e-classificacao-dos-seres-vivos"
+ ],
+ "kind": "resumo",
+ "title": "Evolução e classificação dos seres vivos",
+ "subtitle": "Biologia · Evolução e diversidade",
+ "minutes": 14,
+ "pdf": "biologia_evolucao.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Lamarck × Darwin**, **homólogos × análogos** e **classificação**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Biogênese",
+       "Vida vem de vida (Pasteur)"
+      ],
+      [
+       "Miller e Urey",
+       "Aminoácidos a partir de gases simples"
+      ],
+      [
+       "Endossimbiose",
+       "Mitocôndria e cloroplasto eram bactérias"
+      ],
+      [
+       "Homólogos",
+       "Mesma origem (braço, asa de morcego)"
+      ],
+      [
+       "Análogos",
+       "Mesma função (asa de ave e de inseto)"
+      ],
+      [
+       "Lamarck",
+       "Uso e desuso; caracteres adquiridos"
+      ],
+      [
+       "Darwin",
+       "Variação + seleção natural"
+      ],
+      [
+       "Teoria sintética",
+       "Mutação, recombinação, seleção, deriva, migração"
+      ],
+      [
+       "Espécie",
+       "Cruzam e geram descendentes férteis"
+      ],
+      [
+       "Categorias",
+       "Reino, filo, classe, ordem, família, gênero, espécie"
+      ],
+      [
+       "Nome científico",
+       "Gênero (maiúscula) + epíteto (minúscula), destacado"
+      ],
+      [
+       "Reinos e vírus",
+       "Monera, Protoctista, Fungi, Plantae, Animalia; vírus acelulares"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Girafa que **estica**: Lamarck.",
+      "Girafa que **sobrevive**: Darwin.",
+      "Antibiótico **seleciona**; não cria resistência.",
+      "Burro: **estéril**.",
+      "*Aedes aegypti*: gênero + epíteto.",
+      "Vírus: **sem reino**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "EVOLUÇÃO",
+  "rootSub": "Diversidade da vida",
+  "left": [
+   {
+    "label": "Origem",
+    "items": [
+     "Pasteur",
+     "Oparin",
+     "Miller e Urey"
+    ]
+   },
+   {
+    "label": "Evidências",
+    "items": [
+     "Fósseis",
+     "Homólogos",
+     "DNA"
+    ]
+   },
+   {
+    "label": "Lamarck",
+    "items": [
+     "Uso e desuso",
+     "Adquiridos",
+     "Refutado"
+    ]
+   },
+   {
+    "label": "Darwin",
+    "items": [
+     "Variação",
+     "Seleção natural",
+     "Mais aptos"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Sintética",
+    "items": [
+     "Mutação",
+     "Recombinação",
+     "Deriva"
+    ]
+   },
+   {
+    "label": "Espécie",
+    "items": [
+     "Prole fértil",
+     "Isolamento",
+     "Alopátrica"
+    ]
+   },
+   {
+    "label": "Taxonomia",
+    "items": [
+     "Reino a espécie",
+     "Lineu",
+     "Binomial"
+    ]
+   },
+   {
+    "label": "Reinos",
+    "items": [
+     "Monera a Animalia",
+     "3 domínios",
+     "Vírus: fora"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Órgãos homólogos têm a mesma origem embrionária.",
+    "comment": "**Certo.** Ancestral comum."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Para Darwin, o uso frequente de um órgão o desenvolve e essa característica é herdada.",
+    "comment": "**Errado.** Isso é Lamarck."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A mutação é uma fonte de variabilidade genética.",
+    "comment": "**Certo.** Teoria sintética."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A seleção natural produz as mutações de que o organismo necessita.",
+    "comment": "**Errado.** Seleciona variações já existentes."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Indivíduos de espécies diferentes, em geral, não geram descendentes férteis.",
+    "comment": "**Certo.** Isolamento reprodutivo."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A família é uma categoria mais ampla que a ordem.",
+    "comment": "**Errado.** A ordem é mais ampla."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Em Homo sapiens, Homo é o gênero.",
+    "comment": "**Certo.** Gênero com maiúscula."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Os fungos são autótrofos fotossintetizantes.",
+    "comment": "**Errado.** Heterótrofos."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Os vírus não possuem estrutura celular.",
+    "comment": "**Certo.** Acelulares."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O apêndice vermiforme humano é exemplo de órgão análogo.",
+    "comment": "**Errado.** É vestigial."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Amabis e Martho; Lopes e Rosso.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

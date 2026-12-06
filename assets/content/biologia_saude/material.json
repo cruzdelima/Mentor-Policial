@@ -1,0 +1,256 @@
+{
+ "id": "bio-saude-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "CBMPE26_TEN:saude-e-qualidade-de-vida-das-populacoes-humanas"
+ ],
+ "kind": "resumo",
+ "title": "Saúde e qualidade de vida das populações humanas",
+ "subtitle": "Biologia · Saúde",
+ "minutes": 16,
+ "pdf": "biologia_saude.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Doença × agente × transmissão** e **conceitos de saúde pública**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "IDH",
+       "Saúde, educação e renda; 0 a 1"
+      ],
+      [
+       "Mortalidade infantil",
+       "Menores de 1 ano por mil nascidos vivos"
+      ],
+      [
+       "Endemia / epidemia / pandemia",
+       "Constante / aumento / mundial"
+      ],
+      [
+       "Saúde Única",
+       "Humana + animal + ambiental"
+      ],
+      [
+       "Aedes aegypti",
+       "Dengue, zika, chikungunya (vírus)"
+      ],
+      [
+       "Protozoários",
+       "Malária (Anopheles), Chagas (barbeiro), leishmaniose"
+      ],
+      [
+       "Esquistossomose",
+       "Verme; caramujo; água doce"
+      ],
+      [
+       "Leptospirose",
+       "Bactéria; urina de rato; enchentes"
+      ],
+      [
+       "Bactérias",
+       "Tuberculose (BCG), hanseníase, tétano, sífilis"
+      ],
+      [
+       "Drogas",
+       "Depressoras, estimulantes, perturbadoras"
+      ],
+      [
+       "IMC",
+       "kg/m²; ≥ 30 obesidade"
+      ],
+      [
+       "Primeiros socorros",
+       "RCP 100 a 120/min; compressão direta; água corrente"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Vírus: **sem** antibiótico.",
+      "Barbeiro: **Chagas**.",
+      "Caramujo: **esquistossomose**.",
+      "Enchente: **leptospirose**.",
+      "Álcool: **depressor**.",
+      "Queimadura: **sem gelo**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "SAÚDE",
+  "rootSub": "Qualidade de vida",
+  "left": [
+   {
+    "label": "Indicadores",
+    "items": [
+     "IDH",
+     "Mortalidade infantil",
+     "Esperança de vida"
+    ]
+   },
+   {
+    "label": "Epidemiologia",
+    "items": [
+     "Endemia",
+     "Epidemia",
+     "Pandemia"
+    ]
+   },
+   {
+    "label": "Vírus",
+    "items": [
+     "Dengue (Aedes)",
+     "Febre amarela",
+     "Raiva"
+    ]
+   },
+   {
+    "label": "Protozoários",
+    "items": [
+     "Malária",
+     "Chagas",
+     "Leishmaniose"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Bactérias",
+    "items": [
+     "Leptospirose",
+     "Tuberculose",
+     "Tétano"
+    ]
+   },
+   {
+    "label": "Vermes",
+    "items": [
+     "Esquistossomose",
+     "Caramujo",
+     "Saneamento"
+    ]
+   },
+   {
+    "label": "ISTs e drogas",
+    "items": [
+     "HIV e sífilis",
+     "HPV: vacina",
+     "Dependência"
+    ]
+   },
+   {
+    "label": "Socorro",
+    "items": [
+     "RCP",
+     "Hemorragia",
+     "Queimaduras"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A febre amarela pode ser prevenida por vacina.",
+    "comment": "**Certo.** Vacinação."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A doença de Chagas é transmitida pelo mosquito Aedes aegypti.",
+    "comment": "**Errado.** Pelo barbeiro."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A leptospirose é causada por bactéria.",
+    "comment": "**Certo.** Leptospira."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A esquistossomose é causada por um protozoário transmitido por mosquito.",
+    "comment": "**Errado.** Verme; caramujo e água."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Epidemia é o aumento de casos acima do esperado em uma região.",
+    "comment": "**Certo.** Definição."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A sífilis é causada por vírus e não tem tratamento.",
+    "comment": "**Errado.** Bactéria; penicilina."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O álcool é uma droga depressora do sistema nervoso.",
+    "comment": "**Certo.** Depressora."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "IMC de 27 indica obesidade.",
+    "comment": "**Errado.** Sobrepeso (25 a 29,9)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Na hemorragia externa, a primeira medida é a compressão direta sobre o ferimento.",
+    "comment": "**Certo.** Compressão."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A abordagem Saúde Única trata apenas da saúde humana.",
+    "comment": "**Errado.** Integra humana, animal e ambiental."
+   }
+  ]
+ },
+ "sources": [
+  "Ministério da Saúde; PNUD; AHA.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

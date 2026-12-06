@@ -1,0 +1,308 @@
+{
+ "id": "bio-fisiologia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "BIO-06"
+ ],
+ "kind": "resumo",
+ "title": "Fisiologia humana",
+ "subtitle": "Biologia · Corpo humano",
+ "minutes": 20,
+ "pdf": "biologia_fisiologia.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Associações** entre órgão, função e substância."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Biologia, o AOCP cobra **conceitos e associações**: organela e função, tecido e característica, órgão e sistema, doença e forma de transmissão, bioma e vegetação. As alternativas erradas trocam **uma palavra-chave** (mitocôndria por cloroplasto, artéria por veia, vírus por bactéria)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Digestão",
+       "Amido: boca; proteína: estômago; gordura: duodeno"
+      ],
+      [
+       "Bile",
+       "Fígado; emulsiona gorduras; não é enzima"
+      ],
+      [
+       "Absorção",
+       "Delgado (nutrientes); grosso (água)"
+      ],
+      [
+       "Respiração",
+       "Hematose nos alvéolos; diafragma contrai na inspiração"
+      ],
+      [
+       "Controle",
+       "Bulbo; estímulo principal: CO2"
+      ],
+      [
+       "Coração",
+       "4 cavidades; circulação dupla e fechada"
+      ],
+      [
+       "Vasos",
+       "Artéria sai; veia chega (válvulas); capilar troca"
+      ],
+      [
+       "Vacina x soro",
+       "Ativa e preventiva x passiva e imediata"
+      ],
+      [
+       "Rim",
+       "Néfron: filtração e reabsorção; ADH retém água"
+      ],
+      [
+       "Nervoso",
+       "Cerebelo: equilíbrio; bulbo: vital; reflexo: medula"
+      ],
+      [
+       "Autônomo",
+       "Simpático acelera; parassimpático relaxa"
+      ],
+      [
+       "Hormônios",
+       "Insulina baixa glicose; glucagon eleva; T3/T4 com iodo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Pepsina: **estômago**.",
+      "Artéria pulmonar: sangue **venoso**.",
+      "Soro: anticorpos **prontos**.",
+      "HIV: linfócito **T CD4**.",
+      "Reflexo: **medula**.",
+      "Ectoderme: **sistema nervoso**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "FISIOLOGIA",
+  "rootSub": "Corpo humano",
+  "left": [
+   {
+    "label": "Digestão",
+    "items": [
+     "Amilase",
+     "Pepsina",
+     "Bile e lipase"
+    ]
+   },
+   {
+    "label": "Respiração",
+    "items": [
+     "Alvéolos",
+     "Diafragma",
+     "Bulbo e CO2"
+    ]
+   },
+   {
+    "label": "Circulação",
+    "items": [
+     "4 cavidades",
+     "Artérias saem",
+     "Veias chegam"
+    ]
+   },
+   {
+    "label": "Defesa",
+    "items": [
+     "Linfócitos B e T",
+     "Vacina: ativa",
+     "Soro: passivo"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Excreção",
+    "items": [
+     "Rim",
+     "Néfron",
+     "ADH"
+    ]
+   },
+   {
+    "label": "Nervoso",
+    "items": [
+     "Cérebro",
+     "Cerebelo e bulbo",
+     "Reflexo"
+    ]
+   },
+   {
+    "label": "Endócrino",
+    "items": [
+     "Hipófise",
+     "Insulina",
+     "Tireoide"
+    ]
+   },
+   {
+    "label": "Reprodução",
+    "items": [
+     "Fecundação",
+     "Folhetos",
+     "Placenta"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O fígado produz a bile.",
+    "comment": "**Certo.** Armazenada na vesícula.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A absorção de água ocorre exclusivamente no estômago.",
+    "comment": "**Errado.** Principalmente nos intestinos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O ventrículo esquerdo bombeia o sangue para a aorta.",
+    "comment": "**Certo.** Grande circulação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As artérias possuem válvulas para impedir o refluxo do sangue.",
+    "comment": "**Errado.** Válvulas são típicas das veias.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O cerebelo está relacionado ao equilíbrio e à coordenação motora.",
+    "comment": "**Certo.** Cerebelo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "A digestão do amido começa na",
+    "options": [
+     "boca.",
+     "estômago.",
+     "intestino grosso.",
+     "vesícula.",
+     "faringe."
+    ],
+    "comment": "**Gabarito: A.** Amilase salivar.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "C",
+    "text": "O vaso que leva sangue do ventrículo esquerdo para o corpo é a",
+    "options": [
+     "veia cava.",
+     "artéria pulmonar.",
+     "aorta.",
+     "veia pulmonar.",
+     "veia porta."
+    ],
+    "comment": "**Gabarito: C.** Grande circulação.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "A vacina induz imunidade",
+    "options": [
+     "passiva e imediata.",
+     "temporária, com anticorpos prontos.",
+     "apenas em animais.",
+     "sem memória.",
+     "ativa, com produção de anticorpos e memória."
+    ],
+    "comment": "**Gabarito: E.** Preventiva.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "O equilíbrio e a coordenação motora estão relacionados ao",
+    "options": [
+     "bulbo.",
+     "cerebelo.",
+     "hipotálamo.",
+     "rim.",
+     "pâncreas."
+    ],
+    "comment": "**Gabarito: B.** Cerebelo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A respiração é controlada principalmente pelo bulbo, que responde ao aumento de",
+    "options": [
+     "oxigênio.",
+     "nitrogênio.",
+     "glicose.",
+     "gás carbônico no sangue.",
+     "hemácias."
+    ],
+    "comment": "**Gabarito: D.** CO2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Amabis e Martho; Lopes e Rosso.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "id": "bio-citologia-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "BIO-01"
+ ],
+ "kind": "aprofundado",
+ "title": "Citologia",
+ "subtitle": "Biologia · Células",
+ "minutes": 90,
+ "pdf": "biologia_citologia_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra **organela × função** (mitocôndria = respiração; cloroplasto = fotossíntese; ribossomo = proteínas), **procarionte × eucarionte**, **osmose** (hemácia em água pura incha e estoura) e as diferenças entre **mitose** (células iguais, crescimento) e **meiose** (gametas, metade dos cromossomos, variabilidade)."
+    },
+    {
+     "t": "h2",
+     "text": "1. A célula"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Teoria celular**: todos os seres vivos são formados por **células**; a célula é a **unidade** estrutural e funcional; toda célula vem de **outra célula**. **Vírus** são **acelulares** (dependem de uma célula para se reproduzir).",
+      "**Procariontes** (bactérias e arqueas): **sem núcleo** organizado (DNA no citoplasma, no nucleoide), **sem organelas membranosas**; têm membrana, citoplasma, **ribossomos** e, em geral, parede celular.",
+      "**Eucariontes** (protozoários, fungos, plantas, animais): **núcleo** com carioteca e **organelas membranosas**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Estrutura",
+      "Célula animal",
+      "Célula vegetal"
+     ],
+     "widths": [
+      0.3,
+      0.35,
+      0.35
+     ],
+     "rows": [
+      [
+       "**Parede celular** (celulose)",
+       "Não",
+       "**Sim**"
+      ],
+      [
+       "**Cloroplastos**",
+       "Não",
+       "**Sim**"
+      ],
+      [
+       "**Vacúolo**",
+       "Pequenos ou ausentes",
+       "**Grande vacúolo central**"
+      ],
+      [
+       "**Centríolos**",
+       "**Sim**",
+       "Ausentes nas plantas superiores"
+      ],
+      [
+       "**Reserva**",
+       "Glicogênio",
+       "Amido"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Membrana plasmática e transportes"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Modelo do **mosaico fluido**: bicamada de **fosfolipídios** com **proteínas**; tem **permeabilidade seletiva**.",
+      "**Transporte passivo** (sem gasto de energia, a favor do gradiente): **difusão simples** (O2, CO2), **difusão facilitada** (glicose, com proteínas carreadoras) e **osmose** (passagem de **água** do meio **menos concentrado** para o **mais concentrado**).",
+      "**Transporte ativo** (com gasto de **ATP**, contra o gradiente): **bomba de sódio e potássio** (mantém mais Na⁺ fora e mais K⁺ dentro da célula).",
+      "**Endocitose**: **fagocitose** (englobar partículas sólidas, como fazem os glóbulos brancos) e **pinocitose** (líquidos). **Exocitose**: eliminação de substâncias."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: osmose e hemácia",
+     "text": "Em **solução hipotônica** (água pura), a hemácia **ganha água**, incha e pode **estourar** (hemólise). Em solução **hipertônica** (muito sal), **perde água** e murcha. Por isso o soro fisiológico é **isotônico** (0,9% de NaCl). A célula vegetal não estoura graças à **parede celular**."
+    },
+    {
+     "t": "h2",
+     "text": "3. Organelas"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Organela",
+      "Função"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Ribossomos**",
+       "**Síntese de proteínas** (presentes em procariontes e eucariontes)"
+      ],
+      [
+       "**Retículo endoplasmático rugoso**",
+       "Síntese de proteínas (tem ribossomos aderidos) e transporte"
+      ],
+      [
+       "**Retículo endoplasmático liso**",
+       "Síntese de **lipídios** e **desintoxicação** (muito desenvolvido no fígado)"
+      ],
+      [
+       "**Complexo de Golgi**",
+       "**Armazena, modifica e secreta** substâncias; forma os lisossomos e o acrossomo do espermatozoide"
+      ],
+      [
+       "**Lisossomos**",
+       "**Digestão intracelular** (enzimas digestivas); autofagia"
+      ],
+      [
+       "**Mitocôndrias**",
+       "**Respiração celular** aeróbia e produção de **ATP**; têm DNA próprio (herança materna)"
+      ],
+      [
+       "**Cloroplastos**",
+       "**Fotossíntese** (clorofila); têm DNA próprio"
+      ],
+      [
+       "**Peroxissomos**",
+       "Decompõem o peróxido de hidrogênio (catalase)"
+      ],
+      [
+       "**Centríolos**",
+       "Organizam o fuso na divisão celular; originam cílios e flagelos"
+      ],
+      [
+       "**Vacúolos**",
+       "Armazenamento; nas plantas, controle da pressão de água (turgor)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Metabolismo energético"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**ATP** é a “moeda energética” da célula.",
+      "**Respiração celular aeróbia**: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O + energia. Etapas: **glicólise** (no citoplasma), **ciclo de Krebs** e **cadeia respiratória** (nas **mitocôndrias**). É a que mais rende ATP (cerca de 30 a 38 por glicose, conforme a fonte).",
+      "**Fermentação** (sem oxigênio, no citoplasma; rende **2 ATP**): **alcoólica** (leveduras: etanol + CO2, no pão e nas bebidas) e **lática** (bactérias do iogurte; músculos em esforço intenso).",
+      "**Fotossíntese** (nos **cloroplastos**): 6 CO2 + 6 H2O + **luz** → C6H12O6 + 6 O2. Fase **clara** (luz, quebra da água, **libera O2**) e fase **escura** (ciclo de Calvin, fixa o CO2). O **oxigênio liberado vem da água**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Núcleo e divisão celular"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Núcleo**: carioteca (envoltório), **cromatina** (DNA + proteínas) e **nucléolo** (produz RNA ribossômico).",
+      "**Cromossomos**: a espécie humana tem **46** nas células somáticas (**diploides**, 2n = 46: 23 pares) e **23** nos gametas (**haploides**, n = 23).",
+      "**Mitose**: uma célula forma **duas células iguais** à original, com o **mesmo número** de cromossomos. Serve ao **crescimento**, à **regeneração** e à reprodução assexuada. Fases: prófase, metáfase (cromossomos no **equador**), anáfase (separação das cromátides) e telófase.",
+      "**Meiose**: uma célula diploide forma **quatro células haploides** (metade dos cromossomos), em duas divisões. Origina **gametas** (em animais) e gera **variabilidade** por **crossing-over** (permutação) e segregação independente.",
+      "**Câncer**: multiplicação **descontrolada** de células por mutações em genes que regulam o ciclo celular."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Células-tronco",
+     "text": "São células **não especializadas** capazes de se **diferenciar** em outros tipos e de se **autorrenovar**. As **embrionárias** são **pluripotentes** (originam quase todos os tecidos); as **adultas** (medula óssea, cordão umbilical) têm potencial mais restrito."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Procarionte: **sem núcleo** e sem organelas membranosas; tem **ribossomos**.",
+      "Vegetal: **parede**, **cloroplastos**, **vacúolo** grande; animal: **centríolos**.",
+      "Osmose: água vai para o meio **mais concentrado**.",
+      "Mitocôndria: **respiração**; Golgi: **secreção**; lisossomo: **digestão**; ribossomo: **proteínas**.",
+      "Fotossíntese: O2 vem da **água**.",
+      "Mitose: 2 células **iguais**; meiose: 4 células **haploides**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Segundo a teoria celular, toda célula se origina de outra célula preexistente.",
+    "comment": "**Certo.** Postulado.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Os vírus são organismos unicelulares procariontes.",
+    "comment": "**Errado.** São acelulares.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "As células procariontes não possuem núcleo organizado, mas possuem ribossomos.",
+    "comment": "**Certo.** DNA no nucleoide.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As bactérias possuem mitocôndrias e complexo de Golgi.",
+    "comment": "**Errado.** Não têm organelas membranosas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A parede celular de celulose e os cloroplastos são estruturas típicas da célula vegetal.",
+    "comment": "**Certo.** Ausentes na animal.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Na osmose, a água passa do meio menos concentrado para o meio mais concentrado em soluto.",
+    "comment": "**Certo.** Hipotônico → hipertônico.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "Uma hemácia colocada em água destilada perde água e murcha.",
+    "comment": "**Errado.** Ganha água e pode estourar.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "A bomba de sódio e potássio é um transporte ativo, com gasto de ATP.",
+    "comment": "**Certo.** Contra o gradiente.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "E",
+    "text": "A difusão facilitada consome ATP.",
+    "comment": "**Errado.** É passiva.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "A fagocitose, realizada por glóbulos brancos, é um tipo de endocitose.",
+    "comment": "**Certo.** Englobam partículas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Os ribossomos são responsáveis pela síntese de proteínas.",
+    "comment": "**Certo.** Tradução.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Os lisossomos são responsáveis pela respiração celular.",
+    "comment": "**Errado.** Digestão intracelular; respiração é nas mitocôndrias.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "O complexo de Golgi armazena e secreta substâncias produzidas pela célula.",
+    "comment": "**Certo.** Secreção.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "C",
+    "text": "O retículo endoplasmático liso participa da desintoxicação, sendo desenvolvido nas células do fígado.",
+    "comment": "**Certo.** Hepatócitos.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "E",
+    "text": "A fermentação produz mais ATP por molécula de glicose do que a respiração aeróbia.",
+    "comment": "**Errado.** Fermentação: 2 ATP.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "Na fotossíntese, o oxigênio liberado provém da quebra da molécula de água.",
+    "comment": "**Certo.** Fase clara.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "E",
+    "text": "A respiração celular aeróbia ocorre inteiramente nos cloroplastos.",
+    "comment": "**Errado.** Glicólise no citoplasma; restante nas mitocôndrias.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "C",
+    "text": "Na espécie humana, os gametas são haploides, com 23 cromossomos.",
+    "comment": "**Certo.** n = 23.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "E",
+    "text": "A mitose origina quatro células com metade do número de cromossomos da célula-mãe.",
+    "comment": "**Errado.** Isso é meiose.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "C",
+    "text": "O crossing-over, que ocorre na meiose, contribui para a variabilidade genética.",
+    "comment": "**Certo.** Permutação.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "AMABIS, J. M.; MARTHO, G. R. Biologia Moderna. Moderna.",
+  "LOPES, S.; ROSSO, S. Bio. Saraiva.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

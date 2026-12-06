@@ -1,0 +1,257 @@
+{
+ "id": "bio-histologia-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "BIO-04"
+ ],
+ "kind": "resumo",
+ "title": "Histologia",
+ "subtitle": "Biologia · Tecidos",
+ "minutes": 14,
+ "pdf": "biologia_histologia.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Características** de cada tecido e os **três músculos**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Epitelial",
+       "Células unidas; avascular; revestimento e glândulas"
+      ],
+      [
+       "Glândulas",
+       "Exócrina (ducto), endócrina (sangue), mista (pâncreas)"
+      ],
+      [
+       "Pele",
+       "Epiderme (epitelial) + derme (conjuntivo)"
+      ],
+      [
+       "Queimaduras",
+       "1º epiderme; 2º + parte da derme (bolhas); 3º toda a pele"
+      ],
+      [
+       "Conjuntivo",
+       "Muita matriz; tendões, gordura, cartilagem, osso, sangue"
+      ],
+      [
+       "Cartilagem x osso",
+       "Sem vasos x vascularizado e calcificado"
+      ],
+      [
+       "Sangue",
+       "Hemácias (O2), leucócitos (defesa), plaquetas (coagulação)"
+      ],
+      [
+       "Liso",
+       "Involuntário, sem estrias, 1 núcleo"
+      ],
+      [
+       "Esquelético",
+       "Voluntário, estriado, multinucleado"
+      ],
+      [
+       "Cardíaco",
+       "Involuntário, estriado, discos intercalares"
+      ],
+      [
+       "Neurônio",
+       "Dendrito → corpo → axônio"
+      ],
+      [
+       "Mielina / sinapse",
+       "Acelera / neurotransmissores"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Epitélio **sem vasos**.",
+      "Pâncreas: glândula **mista**.",
+      "Bolha: queimadura de **2º grau**.",
+      "Sangue é **conjuntivo**.",
+      "Coração: estriado e **involuntário**.",
+      "Axônio **leva** o impulso."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "HISTOLOGIA",
+  "rootSub": "Tecidos humanos",
+  "left": [
+   {
+    "label": "Epitelial",
+    "items": [
+     "Células unidas",
+     "Sem vasos",
+     "Revestimento"
+    ]
+   },
+   {
+    "label": "Glândulas",
+    "items": [
+     "Exócrinas",
+     "Endócrinas",
+     "Mistas"
+    ]
+   },
+   {
+    "label": "Conjuntivo",
+    "items": [
+     "Fibras",
+     "Adiposo",
+     "Cartilagem"
+    ]
+   },
+   {
+    "label": "Osso e sangue",
+    "items": [
+     "Matriz calcificada",
+     "Hemácias",
+     "Plaquetas"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Liso",
+    "items": [
+     "Involuntário",
+     "Sem estrias",
+     "Vísceras"
+    ]
+   },
+   {
+    "label": "Esquelético",
+    "items": [
+     "Voluntário",
+     "Estriado",
+     "Multinucleado"
+    ]
+   },
+   {
+    "label": "Cardíaco",
+    "items": [
+     "Involuntário",
+     "Estriado",
+     "Discos"
+    ]
+   },
+   {
+    "label": "Nervoso",
+    "items": [
+     "Neurônio",
+     "Mielina",
+     "Sinapse"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O tecido epitelial não possui vasos sanguíneos.",
+    "comment": "**Certo.** Avascular."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As glândulas sudoríparas são endócrinas.",
+    "comment": "**Errado.** Exócrinas."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O sangue é considerado um tecido conjuntivo.",
+    "comment": "**Certo.** Matriz líquida (plasma)."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O osso é um tecido avascular.",
+    "comment": "**Errado.** Vascularizado."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A queimadura de 3º grau atinge toda a espessura da pele.",
+    "comment": "**Certo.** Mais profunda."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O músculo estriado esquelético é involuntário.",
+    "comment": "**Errado.** Voluntário."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O músculo liso está presente nas paredes das vísceras.",
+    "comment": "**Certo.** Involuntário."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "As hemácias atuam principalmente na defesa contra microrganismos.",
+    "comment": "**Errado.** Transportam O2."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Os neurotransmissores atuam na sinapse.",
+    "comment": "**Certo.** Transmissão química."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O tecido adiposo não tem função de isolamento térmico.",
+    "comment": "**Errado.** É isolante."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Amabis e Martho.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

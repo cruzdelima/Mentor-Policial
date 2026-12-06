@@ -1,0 +1,256 @@
+{
+ "id": "bio-bioquimica-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "BIO-02"
+ ],
+ "kind": "resumo",
+ "title": "Bioquímica: proteínas, lipídios e ácidos nucleicos",
+ "subtitle": "Biologia · Moléculas da vida",
+ "minutes": 16,
+ "pdf": "biologia_bioquimica.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Molécula × função**, **enzimas** e **DNA × RNA**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Água",
+       "Solvente, transporte, regulação térmica"
+      ],
+      [
+       "Sais",
+       "Ca (ossos), Fe (hemoglobina), I (tireoide), Na/K (nervos)"
+      ],
+      [
+       "Carboidratos",
+       "Glicose (energia); amido e glicogênio (reserva); celulose"
+      ],
+      [
+       "Lipídios",
+       "Reserva, isolante, membranas; colesterol → hormônios"
+      ],
+      [
+       "Proteínas",
+       "Aminoácidos + ligação peptídica; forma = função"
+      ],
+      [
+       "Desnaturação",
+       "Calor, pH: perde a forma e a função"
+      ],
+      [
+       "Enzimas",
+       "Catalisadores específicos; pH e temperatura ótimos"
+      ],
+      [
+       "Vitaminas",
+       "A visão; D cálcio; K coagulação; C escorbuto"
+      ],
+      [
+       "DNA",
+       "Desoxirribose; A–T, C–G; dupla hélice"
+      ],
+      [
+       "RNA",
+       "Ribose; uracila; fita simples; RNAm, RNAt, RNAr"
+      ],
+      [
+       "Transcrição",
+       "DNA → RNAm, no núcleo"
+      ],
+      [
+       "Tradução",
+       "RNAm → proteína, no ribossomo; códon e anticódon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Glicogênio: reserva **animal**.",
+      "Enzima: **acelera** e não se gasta.",
+      "Falta de ferro: **anemia**; de iodo: **bócio**.",
+      "DNA tem **timina**; RNA tem **uracila**.",
+      "Tradução: **ribossomo**.",
+      "Código: **degenerado** e **universal**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "BIOQUÍMICA",
+  "rootSub": "Moléculas da vida",
+  "left": [
+   {
+    "label": "Inorgânicos",
+    "items": [
+     "Água",
+     "Cálcio e ferro",
+     "Iodo"
+    ]
+   },
+   {
+    "label": "Carboidratos",
+    "items": [
+     "Glicose",
+     "Amido e glicogênio",
+     "Celulose"
+    ]
+   },
+   {
+    "label": "Lipídios",
+    "items": [
+     "Reserva",
+     "Membranas",
+     "Colesterol"
+    ]
+   },
+   {
+    "label": "Proteínas",
+    "items": [
+     "Aminoácidos",
+     "Forma e função",
+     "Desnaturação"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Enzimas",
+    "items": [
+     "Catalisadores",
+     "Específicas",
+     "pH e temperatura"
+    ]
+   },
+   {
+    "label": "Vitaminas",
+    "items": [
+     "A: visão",
+     "D: cálcio",
+     "C: escorbuto"
+    ]
+   },
+   {
+    "label": "DNA e RNA",
+    "items": [
+     "Timina x uracila",
+     "Dupla x simples",
+     "A-T e C-G"
+    ]
+   },
+   {
+    "label": "Síntese",
+    "items": [
+     "Transcrição",
+     "Tradução",
+     "Códon"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A glicose é a principal fonte de energia imediata das células.",
+    "comment": "**Certo.** Respiração celular."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O amido é o polissacarídeo de reserva dos animais.",
+    "comment": "**Errado.** Dos vegetais; nos animais, glicogênio."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "As enzimas são específicas para seus substratos.",
+    "comment": "**Certo.** Chave-fechadura."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A desnaturação de uma proteína não altera sua função.",
+    "comment": "**Errado.** Perde a função."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A vitamina K participa da coagulação sanguínea.",
+    "comment": "**Certo.** Coagulação."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O RNA possui a base timina e o DNA possui a uracila.",
+    "comment": "**Errado.** O inverso."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O RNA transportador leva aminoácidos até o ribossomo.",
+    "comment": "**Certo.** Anticódon."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A transcrição é a síntese de proteínas a partir do RNAm.",
+    "comment": "**Errado.** Isso é tradução."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Se um DNA tem 20% de citosina, tem também 20% de guanina.",
+    "comment": "**Certo.** C–G."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Os lipídios são altamente solúveis em água.",
+    "comment": "**Errado.** São insolúveis."
+   }
+  ]
+ },
+ "sources": [
+  "Amabis e Martho; Lopes e Rosso.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

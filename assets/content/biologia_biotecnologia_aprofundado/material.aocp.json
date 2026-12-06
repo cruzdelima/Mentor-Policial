@@ -1,0 +1,352 @@
+{
+ "id": "bio-biotecnologia-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "CBMPE26_TEN:biotecnologia"
+ ],
+ "kind": "aprofundado",
+ "title": "Biotecnologia",
+ "subtitle": "Biologia · Biotecnologia",
+ "minutes": 60,
+ "pdf": "biologia_biotecnologia_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra **conceitos e aplicações**: o que é um **transgênico**, para que serve a **PCR** (copiar DNA), como o **perfil de DNA** identifica pessoas e confirma paternidade, o que é **clonagem** (a ovelha Dolly) e a diferença entre células-tronco **embrionárias** e **adultas**. Para o bombeiro, a identificação de vítimas em desastres por DNA é um bom exemplo."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Biologia, o AOCP cobra **conceitos e associações**: organela e função, tecido e característica, órgão e sistema, doença e forma de transmissão, bioma e vegetação. As alternativas erradas trocam **uma palavra-chave** (mitocôndria por cloroplasto, artéria por veia, vírus por bactéria)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Engenharia genética e DNA recombinante"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**DNA recombinante**: molécula formada pela união de DNA de **origens diferentes**.",
+      "**Enzimas de restrição**: “tesouras moleculares” que **cortam** o DNA em sequências específicas. A **DNA ligase** “cola” os fragmentos.",
+      "**Plasmídeos**: pequenos DNAs circulares de **bactérias**, usados como **vetores** para levar genes.",
+      "Exemplo clássico: o gene humano da **insulina** inserido em bactérias, que passam a produzir insulina humana para diabéticos.",
+      "**Transgênico** (OGM): organismo que recebeu **gene de outra espécie**. Ex.: soja resistente a herbicida, milho Bt (produz toxina contra insetos). A transgenia é possível porque o **código genético é universal**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Ferramentas de laboratório"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**PCR** (reação em cadeia da polimerase): **amplifica** (copia milhões de vezes) um trecho de DNA a partir de amostras mínimas (sangue, saliva, fio de cabelo com raiz, ossos). Também é a base dos testes **RT-PCR** para vírus.",
+      "**Eletroforese em gel**: separa fragmentos de DNA por **tamanho** em um campo elétrico (o DNA, com carga **negativa**, migra para o polo **positivo**; fragmentos **menores** andam **mais**).",
+      "**Sequenciamento**: determina a ordem das bases. O **Projeto Genoma Humano** (concluído em 2003) mapeou o genoma da espécie."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. DNA forense e testes de paternidade"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O **perfil genético** (“impressão digital de DNA”) analisa regiões **muito variáveis** entre as pessoas (sequências repetidas, como os STRs). A chance de duas pessoas não aparentadas terem o mesmo perfil é ínfima; **gêmeos univitelinos** têm o mesmo DNA.",
+      "Usos: identificar **autores de crimes** e **vítimas** (inclusive em desastres de massa), comparando com amostras de referência ou de **parentes**.",
+      "**Paternidade**: o filho recebe **metade** do material genético de cada genitor; cada marcador do filho deve ter um alelo **da mãe** e outro **do pai**.",
+      "**DNA mitocondrial**: herdado **apenas da mãe**; útil em amostras degradadas e para identificar linhagens maternas. O **cromossomo Y** passa de pai para filho homem."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Clonagem e células-tronco"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Clone**: indivíduo **geneticamente idêntico** a outro. Ocorre naturalmente (gêmeos univitelinos, reprodução assexuada) ou em laboratório.",
+      "**Ovelha Dolly** (1996): obtida por **transferência nuclear**: o núcleo de uma célula **somática** (da glândula mamária) foi colocado em um **óvulo sem núcleo** de outra ovelha; o embrião foi implantado numa terceira. Dolly era geneticamente igual à doadora do **núcleo** (exceto pelo DNA mitocondrial).",
+      "**Clonagem terapêutica**: obter células-tronco para tratamento, sem gerar um indivíduo. A **clonagem reprodutiva humana é proibida** no Brasil.",
+      "**Células-tronco embrionárias**: **pluripotentes** (originam quase todos os tecidos). **Adultas** (medula óssea, sangue do cordão umbilical): potencial mais restrito. **Células iPS**: células adultas **reprogramadas** para o estado pluripotente."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Terapia gênica, vacinas, ética e biossegurança"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Terapia gênica**: introdução de genes funcionais em células de um paciente para tratar doenças genéticas.",
+      "**Vacinas** obtidas por biotecnologia: de **subunidades** recombinantes (hepatite B), de **vetor viral** e de **RNA mensageiro** (algumas vacinas contra a covid-19), que leva a célula a produzir uma proteína do vírus e estimula a imunidade.",
+      "**Lei 11.105/2005** (Lei de Biossegurança): regula os OGM e cria a **CTNBio**; permite pesquisa com células-tronco de **embriões** produzidos por fertilização in vitro e **não utilizados** (inviáveis ou congelados há **3 anos ou mais**), com **consentimento** dos genitores; **proíbe a clonagem humana**. O STF julgou constitucional a pesquisa com células-tronco embrionárias (ADI 3510).",
+      "**Sustentabilidade e ética**: preocupações com fluxo de genes para espécies nativas, resistência de pragas, rotulagem de alimentos e privacidade dos dados genéticos."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: transgênico x clone",
+     "text": "**Transgênico** recebeu um gene de **outra espécie**. **Clone** é uma **cópia genética** de outro indivíduo. Dolly **não** era transgênica."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Faça **tabelas de associação** e revise-as: organela × função, hormônio × glândula × efeito, doença × agente × transmissão.",
+      "Desconfie de alternativas com **generalizações** (“todos os seres vivos”, “sempre”, “apenas”): em Biologia há muitas exceções.",
+      "Nas questões de ecologia e saúde, leia o enunciado procurando o **conceito** pedido (nicho x habitat, endemia x epidemia, vacina x soro).",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Enzima de restrição **corta**; ligase **cola**; plasmídeo é **vetor**.",
+      "PCR **copia** DNA; eletroforese **separa** por tamanho.",
+      "Gêmeos univitelinos: **mesmo** DNA.",
+      "DNA mitocondrial: herança **materna**.",
+      "Dolly: **transferência nuclear** de célula somática.",
+      "Lei 11.105/2005: CTNBio; clonagem humana **proibida**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O DNA recombinante é formado pela união de fragmentos de DNA de origens diferentes.",
+    "comment": "**Certo.** Recombinação in vitro.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "C",
+    "text": "As enzimas de restrição cortam o DNA em sequências específicas.",
+    "comment": "**Certo.** Tesouras moleculares.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "E",
+    "text": "Os plasmídeos são organelas exclusivas das células vegetais.",
+    "comment": "**Errado.** São DNAs circulares de bactérias.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Bactérias geneticamente modificadas podem produzir insulina humana.",
+    "comment": "**Certo.** Transgenia.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "Um organismo transgênico é aquele obtido exclusivamente por cruzamentos naturais entre variedades da mesma espécie.",
+    "comment": "**Errado.** Recebe gene de outra espécie.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "A PCR permite amplificar trechos de DNA a partir de pequenas amostras.",
+    "comment": "**Certo.** Reação em cadeia da polimerase.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "Na eletroforese, os fragmentos maiores de DNA migram mais rapidamente.",
+    "comment": "**Errado.** Os menores migram mais.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "Na eletroforese, o DNA migra em direção ao polo positivo por ter carga negativa.",
+    "comment": "**Certo.** Fosfatos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Gêmeos univitelinos apresentam o mesmo perfil de DNA.",
+    "comment": "**Certo.** Mesmo zigoto.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "O exame de DNA pode identificar vítimas de desastres por comparação com amostras de parentes.",
+    "comment": "**Certo.** Identificação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "A",
+    "text": "A técnica que permite obter milhões de cópias de um trecho de DNA a partir de amostra mínima é a",
+    "options": [
+     "PCR.",
+     "eletroforese.",
+     "clonagem reprodutiva.",
+     "transgenia.",
+     "centrifugação."
+    ],
+    "comment": "**Gabarito: A.** Amplificação.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "D",
+    "text": "As enzimas que cortam o DNA em sequências específicas são as",
+    "options": [
+     "ligases.",
+     "polimerases.",
+     "amilases.",
+     "enzimas de restrição.",
+     "lipases."
+    ],
+    "comment": "**Gabarito: D.** Tesouras moleculares.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "B",
+    "text": "Um organismo que recebeu gene de outra espécie é denominado",
+    "options": [
+     "clone.",
+     "transgênico.",
+     "híbrido estéril.",
+     "mutante natural.",
+     "célula-tronco."
+    ],
+    "comment": "**Gabarito: B.** OGM.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "Na eletroforese em gel, os fragmentos de DNA",
+    "options": [
+     "migram para o polo negativo.",
+     "não se movem.",
+     "maiores andam mais.",
+     "separam-se por cor.",
+     "menores migram mais, em direção ao polo positivo."
+    ],
+    "comment": "**Gabarito: E.** DNA negativo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "Apresentam o mesmo perfil de DNA os",
+    "options": [
+     "irmãos fraternos.",
+     "pais e filhos.",
+     "gêmeos univitelinos.",
+     "primos.",
+     "avós e netos."
+    ],
+    "comment": "**Gabarito: C.** Mesmo zigoto.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "O DNA mitocondrial é herdado",
+    "options": [
+     "da mãe.",
+     "do pai.",
+     "igualmente de ambos.",
+     "apenas por filhos homens.",
+     "do avô paterno."
+    ],
+    "comment": "**Gabarito: A.** Óvulo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "D",
+    "text": "A ovelha Dolly foi obtida por",
+    "options": [
+     "fecundação in vitro comum.",
+     "transgenia com gene humano.",
+     "partenogênese.",
+     "transferência do núcleo de célula somática para óvulo anucleado.",
+     "cruzamento de raças."
+    ],
+    "comment": "**Gabarito: D.** Clonagem.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "B",
+    "text": "As células-tronco embrionárias são consideradas",
+    "options": [
+     "unipotentes.",
+     "pluripotentes.",
+     "incapazes de se diferenciar.",
+     "sempre adultas.",
+     "exclusivas da medula óssea."
+    ],
+    "comment": "**Gabarito: B.** Quase todos os tecidos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "C",
+    "text": "A produção de insulina humana por bactérias é exemplo de",
+    "options": [
+     "clonagem reprodutiva.",
+     "terapia celular.",
+     "tecnologia do DNA recombinante.",
+     "seleção natural.",
+     "fermentação alcoólica."
+    ],
+    "comment": "**Gabarito: C.** Gene inserido em plasmídeo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "E",
+    "text": "A Lei 11.105/2005 (Lei de Biossegurança)",
+    "options": [
+     "permite a clonagem reprodutiva humana.",
+     "proíbe toda pesquisa com células-tronco.",
+     "extinguiu a CTNBio.",
+     "trata apenas de agrotóxicos.",
+     "proíbe a clonagem humana e regula os organismos geneticamente modificados."
+    ],
+    "comment": "**Gabarito: E.** CTNBio.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "BRASIL. Lei nº 11.105/2005 (Lei de Biossegurança).",
+  "AMABIS, J. M.; MARTHO, G. R. Biologia Moderna. Moderna.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

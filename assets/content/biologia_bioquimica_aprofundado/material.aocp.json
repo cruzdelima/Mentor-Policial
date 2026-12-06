@@ -1,0 +1,466 @@
+{
+ "id": "bio-bioquimica-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "BIO-02"
+ ],
+ "kind": "aprofundado",
+ "title": "Bioquímica: proteínas, lipídios e ácidos nucleicos",
+ "subtitle": "Biologia · Moléculas da vida",
+ "minutes": 85,
+ "pdf": "biologia_bioquimica_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra **associações**: qual molécula dá energia rápida (**carboidrato**), qual é reserva de longo prazo (**lipídio**), quem catalisa reações (**enzimas**, que são proteínas) e as diferenças entre **DNA e RNA**. O ponto mais cobrado é a **síntese de proteínas**: transcrição no núcleo, tradução no ribossomo, com códons e anticódons."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Biologia, o AOCP cobra **conceitos e associações**: organela e função, tecido e característica, órgão e sistema, doença e forma de transmissão, bioma e vegetação. As alternativas erradas trocam **uma palavra-chave** (mitocôndria por cloroplasto, artéria por veia, vírus por bactéria)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Água e sais minerais"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A **água** é a substância mais abundante nos seres vivos (cerca de 60% a 70% do corpo humano). Funções: **solvente**, meio das reações, **transporte** de substâncias, **regulação térmica** (alto calor específico; suor) e lubrificação. A taxa de água varia com a **idade** (maior no embrião) e com o **tecido**.",
+      "**Sais minerais**: **cálcio** (ossos, dentes, contração muscular, coagulação), **ferro** (hemoglobina; sua falta causa **anemia**), **iodo** (hormônios da tireoide; falta causa **bócio**), **sódio e potássio** (impulso nervoso, equilíbrio hídrico), **fósforo** (ossos, ATP, DNA), **magnésio** (clorofila)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Carboidratos e lipídios"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Molécula",
+      "Exemplos",
+      "Função"
+     ],
+     "widths": [
+      0.2,
+      0.42,
+      0.38
+     ],
+     "rows": [
+      [
+       "**Monossacarídeos**",
+       "**Glicose**, frutose, galactose; ribose e desoxirribose",
+       "**Energia imediata** (glicose); compõem os ácidos nucleicos"
+      ],
+      [
+       "**Dissacarídeos**",
+       "Sacarose (glicose + frutose), lactose, maltose",
+       "Energia"
+      ],
+      [
+       "**Polissacarídeos**",
+       "**Amido** (reserva vegetal), **glicogênio** (reserva animal, no fígado e músculos), **celulose** (parede vegetal), quitina",
+       "Reserva e estrutura"
+      ],
+      [
+       "**Lipídios**",
+       "Gorduras e óleos (triglicerídeos), fosfolipídios, **colesterol**, ceras",
+       "**Reserva energética** de longo prazo, **isolante térmico**, membranas, hormônios"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Lipídios são **insolúveis em água** e fornecem cerca do **dobro** de energia por grama em relação a carboidratos e proteínas.",
+      "**Fosfolipídios** formam a **membrana plasmática**; o **colesterol** compõe membranas animais e é precursor de hormônios esteroides (sexuais, cortisol) e da vitamina D."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Proteínas e enzimas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Proteínas** são polímeros de **aminoácidos** unidos por **ligações peptídicas**. Há **20** tipos de aminoácidos; os **essenciais** precisam vir da **dieta**.",
+      "Estrutura: **primária** (sequência de aminoácidos), **secundária** (hélice ou folha), **terciária** (dobramento tridimensional) e **quaternária** (várias cadeias, como a hemoglobina). A **função depende da forma**.",
+      "Funções: **estrutural** (colágeno, queratina), **transporte** (hemoglobina), **defesa** (anticorpos), **hormonal** (insulina), **contração** (actina e miosina) e **catalisadora** (enzimas).",
+      "**Desnaturação**: perda da forma por **calor**, pH extremo ou agentes químicos, com perda da função (a clara do ovo cozida). A sequência primária se mantém."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Enzimas",
+     "text": "São **catalisadores biológicos** (em geral proteínas): **aceleram** reações diminuindo a **energia de ativação**, **não** são consumidas e são **específicas** (modelo chave-fechadura). Cada enzima tem **temperatura** e **pH ótimos**: a pepsina do estômago age em pH ácido; a amilase da saliva, em pH próximo do neutro. A **febre muito alta** pode desnaturar enzimas."
+    },
+    {
+     "t": "h2",
+     "text": "4. Vitaminas"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Vitamina",
+      "Função",
+      "Carência"
+     ],
+     "widths": [
+      0.18,
+      0.42,
+      0.4
+     ],
+     "rows": [
+      [
+       "**A** (lipossolúvel)",
+       "Visão, pele e mucosas",
+       "**Cegueira noturna**, xeroftalmia"
+      ],
+      [
+       "**D** (lipossolúvel)",
+       "Absorção de **cálcio**; produzida na pele com **sol**",
+       "**Raquitismo** (crianças), osteomalácia"
+      ],
+      [
+       "**K** (lipossolúvel)",
+       "**Coagulação** do sangue",
+       "Hemorragias"
+      ],
+      [
+       "**C** (hidrossolúvel)",
+       "Colágeno, antioxidante, imunidade",
+       "**Escorbuto** (sangramento gengival)"
+      ],
+      [
+       "**B1, B12** e ácido fólico (hidrossolúveis)",
+       "Metabolismo, sistema nervoso, formação de hemácias",
+       "Beribéri (B1); anemia (B12, ácido fólico)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Ácidos nucleicos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "DNA",
+      "RNA"
+     ],
+     "widths": [
+      0.22,
+      0.39,
+      0.39
+     ],
+     "rows": [
+      [
+       "**Açúcar**",
+       "**Desoxirribose**",
+       "**Ribose**"
+      ],
+      [
+       "**Bases**",
+       "A, **T**, C, G",
+       "A, **U** (uracila), C, G"
+      ],
+      [
+       "**Fitas**",
+       "**Dupla hélice** (Watson e Crick)",
+       "Fita **simples**"
+      ],
+      [
+       "**Pareamento**",
+       "**A–T** e **C–G**",
+       "A–U no pareamento com o DNA"
+      ],
+      [
+       "**Função**",
+       "Guarda a informação genética (genes)",
+       "Executa: **RNAm** (mensagem), **RNAt** (transporta aminoácidos), **RNAr** (ribossomos)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Unidade: **nucleotídeo** = fosfato + açúcar + base nitrogenada.",
+      "**Duplicação** do DNA é **semiconservativa**: cada nova molécula tem **uma fita antiga** e uma nova. Ocorre antes da divisão celular.",
+      "Se 30% das bases de um DNA são adenina, há 30% de timina e 20% de citosina e 20% de guanina (regra de Chargaff)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Código genético e síntese de proteínas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Transcrição** (no **núcleo**, em eucariotos): o DNA serve de molde para o **RNAm**. Ex.: DNA TAC → RNAm **AUG**.",
+      "**Tradução** (no **ribossomo**, no citoplasma): cada **códon** (trinca de bases do RNAm) corresponde a um aminoácido, trazido pelo **RNAt**, que tem o **anticódon** complementar.",
+      "O **código genético** é **degenerado** (vários códons para o mesmo aminoácido) e **quase universal** (o mesmo em quase todos os seres vivos, o que permite a **transgenia**). **AUG** é o códon de **início** (metionina); há três códons de **parada**.",
+      "**Mutação**: alteração na sequência do DNA; pode trocar um aminoácido (ex.: anemia falciforme) ou não ter efeito (por causa da degeneração do código)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "7. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Faça **tabelas de associação** e revise-as: organela × função, hormônio × glândula × efeito, doença × agente × transmissão.",
+      "Desconfie de alternativas com **generalizações** (“todos os seres vivos”, “sempre”, “apenas”): em Biologia há muitas exceções.",
+      "Nas questões de ecologia e saúde, leia o enunciado procurando o **conceito** pedido (nicho x habitat, endemia x epidemia, vacina x soro).",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Glicose: energia **imediata**; glicogênio: reserva **animal**; amido: reserva **vegetal**.",
+      "Lipídio: **reserva** e isolante; colesterol forma **hormônios**.",
+      "Enzima: catalisador **específico**; calor e pH alteram a atividade.",
+      "DNA: desoxirribose, **timina**, dupla fita; RNA: ribose, **uracila**, fita simples.",
+      "Transcrição no **núcleo**; tradução no **ribossomo**.",
+      "Código **degenerado** e **universal**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A água atua como solvente e participa da regulação térmica dos seres vivos.",
+    "comment": "**Certo.** Alto calor específico.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A carência de iodo na alimentação causa raquitismo.",
+    "comment": "**Errado.** Causa bócio; raquitismo é falta de vitamina D.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O ferro é componente da hemoglobina, e sua carência pode causar anemia.",
+    "comment": "**Certo.** Transporte de O2.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "O glicogênio é o polissacarídeo de reserva dos animais, armazenado no fígado e nos músculos.",
+    "comment": "**Certo.** Reserva animal.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "A celulose é o polissacarídeo de reserva energética dos animais.",
+    "comment": "**Errado.** É estrutural, da parede vegetal.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Os lipídios fornecem mais energia por grama do que os carboidratos.",
+    "comment": "**Certo.** Cerca do dobro.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O colesterol é precursor dos hormônios esteroides.",
+    "comment": "**Certo.** Hormônios sexuais.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "As proteínas são formadas por nucleotídeos unidos por ligações peptídicas.",
+    "comment": "**Errado.** Por aminoácidos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Aminoácidos essenciais são aqueles que o organismo não produz e devem ser obtidos na dieta.",
+    "comment": "**Certo.** Essenciais.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Na desnaturação, a proteína perde sua sequência de aminoácidos.",
+    "comment": "**Errado.** Perde a forma; a sequência primária se mantém.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "O polissacarídeo de reserva energética dos animais, armazenado no fígado e nos músculos, é o",
+    "options": [
+     "amido.",
+     "glicogênio.",
+     "celulose.",
+     "quitina.",
+     "sacarose."
+    ],
+    "comment": "**Gabarito: B.** Reserva animal.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "A carência de ferro na alimentação pode provocar",
+    "options": [
+     "bócio.",
+     "raquitismo.",
+     "escorbuto.",
+     "cegueira noturna.",
+     "anemia."
+    ],
+    "comment": "**Gabarito: E.** Hemoglobina.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "As proteínas são formadas por",
+    "options": [
+     "aminoácidos unidos por ligações peptídicas.",
+     "nucleotídeos unidos por ligações fosfodiéster.",
+     "ácidos graxos e glicerol.",
+     "monossacarídeos.",
+     "bases nitrogenadas apenas."
+    ],
+    "comment": "**Gabarito: A.** Polímeros de aminoácidos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "D",
+    "text": "Sobre as enzimas, é correto afirmar que",
+    "options": [
+     "são consumidas nas reações.",
+     "aumentam a energia de ativação.",
+     "atuam igualmente em qualquer pH.",
+     "são catalisadores biológicos específicos.",
+     "são sempre lipídios."
+    ],
+    "comment": "**Gabarito: D.** Chave-fechadura.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "A desnaturação de uma proteína pelo calor provoca",
+    "options": [
+     "alteração da sequência de aminoácidos.",
+     "aumento da sua atividade.",
+     "perda da forma tridimensional e da função.",
+     "duplicação da proteína.",
+     "formação de DNA."
+    ],
+    "comment": "**Gabarito: C.** Forma = função.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "A vitamina relacionada à coagulação sanguínea é a",
+    "options": [
+     "vitamina A.",
+     "vitamina K.",
+     "vitamina C.",
+     "vitamina D.",
+     "vitamina B1."
+    ],
+    "comment": "**Gabarito: B.** Coagulação.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "E",
+    "text": "A base nitrogenada presente no RNA e ausente no DNA é a",
+    "options": [
+     "adenina.",
+     "guanina.",
+     "citosina.",
+     "timina.",
+     "uracila."
+    ],
+    "comment": "**Gabarito: E.** U substitui T.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "Se em uma molécula de DNA 30% das bases são guanina, a porcentagem de adenina é",
+    "options": [
+     "20%.",
+     "30%.",
+     "40%.",
+     "60%.",
+     "70%."
+    ],
+    "comment": "**Gabarito: A.** G = C = 30%; A = T = 20%.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "D",
+    "text": "A síntese de RNA mensageiro a partir de um molde de DNA chama-se",
+    "options": [
+     "tradução.",
+     "duplicação.",
+     "mutação.",
+     "transcrição.",
+     "replicação conservativa."
+    ],
+    "comment": "**Gabarito: D.** No núcleo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "C",
+    "text": "O fato de um mesmo aminoácido poder ser codificado por mais de um códon indica que o código genético é",
+    "options": [
+     "universal.",
+     "ambíguo.",
+     "degenerado.",
+     "mutante.",
+     "sobreposto."
+    ],
+    "comment": "**Gabarito: C.** Degeneração.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "AMABIS, J. M.; MARTHO, G. R. Biologia Moderna. Moderna.",
+  "LOPES, S.; ROSSO, S. Bio. Saraiva.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

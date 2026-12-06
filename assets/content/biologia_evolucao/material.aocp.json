@@ -1,0 +1,308 @@
+{
+ "id": "bio-evolucao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "CBMPE26_TEN:evolucao-e-classificacao-dos-seres-vivos"
+ ],
+ "kind": "resumo",
+ "title": "Evolução e classificação dos seres vivos",
+ "subtitle": "Biologia · Evolução e diversidade",
+ "minutes": 14,
+ "pdf": "biologia_evolucao.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Lamarck × Darwin**, **homólogos × análogos** e **classificação**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Biologia, o AOCP cobra **conceitos e associações**: organela e função, tecido e característica, órgão e sistema, doença e forma de transmissão, bioma e vegetação. As alternativas erradas trocam **uma palavra-chave** (mitocôndria por cloroplasto, artéria por veia, vírus por bactéria)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Biogênese",
+       "Vida vem de vida (Pasteur)"
+      ],
+      [
+       "Miller e Urey",
+       "Aminoácidos a partir de gases simples"
+      ],
+      [
+       "Endossimbiose",
+       "Mitocôndria e cloroplasto eram bactérias"
+      ],
+      [
+       "Homólogos",
+       "Mesma origem (braço, asa de morcego)"
+      ],
+      [
+       "Análogos",
+       "Mesma função (asa de ave e de inseto)"
+      ],
+      [
+       "Lamarck",
+       "Uso e desuso; caracteres adquiridos"
+      ],
+      [
+       "Darwin",
+       "Variação + seleção natural"
+      ],
+      [
+       "Teoria sintética",
+       "Mutação, recombinação, seleção, deriva, migração"
+      ],
+      [
+       "Espécie",
+       "Cruzam e geram descendentes férteis"
+      ],
+      [
+       "Categorias",
+       "Reino, filo, classe, ordem, família, gênero, espécie"
+      ],
+      [
+       "Nome científico",
+       "Gênero (maiúscula) + epíteto (minúscula), destacado"
+      ],
+      [
+       "Reinos e vírus",
+       "Monera, Protoctista, Fungi, Plantae, Animalia; vírus acelulares"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Girafa que **estica**: Lamarck.",
+      "Girafa que **sobrevive**: Darwin.",
+      "Antibiótico **seleciona**; não cria resistência.",
+      "Burro: **estéril**.",
+      "*Aedes aegypti*: gênero + epíteto.",
+      "Vírus: **sem reino**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "EVOLUÇÃO",
+  "rootSub": "Diversidade da vida",
+  "left": [
+   {
+    "label": "Origem",
+    "items": [
+     "Pasteur",
+     "Oparin",
+     "Miller e Urey"
+    ]
+   },
+   {
+    "label": "Evidências",
+    "items": [
+     "Fósseis",
+     "Homólogos",
+     "DNA"
+    ]
+   },
+   {
+    "label": "Lamarck",
+    "items": [
+     "Uso e desuso",
+     "Adquiridos",
+     "Refutado"
+    ]
+   },
+   {
+    "label": "Darwin",
+    "items": [
+     "Variação",
+     "Seleção natural",
+     "Mais aptos"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Sintética",
+    "items": [
+     "Mutação",
+     "Recombinação",
+     "Deriva"
+    ]
+   },
+   {
+    "label": "Espécie",
+    "items": [
+     "Prole fértil",
+     "Isolamento",
+     "Alopátrica"
+    ]
+   },
+   {
+    "label": "Taxonomia",
+    "items": [
+     "Reino a espécie",
+     "Lineu",
+     "Binomial"
+    ]
+   },
+   {
+    "label": "Reinos",
+    "items": [
+     "Monera a Animalia",
+     "3 domínios",
+     "Vírus: fora"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Órgãos homólogos têm a mesma origem embrionária.",
+    "comment": "**Certo.** Ancestral comum.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Para Darwin, o uso frequente de um órgão o desenvolve e essa característica é herdada.",
+    "comment": "**Errado.** Isso é Lamarck.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A mutação é uma fonte de variabilidade genética.",
+    "comment": "**Certo.** Teoria sintética.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A seleção natural produz as mutações de que o organismo necessita.",
+    "comment": "**Errado.** Seleciona variações já existentes.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Indivíduos de espécies diferentes, em geral, não geram descendentes férteis.",
+    "comment": "**Certo.** Isolamento reprodutivo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "O experimento de Miller e Urey obteve, a partir de gases simples,",
+    "options": [
+     "bactérias.",
+     "células completas.",
+     "aminoácidos.",
+     "DNA.",
+     "vírus."
+    ],
+    "comment": "**Gabarito: C.** Moléculas orgânicas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Órgãos com mesma origem embrionária e funções diferentes são",
+    "options": [
+     "homólogos.",
+     "análogos.",
+     "vestigiais.",
+     "convergentes.",
+     "rudimentares."
+    ],
+    "comment": "**Gabarito: A.** Ancestral comum.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "No nome científico Aedes aegypti, “Aedes” corresponde ao(à)",
+    "options": [
+     "espécie.",
+     "família.",
+     "ordem.",
+     "reino.",
+     "gênero."
+    ],
+    "comment": "**Gabarito: E.** Maiúscula.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Os fungos são",
+    "options": [
+     "autótrofos.",
+     "heterótrofos com parede de quitina.",
+     "procariontes.",
+     "animais.",
+     "vírus."
+    ],
+    "comment": "**Gabarito: B.** Reino Fungi.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Os vírus",
+    "options": [
+     "pertencem ao reino Monera.",
+     "são eucariontes.",
+     "fazem fotossíntese.",
+     "são parasitas intracelulares obrigatórios.",
+     "possuem organelas."
+    ],
+    "comment": "**Gabarito: D.** Acelulares.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Amabis e Martho; Lopes e Rosso.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

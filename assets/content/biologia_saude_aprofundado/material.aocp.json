@@ -1,0 +1,458 @@
+{
+ "id": "bio-saude-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "CBMPE26_TEN:saude-e-qualidade-de-vida-das-populacoes-humanas"
+ ],
+ "kind": "aprofundado",
+ "title": "Saúde e qualidade de vida das populações humanas",
+ "subtitle": "Biologia · Saúde",
+ "minutes": 85,
+ "pdf": "biologia_saude_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra **agente × transmissão × prevenção** das doenças (dengue pelo **Aedes**, esquistossomose pelo **caramujo**, leptospirose pela **urina do rato** nas enchentes), os conceitos de **endemia, epidemia e pandemia**, os componentes do **IDH** e condutas básicas de **primeiros socorros**, que fazem parte da rotina do bombeiro."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Biologia, o AOCP cobra **conceitos e associações**: organela e função, tecido e característica, órgão e sistema, doença e forma de transmissão, bioma e vegetação. As alternativas erradas trocam **uma palavra-chave** (mitocôndria por cloroplasto, artéria por veia, vírus por bactéria)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Indicadores sociais e qualidade de vida"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Saúde** (OMS): estado de completo bem-estar **físico, mental e social**, e não apenas ausência de doença.",
+      "**IDH** (Índice de Desenvolvimento Humano, do PNUD): combina **saúde** (esperança de vida ao nascer), **educação** (anos de estudo) e **renda** (renda per capita); varia de **0 a 1**.",
+      "**Mortalidade infantil**: óbitos de menores de **1 ano** por mil nascidos vivos; é muito sensível às condições de **saneamento**, nutrição e atenção à saúde.",
+      "Outros indicadores: **esperança de vida**, **índice de Gini** (desigualdade de renda), acesso a água tratada e esgoto, escolaridade.",
+      "**Aspectos biológicos da pobreza**: desnutrição, doenças de veiculação hídrica e parasitoses ligadas à falta de saneamento."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Epidemiologia e Saúde Única"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Conceito",
+      "Significado",
+      "Exemplo"
+     ],
+     "widths": [
+      0.2,
+      0.45,
+      0.35
+     ],
+     "rows": [
+      [
+       "**Endemia**",
+       "Doença **constante** em uma região, em níveis esperados",
+       "Esquistossomose em áreas de PE; malária na Amazônia"
+      ],
+      [
+       "**Epidemia**",
+       "Aumento **acima do esperado** em uma região",
+       "Surto de dengue numa cidade"
+      ],
+      [
+       "**Pandemia**",
+       "Epidemia que atinge **vários continentes**",
+       "Covid-19 (2020)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Saúde Única** (*One Health*): abordagem que reconhece que a saúde **humana**, a **animal** e a do **ambiente** estão interligadas (zoonoses como raiva, leptospirose e gripe aviária; resistência a antimicrobianos).",
+      "**Profilaxia**: medidas de **prevenção** (vacinação, saneamento, controle de vetores, higiene, uso de preservativos)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Principais doenças no Brasil"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Doença",
+      "Agente",
+      "Transmissão",
+      "Prevenção"
+     ],
+     "widths": [
+      0.18,
+      0.2,
+      0.32,
+      0.3
+     ],
+     "rows": [
+      [
+       "**Dengue, zika, chikungunya**",
+       "Vírus",
+       "Picada do mosquito ***Aedes aegypti***",
+       "Eliminar água parada; vacina da dengue"
+      ],
+      [
+       "**Febre amarela**",
+       "Vírus",
+       "Mosquitos (Haemagogus, Aedes)",
+       "**Vacina**"
+      ],
+      [
+       "**Malária**",
+       "Protozoário (*Plasmodium*)",
+       "Mosquito ***Anopheles*** (fêmea)",
+       "Mosquiteiros, repelentes"
+      ],
+      [
+       "**Doença de Chagas**",
+       "Protozoário (*Trypanosoma cruzi*)",
+       "Fezes do **barbeiro**; alimentos contaminados (açaí, caldo de cana)",
+       "Casas de alvenaria"
+      ],
+      [
+       "**Leishmanioses**",
+       "Protozoário (*Leishmania*)",
+       "Mosquito-palha (flebotomíneo); cão é reservatório",
+       "Controle do vetor"
+      ],
+      [
+       "**Esquistossomose**",
+       "Verme (*Schistosoma mansoni*)",
+       "Larvas na **água doce** com o caramujo ***Biomphalaria***, penetrando na pele",
+       "**Saneamento**; evitar banho em lagoas"
+      ],
+      [
+       "**Leptospirose**",
+       "Bactéria (*Leptospira*)",
+       "**Urina de rato** em água de **enchentes**, pela pele",
+       "Evitar contato; botas e luvas"
+      ],
+      [
+       "**Tuberculose**",
+       "Bactéria (bacilo de Koch)",
+       "**Ar** (gotículas)",
+       "Vacina **BCG**; tratamento completo"
+      ],
+      [
+       "**Hanseníase**",
+       "Bactéria (*Mycobacterium leprae*)",
+       "Vias aéreas, contato prolongado",
+       "Diagnóstico e tratamento precoces"
+      ],
+      [
+       "**Tétano**",
+       "Bactéria (*Clostridium tetani*)",
+       "**Ferimentos** contaminados",
+       "**Vacina**; soro no tratamento"
+      ],
+      [
+       "**Raiva**",
+       "Vírus",
+       "Mordida ou arranhão de mamífero infectado (cão, morcego)",
+       "Vacinar animais; vacina e soro após exposição"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: antibiótico não trata vírus",
+     "text": "**Antibióticos** agem contra **bactérias**; **não** tratam dengue, gripe ou covid-19 (vírus). O uso indevido favorece a **seleção** de bactérias **resistentes**."
+    },
+    {
+     "t": "h2",
+     "text": "4. ISTs, drogas e obesidade"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**ISTs**: **HIV/aids** (vírus; ataca linfócitos T CD4; prevenção com preservativo, PrEP e PEP; tratamento antirretroviral), **sífilis** (bactéria *Treponema pallidum*; tratada com **penicilina**; risco de sífilis congênita), **HPV** (vírus; câncer do colo do útero; **vacina**), **hepatite B** (vírus; **vacina**), gonorreia (bactéria), herpes (vírus). O **preservativo** é a principal forma de prevenção.",
+      "**Drogas**: **depressoras** do sistema nervoso (álcool, opioides, solventes), **estimulantes** (cocaína, crack, anfetaminas, nicotina) e **perturbadoras** (LSD, maconha, ecstasy). Causam **dependência** e **tolerância**; o álcool está associado a acidentes de trânsito e violência.",
+      "**Obesidade**: **IMC = peso (kg) / altura² (m²)**; **≥ 30** indica obesidade (25 a 29,9: sobrepeso). Fatores: dieta hipercalórica e ultraprocessada, sedentarismo, genética. Aumenta o risco de diabetes tipo 2, hipertensão e doenças cardiovasculares."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Saúde mental, primeiros socorros e sustentabilidade"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Saúde mental**: depressão e ansiedade são frequentes; fatores de proteção incluem vínculos sociais, sono, atividade física e acesso a tratamento. Profissionais de emergência estão expostos a **estresse pós-traumático**. O **CVV** atende pelo número **188**.",
+      "**Parada cardiorrespiratória** (adulto): chamar ajuda (192/193), iniciar **compressões torácicas** no centro do peito, **100 a 120 por minuto**, com **5 a 6 cm** de profundidade, permitindo o retorno do tórax; usar o **DEA** assim que disponível.",
+      "**Hemorragia externa**: **compressão direta** sobre o ferimento; torniquete em hemorragias graves de membros quando a compressão não basta.",
+      "**Queimaduras**: resfriar com **água corrente** em temperatura ambiente; **não** usar gelo, pasta de dente ou manteiga; não estourar bolhas.",
+      "**Engasgo** (obstrução total em adulto consciente): **manobra de Heimlich** (compressões abdominais).",
+      "**Desenvolvimento sustentável**: atender às necessidades atuais sem comprometer as gerações futuras; a **Agenda 2030** da ONU tem **17 Objetivos de Desenvolvimento Sustentável** (ODS)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Faça **tabelas de associação** e revise-as: organela × função, hormônio × glândula × efeito, doença × agente × transmissão.",
+      "Desconfie de alternativas com **generalizações** (“todos os seres vivos”, “sempre”, “apenas”): em Biologia há muitas exceções.",
+      "Nas questões de ecologia e saúde, leia o enunciado procurando o **conceito** pedido (nicho x habitat, endemia x epidemia, vacina x soro).",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "IDH: **saúde, educação e renda**, de 0 a 1.",
+      "Endemia: **constante**; epidemia: **aumento**; pandemia: **mundial**.",
+      "Aedes: dengue, zika, chikungunya; Anopheles: **malária**; barbeiro: **Chagas**.",
+      "Esquistossomose: **caramujo** e água doce; leptospirose: **urina de rato** em enchentes.",
+      "Antibiótico **não** trata vírus; sífilis: **penicilina**.",
+      "RCP: **100 a 120**/min, **5 a 6 cm**; queimadura: **água corrente**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O IDH considera indicadores de saúde, educação e renda.",
+    "comment": "**Certo.** Três dimensões.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O IDH varia de 0 a 100, e valores maiores indicam pior desenvolvimento.",
+    "comment": "**Errado.** Varia de 0 a 1; maior é melhor.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A taxa de mortalidade infantil refere-se aos óbitos de menores de 1 ano por mil nascidos vivos.",
+    "comment": "**Certo.** Indicador.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Pandemia é uma epidemia que se espalha por vários continentes.",
+    "comment": "**Certo.** Covid-19.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "Endemia é o aumento repentino e inesperado do número de casos em uma região.",
+    "comment": "**Errado.** Isso é epidemia.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "A abordagem Saúde Única integra a saúde humana, a animal e a ambiental.",
+    "comment": "**Certo.** One Health.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Dengue, zika e chikungunya são transmitidas pelo mosquito Aedes aegypti.",
+    "comment": "**Certo.** Arboviroses.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A malária é causada por um vírus transmitido pelo Aedes aegypti.",
+    "comment": "**Errado.** Protozoário, pelo Anopheles.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A doença de Chagas pode ser transmitida pela ingestão de alimentos contaminados com o Trypanosoma cruzi.",
+    "comment": "**Certo.** Açaí, caldo de cana.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "A esquistossomose está relacionada ao contato com água doce onde vive o caramujo hospedeiro.",
+    "comment": "**Certo.** Biomphalaria.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "D",
+    "text": "O IDH é composto por indicadores de",
+    "options": [
+     "renda, violência e emprego.",
+     "saúde, segurança e moradia.",
+     "educação, transporte e renda.",
+     "saúde, educação e renda.",
+     "saneamento, renda e lazer."
+    ],
+    "comment": "**Gabarito: D.** PNUD.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "O aumento do número de casos de uma doença acima do esperado em uma região caracteriza",
+    "options": [
+     "epidemia.",
+     "endemia.",
+     "pandemia apenas.",
+     "surto controlado sem casos.",
+     "profilaxia."
+    ],
+    "comment": "**Gabarito: A.** Definição.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "C",
+    "text": "A malária é causada por",
+    "options": [
+     "vírus transmitido pelo Aedes.",
+     "bactéria transmitida pela água.",
+     "protozoário transmitido pelo mosquito Anopheles.",
+     "verme transmitido por caramujo.",
+     "fungo transmitido pelo ar."
+    ],
+    "comment": "**Gabarito: C.** Plasmodium.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "A doença transmitida pelo inseto conhecido como barbeiro é a",
+    "options": [
+     "dengue.",
+     "malária.",
+     "leishmaniose.",
+     "esquistossomose.",
+     "doença de Chagas."
+    ],
+    "comment": "**Gabarito: E.** Trypanosoma cruzi.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "B",
+    "text": "Após enchentes, aumenta o risco de",
+    "options": [
+     "tuberculose.",
+     "leptospirose.",
+     "malária.",
+     "febre amarela.",
+     "hanseníase."
+    ],
+    "comment": "**Gabarito: B.** Urina de rato.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "A esquistossomose tem como hospedeiro intermediário o",
+    "options": [
+     "caramujo Biomphalaria.",
+     "mosquito Aedes.",
+     "barbeiro.",
+     "rato.",
+     "cão doméstico."
+    ],
+    "comment": "**Gabarito: A.** Água doce.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "D",
+    "text": "A sífilis é causada por",
+    "options": [
+     "vírus, sem tratamento.",
+     "fungo.",
+     "protozoário.",
+     "bactéria, e pode ser tratada com penicilina.",
+     "verme."
+    ],
+    "comment": "**Gabarito: D.** Treponema pallidum.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "C",
+    "text": "A cocaína é classificada como droga",
+    "options": [
+     "depressora.",
+     "perturbadora apenas.",
+     "estimulante do sistema nervoso central.",
+     "analgésica sem efeito no sistema nervoso.",
+     "antibiótica."
+    ],
+    "comment": "**Gabarito: C.** Estimulante.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "Uma pessoa com 90 kg e 1,50 m de altura tem IMC de",
+    "options": [
+     "20.",
+     "40.",
+     "60.",
+     "30.",
+     "45."
+    ],
+    "comment": "**Gabarito: B.** 90/2,25 = 40.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "E",
+    "text": "Em queimaduras térmicas, a conduta inicial adequada é",
+    "options": [
+     "aplicar gelo diretamente.",
+     "passar pasta de dente.",
+     "estourar as bolhas.",
+     "aplicar manteiga.",
+     "resfriar com água corrente em temperatura ambiente."
+    ],
+    "comment": "**Gabarito: E.** Resfriamento.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "BRASIL. Ministério da Saúde: guias de vigilância epidemiológica.",
+  "PNUD. Índice de Desenvolvimento Humano.",
+  "AMERICAN HEART ASSOCIATION. Diretrizes de RCP e ACE (2020).",
+  "ONU. Agenda 2030.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

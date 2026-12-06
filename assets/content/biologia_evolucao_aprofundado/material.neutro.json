@@ -1,0 +1,343 @@
+{
+ "id": "bio-evolucao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "CBMPE26_TEN:evolucao-e-classificacao-dos-seres-vivos"
+ ],
+ "kind": "aprofundado",
+ "title": "Evolução e classificação dos seres vivos",
+ "subtitle": "Biologia · Evolução e diversidade",
+ "minutes": 75,
+ "pdf": "biologia_evolucao_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "O ponto que mais cai é a diferença entre **Lamarck** (uso e desuso; herança dos caracteres **adquiridos**) e **Darwin** (variação + **seleção natural**). Depois, **homólogos** (mesma origem) x **análogos** (mesma função), as regras da **nomenclatura binomial** (*Homo sapiens*) e a sequência de categorias (reino, filo, classe, ordem, família, gênero, espécie)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Origem da vida"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Abiogênese** (geração espontânea): a vida surgiria da matéria bruta. Foi **refutada** por Redi (moscas e carne) e, definitivamente, por **Pasteur** (frascos com pescoço de cisne).",
+      "**Biogênese**: todo ser vivo se origina de **outro ser vivo**.",
+      "**Hipótese de Oparin e Haldane**: na Terra primitiva (sem O2 livre), moléculas orgânicas teriam se formado a partir de gases simples com energia de descargas elétricas e radiação. O **experimento de Miller e Urey** (1953) obteve **aminoácidos** simulando essas condições.",
+      "Os primeiros seres vivos seriam **procariontes**; a **fotossíntese** de cianobactérias acumulou O2 na atmosfera. A **teoria endossimbiótica** explica a origem de **mitocôndrias e cloroplastos** (bactérias englobadas, com DNA próprio)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Evidências da evolução"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Fósseis**: restos ou vestígios de organismos antigos; mostram formas de transição e mudanças ao longo do tempo.",
+      "**Órgãos homólogos**: **mesma origem embrionária**, podendo ter funções diferentes (braço humano, asa do morcego, nadadeira da baleia) → indicam **ancestral comum** (divergência evolutiva).",
+      "**Órgãos análogos**: **mesma função**, origens diferentes (asa da ave e asa do inseto) → **convergência evolutiva** (adaptação a ambientes parecidos).",
+      "**Órgãos vestigiais**: reduzidos e sem função importante (apêndice vermiforme humano).",
+      "**Semelhanças moleculares**: quanto mais parecidos o **DNA** e as proteínas, maior o parentesco (o ser humano e o chimpanzé são muito próximos).",
+      "**Embriologia comparada**: embriões de vertebrados são muito semelhantes nas fases iniciais."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Teorias evolutivas"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Lamarck",
+      "Darwin"
+     ],
+     "widths": [
+      0.2,
+      0.4,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Ideia central**",
+       "**Lei do uso e desuso** e **herança dos caracteres adquiridos**",
+       "**Variação** entre indivíduos + **seleção natural**"
+      ],
+      [
+       "**Girafa**",
+       "O pescoço cresceu porque as girafas o **esticavam**, e isso passou aos filhos",
+       "Girafas de pescoço **maior** sobreviviam e se reproduziam **mais**"
+      ],
+      [
+       "**Situação hoje**",
+       "Herança de caracteres adquiridos **refutada**",
+       "Base da teoria atual"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Darwin** (e Wallace): os indivíduos **variam**; nascem mais do que o ambiente suporta; os **mais aptos** àquele ambiente sobrevivem e deixam **mais descendentes**; ao longo de gerações, a população muda. Darwin **não** sabia explicar a **origem** das variações.",
+      "**Teoria sintética** (neodarwinismo): une Darwin à **genética**. Fontes de variação: **mutação** e **recombinação gênica** (meiose, fecundação). Fatores evolutivos: **seleção natural**, **deriva genética** (acaso, em populações pequenas), **migração** (fluxo gênico).",
+      "Evolução é mudança na **população** ao longo das gerações, **não** no indivíduo durante a vida."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: a seleção não cria variação",
+     "text": "Bactérias **não** “aprendem” a resistir ao antibiótico. A resistência surge por **mutação ao acaso**; o antibiótico **seleciona** as resistentes, que sobrevivem e se multiplicam. O uso **incorreto** de antibióticos acelera essa seleção."
+    },
+    {
+     "t": "h2",
+     "text": "4. Especiação e adaptação"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Espécie**: grupo de indivíduos capazes de se cruzar e gerar **descendentes férteis**. O burro (jumento × égua) é **estéril**: cavalo e jumento são espécies diferentes.",
+      "**Especiação alopátrica**: uma **barreira geográfica** (rio, montanha) separa populações; acumulam diferenças até o **isolamento reprodutivo**.",
+      "**Adaptação**: característica que aumenta a chance de sobrevivência e reprodução em um ambiente: **camuflagem**, **mimetismo**, resistência à seca (plantas da Caatinga com folhas reduzidas e espinhos), padrões anatômicos e fisiológicos diversos."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Classificação dos seres vivos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Categorias taxonômicas** (da mais ampla à mais restrita): **reino, filo, classe, ordem, família, gênero, espécie**. Quanto mais categorias em comum, maior o parentesco.",
+      "**Nomenclatura binomial** (Lineu): nome científico com **gênero** (inicial **maiúscula**) + **epíteto específico** (minúsculo), em **latim**, destacado (itálico ou sublinhado): *Homo sapiens*, *Aedes aegypti*, *Trypanosoma cruzi*.",
+      "**Sistemática filogenética** (cladística): agrupa os seres por **ancestralidade comum**, representada em **cladogramas**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Reino (5 reinos)",
+      "Características",
+      "Exemplos"
+     ],
+     "widths": [
+      0.18,
+      0.47,
+      0.35
+     ],
+     "rows": [
+      [
+       "**Monera**",
+       "**Procariontes**, unicelulares",
+       "Bactérias, cianobactérias"
+      ],
+      [
+       "**Protoctista**",
+       "Eucariontes unicelulares ou simples",
+       "Protozoários (ameba, plasmódio), algas"
+      ],
+      [
+       "**Fungi**",
+       "Eucariontes **heterótrofos** por absorção; parede de **quitina**",
+       "Cogumelos, bolores, leveduras"
+      ],
+      [
+       "**Plantae**",
+       "Multicelulares **autótrofos** (fotossíntese); parede de celulose",
+       "Briófitas, pteridófitas, gimnospermas, angiospermas"
+      ],
+      [
+       "**Animalia**",
+       "Multicelulares **heterótrofos** por ingestão",
+       "Esponjas a mamíferos"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Três domínios** (Woese): **Bacteria**, **Archaea** e **Eukarya**.",
+      "**Vírus**: **acelulares**, formados por **ácido nucleico** (DNA ou RNA) e **cápsula proteica**; são **parasitas intracelulares obrigatórios** e não pertencem a nenhum reino. Causam gripe, covid-19, dengue, aids, raiva, entre outras."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Pasteur **derrubou** a geração espontânea.",
+      "Homólogos: **mesma origem**; análogos: **mesma função**.",
+      "Lamarck: **uso e desuso**; Darwin: **seleção natural**.",
+      "Neodarwinismo: **mutação + recombinação + seleção**.",
+      "Espécie: descendentes **férteis**.",
+      "*Gênero espécie*: gênero com **maiúscula**; vírus é **acelular**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Os experimentos de Pasteur contribuíram para refutar a teoria da geração espontânea.",
+    "comment": "**Certo.** Frascos de pescoço de cisne.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O experimento de Miller e Urey produziu células vivas a partir de gases simples.",
+    "comment": "**Errado.** Produziu aminoácidos.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Segundo a teoria endossimbiótica, mitocôndrias e cloroplastos derivam de bactérias englobadas por outras células.",
+    "comment": "**Certo.** DNA próprio.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "O braço humano e a asa do morcego são órgãos homólogos.",
+    "comment": "**Certo.** Mesma origem.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "A asa de uma ave e a asa de um inseto são órgãos homólogos.",
+    "comment": "**Errado.** São análogos.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Órgãos análogos resultam de convergência evolutiva.",
+    "comment": "**Certo.** Mesma função.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A semelhança entre sequências de DNA de espécies diferentes é evidência de parentesco evolutivo.",
+    "comment": "**Certo.** Evidência molecular.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Darwin defendia a herança dos caracteres adquiridos como principal mecanismo evolutivo.",
+    "comment": "**Errado.** Isso é Lamarck.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Segundo a seleção natural, indivíduos com características mais vantajosas tendem a deixar mais descendentes.",
+    "comment": "**Certo.** Aptidão.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A resistência de bactérias a antibióticos surge porque elas se adaptam voluntariamente ao medicamento.",
+    "comment": "**Errado.** Mutação ao acaso + seleção.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A teoria sintética da evolução incorpora a mutação e a recombinação gênica como fontes de variabilidade.",
+    "comment": "**Certo.** Neodarwinismo.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A evolução ocorre no indivíduo ao longo de sua vida.",
+    "comment": "**Errado.** Ocorre na população.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Cavalo e jumento são espécies diferentes, pois o cruzamento gera descendente estéril.",
+    "comment": "**Certo.** Burro/mula.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "C",
+    "text": "Na especiação alopátrica, uma barreira geográfica separa populações que acumulam diferenças.",
+    "comment": "**Certo.** Isolamento.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "E",
+    "text": "A ordem correta das categorias taxonômicas, da mais ampla para a mais restrita, é reino, classe, filo, família, ordem, gênero e espécie.",
+    "comment": "**Errado.** Reino, filo, classe, ordem, família, gênero, espécie.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "No nome científico, o gênero é escrito com inicial maiúscula e o epíteto específico com inicial minúscula.",
+    "comment": "**Certo.** Homo sapiens.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Os fungos são heterótrofos e têm parede celular de quitina.",
+    "comment": "**Certo.** Reino Fungi.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "As bactérias pertencem ao reino Protoctista.",
+    "comment": "**Errado.** Reino Monera (procariontes).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Os vírus são parasitas intracelulares obrigatórios.",
+    "comment": "**Certo.** Acelulares.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Os vírus pertencem ao reino Monera.",
+    "comment": "**Errado.** Não pertencem a nenhum reino.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "AMABIS, J. M.; MARTHO, G. R. Biologia Moderna. Moderna.",
+  "LOPES, S.; ROSSO, S. Bio. Saraiva.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

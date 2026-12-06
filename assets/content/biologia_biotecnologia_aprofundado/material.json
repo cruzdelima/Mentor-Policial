@@ -1,0 +1,266 @@
+{
+ "id": "bio-biotecnologia-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "BIO",
+ "topicIds": [
+  "CBMPE26_TEN:biotecnologia"
+ ],
+ "kind": "aprofundado",
+ "title": "Biotecnologia",
+ "subtitle": "Biologia · Biotecnologia",
+ "minutes": 60,
+ "pdf": "biologia_biotecnologia_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra **conceitos e aplicações**: o que é um **transgênico**, para que serve a **PCR** (copiar DNA), como o **perfil de DNA** identifica pessoas e confirma paternidade, o que é **clonagem** (a ovelha Dolly) e a diferença entre células-tronco **embrionárias** e **adultas**. Para o bombeiro, a identificação de vítimas em desastres por DNA é um bom exemplo."
+    },
+    {
+     "t": "h2",
+     "text": "1. Engenharia genética e DNA recombinante"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**DNA recombinante**: molécula formada pela união de DNA de **origens diferentes**.",
+      "**Enzimas de restrição**: “tesouras moleculares” que **cortam** o DNA em sequências específicas. A **DNA ligase** “cola” os fragmentos.",
+      "**Plasmídeos**: pequenos DNAs circulares de **bactérias**, usados como **vetores** para levar genes.",
+      "Exemplo clássico: o gene humano da **insulina** inserido em bactérias, que passam a produzir insulina humana para diabéticos.",
+      "**Transgênico** (OGM): organismo que recebeu **gene de outra espécie**. Ex.: soja resistente a herbicida, milho Bt (produz toxina contra insetos). A transgenia é possível porque o **código genético é universal**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Ferramentas de laboratório"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**PCR** (reação em cadeia da polimerase): **amplifica** (copia milhões de vezes) um trecho de DNA a partir de amostras mínimas (sangue, saliva, fio de cabelo com raiz, ossos). Também é a base dos testes **RT-PCR** para vírus.",
+      "**Eletroforese em gel**: separa fragmentos de DNA por **tamanho** em um campo elétrico (o DNA, com carga **negativa**, migra para o polo **positivo**; fragmentos **menores** andam **mais**).",
+      "**Sequenciamento**: determina a ordem das bases. O **Projeto Genoma Humano** (concluído em 2003) mapeou o genoma da espécie."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. DNA forense e testes de paternidade"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O **perfil genético** (“impressão digital de DNA”) analisa regiões **muito variáveis** entre as pessoas (sequências repetidas, como os STRs). A chance de duas pessoas não aparentadas terem o mesmo perfil é ínfima; **gêmeos univitelinos** têm o mesmo DNA.",
+      "Usos: identificar **autores de crimes** e **vítimas** (inclusive em desastres de massa), comparando com amostras de referência ou de **parentes**.",
+      "**Paternidade**: o filho recebe **metade** do material genético de cada genitor; cada marcador do filho deve ter um alelo **da mãe** e outro **do pai**.",
+      "**DNA mitocondrial**: herdado **apenas da mãe**; útil em amostras degradadas e para identificar linhagens maternas. O **cromossomo Y** passa de pai para filho homem."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Clonagem e células-tronco"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Clone**: indivíduo **geneticamente idêntico** a outro. Ocorre naturalmente (gêmeos univitelinos, reprodução assexuada) ou em laboratório.",
+      "**Ovelha Dolly** (1996): obtida por **transferência nuclear**: o núcleo de uma célula **somática** (da glândula mamária) foi colocado em um **óvulo sem núcleo** de outra ovelha; o embrião foi implantado numa terceira. Dolly era geneticamente igual à doadora do **núcleo** (exceto pelo DNA mitocondrial).",
+      "**Clonagem terapêutica**: obter células-tronco para tratamento, sem gerar um indivíduo. A **clonagem reprodutiva humana é proibida** no Brasil.",
+      "**Células-tronco embrionárias**: **pluripotentes** (originam quase todos os tecidos). **Adultas** (medula óssea, sangue do cordão umbilical): potencial mais restrito. **Células iPS**: células adultas **reprogramadas** para o estado pluripotente."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Terapia gênica, vacinas, ética e biossegurança"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Terapia gênica**: introdução de genes funcionais em células de um paciente para tratar doenças genéticas.",
+      "**Vacinas** obtidas por biotecnologia: de **subunidades** recombinantes (hepatite B), de **vetor viral** e de **RNA mensageiro** (algumas vacinas contra a covid-19), que leva a célula a produzir uma proteína do vírus e estimula a imunidade.",
+      "**Lei 11.105/2005** (Lei de Biossegurança): regula os OGM e cria a **CTNBio**; permite pesquisa com células-tronco de **embriões** produzidos por fertilização in vitro e **não utilizados** (inviáveis ou congelados há **3 anos ou mais**), com **consentimento** dos genitores; **proíbe a clonagem humana**. O STF julgou constitucional a pesquisa com células-tronco embrionárias (ADI 3510).",
+      "**Sustentabilidade e ética**: preocupações com fluxo de genes para espécies nativas, resistência de pragas, rotulagem de alimentos e privacidade dos dados genéticos."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: transgênico x clone",
+     "text": "**Transgênico** recebeu um gene de **outra espécie**. **Clone** é uma **cópia genética** de outro indivíduo. Dolly **não** era transgênica."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Enzima de restrição **corta**; ligase **cola**; plasmídeo é **vetor**.",
+      "PCR **copia** DNA; eletroforese **separa** por tamanho.",
+      "Gêmeos univitelinos: **mesmo** DNA.",
+      "DNA mitocondrial: herança **materna**.",
+      "Dolly: **transferência nuclear** de célula somática.",
+      "Lei 11.105/2005: CTNBio; clonagem humana **proibida**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O DNA recombinante é formado pela união de fragmentos de DNA de origens diferentes.",
+    "comment": "**Certo.** Recombinação in vitro.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "C",
+    "text": "As enzimas de restrição cortam o DNA em sequências específicas.",
+    "comment": "**Certo.** Tesouras moleculares.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "E",
+    "text": "Os plasmídeos são organelas exclusivas das células vegetais.",
+    "comment": "**Errado.** São DNAs circulares de bactérias.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Bactérias geneticamente modificadas podem produzir insulina humana.",
+    "comment": "**Certo.** Transgenia.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "Um organismo transgênico é aquele obtido exclusivamente por cruzamentos naturais entre variedades da mesma espécie.",
+    "comment": "**Errado.** Recebe gene de outra espécie.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "A PCR permite amplificar trechos de DNA a partir de pequenas amostras.",
+    "comment": "**Certo.** Reação em cadeia da polimerase.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "Na eletroforese, os fragmentos maiores de DNA migram mais rapidamente.",
+    "comment": "**Errado.** Os menores migram mais.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "Na eletroforese, o DNA migra em direção ao polo positivo por ter carga negativa.",
+    "comment": "**Certo.** Fosfatos.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Gêmeos univitelinos apresentam o mesmo perfil de DNA.",
+    "comment": "**Certo.** Mesmo zigoto.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "O exame de DNA pode identificar vítimas de desastres por comparação com amostras de parentes.",
+    "comment": "**Certo.** Identificação.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "E",
+    "text": "O DNA mitocondrial é herdado do pai.",
+    "comment": "**Errado.** Herança materna.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "C",
+    "text": "Em um teste de paternidade, cada marcador do filho deve ter um alelo compatível com a mãe e outro com o suposto pai.",
+    "comment": "**Certo.** Metade de cada.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "A ovelha Dolly foi obtida por transferência do núcleo de uma célula somática para um óvulo anucleado.",
+    "comment": "**Certo.** Clonagem.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "A ovelha Dolly era um organismo transgênico.",
+    "comment": "**Errado.** Era um clone.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "As células-tronco embrionárias são pluripotentes.",
+    "comment": "**Certo.** Quase todos os tecidos.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "As células-tronco adultas têm maior potencial de diferenciação que as embrionárias.",
+    "comment": "**Errado.** Menor.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "A terapia gênica consiste em introduzir genes funcionais em células do paciente.",
+    "comment": "**Certo.** Doenças genéticas.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "C",
+    "text": "Vacinas de RNA mensageiro levam as células a produzir uma proteína do agente infeccioso, estimulando a resposta imune.",
+    "comment": "**Certo.** mRNA.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "E",
+    "text": "A Lei de Biossegurança permite a clonagem reprodutiva humana.",
+    "comment": "**Errado.** Proíbe.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "C",
+    "text": "A Lei de Biossegurança permite, com requisitos, a pesquisa com células-tronco de embriões produzidos por fertilização in vitro e não utilizados.",
+    "comment": "**Certo.** Art. 5º.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "BRASIL. Lei nº 11.105/2005 (Lei de Biossegurança).",
+  "AMABIS, J. M.; MARTHO, G. R. Biologia Moderna. Moderna.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}
