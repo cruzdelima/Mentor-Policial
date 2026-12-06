@@ -851,3 +851,24 @@ if __name__ == '__main__':
         print(f"ok {name}: {n} questões ({c} C / {n - c} E) -> {m['pdf']} + {', '.join(variants) or 'sem versões'}")
     with open(os.path.join(PROJ, 'assets', 'content', 'index.json'), 'w', encoding='utf-8') as f:
         json.dump(index, f, ensure_ascii=False, indent=1)
+    sync_pubspec(PROJ)
+
+
+def sync_pubspec(proj):
+    """O Flutter só empacota as pastas de assets declaradas uma a uma no pubspec.yaml: declara todas as pastas de assets/content."""
+    path = os.path.join(proj, 'pubspec.yaml')
+    with open(path, encoding='utf-8') as f:
+        lines = f.read().split('\n')
+    root = '    - assets/content/'
+    start = lines.index(root) + 1
+    end = start
+    while end < len(lines) and lines[end].startswith(root):
+        end += 1
+    base = os.path.join(proj, 'assets', 'content')
+    dirs = sorted(d for d in os.listdir(base) if os.path.isdir(os.path.join(base, d)))
+    new = [f'{root}{d}/' for d in dirs]
+    if lines[start:end] != new:
+        lines[start:end] = new
+        with open(path, 'w', encoding='utf-8') as f:
+            f.write('\n'.join(lines))
+        print(f'pubspec.yaml: {len(new)} pastas de conteúdo declaradas')
