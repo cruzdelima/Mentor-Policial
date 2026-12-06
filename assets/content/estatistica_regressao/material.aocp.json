@@ -1,0 +1,309 @@
+{
+ "id": "est-regressao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-07"
+ ],
+ "kind": "resumo",
+ "title": "Correlação e regressão linear",
+ "subtitle": "Estatística · Relação entre variáveis",
+ "minutes": 16,
+ "pdf": "estatistica_regressao.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Interpretar **r**, montar a **reta** e ler o **R²**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Estatística, o AOCP mistura **conceitos** (classificar variáveis, reconhecer a técnica de amostragem, interpretar erros tipo I e II) com **contas curtas**: média, mediana, variância, probabilidade de eventos e a reta de regressão. As alternativas erradas trazem o resultado de **erros comuns**: dividir por n em vez de n − 1, esquecer de subtrair a interseção, não ordenar os dados antes da mediana."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Dispersão",
+       "Pares (x, y) de duas quantitativas"
+      ],
+      [
+       "Covariância",
+       "Sinal da relação; depende das unidades"
+      ],
+      [
+       "Pearson (r)",
+       "Sxy/√(Sxx·Syy); entre −1 e 1; adimensional"
+      ],
+      [
+       "r = 0",
+       "Sem relação **linear** (pode haver não linear)"
+      ],
+      [
+       "Mudança de escala",
+       "r **não muda** (constante positiva)"
+      ],
+      [
+       "Inclinação",
+       "b = Sxy/Sxx; **mesmo sinal** de r"
+      ],
+      [
+       "Intercepto",
+       "a = ȳ − b·x̄; reta passa por **(x̄, ȳ)**"
+      ],
+      [
+       "MQO",
+       "Minimiza a **soma dos quadrados dos resíduos**"
+      ],
+      [
+       "Resíduo",
+       "y − ŷ; soma = **0**"
+      ],
+      [
+       "R²",
+       "Proporção explicada; simples: **R² = r²**"
+      ],
+      [
+       "ANOVA",
+       "F com 1 e **n − 2** gl"
+      ],
+      [
+       "Cuidado",
+       "Correlação **não** é causalidade; evite extrapolar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "|r| perto de 1: relação **forte**.",
+      "r = 0: sem relação **linear**.",
+      "Reta passa por **(x̄, ȳ)**.",
+      "b e r: **mesmo sinal**.",
+      "R² = r² (simples).",
+      "Resíduos somam **zero**.",
+      "Correlação ≠ **causa**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "REGRESSÃO",
+  "rootSub": "Relação entre variáveis",
+  "left": [
+   {
+    "label": "Dispersão",
+    "items": [
+     "Pares x e y",
+     "Nuvem de pontos",
+     "Sobe ou desce"
+    ]
+   },
+   {
+    "label": "Covariância",
+    "items": [
+     "Dá o sinal",
+     "Tem unidade",
+     "Não mede força"
+    ]
+   },
+   {
+    "label": "Pearson",
+    "items": [
+     "De -1 a 1",
+     "Adimensional",
+     "Só relação linear"
+    ]
+   },
+   {
+    "label": "Cuidados",
+    "items": [
+     "Não é causa",
+     "Outliers",
+     "Extrapolação"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Reta",
+    "items": [
+     "b = Sxy/Sxx",
+     "a = média y - b·x",
+     "Passa pela média"
+    ]
+   },
+   {
+    "label": "MQO",
+    "items": [
+     "Menor soma",
+     "dos quadrados",
+     "dos resíduos"
+    ]
+   },
+   {
+    "label": "Ajuste",
+    "items": [
+     "R² de 0 a 1",
+     "R² = r²",
+     "Explicada/total"
+    ]
+   },
+   {
+    "label": "Pressupostos",
+    "items": [
+     "Linearidade",
+     "Homocedasticidade",
+     "Normalidade"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Um coeficiente de correlação de 0,95 indica forte relação linear positiva.",
+    "comment": "**Certo.** Próximo de 1.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O coeficiente de correlação pode ser igual a 1,5 quando a relação é muito forte.",
+    "comment": "**Errado.** Máximo 1.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A reta de mínimos quadrados passa pelo ponto formado pelas médias de x e de y.",
+    "comment": "**Certo.** (x̄, ȳ).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Se r = −0,7, a inclinação da reta de regressão é positiva.",
+    "comment": "**Errado.** Mesmo sinal: negativa.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Se r = 0,8 em uma regressão linear simples, então R² = 0,64.",
+    "comment": "**Certo.** r².",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "A reta de regressão de mínimos quadrados sempre passa pelo ponto",
+    "options": [
+     "(0, 0).",
+     "(0, a).",
+     "(x̄, ȳ).",
+     "(1, b).",
+     "de maior resíduo."
+    ],
+    "comment": "**Gabarito: C.** a = ȳ − b·x̄.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Se Sxy = 20 e Sxx = 5, a inclinação da reta de regressão é",
+    "options": [
+     "4.",
+     "0,25.",
+     "100.",
+     "15.",
+     "25."
+    ],
+    "comment": "**Gabarito: A.** b = Sxy/Sxx.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "D",
+    "text": "Na regressão linear simples, o coeficiente de determinação R² é igual",
+    "options": [
+     "à inclinação.",
+     "ao intercepto.",
+     "à soma dos resíduos.",
+     "ao quadrado do coeficiente de correlação.",
+     "à covariância."
+    ],
+    "comment": "**Gabarito: D.** R² = r².",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "A soma dos resíduos da reta de mínimos quadrados com intercepto é",
+    "options": [
+     "igual a 1.",
+     "igual a r.",
+     "positiva.",
+     "igual a R².",
+     "igual a zero."
+    ],
+    "comment": "**Gabarito: E.** Propriedade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "A covariância entre duas variáveis",
+    "options": [
+     "varia de −1 a 1.",
+     "depende das unidades de medida.",
+     "é sempre positiva.",
+     "mede a força da relação.",
+     "é igual a R²."
+    ],
+    "comment": "**Gabarito: B.** Por isso usa-se r.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "BUSSAB e MORETTIN; TRIOLA; MONTGOMERY e RUNGER.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

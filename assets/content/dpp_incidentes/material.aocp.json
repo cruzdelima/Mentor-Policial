@@ -1,0 +1,310 @@
+{
+ "id": "dpp-incidentes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "PMPE26_TEN:questoes-e-processos-incidentes"
+ ],
+ "kind": "resumo",
+ "title": "Questões e processos incidentes",
+ "subtitle": "Direito Processual Penal · Incidentes",
+ "minutes": 20,
+ "pdf": "dpp_incidentes.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Obrigatória x facultativa**, as **5 exceções** e a **insanidade**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Prejudicial obrigatória (92)",
+       "**Estado civil**: suspende até o trânsito no cível"
+      ],
+      [
+       "Prejudicial facultativa (93)",
+       "Ação cível **já proposta**, difícil solução; prazo razoável"
+      ],
+      [
+       "Prescrição",
+       "**Não corre** durante a prejudicial (CP, 116, I)"
+      ],
+      [
+       "Recurso",
+       "RESE da decisão que **ordena** a suspensão"
+      ],
+      [
+       "Exceções (95)",
+       "Suspeição, incompetência, litispendência, **ilegitimidade**, coisa julgada"
+      ],
+      [
+       "Suspeição",
+       "**Primeiro**; delegado **declara-se** suspeito (art. 107)"
+      ],
+      [
+       "RESE (581, III)",
+       "Exceções procedentes, **salvo suspeição**"
+      ],
+      [
+       "Restituição",
+       "Sem dúvida: **delegado ou juiz**; com dúvida: **juiz** (5 dias de prova)"
+      ],
+      [
+       "Leilão",
+       "Não reclamadas em **90 dias** após o trânsito"
+      ],
+      [
+       "Falsidade",
+       "Apartado; **48 h** + **3 dias**; não faz coisa julgada"
+      ],
+      [
+       "Insanidade",
+       "Curador, processo **suspenso**, exame em **45 dias**; inquérito: **representação** do delegado"
+      ],
+      [
+       "Ao tempo do fato / depois",
+       "Segue com curador / **suspende** até a cura"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Estado civil: **suspende obrigatoriamente**.",
+      "Prejudicial: prescrição **parada**.",
+      "**5** exceções no CPP.",
+      "Suspeição: **antes** de todas.",
+      "Restituir sem dúvida: **delegado** pode.",
+      "Com dúvida: **só o juiz**.",
+      "Insanidade: **45 dias**.",
+      "Doença depois do crime: processo **para**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INCIDENTES",
+  "rootSub": "CPP, arts. 92 a 154",
+  "left": [
+   {
+    "label": "Obrigatória",
+    "items": [
+     "Estado civil",
+     "Suspende o processo",
+     "Prescrição parada"
+    ]
+   },
+   {
+    "label": "Facultativa",
+    "items": [
+     "Ação cível proposta",
+     "Difícil solução",
+     "Prazo razoável"
+    ]
+   },
+   {
+    "label": "Exceções",
+    "items": [
+     "Suspeição primeiro",
+     "Incompetência",
+     "Ilegitimidade"
+    ]
+   },
+   {
+    "label": "Restituição",
+    "items": [
+     "Sem dúvida: delegado",
+     "Com dúvida: juiz",
+     "Leilão: 90 dias"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Falsidade",
+    "items": [
+     "Autos apartados",
+     "48 h e 3 dias",
+     "Sem coisa julgada"
+    ]
+   },
+   {
+    "label": "Insanidade",
+    "items": [
+     "Curador",
+     "Processo suspenso",
+     "Exame: 45 dias"
+    ]
+   },
+   {
+    "label": "Momento",
+    "items": [
+     "Ao tempo: prossegue",
+     "Depois: suspende",
+     "Internação possível"
+    ]
+   },
+   {
+    "label": "Recursos",
+    "items": [
+     "RESE: suspensão",
+     "RESE: exceção",
+     "Salvo suspeição"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A questão prejudicial sobre o estado civil das pessoas, séria e fundada, suspende obrigatoriamente o processo.",
+    "comment": "**Certo.** Art. 92.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A suspensão facultativa do processo dispensa a existência de ação cível já proposta.",
+    "comment": "**Errado.** Art. 93.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O CPP prevê cinco exceções, entre elas a de ilegitimidade de parte.",
+    "comment": "**Certo.** Art. 95.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A autoridade policial pode ser recusada por exceção de suspeição no inquérito.",
+    "comment": "**Errado.** Art. 107.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Não havendo dúvida sobre o direito do reclamante, o delegado pode restituir a coisa apreendida.",
+    "comment": "**Certo.** Art. 120.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "A questão prejudicial facultativa exige, entre outros requisitos,",
+    "options": [
+     "que verse sobre estado civil.",
+     "ação cível já proposta.",
+     "requerimento do réu.",
+     "decisão do tribunal.",
+     "parecer do delegado."
+    ],
+    "comment": "**Gabarito: B.** Art. 93.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "Havendo dúvida sobre o direito do reclamante à coisa apreendida, decide",
+    "options": [
+     "o delegado.",
+     "o MP.",
+     "o escrivão.",
+     "somente o juiz.",
+     "o perito."
+    ],
+    "comment": "**Gabarito: D.** Art. 120, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "Determinado o exame de insanidade mental, o juiz",
+    "options": [
+     "nomeia curador ao acusado e o processo fica suspenso.",
+     "absolve o réu.",
+     "decreta a preventiva.",
+     "arquiva o processo.",
+     "extingue a punibilidade."
+    ],
+    "comment": "**Gabarito: A.** Art. 149, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "A decisão do incidente de falsidade",
+    "options": [
+     "faz coisa julgada no cível.",
+     "é irrecorrível.",
+     "vincula o processo posterior.",
+     "é proferida pelo tribunal.",
+     "não faz coisa julgada em prejuízo de ulterior processo penal ou civil."
+    ],
+    "comment": "**Gabarito: E.** Art. 148.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "NÃO é exceção prevista no art. 95 do CPP a de",
+    "options": [
+     "suspeição.",
+     "litispendência.",
+     "prescrição.",
+     "coisa julgada.",
+     "ilegitimidade de parte."
+    ],
+    "comment": "**Gabarito: C.** A prescrição é causa de extinção da punibilidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 92 a 154; CP, art. 116, I.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

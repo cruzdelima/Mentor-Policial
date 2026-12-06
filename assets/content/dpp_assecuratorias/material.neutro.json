@@ -1,0 +1,258 @@
+{
+ "id": "dpp-assecuratorias-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "PMPE26_TEN:medidas-assecuratorias"
+ ],
+ "kind": "resumo",
+ "title": "Medidas assecuratórias",
+ "subtitle": "Direito Processual Penal · Medidas assecuratórias",
+ "minutes": 18,
+ "pdf": "dpp_assecuratorias.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Origem do bem** (ilícita ou lícita) e os prazos de **60** e **15 dias**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Sequestro",
+       "Bens adquiridos com os **proventos** do crime, ainda que com terceiro"
+      ],
+      [
+       "Requisito",
+       "**Indícios veementes** da origem ilícita"
+      ],
+      [
+       "Momento",
+       "Qualquer fase, **até antes da denúncia**; MP, ofendido, representação do delegado"
+      ],
+      [
+       "Levantamento",
+       "Sem ação penal em **60 dias**; caução do terceiro; absolvição ou extinção"
+      ],
+      [
+       "Embargos",
+       "Acusado e terceiro de boa-fé: julgados **após o trânsito**"
+      ],
+      [
+       "Hipoteca legal",
+       "**Imóveis lícitos**; certeza da infração + indícios suficientes de autoria"
+      ],
+      [
+       "Arresto prévio",
+       "Revogado se a hipoteca não for inscrita em **15 dias**"
+      ],
+      [
+       "Arresto de móveis",
+       "Sem imóveis ou imóveis insuficientes"
+      ],
+      [
+       "MP promove",
+       "Interesse da Fazenda ou ofendido **pobre**"
+      ],
+      [
+       "Após a condenação",
+       "Leilão (sequestro); autos ao **cível** (hipoteca/arresto)"
+      ],
+      [
+       "Art. 133-A",
+       "Uso do bem pelos **órgãos de segurança pública**"
+      ],
+      [
+       "Alienação antecipada",
+       "Deterioração; 2º leilão em 10 dias, mínimo **80%**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Dinheiro do crime: **sequestro**.",
+      "Bem lícito: **hipoteca** ou **arresto**.",
+      "Sequestro sem ação em **60 dias**: cai.",
+      "Arresto sem hipoteca em **15 dias**: cai.",
+      "Absolvição: levanta tudo.",
+      "Bem pode servir à **polícia** (133-A).",
+      "Leilão antecipado: mínimo **80%**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ASSECURATÓRIAS",
+  "rootSub": "CPP, arts. 125 a 144-A",
+  "left": [
+   {
+    "label": "Sequestro",
+    "items": [
+     "Origem ilícita",
+     "Indícios veementes",
+     "Até com terceiro"
+    ]
+   },
+   {
+    "label": "Levantamento",
+    "items": [
+     "Sem ação: 60 dias",
+     "Caução do terceiro",
+     "Absolvição"
+    ]
+   },
+   {
+    "label": "Embargos",
+    "items": [
+     "Acusado",
+     "Terceiro de boa-fé",
+     "Após o trânsito"
+    ]
+   },
+   {
+    "label": "Destino",
+    "items": [
+     "Leilão público",
+     "Uso pela polícia",
+     "Fundo Penitenciário"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Hipoteca legal",
+    "items": [
+     "Imóveis lícitos",
+     "Certeza da infração",
+     "Pedido do ofendido"
+    ]
+   },
+   {
+    "label": "Arresto",
+    "items": [
+     "Prévio: 15 dias",
+     "Móveis penhoráveis",
+     "Falta de imóveis"
+    ]
+   },
+   {
+    "label": "MP promove",
+    "items": [
+     "Fazenda Pública",
+     "Ofendido pobre",
+     "A requerimento"
+    ]
+   },
+   {
+    "label": "Alienação",
+    "items": [
+     "Deterioração",
+     "Leilão eletrônico",
+     "Mínimo de 80%"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O sequestro recai sobre bens adquiridos com os proventos da infração, ainda que transferidos a terceiro.",
+    "comment": "**Certo.** Art. 125."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A hipoteca legal exige apenas indícios veementes da origem ilícita do imóvel.",
+    "comment": "**Errado.** Exige certeza da infração e indícios suficientes de autoria (art. 134)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O sequestro será levantado se a ação penal não for intentada em sessenta dias da conclusão da diligência.",
+    "comment": "**Certo.** Art. 131, I."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O arresto prévio do imóvel é revogado se a hipoteca legal não for inscrita em trinta dias.",
+    "comment": "**Errado.** Quinze dias (art. 136)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A absolvição do réu por sentença irrecorrível leva ao levantamento do arresto e ao cancelamento da hipoteca.",
+    "comment": "**Certo.** Art. 141."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O sequestro só pode ser decretado após o recebimento da denúncia.",
+    "comment": "**Errado.** Pode ser antes da denúncia (art. 127)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O juiz pode autorizar o uso de bem sequestrado pelos órgãos de segurança pública, se houver interesse público.",
+    "comment": "**Certo.** Art. 133-A."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "No segundo leilão da alienação antecipada, o valor mínimo é de 50% da avaliação.",
+    "comment": "**Errado.** 80% (art. 144-A, § 2º)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Os embargos do terceiro de boa-fé só serão julgados após o trânsito em julgado da sentença condenatória.",
+    "comment": "**Certo.** Art. 130, parágrafo único."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O Ministério Público nunca pode promover a hipoteca legal, que é medida privativa do ofendido.",
+    "comment": "**Errado.** Art. 142."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CPP, arts. 125 a 144-A.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

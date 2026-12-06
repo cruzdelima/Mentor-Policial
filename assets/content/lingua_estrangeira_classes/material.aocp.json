@@ -1,0 +1,308 @@
+{
+ "id": "le-classes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LE",
+ "topicIds": [
+  "LE-03"
+ ],
+ "kind": "resumo",
+ "title": "Classes de palavras: substantivos, adjetivos, artigos, pronomes e advérbios",
+ "subtitle": "Língua Estrangeira · Inglês e espanhol",
+ "minutes": 16,
+ "pdf": "lingua_estrangeira_classes.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Incontáveis**, **a/an**, **comparativos**, **possessivos**; em espanhol, **lo**, **el agua** e **muy/mucho**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Língua Estrangeira, o AOCP parte de um **texto** em inglês ou espanhol e pergunta a **ideia principal**, o **sentido de uma palavra no contexto**, a que termo um **pronome** se refere e a **função gramatical** de expressões do texto (tempos verbais, modais, conectivos). Os enunciados vêm em português."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Incontáveis",
+       "*information, advice, evidence, news, money*"
+      ],
+      [
+       "Plurais irregulares",
+       "*men, women, children, people, feet, teeth*"
+      ],
+      [
+       "Police",
+       "Verbo no **plural**"
+      ],
+      [
+       "A / an",
+       "Pelo **som**: *a university, an hour*"
+      ],
+      [
+       "Adjetivo",
+       "Invariável; antes do substantivo"
+      ],
+      [
+       "Comparativo",
+       "*-er than* / *more ... than*; *good → better → best*"
+      ],
+      [
+       "Hardly",
+       "**quase não**"
+      ],
+      [
+       "My x mine",
+       "Com substantivo x sozinho"
+      ],
+      [
+       "Lo neutro",
+       "*lo importante, lo bueno*"
+      ],
+      [
+       "El agua",
+       "Feminino com a tônico: *el agua, el arma*"
+      ],
+      [
+       "Le + lo",
+       "Vira **se lo**"
+      ],
+      [
+       "Muy x mucho",
+       "*muy* + adjetivo/advérbio; *mucho* + substantivo/verbo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "*Advice* e *evidence*: **sem** plural.",
+      "*An hour*, *a uniform*.",
+      "*Better*, *worse*: irregulares.",
+      "*Its* sem apóstrofo = dele.",
+      "*Usted*: verbo na **3ª pessoa**.",
+      "*Mucho mejor*: exceção correta."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CLASSES",
+  "rootSub": "Inglês e espanhol",
+  "left": [
+   {
+    "label": "Substantivos",
+    "items": [
+     "Incontáveis",
+     "Plurais irregulares",
+     "Genitivo 's"
+    ]
+   },
+   {
+    "label": "Artigos",
+    "items": [
+     "a: som consoante",
+     "an: som vogal",
+     "the"
+    ]
+   },
+   {
+    "label": "Adjetivos",
+    "items": [
+     "Invariáveis",
+     "-er e more",
+     "good, better, best"
+    ]
+   },
+   {
+    "label": "Advérbios",
+    "items": [
+     "-ly",
+     "hardly: quase não",
+     "always: posição"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Pronomes",
+    "items": [
+     "my x mine",
+     "its x it's",
+     "myself"
+    ]
+   },
+   {
+    "label": "Artigos (ES)",
+    "items": [
+     "el, la, lo",
+     "al e del",
+     "el agua"
+    ]
+   },
+   {
+    "label": "Pronomes (ES)",
+    "items": [
+     "usted: 3ª pessoa",
+     "le lo: se lo",
+     "detenerlo"
+    ]
+   },
+   {
+    "label": "Muy x mucho",
+    "items": [
+     "muy rápido",
+     "mucha gente",
+     "mucho mejor"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "“Advice” é substantivo incontável em inglês.",
+    "comment": "**Certo.** A piece of advice.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O plural de “foot” é “foots”.",
+    "comment": "**Errado.** Feet.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Usa-se “a” em “a uniform”, porque a palavra começa com som de consoante.",
+    "comment": "**Certo.** /ju/.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Em espanhol, diz-se “el arma” no singular e “las armas” no plural.",
+    "comment": "**Certo.** A tônico.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "Em espanhol, “de + el” não se contrai.",
+    "comment": "**Errado.** Forma del.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "O plural de “child” é",
+    "options": [
+     "childs.",
+     "children.",
+     "childrens.",
+     "childes.",
+     "child."
+    ],
+    "comment": "**Gabarito: B.** Irregular.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "Na frase “The police ___ investigating the case”, a forma verbal correta é",
+    "options": [
+     "is",
+     "was",
+     "has",
+     "does",
+     "are"
+    ],
+    "comment": "**Gabarito: E.** Police leva verbo no plural.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "Na frase “Its engine was damaged”, “its” significa",
+    "options": [
+     "dele (de uma coisa).",
+     "isso é.",
+     "eles são.",
+     "aquilo.",
+     "o motor é."
+    ],
+    "comment": "**Gabarito: A.** It's = it is.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "C",
+    "text": "Em espanhol, “lo importante” exemplifica o uso do",
+    "options": [
+     "pronome objeto.",
+     "artigo masculino.",
+     "artigo neutro.",
+     "pronome possessivo.",
+     "advérbio."
+    ],
+    "comment": "**Gabarito: C.** Lo + adjetivo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Em espanhol, a contração de “de + el” é",
+    "options": [
+     "dele.",
+     "de el.",
+     "dél.",
+     "del.",
+     "do."
+    ],
+    "comment": "**Gabarito: D.** Também a + el = al.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Murphy, English Grammar in Use; RAE, Nueva gramática.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

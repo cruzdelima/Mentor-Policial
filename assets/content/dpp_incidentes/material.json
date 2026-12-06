@@ -1,0 +1,258 @@
+{
+ "id": "dpp-incidentes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "PMPE26_TEN:questoes-e-processos-incidentes"
+ ],
+ "kind": "resumo",
+ "title": "Questões e processos incidentes",
+ "subtitle": "Direito Processual Penal · Incidentes",
+ "minutes": 20,
+ "pdf": "dpp_incidentes.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Obrigatória x facultativa**, as **5 exceções** e a **insanidade**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Prejudicial obrigatória (92)",
+       "**Estado civil**: suspende até o trânsito no cível"
+      ],
+      [
+       "Prejudicial facultativa (93)",
+       "Ação cível **já proposta**, difícil solução; prazo razoável"
+      ],
+      [
+       "Prescrição",
+       "**Não corre** durante a prejudicial (CP, 116, I)"
+      ],
+      [
+       "Recurso",
+       "RESE da decisão que **ordena** a suspensão"
+      ],
+      [
+       "Exceções (95)",
+       "Suspeição, incompetência, litispendência, **ilegitimidade**, coisa julgada"
+      ],
+      [
+       "Suspeição",
+       "**Primeiro**; delegado **declara-se** suspeito (art. 107)"
+      ],
+      [
+       "RESE (581, III)",
+       "Exceções procedentes, **salvo suspeição**"
+      ],
+      [
+       "Restituição",
+       "Sem dúvida: **delegado ou juiz**; com dúvida: **juiz** (5 dias de prova)"
+      ],
+      [
+       "Leilão",
+       "Não reclamadas em **90 dias** após o trânsito"
+      ],
+      [
+       "Falsidade",
+       "Apartado; **48 h** + **3 dias**; não faz coisa julgada"
+      ],
+      [
+       "Insanidade",
+       "Curador, processo **suspenso**, exame em **45 dias**; inquérito: **representação** do delegado"
+      ],
+      [
+       "Ao tempo do fato / depois",
+       "Segue com curador / **suspende** até a cura"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Estado civil: **suspende obrigatoriamente**.",
+      "Prejudicial: prescrição **parada**.",
+      "**5** exceções no CPP.",
+      "Suspeição: **antes** de todas.",
+      "Restituir sem dúvida: **delegado** pode.",
+      "Com dúvida: **só o juiz**.",
+      "Insanidade: **45 dias**.",
+      "Doença depois do crime: processo **para**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INCIDENTES",
+  "rootSub": "CPP, arts. 92 a 154",
+  "left": [
+   {
+    "label": "Obrigatória",
+    "items": [
+     "Estado civil",
+     "Suspende o processo",
+     "Prescrição parada"
+    ]
+   },
+   {
+    "label": "Facultativa",
+    "items": [
+     "Ação cível proposta",
+     "Difícil solução",
+     "Prazo razoável"
+    ]
+   },
+   {
+    "label": "Exceções",
+    "items": [
+     "Suspeição primeiro",
+     "Incompetência",
+     "Ilegitimidade"
+    ]
+   },
+   {
+    "label": "Restituição",
+    "items": [
+     "Sem dúvida: delegado",
+     "Com dúvida: juiz",
+     "Leilão: 90 dias"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Falsidade",
+    "items": [
+     "Autos apartados",
+     "48 h e 3 dias",
+     "Sem coisa julgada"
+    ]
+   },
+   {
+    "label": "Insanidade",
+    "items": [
+     "Curador",
+     "Processo suspenso",
+     "Exame: 45 dias"
+    ]
+   },
+   {
+    "label": "Momento",
+    "items": [
+     "Ao tempo: prossegue",
+     "Depois: suspende",
+     "Internação possível"
+    ]
+   },
+   {
+    "label": "Recursos",
+    "items": [
+     "RESE: suspensão",
+     "RESE: exceção",
+     "Salvo suspeição"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A questão prejudicial sobre o estado civil das pessoas, séria e fundada, suspende obrigatoriamente o processo.",
+    "comment": "**Certo.** Art. 92."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A suspensão facultativa do processo dispensa a existência de ação cível já proposta.",
+    "comment": "**Errado.** Art. 93."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O CPP prevê cinco exceções, entre elas a de ilegitimidade de parte.",
+    "comment": "**Certo.** Art. 95."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A autoridade policial pode ser recusada por exceção de suspeição no inquérito.",
+    "comment": "**Errado.** Art. 107."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Não havendo dúvida sobre o direito do reclamante, o delegado pode restituir a coisa apreendida.",
+    "comment": "**Certo.** Art. 120."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Coisas apreendidas não reclamadas em trinta dias após o trânsito em julgado vão a leilão.",
+    "comment": "**Errado.** Noventa dias (art. 123)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "No incidente de insanidade, o processo fica suspenso e o juiz nomeia curador ao acusado.",
+    "comment": "**Certo.** Art. 149, § 2º."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O exame de sanidade mental deve ser concluído em dez dias.",
+    "comment": "**Errado.** Em até 45 dias (art. 150, § 1º)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A decisão do incidente de falsidade não faz coisa julgada em ulterior processo civil.",
+    "comment": "**Certo.** Art. 148."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Durante a suspensão do processo por questão prejudicial, a prescrição continua correndo.",
+    "comment": "**Errado.** CP, art. 116, I."
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 92 a 154; CP, art. 116, I.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

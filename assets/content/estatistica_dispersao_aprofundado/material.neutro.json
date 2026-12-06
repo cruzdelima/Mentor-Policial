@@ -1,0 +1,322 @@
+{
+ "id": "est-dispersao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-04"
+ ],
+ "kind": "aprofundado",
+ "title": "Medidas de dispersão",
+ "subtitle": "Estatística · Estatística descritiva",
+ "minutes": 80,
+ "pdf": "estatistica_dispersao_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Os itens mais frequentes são de **propriedades**: somar uma constante **não muda** a variância; multiplicar por k multiplica o desvio padrão por **|k|** e a variância por **k²**. Depois vêm os cálculos com poucos números e a comparação de grupos pelo **coeficiente de variação**. Fixe também a diferença entre dividir por **N** (população) e por **n − 1** (amostra)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Por que medir a dispersão"
+    },
+    {
+     "t": "p",
+     "text": "Os conjuntos A = {5, 5, 5, 5} e B = {1, 3, 7, 9} têm a **mesma média (5)**, mas B é muito mais **espalhado**. As medidas de dispersão (ou de variabilidade) dizem **o quanto os dados se afastam** do centro."
+    },
+    {
+     "t": "h2",
+     "text": "2. Amplitude e desvio médio"
+    },
+    {
+     "t": "p",
+     "text": "Exemplo da apostila: dados **2, 4, 4, 4, 5, 5, 7, 9** (n = 8; média = **5**)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Amplitude total**: maior valor − menor valor = 9 − 2 = **7**. É simples, mas usa só **dois valores** e é muito sensível a extremos.",
+      "**Desvio médio absoluto**: média dos **módulos** dos desvios em relação à média: (3 + 1 + 1 + 1 + 0 + 0 + 2 + 4)/8 = 12/8 = **1,5**.",
+      "Usa-se o módulo porque a soma simples dos desvios em torno da média é sempre **zero**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Variância e desvio padrão"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "População",
+      "Amostra"
+     ],
+     "widths": [
+      0.24,
+      0.38,
+      0.38
+     ],
+     "rows": [
+      [
+       "**Variância**",
+       "σ² = Σ(xi − μ)² / **N**",
+       "s² = Σ(xi − x̄)² / **(n − 1)**"
+      ],
+      [
+       "**Desvio padrão**",
+       "σ = √σ²",
+       "s = √s²"
+      ],
+      [
+       "**No exemplo**",
+       "Σ(xi − 5)² = 9 + 1 + 1 + 1 + 0 + 0 + 4 + 16 = 32 → σ² = 32/8 = **4**; σ = **2**",
+       "s² = 32/7 ≈ **4,57**; s ≈ **2,14**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A divisão por **n − 1** (correção de Bessel) torna s² um estimador **não viesado** da variância populacional.",
+      "**Fórmula prática**: σ² = (média dos quadrados) − (quadrado da média). No exemplo: média dos quadrados = 232/8 = 29; 29 − 5² = **4**.",
+      "A variância é expressa na **unidade ao quadrado** (anos², R$²); o desvio padrão volta à **unidade original** dos dados.",
+      "Variância e desvio padrão são sempre **≥ 0**; são **zero** só quando todos os valores são **iguais**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Propriedades"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Operação em todos os valores",
+      "Média",
+      "Desvio padrão",
+      "Variância"
+     ],
+     "widths": [
+      0.34,
+      0.22,
+      0.22,
+      0.22
+     ],
+     "rows": [
+      [
+       "**Somar** ou subtrair k",
+       "+ k",
+       "**não muda**",
+       "**não muda**"
+      ],
+      [
+       "**Multiplicar** por k",
+       "× k",
+       "× **|k|**",
+       "× **k²**"
+      ],
+      [
+       "Ex.: Y = 2X + 3, com x̄ = 5 e σ = 2",
+       "13",
+       "4",
+       "16"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: reajuste salarial",
+     "text": "Um **aumento fixo** de R$ 300 para todos **não altera** o desvio padrão dos salários. Um aumento de **10%** para todos multiplica o desvio padrão por **1,1** e a variância por **1,21**."
+    },
+    {
+     "t": "h2",
+     "text": "5. Medidas relativas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Coeficiente de variação**: CV = desvio padrão / média (em %). É **adimensional** e serve para comparar a dispersão de grupos com **médias ou unidades diferentes**. No exemplo: 2/5 = **40%**. Quanto **menor** o CV, mais **homogêneo** o grupo.",
+      "Multiplicar todos os valores por uma constante positiva **não altera** o CV; somar uma constante **altera** (a média muda e o desvio, não).",
+      "**Escore padronizado (z)**: z = (x − média)/desvio padrão. Indica **quantos desvios padrão** o valor está acima ou abaixo da média. No exemplo, o valor 9 tem z = (9 − 5)/2 = **2**. Dados padronizados têm média **0** e desvio padrão **1**.",
+      "**Amplitude interquartil**: AIQ = Q3 − Q1; mede a dispersão dos **50% centrais** e é **robusta** a extremos.",
+      "**Regra empírica** (distribuição normal): cerca de **68%** dos dados ficam a até 1 desvio padrão da média, **95%** a até 2 e **99,7%** a até 3."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Somar constante: dispersão **igual**.",
+      "Multiplicar por k: DP × |k|; variância × **k²**.",
+      "Amostra: divide por **n − 1**.",
+      "Variância zero: todos os valores **iguais**.",
+      "Comparar grupos de médias diferentes: **CV**.",
+      "z = (x − média)/desvio padrão."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A amplitude total do conjunto 2, 4, 4, 4, 5, 5, 7, 9 é igual a 7.",
+    "comment": "**Certo.** 9 − 2.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "C",
+    "text": "Considerando o conjunto 2, 4, 4, 4, 5, 5, 7, 9 como uma população, sua variância é igual a 4.",
+    "comment": "**Certo.** 32/8.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "E",
+    "text": "Considerando o conjunto 2, 4, 4, 4, 5, 5, 7, 9 como uma população, seu desvio padrão é igual a 4.",
+    "comment": "**Errado.** O desvio padrão é √4 = 2.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Considerando o conjunto 2, 4, 4, 4, 5, 5, 7, 9 como uma amostra, sua variância amostral é maior que 4.",
+    "comment": "**Certo.** 32/7 ≈ 4,57.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O desvio médio absoluto do conjunto 2, 4, 4, 4, 5, 5, 7, 9 em relação à média é 1,5.",
+    "comment": "**Certo.** 12/8.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Na variância amostral, a soma dos quadrados dos desvios é dividida pelo número total de observações n.",
+    "comment": "**Errado.** Divide-se por n − 1.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A variância é expressa no quadrado da unidade de medida dos dados.",
+    "comment": "**Certo.** Ex.: cm².",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Um conjunto de dados pode ter variância negativa quando a maioria dos valores está abaixo da média.",
+    "comment": "**Errado.** Variância é sempre ≥ 0.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Se todos os valores de um conjunto forem iguais, seu desvio padrão será zero.",
+    "comment": "**Certo.** Sem dispersão.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "Somando-se uma constante a todos os valores de um conjunto, a variância não se altera.",
+    "comment": "**Certo.** Translação.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "E",
+    "text": "Multiplicando-se todos os valores por 3, o desvio padrão também fica multiplicado por 9.",
+    "comment": "**Errado.** DP × 3; variância × 9.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "C",
+    "text": "Se Y = 2X + 3 e o desvio padrão de X é 2, então a variância de Y é 16.",
+    "comment": "**Certo.** DP de Y = 4.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "E",
+    "text": "Um reajuste fixo de R$ 200 concedido a todos os servidores aumenta o desvio padrão dos salários.",
+    "comment": "**Errado.** Não altera.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "C",
+    "text": "O coeficiente de variação é adimensional e permite comparar a dispersão de conjuntos com médias diferentes.",
+    "comment": "**Certo.** CV = DP/média.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "E",
+    "text": "Quanto maior o coeficiente de variação, mais homogêneo é o conjunto.",
+    "comment": "**Errado.** Maior CV, mais heterogêneo.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "Multiplicar todos os valores por uma constante positiva não altera o coeficiente de variação.",
+    "comment": "**Certo.** DP e média multiplicam igualmente.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Em um conjunto com média 5 e desvio padrão 2, o valor 9 tem escore padronizado igual a 2.",
+    "comment": "**Certo.** (9 − 5)/2.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "Os dados padronizados (escores z) têm média 1 e desvio padrão 0.",
+    "comment": "**Errado.** Média 0 e desvio padrão 1.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A amplitude interquartil é menos sensível a valores extremos que a amplitude total.",
+    "comment": "**Certo.** Usa os 50% centrais.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Em uma distribuição normal, cerca de 95% dos dados estão a até um desvio padrão da média.",
+    "comment": "**Errado.** Cerca de 68% (95% a até 2 DP).",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "BUSSAB, W. O.; MORETTIN, P. A. Estatística Básica. Saraiva.",
+  "TRIOLA, M. F. Introdução à Estatística. LTC.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

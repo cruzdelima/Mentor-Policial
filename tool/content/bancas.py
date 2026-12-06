@@ -155,6 +155,15 @@ AOCP_INTRO = {
             "cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de "
             "**flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): "
             "audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."),
+    'EST': ("Sua banca: Instituto AOCP",
+            "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Estatística, o AOCP "
+            "mistura **conceitos** (classificar variáveis, reconhecer a técnica de amostragem, interpretar erros tipo I e II) com **contas curtas**: "
+            "média, mediana, variância, probabilidade de eventos e a reta de regressão. As alternativas erradas trazem o resultado de **erros comuns**: "
+            "dividir por n em vez de n − 1, esquecer de subtrair a interseção, não ordenar os dados antes da mediana."),
+    'LE': ("Sua banca: Instituto AOCP",
+           "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Língua Estrangeira, o "
+           "AOCP parte de um **texto** em inglês ou espanhol e pergunta a **ideia principal**, o **sentido de uma palavra no contexto**, a que termo um "
+           "**pronome** se refere e a **função gramatical** de expressões do texto (tempos verbais, modais, conectivos). Os enunciados vêm em português."),
     'LPE': ("Sua banca: Instituto AOCP",
             "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Na legislação especial, "
             "o AOCP cobra a **letra da lei**: **penas**, **verbos** dos tipos, **vedações** (fiança, graça, anistia, indulto) e as **causas de aumento**. "
@@ -171,6 +180,18 @@ AOCP_HOW = {
             "**inquérito**; o flagrante **presumido** exige ser encontrado logo depois com objetos.",
             "Na ação penal, ache a **regra**: pública incondicionada (regra), condicionada (representação ou requisição) ou privada (queixa).",
             "Sem desconto por erro: elimine o que souber e marque a mais provável."],
+    'EST': ["Antes de calcular, **identifique o que se pede**: população ou amostra (N ou n − 1)? Eventos exclusivos ou não (subtrair a interseção)?",
+            "Decore as **propriedades**: somar constante não muda a variância; multiplicar por k multiplica a variância por k²; a reta de regressão "
+            "passa por (x̄, ȳ); na regressão simples, R² = r².",
+            "Use as alternativas a seu favor: estime a ordem de grandeza e elimine as **impossíveis** (probabilidade maior que 1, variância negativa, "
+            "correlação fora de −1 a 1).",
+            "Sem desconto por erro: elimine o que souber e marque a mais provável."],
+    'LE': ["Leia **primeiro as perguntas** e depois o texto: assim você sabe o que procurar.",
+           "Use os **cognatos** e o **contexto** para deduzir o sentido das palavras, mas cuidado com os **falsos cognatos** (*actually*, *pretend*; "
+           "*exquisito*, *embarazada*).",
+           "Nas questões de gramática, identifique a **função** da palavra no trecho: um *since* pode indicar tempo ou causa; um *should*, conselho ou "
+           "obrigação.",
+           "Sem desconto por erro: elimine o que souber e marque a mais provável."],
     'LPE': ["Associe cada lei ao seu **número** e aos **pontos-chave**: Drogas (11.343/2006), Desarmamento (10.826/2003), Hediondos (8.072/1990), "
             "Tortura (9.455/1997), Abuso de Autoridade (13.869/2019), Organização Criminosa (12.850/2013), Maria da Penha (11.340/2006).",
             "As alternativas erradas trocam **um número** (penas, quantidade de integrantes, prazos) ou **uma vedação** (hediondo admite fiança? não).",

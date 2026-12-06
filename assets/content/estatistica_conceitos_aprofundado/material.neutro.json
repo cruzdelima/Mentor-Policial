@@ -1,0 +1,366 @@
+{
+ "id": "est-conceitos-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-01"
+ ],
+ "kind": "aprofundado",
+ "title": "Conceitos básicos: população, amostra e variáveis",
+ "subtitle": "Estatística · Fundamentos",
+ "minutes": 60,
+ "pdf": "estatistica_conceitos_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Este assunto é **conceitual** e rende questões rápidas: classificar uma **variável** (o número de filhos é quantitativa **discreta**; a altura é **contínua**; a escolaridade é qualitativa **ordinal**), reconhecer a **técnica de amostragem** descrita no enunciado e distinguir **parâmetro** (da população) de **estatística** (da amostra). Treine classificando exemplos do seu dia a dia."
+    },
+    {
+     "t": "h2",
+     "text": "1. O que é Estatística"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ramo",
+      "O que faz"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**Descritiva**",
+       "Organiza, resume e apresenta dados: tabelas, gráficos, médias, desvios"
+      ],
+      [
+       "**Inferencial**",
+       "Tira **conclusões sobre a população** a partir de uma **amostra**: estimação, intervalos de confiança e testes de hipóteses"
+      ],
+      [
+       "**Probabilidade**",
+       "Mede a incerteza e dá a base matemática para a inferência"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. População, amostra e censo"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**População** (ou universo): conjunto de **todos** os elementos com a característica de interesse. Pode ser **finita** (servidores de um órgão) ou **infinita** (lançamentos possíveis de uma moeda).",
+      "**Amostra**: **subconjunto** da população, usado para estudá-la com menos custo e tempo.",
+      "**Censo**: pesquisa com **todos** os elementos da população. Não tem erro amostral, mas pode ter erros de medição e de digitação.",
+      "**Parâmetro**: medida que descreve a **população** (média populacional μ, desvio padrão σ, proporção p). Em geral é **desconhecido** e **fixo**.",
+      "**Estatística** (ou estimador): medida calculada na **amostra** (média amostral x̄, desvio padrão s, proporção p̂). **Varia** de amostra para amostra."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Para memorizar",
+     "text": "**P**opulação → **P**arâmetro; **A**mostra → estatística (**E**stimador). Letras gregas (μ, σ) para a população; letras latinas (x̄, s) para a amostra."
+    },
+    {
+     "t": "h2",
+     "text": "3. Técnicas de amostragem"
+    },
+    {
+     "t": "h3",
+     "text": "3.1 Probabilísticas (todo elemento tem probabilidade conhecida e não nula de ser escolhido)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Técnica",
+      "Como funciona",
+      "Exemplo"
+     ],
+     "widths": [
+      0.22,
+      0.43,
+      0.35
+     ],
+     "rows": [
+      [
+       "**Aleatória simples**",
+       "Todos os elementos têm a **mesma chance**; sorteio (com ou sem reposição)",
+       "Sortear 50 nomes de uma lista de 1.000"
+      ],
+      [
+       "**Sistemática**",
+       "Escolhe-se um início aleatório e depois **um a cada k** elementos (k = N/n)",
+       "Uma a cada 20 fichas de um arquivo"
+      ],
+      [
+       "**Estratificada**",
+       "Divide a população em **estratos homogêneos** (internamente) e sorteia **em cada estrato**, muitas vezes de forma proporcional",
+       "Sortear soldados, cabos e sargentos proporcionalmente ao efetivo"
+      ],
+      [
+       "**Por conglomerados**",
+       "Divide a população em **grupos heterogêneos** (conglomerados) e sorteia **grupos inteiros**",
+       "Sortear 5 quarteirões e entrevistar todos os moradores"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: estratos x conglomerados",
+     "text": "Nos **estratos**, sorteiam-se **elementos de todos os estratos**; nos **conglomerados**, sorteiam-se **alguns grupos** e pesquisam-se todos (ou parte) dos seus elementos. Estratos são **homogêneos por dentro**; conglomerados são **heterogêneos por dentro** (cada um é uma miniatura da população)."
+    },
+    {
+     "t": "h3",
+     "text": "3.2 Não probabilísticas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Por conveniência** (acidental): escolhem-se os elementos mais acessíveis.",
+      "**Por julgamento** (intencional): o pesquisador escolhe quem considera representativo.",
+      "**Por cotas**: fixam-se cotas por característica (sexo, idade), mas a escolha dentro da cota **não é aleatória**.",
+      "**Bola de neve**: cada participante indica outros (útil para populações difíceis de alcançar).",
+      "Amostras não probabilísticas **não permitem** calcular o erro amostral nem generalizar com segurança."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Variáveis"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Subtipo",
+      "Exemplos"
+     ],
+     "widths": [
+      0.25,
+      0.3,
+      0.45
+     ],
+     "rows": [
+      [
+       "**Qualitativa** (categórica)",
+       "**Nominal**: categorias sem ordem",
+       "Sexo, tipo sanguíneo, estado civil, cor do veículo"
+      ],
+      [
+       "",
+       "**Ordinal**: categorias com ordem",
+       "Escolaridade, posto ou graduação, classe social, grau de satisfação"
+      ],
+      [
+       "**Quantitativa** (numérica)",
+       "**Discreta**: valores **contáveis** (em geral inteiros)",
+       "Número de filhos, de ocorrências, de acertos"
+      ],
+      [
+       "",
+       "**Contínua**: qualquer valor num **intervalo** (medição)",
+       "Altura, peso, tempo, velocidade, renda"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Um número **não** torna a variável quantitativa: **CEP**, **número da matrícula** e **telefone** são **qualitativas** (servem só para identificar).",
+      "**Escalas de mensuração**: **nominal**, **ordinal**, **intervalar** (zero arbitrário, como a temperatura em °C) e **razão** (zero absoluto, como peso e tempo: permite dizer “o dobro”)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Erros e vieses"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Erro amostral**: diferença entre a estatística e o parâmetro que ocorre **porque se observou só uma parte** da população. Diminui quando o **tamanho da amostra aumenta**.",
+      "**Erro não amostral**: decorre de falhas de coleta, perguntas mal feitas, recusa de resposta, erros de digitação. Pode ocorrer **até no censo**.",
+      "**Viés** (vício) de seleção: a amostra não representa a população (ex.: pesquisa por telefone fixo que exclui quem só tem celular). Aumentar a amostra **não corrige** o viés."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Parâmetro: **população**; estatística: **amostra**.",
+      "Censo **não** tem erro amostral, mas pode ter erro não amostral.",
+      "Estratos: sorteio **em todos**; conglomerados: sorteio **de grupos**.",
+      "Contagem: **discreta**; medição: **contínua**.",
+      "Ordem entre categorias: **ordinal**; sem ordem: **nominal**.",
+      "Número de identificação é **qualitativo**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A estatística inferencial busca tirar conclusões sobre uma população a partir de dados de uma amostra.",
+    "comment": "**Certo.** Estimação e testes de hipóteses.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Censo é a pesquisa realizada com uma parte representativa da população.",
+    "comment": "**Errado.** Censo abrange todos os elementos.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Os resultados de um censo não estão sujeitos a erro amostral, embora possam conter erros não amostrais.",
+    "comment": "**Certo.** Sem amostra, não há erro amostral.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Parâmetro é uma medida calculada a partir dos dados da amostra.",
+    "comment": "**Errado.** Parâmetro é da população; da amostra é estatística.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A média amostral é uma estatística que pode variar de uma amostra para outra.",
+    "comment": "**Certo.** Estimador.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Na amostragem aleatória simples, todos os elementos da população têm a mesma probabilidade de serem selecionados.",
+    "comment": "**Certo.** Equiprobabilidade.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "Na amostragem sistemática, todos os elementos são escolhidos por sorteio independente.",
+    "comment": "**Errado.** Sorteia-se só o início; depois, um a cada k.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "Na amostragem estratificada, a população é dividida em grupos homogêneos e são selecionados elementos de cada grupo.",
+    "comment": "**Certo.** Estratos.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "E",
+    "text": "Na amostragem por conglomerados, são sorteados elementos de todos os conglomerados.",
+    "comment": "**Errado.** Sorteiam-se alguns conglomerados inteiros.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A amostragem por cotas é uma técnica probabilística.",
+    "comment": "**Errado.** É não probabilística: a escolha dentro da cota não é aleatória.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Amostras por conveniência não permitem calcular o erro amostral com base na teoria das probabilidades.",
+    "comment": "**Certo.** Não probabilística.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "C",
+    "text": "O número de ocorrências policiais registradas em um dia é uma variável quantitativa discreta.",
+    "comment": "**Certo.** Contagem.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "E",
+    "text": "O tempo de resposta de uma viatura a um chamado é uma variável quantitativa discreta.",
+    "comment": "**Errado.** É contínua (medição).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "C",
+    "text": "O posto ou graduação de um militar é uma variável qualitativa ordinal.",
+    "comment": "**Certo.** Há ordem hierárquica.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "E",
+    "text": "O tipo sanguíneo é uma variável qualitativa ordinal.",
+    "comment": "**Errado.** É nominal: não há ordem.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "O número da matrícula funcional, por ser um número, é uma variável quantitativa discreta.",
+    "comment": "**Errado.** Serve só para identificar: qualitativa.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "A temperatura em graus Celsius é medida em escala intervalar, pois o zero dessa escala é arbitrário.",
+    "comment": "**Certo.** 0 °C não é ausência de temperatura.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "C",
+    "text": "Em regra, o erro amostral diminui quando o tamanho da amostra aumenta.",
+    "comment": "**Certo.** Mais informação, menor erro.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "E",
+    "text": "Aumentar o tamanho da amostra elimina o viés de seleção.",
+    "comment": "**Errado.** O viés persiste se a forma de seleção continua errada.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "C",
+    "text": "Letras gregas, como μ e σ, costumam representar parâmetros populacionais.",
+    "comment": "**Certo.** Convenção.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "BUSSAB, W. O.; MORETTIN, P. A. Estatística Básica. Saraiva.",
+  "TRIOLA, M. F. Introdução à Estatística. LTC.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

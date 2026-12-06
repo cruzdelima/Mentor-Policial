@@ -1,0 +1,309 @@
+{
+ "id": "info-apresentacoes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "PMPE26_TEN:apresentacoes-powerpoint-e-impress"
+ ],
+ "kind": "resumo",
+ "title": "Apresentações (PowerPoint e Impress)",
+ "subtitle": "Informática · Editores de apresentação",
+ "minutes": 16,
+ "pdf": "informatica_apresentacoes.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Transição x animação**, **F5 x Shift + F5** e **slide mestre**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Formatos",
+       "PowerPoint **.pptx**, modelo .potx, apresentação direta **.ppsx**; Impress **.odp**, modelo .otp"
+      ],
+      [
+       "Normal",
+       "Edição do slide com miniaturas e anotações"
+      ],
+      [
+       "Classificação / Organizador",
+       "Miniaturas para **reordenar**"
+      ],
+      [
+       "Anotações / Notas",
+       "Slide com as **notas do orador**"
+      ],
+      [
+       "Slide mestre",
+       "Muda o visual de **todos** os slides"
+      ],
+      [
+       "Novo slide",
+       "**Ctrl + M** no PowerPoint"
+      ],
+      [
+       "Transição",
+       "Efeito **entre** slides; Aplicar a Todos"
+      ],
+      [
+       "Animação",
+       "Efeito em **objetos**: entrada, ênfase, saída, trajetória"
+      ],
+      [
+       "F5 / Shift + F5",
+       "Do **início** / do slide **atual**"
+      ],
+      [
+       "B / W / Esc",
+       "Tela preta / branca / encerra"
+      ],
+      [
+       "Ocultar slide",
+       "Fica no arquivo, **pulado** na apresentação"
+      ],
+      [
+       "Exportar",
+       "PDF nos dois; vídeo no PowerPoint"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Transição: **slide a slide**.",
+      "Animação: **objeto**.",
+      "**F5** início; **Shift + F5** atual.",
+      "Mestre: **todos** os slides.",
+      "Oculto: **não** foi excluído.",
+      "Impress salva em **.odp**.",
+      "Cabeçalho: só **notas e folhetos**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "APRESENTAÇÕES",
+  "rootSub": "PowerPoint 2019 e Impress 7",
+  "left": [
+   {
+    "label": "Formatos",
+    "items": [
+     "pptx e ppsx",
+     "potx: modelo",
+     "odp e otp"
+    ]
+   },
+   {
+    "label": "Exibição",
+    "items": [
+     "Normal",
+     "Classificação",
+     "Anotações"
+    ]
+   },
+   {
+    "label": "Mestre",
+    "items": [
+     "Slide mestre",
+     "Folheto mestre",
+     "Muda todos"
+    ]
+   },
+   {
+    "label": "Design",
+    "items": [
+     "Temas",
+     "Variantes",
+     "Tamanho 16:9"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Transição",
+    "items": [
+     "Entre slides",
+     "Som e duração",
+     "Aplicar a todos"
+    ]
+   },
+   {
+    "label": "Animação",
+    "items": [
+     "Entrada e saída",
+     "Ênfase",
+     "Trajetória"
+    ]
+   },
+   {
+    "label": "Apresentar",
+    "items": [
+     "F5: do início",
+     "Shift+F5: atual",
+     "Esc: encerra"
+    ]
+   },
+   {
+    "label": "Recursos",
+    "items": [
+     "Ocultar slide",
+     "Apresentador",
+     "Exportar PDF"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Animações são efeitos aplicados a objetos dentro de um slide.",
+    "comment": "**Certo.** Texto, imagens, formas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A tecla F5 inicia a apresentação a partir do slide atual.",
+    "comment": "**Errado.** Do primeiro; do atual é Shift + F5.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O formato padrão de apresentação do Impress é o .odp.",
+    "comment": "**Certo.** ODF.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Um slide oculto é excluído da apresentação e do arquivo.",
+    "comment": "**Errado.** Continua no arquivo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O slide mestre permite alterar a formatação de todos os slides de uma vez.",
+    "comment": "**Certo.** Modelo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "A animação é um efeito aplicado",
+    "options": [
+     "à passagem entre slides.",
+     "ao arquivo inteiro.",
+     "ao tema.",
+     "a objetos dentro de um slide.",
+     "ao slide mestre apenas."
+    ],
+    "comment": "**Gabarito: D.** Texto, imagem, forma.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "No PowerPoint e no Impress, a tecla que inicia a apresentação a partir do primeiro slide é",
+    "options": [
+     "F5.",
+     "F1.",
+     "F7.",
+     "Shift + F5.",
+     "Esc."
+    ],
+    "comment": "**Gabarito: A.** F5.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "No PowerPoint, a combinação de teclas que insere um novo slide é",
+    "options": [
+     "Ctrl + N.",
+     "Ctrl + D.",
+     "Ctrl + M.",
+     "Ctrl + S.",
+     "Ctrl + T."
+    ],
+    "comment": "**Gabarito: C.** Ctrl + M.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "O modelo de apresentação do PowerPoint tem a extensão",
+    "options": [
+     ".pptx",
+     ".ppsx",
+     ".odp",
+     ".pdf",
+     ".potx"
+    ],
+    "comment": "**Gabarito: E.** .potx.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "Durante a apresentação de slides no PowerPoint, a tecla Esc",
+    "options": [
+     "avança um slide.",
+     "encerra a apresentação.",
+     "volta um slide.",
+     "deixa a tela preta.",
+     "inicia a gravação."
+    ],
+    "comment": "**Gabarito: B.** Esc encerra.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Suporte da Microsoft (PowerPoint 2019); ajuda do LibreOffice 7.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

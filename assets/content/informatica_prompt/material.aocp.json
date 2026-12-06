@@ -1,0 +1,309 @@
+{
+ "id": "info-prompt-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "PMPE26_TEN:windows-11-prompt-de-comando"
+ ],
+ "kind": "resumo",
+ "title": "Windows 11: Prompt de Comando",
+ "subtitle": "Informática · Sistemas operacionais",
+ "minutes": 18,
+ "pdf": "informatica_prompt.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**O que cada comando faz** e as **opções** mais comuns."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Comando",
+      "Função"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "**dir** /a /s",
+       "Lista; ocultos; subpastas"
+      ],
+      [
+       "**cd ..** / **cd \\**",
+       "Sobe um nível / vai à raiz"
+      ],
+      [
+       "**md** / **rd** / **rd /s**",
+       "Cria / remove vazia / remove com conteúdo"
+      ],
+      [
+       "**copy** / **xcopy** / **robocopy**",
+       "Arquivos / árvores / cópia robusta"
+      ],
+      [
+       "**move** / **ren** / **del**",
+       "Move / renomeia / exclui **sem Lixeira**"
+      ],
+      [
+       "**type** / **attrib**",
+       "Mostra texto / atributos (+h oculto, +r leitura)"
+      ],
+      [
+       "**ipconfig /all** / **/flushdns**",
+       "MAC e DNS / limpa cache DNS"
+      ],
+      [
+       "**ping** / **tracert**",
+       "ICMP, 4 pacotes / rota"
+      ],
+      [
+       "**netstat** / **nslookup**",
+       "Conexões e portas / consulta DNS"
+      ],
+      [
+       "**tasklist** / **taskkill**",
+       "Lista / encerra processos"
+      ],
+      [
+       "**shutdown** /s /r /a",
+       "Desliga / reinicia / cancela"
+      ],
+      [
+       "Símbolos: * ? > >> |",
+       "Curingas; sobrescreve; acrescenta; pipe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**/?** mostra a ajuda de qualquer comando.",
+      "Prompt **não** diferencia maiúsculas.",
+      "**del**: **sem** Lixeira.",
+      "**rd** comum: só pasta **vazia**.",
+      "**ping**: **ICMP**.",
+      "**>** apaga e grava; **>>** soma.",
+      "**sfc**: exige **administrador**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PROMPT",
+  "rootSub": "Windows 11 · cmd.exe",
+  "left": [
+   {
+    "label": "Navegação",
+    "items": [
+     "dir /a /s",
+     "cd .. e cd \\",
+     "tree"
+    ]
+   },
+   {
+    "label": "Pastas",
+    "items": [
+     "md cria",
+     "rd: só vazia",
+     "rd /s: tudo"
+    ]
+   },
+   {
+    "label": "Arquivos",
+    "items": [
+     "copy e xcopy",
+     "move e ren",
+     "del: sem Lixeira"
+    ]
+   },
+   {
+    "label": "Atributos",
+    "items": [
+     "attrib +h oculto",
+     "+r leitura",
+     "type mostra"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Rede",
+    "items": [
+     "ipconfig /all",
+     "ping: ICMP",
+     "tracert: rota"
+    ]
+   },
+   {
+    "label": "Mais rede",
+    "items": [
+     "netstat: portas",
+     "nslookup: DNS",
+     "/flushdns"
+    ]
+   },
+   {
+    "label": "Sistema",
+    "items": [
+     "tasklist",
+     "taskkill /F",
+     "sfc /scannow"
+    ]
+   },
+   {
+    "label": "Símbolos",
+    "items": [
+     "* e ?",
+     "> e >>",
+     "pipe e &&"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O comando cd \\ torna ativa a pasta raiz da unidade atual.",
+    "comment": "**Certo.** Raiz.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O comando del envia os arquivos excluídos para a Lixeira.",
+    "comment": "**Errado.** Remove diretamente.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O comando ipconfig /flushdns limpa o cache DNS do computador.",
+    "comment": "**Certo.** Opção /flushdns.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O comando tracert lista as conexões e portas abertas no computador.",
+    "comment": "**Errado.** Isso é netstat.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O comando tasklist exibe os processos em execução.",
+    "comment": "**Certo.** Equivale à lista do Gerenciador de Tarefas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "O comando que cria uma nova pasta no Prompt de Comando é",
+    "options": [
+     "md",
+     "rd",
+     "cd",
+     "dir",
+     "type"
+    ],
+    "comment": "**Gabarito: A.** md (mkdir).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "C",
+    "text": "O comando que exibe na tela o conteúdo de um arquivo de texto é",
+    "options": [
+     "dir",
+     "attrib",
+     "type",
+     "copy",
+     "ren"
+    ],
+    "comment": "**Gabarito: C.** type.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "O comando que limpa o cache de resolução de nomes DNS é",
+    "options": [
+     "ipconfig /renew",
+     "ipconfig /release",
+     "ping -t",
+     "netstat -n",
+     "ipconfig /flushdns"
+    ],
+    "comment": "**Gabarito: E.** /flushdns.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "O comando que lista os processos em execução é",
+    "options": [
+     "taskkill",
+     "tasklist",
+     "systeminfo",
+     "chkdsk",
+     "tree"
+    ],
+    "comment": "**Gabarito: B.** tasklist.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "O comando sfc /scannow tem a função de",
+    "options": [
+     "formatar o disco.",
+     "limpar o cache DNS.",
+     "listar processos.",
+     "verificar e reparar arquivos protegidos do sistema.",
+     "mostrar a rota até um host."
+    ],
+    "comment": "**Gabarito: D.** System File Checker; exige administrador.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Microsoft Learn: Windows commands.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

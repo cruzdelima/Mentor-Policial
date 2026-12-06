@@ -1,0 +1,246 @@
+{
+ "id": "lpe-henry-borel-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "PMPE26_TEN:lei-henry-borel-lei-14-344-2022"
+ ],
+ "kind": "resumo",
+ "title": "Lei Henry Borel (Lei 14.344/2022)",
+ "subtitle": "Legislação Penal Especial · Violência contra criança e adolescente",
+ "minutes": 15,
+ "pdf": "legislacao_penal_henry_borel.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Quem afasta** o agressor, os **prazos** e os **dois crimes**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Alcance",
+       "Criança e adolescente; âmbito doméstico ou familiar; **sem** exigir coabitação"
+      ],
+      [
+       "Polícia",
+       "Age **de imediato**: SUS, IML, Conselho Tutelar"
+      ],
+      [
+       "Afastamento do lar",
+       "Juiz; sem comarca: **delegado**; sem comarca e sem delegado: **policial**"
+      ],
+      [
+       "Comunicação ao juiz",
+       "**24 h**; o juiz decide em igual prazo"
+      ],
+      [
+       "Medidas protetivas",
+       "Juiz decide em **24 h**; pedem MP, polícia, Conselho Tutelar"
+      ],
+      [
+       "Art. 25",
+       "Descumprir medida: detenção **3 meses a 2 anos**; fiança **só pelo juiz**"
+      ],
+      [
+       "Art. 26",
+       "Não comunicar violência: **6 meses a 3 anos**; lesão grave **+metade**; morte **triplo**; parente **dobro**"
+      ],
+      [
+       "Lei 9.099",
+       "**Não** se aplica a crimes contra criança e adolescente"
+      ],
+      [
+       "CP",
+       "Homicídio de **menor de 14**: qualificado e **hediondo**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Sem coabitação: **aplica-se** a lei.",
+      "Sem comarca: **delegado** afasta.",
+      "Sem delegado: **policial** afasta.",
+      "Juiz: **24 horas**.",
+      "Art. 25: fiança **só pelo juiz**.",
+      "Art. 26: **dever de comunicar**.",
+      "**Sem** Lei 9.099.",
+      "Menor de 14: homicídio **qualificado**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI HENRY BOREL",
+  "rootSub": "Lei 14.344/2022",
+  "left": [
+   {
+    "label": "Alcance",
+    "items": [
+     "Criança e adolescente",
+     "Doméstico e familiar",
+     "Sem coabitação"
+    ]
+   },
+   {
+    "label": "Polícia",
+    "items": [
+     "Age de imediato",
+     "SUS e IML",
+     "Conselho Tutelar"
+    ]
+   },
+   {
+    "label": "Afastamento",
+    "items": [
+     "Juiz",
+     "Delegado sem comarca",
+     "Policial sem delegado"
+    ]
+   },
+   {
+    "label": "Medidas",
+    "items": [
+     "Decisão em 24 h",
+     "Concessão imediata",
+     "Preventiva cabível"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Art. 25",
+    "items": [
+     "Descumprir medida",
+     "3 meses a 2 anos",
+     "Fiança: só juiz"
+    ]
+   },
+   {
+    "label": "Art. 26",
+    "items": [
+     "Não comunicar",
+     "6 meses a 3 anos",
+     "Parente: dobro"
+    ]
+   },
+   {
+    "label": "Outras leis",
+    "items": [
+     "Homicídio < 14",
+     "Hediondo",
+     "Sem Lei 9.099"
+    ]
+   },
+   {
+    "label": "Dever geral",
+    "items": [
+     "Qualquer pessoa",
+     "Disque 100",
+     "Proteção ao denunciante"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na falta de comarca e de delegado disponível, o policial pode afastar o agressor do lar.",
+    "comment": "**Certo.** Art. 14, III."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Recebido o pedido de medida protetiva, o juiz tem cinco dias para decidir.",
+    "comment": "**Errado.** 24 horas (art. 15)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "No descumprimento de medida protetiva da Lei Henry Borel, só o juiz pode conceder fiança.",
+    "comment": "**Certo.** Art. 25, parágrafo único."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A Lei 9.099/1995 aplica-se aos crimes de menor potencial ofensivo contra criança.",
+    "comment": "**Errado.** ECA, art. 226, § 1º."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A omissão de comunicação de violência contra criança tem a pena aplicada em dobro se praticada pela madrasta.",
+    "comment": "**Certo.** Art. 26, § 2º."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A Lei Henry Borel exige que agressor e vítima residam juntos.",
+    "comment": "**Errado.** Independe de coabitação."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O homicídio contra menor de catorze anos é qualificado e hediondo.",
+    "comment": "**Certo.** CP, art. 121, § 2º, IX; Lei 8.072/1990."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O delegado pode afastar o agressor do lar em qualquer município, ainda que sede de comarca.",
+    "comment": "**Errado.** Só quando não for sede de comarca (art. 14, II)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O Conselho Tutelar tem legitimidade para pedir medidas protetivas de urgência.",
+    "comment": "**Certo.** Art. 16."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O descumprimento de medida protetiva da Lei Henry Borel é punido com reclusão.",
+    "comment": "**Errado.** Detenção de 3 meses a 2 anos."
+   }
+  ]
+ },
+ "sources": [
+  "Lei 14.344/2022; ECA, art. 226.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

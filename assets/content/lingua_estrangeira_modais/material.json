@@ -1,0 +1,256 @@
+{
+ "id": "le-modais-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LE",
+ "topicIds": [
+  "LE-05"
+ ],
+ "kind": "resumo",
+ "title": "Verbos modais, voz passiva e question tags (inglês)",
+ "subtitle": "Língua Estrangeira · Inglês",
+ "minutes": 15,
+ "pdf": "lingua_estrangeira_modais.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Sentido do modal**, **mustn't x don't have to**, **passiva** e **tags**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Modais",
+       "Sem -s; sem *do*; + forma base"
+      ],
+      [
+       "can / could",
+       "Habilidade, permissão; pedido educado"
+      ],
+      [
+       "may / might",
+       "Permissão formal; possibilidade (menor em *might*)"
+      ],
+      [
+       "must",
+       "Obrigação ou **dedução**"
+      ],
+      [
+       "mustn't",
+       "**Proibição**"
+      ],
+      [
+       "don't have to",
+       "**Não precisa**"
+      ],
+      [
+       "should",
+       "Conselho"
+      ],
+      [
+       "must have done",
+       "Dedução sobre o passado"
+      ],
+      [
+       "should have done",
+       "Devia ter feito (e **não fez**)"
+      ],
+      [
+       "Passiva",
+       "*be* (tempo da ativa) + particípio; agente com *by*"
+      ],
+      [
+       "Causativo",
+       "*have something done*: mandar fazer"
+      ],
+      [
+       "Tags",
+       "Afirmativa → negativa; *I'm → aren't I*; *Let's → shall we*"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "*Must to*: **errado**.",
+      "*Mustn't* proíbe; *don't have to* dispensa.",
+      "*Might*: possibilidade **menor**.",
+      "*Has been stolen*: passiva no present perfect.",
+      "*Had my car repaired*: **outro** consertou.",
+      "*Never* pede tag **afirmativa**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "MODAIS E PASSIVA",
+  "rootSub": "Inglês",
+  "left": [
+   {
+    "label": "Regras",
+    "items": [
+     "Sem -s",
+     "Sem do",
+     "Forma base"
+    ]
+   },
+   {
+    "label": "Possibilidade",
+    "items": [
+     "can",
+     "may",
+     "might"
+    ]
+   },
+   {
+    "label": "Obrigação",
+    "items": [
+     "must",
+     "have to",
+     "mustn't: proíbe"
+    ]
+   },
+   {
+    "label": "Conselho",
+    "items": [
+     "should",
+     "ought to",
+     "had better"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Passado",
+    "items": [
+     "must have",
+     "should have",
+     "might have"
+    ]
+   },
+   {
+    "label": "Passiva",
+    "items": [
+     "be + particípio",
+     "by + agente",
+     "must be done"
+    ]
+   },
+   {
+    "label": "Causativo",
+    "items": [
+     "have it done",
+     "get it done",
+     "outro faz"
+    ]
+   },
+   {
+    "label": "Tags",
+    "items": [
+     "Polaridade inversa",
+     "aren't I?",
+     "shall we?"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Os modais não recebem -s na terceira pessoa do singular.",
+    "comment": "**Certo.** She can."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "“You don't have to smoke here” expressa proibição.",
+    "comment": "**Errado.** Expressa que não é necessário."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "“He must be at home” pode expressar uma dedução.",
+    "comment": "**Certo.** Conclusão."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "“Should have done” indica que a ação foi realizada.",
+    "comment": "**Errado.** Indica que não foi."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A passiva de “They will open an inquiry” é “An inquiry will be opened”.",
+    "comment": "**Certo.** Will be + particípio."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A passiva de “They arrest many people” é “Many people were arrested”.",
+    "comment": "**Errado.** Simple present: are arrested."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "“I had my hair cut” indica que outra pessoa cortou o cabelo.",
+    "comment": "**Certo.** Causativo."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A tag correta para “You are a police officer” é “are you?”.",
+    "comment": "**Errado.** aren't you?"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A tag correta para “Nobody called” é “did they?”.",
+    "comment": "**Certo.** Nobody = sentido negativo."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A tag correta para um imperativo, como “Close the door”, é “do you?”.",
+    "comment": "**Errado.** will you?"
+   }
+  ]
+ },
+ "sources": [
+  "Murphy, English Grammar in Use; Swan, Practical English Usage.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

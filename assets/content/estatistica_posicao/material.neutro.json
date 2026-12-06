@@ -1,0 +1,257 @@
+{
+ "id": "est-posicao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-03"
+ ],
+ "kind": "resumo",
+ "title": "Medidas de posição",
+ "subtitle": "Estatística · Estatística descritiva",
+ "minutes": 16,
+ "pdf": "estatistica_posicao.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Cálculos rápidos** e **propriedades** da média."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Média simples",
+       "Σxi / n"
+      ],
+      [
+       "Média ponderada",
+       "Σ(xi · pi) / Σpi"
+      ],
+      [
+       "Mediana",
+       "Termo central dos dados **ordenados**; n par: média dos dois centrais"
+      ],
+      [
+       "Moda",
+       "Mais frequente; pode haver nenhuma ou várias"
+      ],
+      [
+       "+ k em todos",
+       "Média, mediana e moda **+ k**"
+      ],
+      [
+       "× k em todos",
+       "Média, mediana e moda **× k**"
+      ],
+      [
+       "Σ(xi − x̄)",
+       "Sempre **zero**"
+      ],
+      [
+       "Robustez",
+       "Mediana e moda **resistem** a extremos; a média não"
+      ],
+      [
+       "Outras médias",
+       "MA ≥ MG ≥ MH"
+      ],
+      [
+       "Quartis",
+       "Q1 = P25; **Q2 = Md = P50**; Q3 = P75"
+      ],
+      [
+       "Agrupados",
+       "Média pelos pontos médios; Md e Mo por interpolação"
+      ],
+      [
+       "Assimetria à direita",
+       "Moda < mediana < **média**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Mediana: **ordene** primeiro.",
+      "Desvios em torno da média somam **zero**.",
+      "Extremos puxam a **média**.",
+      "Q2 = mediana = P50.",
+      "Cauda à direita: média **maior**.",
+      "Moda vale para **qualitativas**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "POSIÇÃO",
+  "rootSub": "Medidas de tendência central",
+  "left": [
+   {
+    "label": "Média",
+    "items": [
+     "Soma / n",
+     "Ponderada",
+     "Sensível a extremos"
+    ]
+   },
+   {
+    "label": "Propriedades",
+    "items": [
+     "Soma k: soma k",
+     "Vezes k: vezes k",
+     "Desvios somam 0"
+    ]
+   },
+   {
+    "label": "Mediana",
+    "items": [
+     "Dados ordenados",
+     "Termo central",
+     "Robusta"
+    ]
+   },
+   {
+    "label": "Moda",
+    "items": [
+     "Mais frequente",
+     "Bimodal",
+     "Qualitativas"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Outras médias",
+    "items": [
+     "Geométrica",
+     "Harmônica",
+     "MA, MG, MH"
+    ]
+   },
+   {
+    "label": "Separatrizes",
+    "items": [
+     "Quartis",
+     "Decis",
+     "Percentis"
+    ]
+   },
+   {
+    "label": "Agrupados",
+    "items": [
+     "Ponto médio",
+     "Classe mediana",
+     "Classe modal"
+    ]
+   },
+   {
+    "label": "Assimetria",
+    "items": [
+     "Simétrica: iguais",
+     "Direita: média maior",
+     "Esquerda: moda maior"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A mediana do conjunto 4, 9, 1, 7, 3 é igual a 4.",
+    "comment": "**Certo.** Ordenado: 1, 3, 4, 7, 9."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A média do conjunto 4, 9, 1, 7, 3 é igual a 5,5.",
+    "comment": "**Errado.** 24/5 = 4,8."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Somando-se 5 a cada valor de um conjunto, a mediana também aumenta 5.",
+    "comment": "**Certo.** Propriedade."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Dividindo-se todos os valores por 2, a média não se altera.",
+    "comment": "**Errado.** Fica dividida por 2."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A soma dos desvios em relação à média é nula.",
+    "comment": "**Certo.** Σ(xi − x̄) = 0."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A média é a medida de posição mais resistente a valores atípicos.",
+    "comment": "**Errado.** A mediana é mais resistente."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O percentil 50 coincide com a mediana.",
+    "comment": "**Certo.** P50 = Q2."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Em uma distribuição assimétrica à direita, a moda é maior que a média.",
+    "comment": "**Errado.** Moda < mediana < média."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A média geométrica de 4 e 9 é igual a 6.",
+    "comment": "**Certo.** √36."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O conjunto 2, 2, 5, 5, 8 tem moda única igual a 5.",
+    "comment": "**Errado.** É bimodal: 2 e 5."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "BUSSAB e MORETTIN, Estatística Básica; TRIOLA, Introdução à Estatística.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

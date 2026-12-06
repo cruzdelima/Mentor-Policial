@@ -1,0 +1,314 @@
+{
+ "id": "lpe-marco-legal-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "PMPE26_TEN:marco-legal-do-combate-ao-crime-organizado-lei-1"
+ ],
+ "kind": "resumo",
+ "title": "Marco Legal do Combate ao Crime Organizado (Lei 15.358/2026)",
+ "subtitle": "Legislação Penal Especial · Crime organizado",
+ "minutes": 15,
+ "pdf": "legislacao_penal_marco_legal.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Os **números** da lei nova."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Na legislação especial, o AOCP cobra a **letra da lei**: **penas**, **verbos** dos tipos, **vedações** (fiança, graça, anistia, indulto) e as **causas de aumento**. Várias leis mudaram em 2024, 2025 e 2026: confira sempre a redação atual."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Facção",
+       "**3 ou mais**; violência para **controle territorial ou social**"
+      ],
+      [
+       "Domínio social estruturado",
+       "**20 a 40 anos**, sem prejuízo dos outros crimes"
+      ],
+      [
+       "Aumentos",
+       "**2/3 até o dobro** (liderança, financiamento, menor, funcionário, drone...)"
+      ],
+      [
+       "Preparatórios",
+       "Punidos: **redução de 1/3 a 1/2**"
+      ],
+      [
+       "Vedações",
+       "Anistia, graça, indulto, **fiança**, **livramento**; sem auxílio-reclusão"
+      ],
+      [
+       "Favorecimento",
+       "**12 a 20 anos** e multa"
+      ],
+      [
+       "Hediondos",
+       "**Sim** (domínio e favorecimento)"
+      ],
+      [
+       "Inquérito",
+       "**90** (preso) / **270** (solto), prorrogáveis"
+      ],
+      [
+       "Prazos",
+       "Juiz **15 dias**; MP **5**; sem soltura automática"
+      ],
+      [
+       "Homicídio (CP, § 2º-D)",
+       "**20 a 40**"
+      ],
+      [
+       "Drogas / armas",
+       "Drogas **em dobro**; armas **+2/3**"
+      ],
+      [
+       "Progressão",
+       "**70 / 75 / 80 / 85%**; não retroage"
+      ],
+      [
+       "Patrimônio",
+       "Bloqueio sem oitiva; **10 dias** para provar origem; perdimento **imprescritível**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Facção: **3** pessoas.",
+      "Domínio: **20 a 40**.",
+      "Favorecimento: **12 a 20**.",
+      "**Hediondos** os dois.",
+      "Preparação: **punida**.",
+      "Inquérito: **90 / 270**.",
+      "Líder: **presídio federal**.",
+      "Progressão: **70 a 85%**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI 15.358/2026",
+  "rootSub": "Lei Raul Jungmann",
+  "left": [
+   {
+    "label": "Facção",
+    "items": [
+     "3 ou mais pessoas",
+     "Controle territorial",
+     "Milícia e paramilitar"
+    ]
+   },
+   {
+    "label": "Domínio social",
+    "items": [
+     "20 a 40 anos",
+     "Dez condutas",
+     "2/3 ao dobro"
+    ]
+   },
+   {
+    "label": "Favorecimento",
+    "items": [
+     "12 a 20 anos",
+     "Armas, local, apoio",
+     "Hediondo"
+    ]
+   },
+   {
+    "label": "Vedações",
+    "items": [
+     "Anistia, indulto",
+     "Fiança",
+     "Livramento"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Inquérito",
+    "items": [
+     "Preso: 90 dias",
+     "Solto: 270 dias",
+     "Sem soltura automática"
+    ]
+   },
+   {
+    "label": "Outras leis",
+    "items": [
+     "Homicídio: 20 a 40",
+     "Drogas: dobro",
+     "Armas: + 2/3"
+    ]
+   },
+   {
+    "label": "Execução",
+    "items": [
+     "70, 75, 80, 85%",
+     "Presídio federal",
+     "Visita gravada"
+    ]
+   },
+   {
+    "label": "Patrimônio",
+    "items": [
+     "Bloqueio de Pix",
+     "Intervenção: 6 meses",
+     "Perdimento civil"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A organização criminosa ultraviolenta exige três ou mais pessoas.",
+    "comment": "**Certo.** Lei 15.358/2026.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O domínio social estruturado é punido com reclusão de doze a vinte anos.",
+    "comment": "**Errado.** 20 a 40 anos; 12 a 20 é o favorecimento.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Os atos preparatórios do domínio social estruturado são puníveis com redução de pena.",
+    "comment": "**Certo.** Art. 2º, § 5º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O condenado por domínio social estruturado pode obter livramento condicional.",
+    "comment": "**Errado.** É vedado.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O inquérito com investigado solto deve terminar em duzentos e setenta dias, prorrogáveis.",
+    "comment": "**Certo.** Art. 5º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "Os líderes de organizações criminosas ultraviolentas cumprem pena",
+    "options": [
+     "em estabelecimento penal federal de segurança máxima.",
+     "em regime aberto.",
+     "em prisão domiciliar.",
+     "em quartel.",
+     "em colônia agrícola."
+    ],
+    "comment": "**Gabarito: A.** Art. 2º, § 7º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "C",
+    "text": "O homicídio praticado por integrante de organização criminosa ultraviolenta, no contexto da Lei 15.358/2026, tem pena de",
+    "options": [
+     "6 a 20 anos.",
+     "12 a 30 anos.",
+     "20 a 40 anos.",
+     "24 a 30 anos.",
+     "8 a 15 anos."
+    ],
+    "comment": "**Gabarito: C.** CP, art. 121, § 2º-D.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "O descumprimento dos prazos processuais previstos na Lei 15.358/2026",
+    "options": [
+     "gera soltura automática.",
+     "anula o processo.",
+     "extingue a punibilidade.",
+     "converte a prisão em domiciliar.",
+     "não gera soltura automática."
+    ],
+    "comment": "**Gabarito: E.** Lei 15.358/2026.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "As penas do domínio social estruturado aumentam de 2/3 até o dobro quando, entre outras hipóteses,",
+    "options": [
+     "o agente é primário.",
+     "o agente exerce liderança ou financia a organização.",
+     "o crime ocorre de dia.",
+     "não há vítimas.",
+     "o agente confessa."
+    ],
+    "comment": "**Gabarito: B.** Art. 2º, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A ação civil de perdimento de bens prevista na Lei 15.358/2026 é",
+    "options": [
+     "prescritível em 5 anos.",
+     "dependente da condenação penal.",
+     "privativa da vítima.",
+     "autônoma e imprescritível.",
+     "vedada contra pessoas jurídicas."
+    ],
+    "comment": "**Gabarito: D.** Art. 12.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 15.358/2026.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

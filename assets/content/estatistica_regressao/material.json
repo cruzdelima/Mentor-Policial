@@ -1,0 +1,257 @@
+{
+ "id": "est-regressao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-07"
+ ],
+ "kind": "resumo",
+ "title": "Correlação e regressão linear",
+ "subtitle": "Estatística · Relação entre variáveis",
+ "minutes": 16,
+ "pdf": "estatistica_regressao.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Interpretar **r**, montar a **reta** e ler o **R²**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Dispersão",
+       "Pares (x, y) de duas quantitativas"
+      ],
+      [
+       "Covariância",
+       "Sinal da relação; depende das unidades"
+      ],
+      [
+       "Pearson (r)",
+       "Sxy/√(Sxx·Syy); entre −1 e 1; adimensional"
+      ],
+      [
+       "r = 0",
+       "Sem relação **linear** (pode haver não linear)"
+      ],
+      [
+       "Mudança de escala",
+       "r **não muda** (constante positiva)"
+      ],
+      [
+       "Inclinação",
+       "b = Sxy/Sxx; **mesmo sinal** de r"
+      ],
+      [
+       "Intercepto",
+       "a = ȳ − b·x̄; reta passa por **(x̄, ȳ)**"
+      ],
+      [
+       "MQO",
+       "Minimiza a **soma dos quadrados dos resíduos**"
+      ],
+      [
+       "Resíduo",
+       "y − ŷ; soma = **0**"
+      ],
+      [
+       "R²",
+       "Proporção explicada; simples: **R² = r²**"
+      ],
+      [
+       "ANOVA",
+       "F com 1 e **n − 2** gl"
+      ],
+      [
+       "Cuidado",
+       "Correlação **não** é causalidade; evite extrapolar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "|r| perto de 1: relação **forte**.",
+      "r = 0: sem relação **linear**.",
+      "Reta passa por **(x̄, ȳ)**.",
+      "b e r: **mesmo sinal**.",
+      "R² = r² (simples).",
+      "Resíduos somam **zero**.",
+      "Correlação ≠ **causa**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "REGRESSÃO",
+  "rootSub": "Relação entre variáveis",
+  "left": [
+   {
+    "label": "Dispersão",
+    "items": [
+     "Pares x e y",
+     "Nuvem de pontos",
+     "Sobe ou desce"
+    ]
+   },
+   {
+    "label": "Covariância",
+    "items": [
+     "Dá o sinal",
+     "Tem unidade",
+     "Não mede força"
+    ]
+   },
+   {
+    "label": "Pearson",
+    "items": [
+     "De -1 a 1",
+     "Adimensional",
+     "Só relação linear"
+    ]
+   },
+   {
+    "label": "Cuidados",
+    "items": [
+     "Não é causa",
+     "Outliers",
+     "Extrapolação"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Reta",
+    "items": [
+     "b = Sxy/Sxx",
+     "a = média y - b·x",
+     "Passa pela média"
+    ]
+   },
+   {
+    "label": "MQO",
+    "items": [
+     "Menor soma",
+     "dos quadrados",
+     "dos resíduos"
+    ]
+   },
+   {
+    "label": "Ajuste",
+    "items": [
+     "R² de 0 a 1",
+     "R² = r²",
+     "Explicada/total"
+    ]
+   },
+   {
+    "label": "Pressupostos",
+    "items": [
+     "Linearidade",
+     "Homocedasticidade",
+     "Normalidade"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Um coeficiente de correlação de 0,95 indica forte relação linear positiva.",
+    "comment": "**Certo.** Próximo de 1."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O coeficiente de correlação pode ser igual a 1,5 quando a relação é muito forte.",
+    "comment": "**Errado.** Máximo 1."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A reta de mínimos quadrados passa pelo ponto formado pelas médias de x e de y.",
+    "comment": "**Certo.** (x̄, ȳ)."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Se r = −0,7, a inclinação da reta de regressão é positiva.",
+    "comment": "**Errado.** Mesmo sinal: negativa."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Se r = 0,8 em uma regressão linear simples, então R² = 0,64.",
+    "comment": "**Certo.** r²."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O R² igual a 0,64 indica que 64% dos pontos estão sobre a reta.",
+    "comment": "**Errado.** Indica que 64% da variação de y é explicada."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na regressão por mínimos quadrados com intercepto, a soma dos resíduos é zero.",
+    "comment": "**Certo.** Propriedade."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A covariância não depende das unidades de medida das variáveis.",
+    "comment": "**Errado.** Depende; r é que não depende."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Correlação alta entre duas variáveis não comprova relação de causa e efeito.",
+    "comment": "**Certo.** Pode haver variável de confusão."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Se Sxy = 12 e Sxx = 4, a inclinação da reta de regressão é 1/3.",
+    "comment": "**Errado.** b = 12/4 = 3."
+   }
+  ]
+ },
+ "sources": [
+  "BUSSAB e MORETTIN; TRIOLA; MONTGOMERY e RUNGER.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

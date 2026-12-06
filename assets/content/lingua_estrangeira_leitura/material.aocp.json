@@ -1,0 +1,308 @@
+{
+ "id": "le-leitura-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LE",
+ "topicIds": [
+  "LE-01"
+ ],
+ "kind": "resumo",
+ "title": "Leitura e compreensão de textos",
+ "subtitle": "Língua Estrangeira · Inglês e espanhol",
+ "minutes": 16,
+ "pdf": "lingua_estrangeira_leitura.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Ideia principal**, **informação específica**, **referente** e **conectivos**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Língua Estrangeira, o AOCP parte de um **texto** em inglês ou espanhol e pergunta a **ideia principal**, o **sentido de uma palavra no contexto**, a que termo um **pronome** se refere e a **função gramatical** de expressões do texto (tempos verbais, modais, conectivos). Os enunciados vêm em português."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Skimming",
+       "Leitura rápida: **ideia geral**"
+      ],
+      [
+       "Scanning",
+       "Busca de **dado específico**"
+      ],
+      [
+       "Cognatos",
+       "Ajudam, mas cuidado com os **falsos**"
+      ],
+      [
+       "Referente",
+       "Substitua o pronome pelo termo e teste"
+      ],
+      [
+       "Contraste",
+       "*however, but, although* / *sin embargo, pero, aunque*"
+      ],
+      [
+       "Causa",
+       "*because, since, due to* / *porque, ya que*"
+      ],
+      [
+       "Conclusão",
+       "*therefore, thus, so* / *por lo tanto, por eso*"
+      ],
+      [
+       "Sino",
+       "Corrige uma negação: “não X, **mas sim** Y”"
+      ],
+      [
+       "Despite",
+       "Seguido de **substantivo** ou **-ing**"
+      ],
+      [
+       "Extrapolação",
+       "Não vá **além** do texto"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "**Drones on patrol**\nSeveral police forces now use drones to search for missing people in forests and rivers. The devices can cover large areas in minutes, and their thermal cameras detect body heat even at night. Nevertheless, privacy groups warn that the same technology could be used to monitor citizens without a warrant. (Texto inédito.)"
+    },
+    {
+     "t": "p",
+     "text": "**Llamadas falsas**\nLas llamadas falsas a los servicios de emergencia siguen siendo un problema. Cada aviso falso obliga a desplazar patrullas que podrían atender casos reales. Por eso, algunas provincias ya aplican multas a quienes las realizan. (Texto inédito.)"
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Leia as **perguntas** primeiro.",
+      "Releia a **frase inteira** do trecho.",
+      "Generalizações: **desconfie**.",
+      "*Nevertheless* = **contudo**.",
+      "*Por eso* = **por isso**.",
+      "Responda só **pelo texto**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEITURA",
+  "rootSub": "Inglês ou espanhol",
+  "left": [
+   {
+    "label": "Estratégias",
+    "items": [
+     "Skimming",
+     "Scanning",
+     "Inferência"
+    ]
+   },
+   {
+    "label": "Vocabulário",
+    "items": [
+     "Cognatos",
+     "Falsos cognatos",
+     "Palavras-chave"
+    ]
+   },
+   {
+    "label": "Referência",
+    "items": [
+     "it, they, which",
+     "lo, la, les",
+     "Substitua e teste"
+    ]
+   },
+   {
+    "label": "Cuidados",
+    "items": [
+     "Sem extrapolar",
+     "Sem generalizar",
+     "Só o texto"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Contraste",
+    "items": [
+     "however, but",
+     "although, despite",
+     "sin embargo"
+    ]
+   },
+   {
+    "label": "Causa",
+    "items": [
+     "because, since",
+     "due to",
+     "porque, ya que"
+    ]
+   },
+   {
+    "label": "Conclusão",
+    "items": [
+     "therefore, thus",
+     "so",
+     "por lo tanto"
+    ]
+   },
+   {
+    "label": "Espanhol",
+    "items": [
+     "sino: mas sim",
+     "aunque: embora",
+     "todavía: ainda"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Segundo o texto “Drones on patrol”, as câmeras térmicas permitem detectar o calor do corpo mesmo à noite.",
+    "comment": "**Certo.** “detect body heat even at night”.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No texto “Drones on patrol”, “Nevertheless” introduz uma ideia de adição.",
+    "comment": "**Errado.** Introduz contraste (contudo).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O texto “Drones on patrol” menciona preocupação com a privacidade dos cidadãos.",
+    "comment": "**Certo.** Privacy groups warn.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "No texto “Llamadas falsas”, “Por eso” introduz uma consequência.",
+    "comment": "**Certo.** Por isso.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "No texto “Llamadas falsas”, “siguen siendo” indica que o problema deixou de existir.",
+    "comment": "**Errado.** Indica que continua sendo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "No texto “Drones on patrol”, o conectivo “Nevertheless” expressa",
+    "options": [
+     "causa.",
+     "adição.",
+     "contraste.",
+     "tempo.",
+     "exemplo."
+    ],
+    "comment": "**Gabarito: C.** Contudo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Segundo o texto “Drones on patrol”, as câmeras térmicas",
+    "options": [
+     "detectam o calor do corpo mesmo à noite.",
+     "só funcionam de dia.",
+     "são proibidas.",
+     "substituem os policiais.",
+     "monitoram apenas rios."
+    ],
+    "comment": "**Gabarito: A.** “even at night”.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "No texto “Llamadas falsas”, a expressão “Por eso” introduz",
+    "options": [
+     "uma causa.",
+     "uma oposição.",
+     "uma comparação.",
+     "uma condição.",
+     "uma consequência."
+    ],
+    "comment": "**Gabarito: E.** Por isso.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "No texto “Llamadas falsas”, “siguen siendo” indica que o problema",
+    "options": [
+     "acabou.",
+     "continua existindo.",
+     "diminuiu muito.",
+     "começou agora.",
+     "é raro."
+    ],
+    "comment": "**Gabarito: B.** Seguir + gerúndio = continuar.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A estratégia de procurar uma informação específica (um número, uma data) no texto denomina-se",
+    "options": [
+     "skimming.",
+     "prediction.",
+     "inferência.",
+     "scanning.",
+     "tradução."
+    ],
+    "comment": "**Gabarito: D.** Scanning.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Textos inéditos escritos para o Taticum.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

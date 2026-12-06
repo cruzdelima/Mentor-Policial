@@ -1,0 +1,257 @@
+{
+ "id": "est-hipoteses-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "PMPE26_TEN:testes-de-hipoteses-teste-t-teste-f-e-analise-da"
+ ],
+ "kind": "resumo",
+ "title": "Testes de hipóteses: teste t, teste F e análise de variância",
+ "subtitle": "Estatística · Inferência",
+ "minutes": 18,
+ "pdf": "estatistica_hipoteses.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Erros I e II**, **p-valor**, **graus de liberdade** e a tabela da **ANOVA**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "H0",
+       "Igualdade; ausência de efeito"
+      ],
+      [
+       "H1",
+       "Bilateral (≠) ou unilateral (> ou <)"
+      ],
+      [
+       "Erro tipo I",
+       "Rejeitar H0 **verdadeira**; probabilidade **α**"
+      ],
+      [
+       "Erro tipo II",
+       "Não rejeitar H0 **falsa**; probabilidade **β**"
+      ],
+      [
+       "Poder",
+       "**1 − β**"
+      ],
+      [
+       "p-valor",
+       "p ≤ α → **rejeita** H0"
+      ],
+      [
+       "IC 95%",
+       "x̄ ± 1,96 · σ/√n"
+      ],
+      [
+       "Teste t",
+       "σ desconhecido; t = (x̄ − μ0)/(s/√n); gl = **n − 1**"
+      ],
+      [
+       "t x normal",
+       "Caudas mais pesadas; converge para a normal"
+      ],
+      [
+       "Teste F",
+       "s1²/s2²; positivo, assimétrico à direita"
+      ],
+      [
+       "ANOVA",
+       "3+ médias; F = QM entre / QM dentro"
+      ],
+      [
+       "gl da ANOVA",
+       "Entre **k − 1**; dentro **n − k**; total n − 1"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Tipo I: condenar **inocente**.",
+      "Tipo II: absolver **culpado**.",
+      "Menos α, mais β (n fixo).",
+      "p pequeno: **rejeita** H0.",
+      "σ desconhecido: **t**.",
+      "ANOVA compara **médias**.",
+      "ANOVA rejeitou? **Alguma** média difere."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "TESTES",
+  "rootSub": "Inferência estatística",
+  "left": [
+   {
+    "label": "Hipóteses",
+    "items": [
+     "H0: igualdade",
+     "H1: diferença",
+     "Uni ou bilateral"
+    ]
+   },
+   {
+    "label": "Erros",
+    "items": [
+     "Tipo I: alfa",
+     "Tipo II: beta",
+     "Poder: 1 - beta"
+    ]
+   },
+   {
+    "label": "p-valor",
+    "items": [
+     "p menor que alfa",
+     "Rejeita H0",
+     "Não é P(H0)"
+    ]
+   },
+   {
+    "label": "Intervalo",
+    "items": [
+     "Média ± erro",
+     "95%: z = 1,96",
+     "n maior: estreito"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Teste t",
+    "items": [
+     "Sigma desconhecido",
+     "gl = n - 1",
+     "Tende à normal"
+    ]
+   },
+   {
+    "label": "Duas médias",
+    "items": [
+     "Independentes",
+     "Pareadas",
+     "gl = n1 + n2 - 2"
+    ]
+   },
+   {
+    "label": "Teste F",
+    "items": [
+     "Duas variâncias",
+     "Só positivo",
+     "Assimétrico"
+    ]
+   },
+   {
+    "label": "ANOVA",
+    "items": [
+     "3 ou mais médias",
+     "QM entre/dentro",
+     "gl k - 1 e n - k"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O erro do tipo I ocorre quando se rejeita a hipótese nula verdadeira.",
+    "comment": "**Certo.** Probabilidade α."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O poder do teste é a probabilidade de cometer o erro do tipo II.",
+    "comment": "**Errado.** Poder = 1 − β."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Com p-valor igual a 0,01 e α = 5%, rejeita-se a hipótese nula.",
+    "comment": "**Certo.** 0,01 ≤ 0,05."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Com p-valor igual a 0,08 e α = 5%, rejeita-se a hipótese nula.",
+    "comment": "**Errado.** 0,08 > 0,05."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O teste t para uma média com amostra de 10 elementos tem 9 graus de liberdade.",
+    "comment": "**Certo.** n − 1."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O teste z é indicado quando o desvio padrão populacional é desconhecido e a amostra é pequena.",
+    "comment": "**Errado.** Nesse caso, usa-se o t."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A estatística F da ANOVA é a razão entre o quadrado médio entre grupos e o quadrado médio dentro dos grupos.",
+    "comment": "**Certo.** QM entre / QM dentro."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A ANOVA é utilizada para comparar as variâncias de três ou mais populações.",
+    "comment": "**Errado.** Compara médias."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Na ANOVA com 4 grupos e 20 observações, os graus de liberdade dentro dos grupos são 16.",
+    "comment": "**Certo.** n − k."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Mantido n, diminuir o nível de significância reduz a probabilidade do erro do tipo II.",
+    "comment": "**Errado.** Aumenta β."
+   }
+  ]
+ },
+ "sources": [
+  "BUSSAB e MORETTIN; TRIOLA; MONTGOMERY e RUNGER.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

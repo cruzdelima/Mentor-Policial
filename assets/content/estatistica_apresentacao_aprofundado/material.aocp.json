@@ -1,0 +1,447 @@
+{
+ "id": "est-apresentacao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-02"
+ ],
+ "kind": "aprofundado",
+ "title": "Apresentação de dados: tabelas e gráficos",
+ "subtitle": "Estatística · Estatística descritiva",
+ "minutes": 70,
+ "pdf": "estatistica_apresentacao_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "As questões trazem uma **tabela de frequências** e pedem a frequência **relativa** ou **acumulada**, o **ponto médio** de uma classe ou a leitura de um **histograma**. Saiba também qual gráfico combina com cada tipo de variável: **setores e barras** para qualitativas; **histograma** para quantitativa contínua agrupada em classes."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Estatística, o AOCP mistura **conceitos** (classificar variáveis, reconhecer a técnica de amostragem, interpretar erros tipo I e II) com **contas curtas**: média, mediana, variância, probabilidade de eventos e a reta de regressão. As alternativas erradas trazem o resultado de **erros comuns**: dividir por n em vez de n − 1, esquecer de subtrair a interseção, não ordenar os dados antes da mediana."
+    },
+    {
+     "t": "h2",
+     "text": "1. Séries e tabelas estatísticas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Uma tabela tem **título** (o quê, onde, quando), **cabeçalho**, **coluna indicadora**, **corpo** e **fonte** (no rodapé).",
+      "**Séries estatísticas**: **temporal** ou histórica (varia o **tempo**), **geográfica** (varia o **local**), **específica** ou categórica (varia o **fato**) e **mista** (combina duas ou mais, como a tabela de dupla entrada)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Distribuição de frequências"
+    },
+    {
+     "t": "p",
+     "text": "Exemplo: idades de **40 candidatos** de um curso preparatório, agrupadas em classes (o símbolo **|–** indica que o limite inferior **entra** e o superior **não entra**)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Classe (anos)",
+      "Ponto médio",
+      "fi",
+      "fr",
+      "Fi (acumulada)",
+      "Fr (acumulada)"
+     ],
+     "widths": [
+      0.2,
+      0.15,
+      0.1,
+      0.15,
+      0.2,
+      0.2
+     ],
+     "rows": [
+      [
+       "18 |– 22",
+       "20",
+       "6",
+       "15%",
+       "6",
+       "15%"
+      ],
+      [
+       "22 |– 26",
+       "24",
+       "14",
+       "35%",
+       "20",
+       "50%"
+      ],
+      [
+       "26 |– 30",
+       "28",
+       "12",
+       "30%",
+       "32",
+       "80%"
+      ],
+      [
+       "30 |– 34",
+       "32",
+       "8",
+       "20%",
+       "40",
+       "100%"
+      ],
+      [
+       "**Total**",
+       "",
+       "**40**",
+       "**100%**",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Frequência absoluta (fi)**: quantas vezes o valor ou a classe aparece. A soma é **n**.",
+      "**Frequência relativa (fr = fi/n)**: proporção ou percentual. A soma é **1 (100%)**. Ex.: 14/40 = 0,35.",
+      "**Frequência acumulada (Fi)**: soma das frequências **até aquela classe**. A última é **n**. Ex.: 50% dos candidatos têm **menos de 26 anos**.",
+      "**Amplitude da classe (h)**: diferença entre os limites (22 − 18 = **4**). **Ponto médio**: média dos limites ((18 + 22)/2 = **20**). **Amplitude total**: maior limite menos o menor (34 − 18 = **16**).",
+      "**Número de classes**: a **regra de Sturges** sugere k ≈ 1 + 3,3 · log n (para n = 40, k ≈ 6); outra regra prática é k ≈ √n."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Gráficos: qual usar"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Gráfico",
+      "Uso típico"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Setores** (pizza)",
+       "Partes de um **todo** em variável **qualitativa**; poucas categorias"
+      ],
+      [
+       "**Barras ou colunas**",
+       "Comparar categorias (qualitativas) ou valores de variável **discreta**"
+      ],
+      [
+       "**Linhas**",
+       "Evolução ao longo do **tempo** (série temporal)"
+      ],
+      [
+       "**Histograma**",
+       "Variável **contínua** agrupada em classes: retângulos **justapostos** (sem espaço), com **área proporcional à frequência**"
+      ],
+      [
+       "**Polígono de frequências**",
+       "Une os **pontos médios** do topo dos retângulos do histograma"
+      ],
+      [
+       "**Ogiva** (polígono de frequências **acumuladas**)",
+       "Mostra quantos valores estão **abaixo** de cada limite; útil para achar mediana e quartis"
+      ],
+      [
+       "**Diagrama de dispersão**",
+       "Relação entre **duas variáveis quantitativas** (base da correlação)"
+      ],
+      [
+       "**Boxplot**",
+       "Resumo em **cinco números** e identificação de **valores atípicos**"
+      ],
+      [
+       "**Ramo-e-folhas**",
+       "Mostra a forma da distribuição **preservando os dados originais**"
+      ],
+      [
+       "**Pictograma** e **cartograma**",
+       "Figuras ilustrativas; dados sobre **mapas**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: histograma x gráfico de barras",
+     "text": "No **histograma**, as colunas ficam **encostadas** porque a variável é **contínua**; no gráfico de barras, há **espaço** entre as barras. Se as classes tiverem **amplitudes diferentes**, a **altura** deve ser a **densidade** (frequência ÷ amplitude), para que a área continue proporcional à frequência."
+    },
+    {
+     "t": "h2",
+     "text": "4. Boxplot e ramo-e-folhas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O **boxplot** (diagrama de caixa) usa **mínimo, Q1, mediana, Q3 e máximo**. A caixa vai de **Q1 a Q3** e contém os **50% centrais** dos dados; a linha interna é a **mediana**.",
+      "A **amplitude interquartil** é **AIQ = Q3 − Q1**. Valores abaixo de **Q1 − 1,5·AIQ** ou acima de **Q3 + 1,5·AIQ** são considerados **atípicos** (*outliers*) e aparecem como pontos isolados.",
+      "Mediana mais perto de **Q1** e “bigode” superior mais longo indicam **assimetria à direita** (positiva).",
+      "No **ramo-e-folhas**, o ramo é o dígito principal e as folhas são os últimos dígitos: 3 | 2 5 7 representa **32, 35 e 37**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Antes de calcular, **identifique o que se pede**: população ou amostra (N ou n − 1)? Eventos exclusivos ou não (subtrair a interseção)?",
+      "Decore as **propriedades**: somar constante não muda a variância; multiplicar por k multiplica a variância por k²; a reta de regressão passa por (x̄, ȳ); na regressão simples, R² = r².",
+      "Use as alternativas a seu favor: estime a ordem de grandeza e elimine as **impossíveis** (probabilidade maior que 1, variância negativa, correlação fora de −1 a 1).",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Soma das fr = **100%**; última Fi = **n**.",
+      "Ponto médio = média dos limites da classe.",
+      "Histograma: barras **juntas**, área ∝ frequência.",
+      "Ogiva: frequências **acumuladas**.",
+      "Boxplot: caixa = **Q1 a Q3**; linha = **mediana**.",
+      "Setores: partes de um **todo**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na tabela do exemplo, a frequência relativa da classe 22 |– 26 é de 35%.",
+    "comment": "**Certo.** 14/40 = 0,35.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na tabela do exemplo, 80% dos candidatos têm 30 anos ou mais.",
+    "comment": "**Errado.** 80% têm menos de 30 anos (frequência acumulada).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na tabela do exemplo, o ponto médio da classe 26 |– 30 é 28 anos.",
+    "comment": "**Certo.** (26 + 30)/2.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Na tabela do exemplo, metade dos candidatos tem menos de 26 anos.",
+    "comment": "**Certo.** Fr acumulada até a 2ª classe = 50%.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "Na tabela do exemplo, a amplitude de cada classe é de 2 anos.",
+    "comment": "**Errado.** É de 4 anos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "A soma das frequências relativas de uma distribuição é igual a 1.",
+    "comment": "**Certo.** Ou 100%.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "A frequência acumulada da última classe é igual ao número de classes.",
+    "comment": "**Errado.** É igual a n.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "Série temporal é aquela em que varia o tempo, mantendo-se fixos o local e o fato.",
+    "comment": "**Certo.** Ex.: ocorrências por ano.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "E",
+    "text": "Série geográfica é aquela em que o elemento variável é o tempo.",
+    "comment": "**Errado.** Varia o local.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "No histograma, os retângulos são justapostos, e suas áreas são proporcionais às frequências das classes.",
+    "comment": "**Certo.** Variável contínua.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "Em uma distribuição com 50 observações, uma classe tem frequência absoluta 15. Sua frequência relativa é",
+    "options": [
+     "15%.",
+     "20%.",
+     "30%.",
+     "35%.",
+     "50%."
+    ],
+    "comment": "**Gabarito: C.** 15/50 = 0,30.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "O ponto médio da classe 40 |– 50 é",
+    "options": [
+     "45.",
+     "40.",
+     "50.",
+     "10.",
+     "90."
+    ],
+    "comment": "**Gabarito: A.** (40 + 50)/2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "Em uma tabela de frequências, a frequência acumulada da última classe é igual",
+    "options": [
+     "a zero.",
+     "ao número de classes.",
+     "à amplitude total.",
+     "à maior frequência simples.",
+     "ao total de observações."
+    ],
+    "comment": "**Gabarito: E.** Fi final = n.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "O gráfico mais adequado para representar uma variável quantitativa contínua agrupada em classes é o",
+    "options": [
+     "gráfico de setores.",
+     "histograma.",
+     "pictograma.",
+     "cartograma.",
+     "gráfico de barras separadas."
+    ],
+    "comment": "**Gabarito: B.** Retângulos justapostos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "O gráfico que representa as frequências acumuladas de uma distribuição é a",
+    "options": [
+     "pizza.",
+     "barra.",
+     "linha do tempo.",
+     "ogiva.",
+     "caixa."
+    ],
+    "comment": "**Gabarito: D.** Polígono de frequências acumuladas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "A série estatística em que o elemento que varia é o tempo, permanecendo fixos o local e o fato, é a série",
+    "options": [
+     "temporal.",
+     "geográfica.",
+     "específica.",
+     "conjugada.",
+     "categórica."
+    ],
+    "comment": "**Gabarito: A.** Histórica.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "No boxplot, a linha que divide a caixa representa a",
+    "options": [
+     "média.",
+     "moda.",
+     "mediana.",
+     "amplitude.",
+     "variância."
+    ],
+    "comment": "**Gabarito: C.** Q2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "No boxplot, considerando Q1 = 10 e Q3 = 20, são considerados atípicos, pelo critério usual, valores acima de",
+    "options": [
+     "20.",
+     "25.",
+     "30.",
+     "32.",
+     "35."
+    ],
+    "comment": "**Gabarito: E.** AIQ = 10; 20 + 1,5 · 10 = 35.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "Uma distribuição tem classes 0 |– 10 (fi = 4), 10 |– 20 (fi = 10) e 20 |– 30 (fi = 6). A porcentagem de observações menores que 20 é",
+    "options": [
+     "50%.",
+     "70%.",
+     "30%.",
+     "60%.",
+     "20%."
+    ],
+    "comment": "**Gabarito: B.** (4 + 10)/20 = 0,70.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "Para mostrar a evolução mensal das ocorrências ao longo de um ano, o gráfico mais adequado é o de",
+    "options": [
+     "setores.",
+     "dispersão.",
+     "ramo-e-folhas.",
+     "linhas.",
+     "histograma de densidade."
+    ],
+    "comment": "**Gabarito: D.** Série temporal.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "BUSSAB, W. O.; MORETTIN, P. A. Estatística Básica. Saraiva.",
+  "TRIOLA, M. F. Introdução à Estatística. LTC.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

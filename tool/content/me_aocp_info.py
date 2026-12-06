@@ -67,5 +67,7 @@ ME['info_virus_resumo'] = [
 
 from me_aocp_info_p1 import ME as _p1
 from me_aocp_info_p2 import ME as _p2
+from me_aocp_info_p3 import ME as _p3
 ME.update(_p1)
 ME.update(_p2)
+ME.update(_p3)

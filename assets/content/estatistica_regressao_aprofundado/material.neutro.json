@@ -1,0 +1,276 @@
+{
+ "id": "est-regressao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-07"
+ ],
+ "kind": "aprofundado",
+ "title": "Correlação e regressão linear",
+ "subtitle": "Estatística · Relação entre variáveis",
+ "minutes": 90,
+ "pdf": "estatistica_regressao_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "As questões giram em torno de quatro ideias: o coeficiente de correlação **r** vai de **−1 a 1** e mede só relação **linear**; a reta de regressão **passa pelo ponto (x̄, ȳ)**; a inclinação **b** tem o **mesmo sinal** de r; e, na regressão simples, **R² = r²**. Refaça o exemplo numérico: ele cobre todas as fórmulas."
+    },
+    {
+     "t": "h2",
+     "text": "1. Diagrama de dispersão e covariância"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O **diagrama de dispersão** mostra pares (x, y) de duas variáveis **quantitativas**. A nuvem de pontos indica se a relação é **positiva** (sobe), **negativa** (desce) ou **inexistente**, e se é **linear**.",
+      "**Covariância**: cov(X, Y) = Σ(xi − x̄)(yi − ȳ)/(n − 1) (amostral). Positiva: as variáveis crescem juntas; negativa: uma cresce enquanto a outra cai.",
+      "A covariância **depende das unidades** de medida, por isso não mede a **força** da relação."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Coeficiente de correlação linear de Pearson"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "r = cov(X, Y)/(sx · sy) = Sxy/√(Sxx · Syy), em que Sxy = Σ(xi − x̄)(yi − ȳ), Sxx = Σ(xi − x̄)² e Syy = Σ(yi − ȳ)².",
+      "**−1 ≤ r ≤ 1**. r = 1: relação linear **perfeita positiva**; r = −1: **perfeita negativa**; r = 0: **ausência de relação linear** (pode haver relação **não linear**, como uma parábola).",
+      "r é **adimensional** e **não muda** se somarmos constantes ou multiplicarmos as variáveis por constantes **positivas** (multiplicar uma delas por constante negativa **troca o sinal** de r).",
+      "r é **simétrico**: a correlação de X com Y é igual à de Y com X.",
+      "É sensível a **valores atípicos**: um único ponto extremo pode alterar muito o valor de r."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Regressão linear simples"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Modelo: **Y = α + βX + ε**, em que Y é a variável **dependente** (resposta), X a **independente** (explicativa), β a **inclinação**, α o **intercepto** e ε o **erro aleatório**.",
+      "Pelo método dos **mínimos quadrados ordinários** (MQO), a reta estimada ŷ = a + bx **minimiza a soma dos quadrados dos resíduos**.",
+      "**b = Sxy/Sxx** e **a = ȳ − b·x̄**. Logo, a reta **sempre passa pelo ponto médio (x̄, ȳ)**.",
+      "**Interpretação de b**: variação média de y quando **x aumenta uma unidade**. b e r têm **sempre o mesmo sinal** (b = r · sy/sx).",
+      "**Resíduo**: e = y − ŷ (observado menos estimado). A **soma dos resíduos** da reta de MQO (com intercepto) é **zero**."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Exemplo completo",
+     "text": "x: 1, 2, 3, 4, 5 e y: 2, 4, 5, 4, 5. Médias: x̄ = 3 e ȳ = 4. Sxy = 6; Sxx = 10; Syy = 6. **b = 6/10 = 0,6**; **a = 4 − 0,6 · 3 = 2,2**; reta **ŷ = 2,2 + 0,6x**. Para x = 6, ŷ = **5,8**. **r = 6/√(10 · 6) ≈ 0,77**; **R² = 0,6** (60% da variação de y explicada pela reta)."
+    },
+    {
+     "t": "h2",
+     "text": "4. Qualidade do ajuste"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Decomposição: **SQ total = SQ regressão + SQ resíduos** (variação explicada + não explicada).",
+      "**Coeficiente de determinação**: R² = SQ regressão / SQ total, entre **0 e 1**. Indica a **proporção da variação de Y explicada** por X. Na regressão **simples**, **R² = r²**.",
+      "**ANOVA da regressão** simples: F = QM regressão / QM resíduo, com **1** e **n − 2** graus de liberdade; testa H0: β = 0 (X não explica Y linearmente). Equivale ao teste t para β (F = t²).",
+      "**Pressupostos** do modelo clássico: relação **linear**; erros **independentes**, com **média zero**, **variância constante** (homocedasticidade) e, para inferência, **distribuição normal**.",
+      "O **gráfico de resíduos** contra ŷ deve parecer uma nuvem **sem padrão**; um funil indica **heterocedasticidade**; uma curva indica relação **não linear**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Cuidados"
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: correlação não é causalidade",
+     "text": "Correlação forte **não prova** que X causa Y: pode haver uma **terceira variável** (variável de confusão) influenciando ambas. Ex.: venda de sorvete e afogamentos sobem juntas no verão; o calor explica as duas."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Extrapolação**: usar a reta para valores de X **muito fora** da faixa observada é arriscado; a relação pode não continuar linear.",
+      "r ≈ 0 **não** significa independência: pode existir forte relação **não linear**.",
+      "A regressão de Y em X **não é** a mesma reta da regressão de X em Y (só coincidem se |r| = 1)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "r entre **−1 e 1**; sinal = sentido; módulo = força.",
+      "r = 0: sem relação **linear**.",
+      "b = Sxy/Sxx; a = ȳ − b·x̄; reta passa por **(x̄, ȳ)**.",
+      "b e r: **mesmo sinal**.",
+      "Regressão simples: **R² = r²**.",
+      "Soma dos resíduos = **0**.",
+      "Correlação **não** implica causalidade."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O coeficiente de correlação linear de Pearson assume valores entre −1 e 1.",
+    "comment": "**Certo.** Limites.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Um coeficiente de correlação igual a zero indica que não existe nenhuma relação entre as variáveis.",
+    "comment": "**Errado.** Indica ausência de relação linear; pode haver relação não linear.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Um coeficiente de correlação igual a −0,9 indica forte relação linear negativa.",
+    "comment": "**Certo.** Módulo próximo de 1.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A correlação de −0,8 é mais fraca que a correlação de 0,5.",
+    "comment": "**Errado.** A força é dada pelo módulo: 0,8 > 0,5.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O coeficiente de correlação de Pearson é adimensional.",
+    "comment": "**Certo.** Não depende das unidades.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Converter a variável X de metros para centímetros multiplica o coeficiente de correlação por 100.",
+    "comment": "**Errado.** r não muda com mudança de escala positiva.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A covariância depende das unidades de medida das variáveis.",
+    "comment": "**Certo.** Por isso não mede a força.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "No método dos mínimos quadrados, a reta ajustada minimiza a soma dos quadrados dos resíduos.",
+    "comment": "**Certo.** MQO.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A reta de regressão de mínimos quadrados passa pelo ponto (x̄, ȳ).",
+    "comment": "**Certo.** a = ȳ − b·x̄.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A inclinação da reta de regressão pode ter sinal contrário ao do coeficiente de correlação.",
+    "comment": "**Errado.** Sempre o mesmo sinal.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Para x: 1, 2, 3, 4, 5 e y: 2, 4, 5, 4, 5, a reta de mínimos quadrados é ŷ = 2,2 + 0,6x.",
+    "comment": "**Certo.** b = 6/10; a = 4 − 1,8.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Para x: 1, 2, 3, 4, 5 e y: 2, 4, 5, 4, 5, o coeficiente de determinação é 0,36.",
+    "comment": "**Errado.** R² = r² = 36/60 = 0,6 (ou SQ regressão / SQ total = 3,6/6).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Na reta ŷ = 2,2 + 0,6x, a cada aumento de uma unidade em x, y aumenta, em média, 0,6 unidade.",
+    "comment": "**Certo.** Interpretação de b.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "C",
+    "text": "Na regressão linear simples, o coeficiente de determinação é igual ao quadrado do coeficiente de correlação.",
+    "comment": "**Certo.** R² = r².",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "E",
+    "text": "O coeficiente de determinação pode assumir valores negativos quando a relação é decrescente.",
+    "comment": "**Errado.** R² fica entre 0 e 1.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "Na reta de mínimos quadrados com intercepto, a soma dos resíduos é igual a zero.",
+    "comment": "**Certo.** Propriedade.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "E",
+    "text": "Na ANOVA da regressão linear simples com n observações, os graus de liberdade do resíduo são n − 1.",
+    "comment": "**Errado.** São n − 2.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "C",
+    "text": "A homocedasticidade é o pressuposto de que os erros têm variância constante.",
+    "comment": "**Certo.** Variância constante.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "E",
+    "text": "Uma correlação forte e positiva entre duas variáveis comprova que uma é causa da outra.",
+    "comment": "**Errado.** Correlação não implica causalidade.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "C",
+    "text": "Usar a reta de regressão para prever valores de X muito fora da faixa observada (extrapolação) é arriscado.",
+    "comment": "**Certo.** A relação pode mudar.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "BUSSAB, W. O.; MORETTIN, P. A. Estatística Básica. Saraiva.",
+  "TRIOLA, M. F. Introdução à Estatística. LTC.",
+  "MONTGOMERY, D. C.; RUNGER, G. C. Estatística aplicada e probabilidade para engenheiros. LTC.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

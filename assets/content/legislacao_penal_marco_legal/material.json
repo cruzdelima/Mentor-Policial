@@ -1,0 +1,262 @@
+{
+ "id": "lpe-marco-legal-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "PMPE26_TEN:marco-legal-do-combate-ao-crime-organizado-lei-1"
+ ],
+ "kind": "resumo",
+ "title": "Marco Legal do Combate ao Crime Organizado (Lei 15.358/2026)",
+ "subtitle": "Legislação Penal Especial · Crime organizado",
+ "minutes": 15,
+ "pdf": "legislacao_penal_marco_legal.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Os **números** da lei nova."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Facção",
+       "**3 ou mais**; violência para **controle territorial ou social**"
+      ],
+      [
+       "Domínio social estruturado",
+       "**20 a 40 anos**, sem prejuízo dos outros crimes"
+      ],
+      [
+       "Aumentos",
+       "**2/3 até o dobro** (liderança, financiamento, menor, funcionário, drone...)"
+      ],
+      [
+       "Preparatórios",
+       "Punidos: **redução de 1/3 a 1/2**"
+      ],
+      [
+       "Vedações",
+       "Anistia, graça, indulto, **fiança**, **livramento**; sem auxílio-reclusão"
+      ],
+      [
+       "Favorecimento",
+       "**12 a 20 anos** e multa"
+      ],
+      [
+       "Hediondos",
+       "**Sim** (domínio e favorecimento)"
+      ],
+      [
+       "Inquérito",
+       "**90** (preso) / **270** (solto), prorrogáveis"
+      ],
+      [
+       "Prazos",
+       "Juiz **15 dias**; MP **5**; sem soltura automática"
+      ],
+      [
+       "Homicídio (CP, § 2º-D)",
+       "**20 a 40**"
+      ],
+      [
+       "Drogas / armas",
+       "Drogas **em dobro**; armas **+2/3**"
+      ],
+      [
+       "Progressão",
+       "**70 / 75 / 80 / 85%**; não retroage"
+      ],
+      [
+       "Patrimônio",
+       "Bloqueio sem oitiva; **10 dias** para provar origem; perdimento **imprescritível**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Facção: **3** pessoas.",
+      "Domínio: **20 a 40**.",
+      "Favorecimento: **12 a 20**.",
+      "**Hediondos** os dois.",
+      "Preparação: **punida**.",
+      "Inquérito: **90 / 270**.",
+      "Líder: **presídio federal**.",
+      "Progressão: **70 a 85%**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI 15.358/2026",
+  "rootSub": "Lei Raul Jungmann",
+  "left": [
+   {
+    "label": "Facção",
+    "items": [
+     "3 ou mais pessoas",
+     "Controle territorial",
+     "Milícia e paramilitar"
+    ]
+   },
+   {
+    "label": "Domínio social",
+    "items": [
+     "20 a 40 anos",
+     "Dez condutas",
+     "2/3 ao dobro"
+    ]
+   },
+   {
+    "label": "Favorecimento",
+    "items": [
+     "12 a 20 anos",
+     "Armas, local, apoio",
+     "Hediondo"
+    ]
+   },
+   {
+    "label": "Vedações",
+    "items": [
+     "Anistia, indulto",
+     "Fiança",
+     "Livramento"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Inquérito",
+    "items": [
+     "Preso: 90 dias",
+     "Solto: 270 dias",
+     "Sem soltura automática"
+    ]
+   },
+   {
+    "label": "Outras leis",
+    "items": [
+     "Homicídio: 20 a 40",
+     "Drogas: dobro",
+     "Armas: + 2/3"
+    ]
+   },
+   {
+    "label": "Execução",
+    "items": [
+     "70, 75, 80, 85%",
+     "Presídio federal",
+     "Visita gravada"
+    ]
+   },
+   {
+    "label": "Patrimônio",
+    "items": [
+     "Bloqueio de Pix",
+     "Intervenção: 6 meses",
+     "Perdimento civil"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A organização criminosa ultraviolenta exige três ou mais pessoas.",
+    "comment": "**Certo.** Lei 15.358/2026."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O domínio social estruturado é punido com reclusão de doze a vinte anos.",
+    "comment": "**Errado.** 20 a 40 anos; 12 a 20 é o favorecimento."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Os atos preparatórios do domínio social estruturado são puníveis com redução de pena.",
+    "comment": "**Certo.** Art. 2º, § 5º."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O condenado por domínio social estruturado pode obter livramento condicional.",
+    "comment": "**Errado.** É vedado."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O inquérito com investigado solto deve terminar em duzentos e setenta dias, prorrogáveis.",
+    "comment": "**Certo.** Art. 5º."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O favorecimento ao domínio social estruturado não é crime hediondo.",
+    "comment": "**Errado.** É hediondo."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na Lei de Drogas, as penas são aplicadas em dobro quando o crime é praticado por integrante de facção.",
+    "comment": "**Certo.** Art. 40-A."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Os percentuais de progressão da Lei 15.358/2026 retroagem a fatos anteriores.",
+    "comment": "**Errado.** Não retroagem."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O investigado tem dez dias para provar a origem lícita dos bens bloqueados.",
+    "comment": "**Certo.** Art. 9º."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A Lei 15.358/2026 permite fiança ao preso por domínio social estruturado se for primário.",
+    "comment": "**Errado.** É vedada."
+   }
+  ]
+ },
+ "sources": [
+  "Lei 15.358/2026.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

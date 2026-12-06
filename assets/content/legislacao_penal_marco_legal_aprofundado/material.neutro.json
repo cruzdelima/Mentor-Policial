@@ -1,0 +1,388 @@
+{
+ "id": "lpe-marco-legal-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "PMPE26_TEN:marco-legal-do-combate-ao-crime-organizado-lei-1"
+ ],
+ "kind": "aprofundado",
+ "title": "Marco Legal do Combate ao Crime Organizado (Lei 15.358/2026)",
+ "subtitle": "Legislação Penal Especial · Crime organizado",
+ "minutes": 90,
+ "pdf": "legislacao_penal_marco_legal_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Lei **nova** (março de 2026) e, por isso, muito provável na prova. A banca vai cobrar os **números**: facção com **3 ou mais pessoas**, domínio social estruturado com **20 a 40 anos**, favorecimento com **12 a 20 anos**, inquérito de **90 dias (preso)** e **270 dias (solto)**, e a progressão de **70% a 85%** nos hediondos. Também cobra que os crimes da lei são **hediondos** e as **vedações** (anistia, graça, indulto, fiança e livramento condicional)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Objeto e definições"
+    },
+    {
+     "t": "p",
+     "text": "A Lei 15.358/2026, chamada **Lei Raul Jungmann**, institui o **Marco Legal do Combate ao Crime Organizado**: define e pune as condutas de **organizações criminosas ultraviolentas, grupos paramilitares e milícias privadas** que, com violência ou grave ameaça, atentam contra a paz pública, a segurança coletiva ou as instituições, e altera diversas leis penais e processuais."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Organização criminosa ultraviolenta (facção criminosa)",
+     "text": "Agrupamento de **3 ou mais pessoas** que emprega **violência, grave ameaça ou coação** para **impor controle territorial ou social**, **intimidar** populações ou autoridades ou **atacar serviços essenciais**. Grupos paramilitares e milícias privadas seguem o **mesmo regime**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Figura",
+      "Mínimo de pessoas",
+      "Fonte"
+     ],
+     "widths": [
+      0.4,
+      0.2,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Associação criminosa**",
+       "**3**",
+       "CP, art. 288"
+      ],
+      [
+       "**Organização criminosa**",
+       "**4**",
+       "Lei 12.850/2013"
+      ],
+      [
+       "**Organização criminosa ultraviolenta** (facção)",
+       "**3**",
+       "Lei 15.358/2026"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Crime de domínio social estruturado (art. 2º)"
+    },
+    {
+     "t": "p",
+     "text": "Pune com **reclusão de 20 a 40 anos**, **sem prejuízo** das penas dos demais crimes, o integrante de facção, grupo paramilitar ou milícia que pratica uma das **dez condutas** do artigo, entre elas: **impor controle territorial ou social** pela violência; usar **armas ou explosivos** contra a paz pública; **obstruir a atuação policial**; atacar **instituições financeiras**, **estabelecimentos prisionais**, meios de **transporte**, aeroportos e **serviços essenciais**; e atacar **sistemas informáticos** públicos."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Aumentos** (§ 1º)",
+       "De **2/3 até o dobro** em 11 hipóteses, como **liderança** ou **financiamento**, vítimas vulneráveis, participação de **criança ou adolescente**, **funcionário público**, infiltração no setor público, **arma de uso restrito**, conexão **transnacional**, uso de **drones**"
+      ],
+      [
+       "**Atos preparatórios** (§ 5º)",
+       "Punidos com a pena do crime consumado **reduzida de 1/3 a 1/2**"
+      ],
+      [
+       "**Vedações** (§ 4º)",
+       "**Anistia, graça, indulto, fiança e livramento condicional**"
+      ],
+      [
+       "**Outras regras**",
+       "Sem **auxílio-reclusão** para os dependentes; **líderes** cumprem pena em **presídio federal de segurança máxima**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: atos preparatórios puníveis",
+     "text": "Em regra, a preparação não é punida (CP, art. 14). Aqui, por **exceção expressa**, os atos preparatórios do domínio social estruturado são punidos, com redução de **1/3 a 1/2** (como ocorre no terrorismo, Lei 13.260/2016)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Favorecimento ao domínio social estruturado (art. 3º)"
+    },
+    {
+     "t": "p",
+     "text": "Pune com **reclusão de 12 a 20 anos** e multa quem, sem praticar as condutas do art. 2º, **apoia** a facção: **fundar ou aderir** a ela, **incitar** por mensagens, **fornecer armas ou explosivos**, **ceder local** e **fornecer informações** de apoio, entre outras condutas."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Os crimes de **domínio social estruturado** e de **favorecimento** são **hediondos** (Lei 8.072/1990, art. 1º, parágrafo único, VIII).",
+      "O **homicídio** praticado por integrante dessas organizações passa a ter pena de **20 a 40 anos** (CP, art. 121, § 2º-D).",
+      "Crimes de **drogas** praticados por integrante: pena **em dobro** (Lei 11.343/2006, art. 40-A). Crimes do **Estatuto do Desarmamento** (arts. 12, 14 e 16) nesse contexto: **+2/3** (Lei 10.826/2003, art. 21-A)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Investigação e processo"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Inquérito** (art. 5º)",
+       "**90 dias** com o investigado **preso** e **270 dias** com ele **solto**, prorrogáveis por **igual período**"
+      ],
+      [
+       "**Prazos de decisão**",
+       "Juiz em **15 dias**; MP em **5 dias**; em urgência, **24 horas**. O descumprimento de prazos **não gera soltura automática**"
+      ],
+      [
+       "**Prisão preventiva**",
+       "Integrar essas organizações é fundamento suficiente para a preventiva (CPP, art. 313)"
+      ],
+      [
+       "**Audiência de custódia**",
+       "Em até **24 horas**, admitida a **videoconferência**"
+      ],
+      [
+       "**Homicídios conexos**",
+       "Julgados por **varas criminais colegiadas** (Lei 12.694/2012, art. 1º-A)"
+      ],
+      [
+       "**Meios de prova**",
+       "Aplicam-se os da **Lei 12.850/2013** (colaboração premiada, infiltração, ação controlada) e da Lei de Lavagem"
+      ],
+      [
+       "**Integração**",
+       "**Forças-tarefa** com MP e Gaecos; **Banco Nacional** de organizações criminosas"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Execução penal e medidas patrimoniais"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situação (LEP, art. 112)",
+      "Progressão"
+     ],
+     "widths": [
+      0.62,
+      0.38
+     ],
+     "rows": [
+      [
+       "Primário em crime **hediondo** ou equiparado",
+       "**70%**"
+      ],
+      [
+       "**Comando** de organização que pratica hediondo; hediondo com **morte**, primário; **feminicídio**",
+       "**75%**, sem livramento"
+      ],
+      [
+       "**Reincidente** em hediondo",
+       "**80%**"
+      ],
+      [
+       "Reincidente em hediondo **com morte**",
+       "**85%**, sem livramento"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Os novos percentuais são **mais gravosos** e **não retroagem**: valem para crimes praticados a partir de **25/3/2026**.",
+      "**Visitas** em parlatório ou virtuais podem ser **gravadas**; a comunicação entre **advogado e cliente** só é analisada com autorização judicial fundamentada (LEP, arts. 41-A e 41-B).",
+      "**Medidas cautelares patrimoniais** (art. 9º): **bloqueio de bens e contas**, de **Pix** e plataformas, suspensão de atividades, entre outras, que podem ser decretadas **sem ouvir** a parte; o investigado tem **10 dias** para provar a **origem lícita**.",
+      "**Intervenção em empresas** (art. 10): afastamento dos sócios e nomeação de interventor por **6 meses**, prorrogáveis.",
+      "**Confisco ampliado** de bens incompatíveis com a renda dos **últimos 5 anos** e **dissolução compulsória** de pessoas jurídicas usadas pela organização.",
+      "**Ação civil de perdimento** de bens: **autônoma** e **imprescritível**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Facção (organização ultraviolenta): **3 ou mais** pessoas; orcrim da Lei 12.850: **4**.",
+      "Domínio social estruturado: **20 a 40 anos**; aumentos de **2/3 ao dobro**.",
+      "Favorecimento: **12 a 20 anos**.",
+      "Ambos **hediondos**; vedados **anistia, graça, indulto, fiança e livramento**.",
+      "Preparatórios: punidos com redução de **1/3 a 1/2**.",
+      "Inquérito: **90 dias** (preso) e **270** (solto), prorrogáveis.",
+      "Progressão: **70%, 75%, 80%, 85%**; **não retroage**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Para a Lei 15.358/2026, a organização criminosa ultraviolenta é o agrupamento de três ou mais pessoas que emprega violência, grave ameaça ou coação para impor controle territorial ou social.",
+    "comment": "**Certo.** Art. 2º, § 2º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A organização criminosa ultraviolenta exige, como a da Lei 12.850/2013, no mínimo quatro integrantes.",
+    "comment": "**Errado.** Exige três ou mais pessoas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O crime de domínio social estruturado é punido com reclusão de vinte a quarenta anos, sem prejuízo das penas dos demais crimes.",
+    "comment": "**Certo.** Art. 2º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O crime de domínio social estruturado absorve os demais crimes praticados pelo agente, como o homicídio.",
+    "comment": "**Errado.** Aplica-se sem prejuízo das penas dos outros crimes.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "As penas do domínio social estruturado aumentam de dois terços até o dobro se o agente exerce liderança na organização.",
+    "comment": "**Certo.** Art. 2º, § 1º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Os atos preparatórios do crime de domínio social estruturado não são puníveis, como determina a regra geral do CP.",
+    "comment": "**Errado.** São puníveis, com redução de 1/3 a 1/2 (art. 2º, § 5º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "São vedados anistia, graça, indulto, fiança e livramento condicional ao condenado por domínio social estruturado.",
+    "comment": "**Certo.** Art. 2º, § 4º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O favorecimento ao domínio social estruturado é punido com reclusão de vinte a quarenta anos.",
+    "comment": "**Errado.** Reclusão de 12 a 20 anos e multa (art. 3º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Fornecer armas ou explosivos à organização criminosa ultraviolenta pode configurar favorecimento ao domínio social estruturado.",
+    "comment": "**Certo.** Art. 3º.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Os crimes criados pela Lei 15.358/2026 não foram incluídos no rol dos crimes hediondos.",
+    "comment": "**Errado.** São hediondos (Lei 8.072/1990, art. 1º, parágrafo único, VIII).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Nos crimes da Lei 15.358/2026, o inquérito deve terminar em noventa dias se o investigado estiver preso e em duzentos e setenta dias se solto, prorrogáveis por igual período.",
+    "comment": "**Certo.** Art. 5º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "O descumprimento dos prazos processuais da Lei 15.358/2026 gera a soltura automática do preso.",
+    "comment": "**Errado.** Não gera soltura automática.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Os líderes de organização criminosa ultraviolenta cumprem pena em estabelecimento penal federal de segurança máxima.",
+    "comment": "**Certo.** Art. 2º, § 7º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Os dependentes do condenado por domínio social estruturado têm direito ao auxílio-reclusão.",
+    "comment": "**Errado.** É vedado (art. 2º, § 6º).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "O condenado primário por crime hediondo praticado após a Lei 15.358/2026 progride de regime depois de cumprir 70% da pena.",
+    "comment": "**Certo.** LEP, art. 112, V.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Os novos percentuais de progressão trazidos pela Lei 15.358/2026 aplicam-se aos crimes praticados antes de sua vigência.",
+    "comment": "**Errado.** Lei mais gravosa não retroage.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Os crimes de drogas praticados por integrante de organização criminosa ultraviolenta têm as penas aplicadas em dobro.",
+    "comment": "**Certo.** Lei 11.343/2006, art. 40-A.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "O homicídio praticado por integrante de facção no contexto da Lei 15.358/2026 tem pena de doze a trinta anos.",
+    "comment": "**Errado.** Pena de 20 a 40 anos (CP, art. 121, § 2º-D).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A Lei 15.358/2026 prevê a ação civil autônoma e imprescritível de perdimento de bens ligados à organização.",
+    "comment": "**Certo.** Art. 12.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "As medidas cautelares patrimoniais da Lei 15.358/2026 exigem a prévia oitiva do investigado.",
+    "comment": "**Errado.** Podem ser decretadas sem ouvir a parte (art. 9º).",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Lei 15.358/2026; Lei 8.072/1990, art. 1º; CP, art. 121, § 2º-D; Lei 11.343/2006, art. 40-A; Lei 10.826/2003, art. 21-A; LEP, arts. 41-A, 41-B e 112; Lei 12.694/2012, art. 1º-A.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

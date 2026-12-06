@@ -1,0 +1,306 @@
+{
+ "id": "lpe-transito-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "PMPE26_TEN:crimes-de-transito-lei-9-503-1997"
+ ],
+ "kind": "resumo",
+ "title": "Crimes de trânsito (Lei 9.503/1997)",
+ "subtitle": "Legislação Penal Especial · Código de Trânsito",
+ "minutes": 20,
+ "pdf": "legislacao_penal_transito.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Penas**, **perigo abstrato x concreto** e o **art. 301**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Na legislação especial, o AOCP cobra a **letra da lei**: **penas**, **verbos** dos tipos, **vedações** (fiança, graça, anistia, indulto) e as **causas de aumento**. Várias leis mudaram em 2024, 2025 e 2026: confira sempre a redação atual."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Lesão culposa",
+       "Lei 9.099, **salvo** álcool, racha, **+50 km/h**"
+      ],
+      [
+       "Art. 301",
+       "Socorro pronto e integral: **sem flagrante, sem fiança**"
+      ],
+      [
+       "Homicídio culposo (302)",
+       "Detenção **2 a 4**; álcool: reclusão **5 a 8**"
+      ],
+      [
+       "Lesão culposa (303)",
+       "Detenção **6 meses a 2**; álcool + grave: reclusão **2 a 5**"
+      ],
+      [
+       "Aumentos",
+       "Sem CNH, faixa/calçada, sem socorro, transporte de passageiros: **1/3 a 1/2**"
+      ],
+      [
+       "Omissão (304)",
+       "Subsidiária; vale com morte instantânea"
+      ],
+      [
+       "Fuga (305)",
+       "**Constitucional** (Tema 907)"
+      ],
+      [
+       "Embriaguez (306)",
+       "**6 meses a 3**; perigo **abstrato**; vídeo e testemunha valem"
+      ],
+      [
+       "Racha (308)",
+       "Lesão grave: **3 a 6**; morte: **5 a 10**"
+      ],
+      [
+       "309 x 310",
+       "Dirigir sem CNH: perigo **concreto**; entregar: **abstrato** (Súm. **575**)"
+      ],
+      [
+       "Súm. 720 STF",
+       "309 derrogou o art. 32 da LCP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Socorreu: **sem flagrante**.",
+      "Homicídio culposo: **detenção**.",
+      "Com álcool: **reclusão 5 a 8**.",
+      "Embriaguez: **perigo abstrato**.",
+      "Racha com morte: **5 a 10**.",
+      "Sem CNH: precisa de **perigo**.",
+      "Entregar a direção: **basta entregar**.",
+      "Fuga do local: **constitucional**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CRIMES DE TRÂNSITO",
+  "rootSub": "CTB, arts. 291 a 312-B",
+  "left": [
+   {
+    "label": "Gerais",
+    "items": [
+     "CP, CPP, Lei 9.099",
+     "Exceções: álcool, racha",
+     "Art. 301: socorro"
+    ]
+   },
+   {
+    "label": "Homicídio",
+    "items": [
+     "Culposo: 2 a 4",
+     "Álcool: 5 a 8",
+     "Aumento 1/3 a 1/2"
+    ]
+   },
+   {
+    "label": "Lesão",
+    "items": [
+     "Culposa: 6m a 2",
+     "Álcool + grave: 2 a 5",
+     "Sem restritiva"
+    ]
+   },
+   {
+    "label": "Socorro e fuga",
+    "items": [
+     "304: subsidiário",
+     "305: constitucional",
+     "Morte instantânea"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Embriaguez",
+    "items": [
+     "6 meses a 3 anos",
+     "Perigo abstrato",
+     "Vídeo, testemunha"
+    ]
+   },
+   {
+    "label": "Racha",
+    "items": [
+     "Gera risco",
+     "Lesão grave: 3 a 6",
+     "Morte: 5 a 10"
+    ]
+   },
+   {
+    "label": "Sem CNH",
+    "items": [
+     "309: perigo concreto",
+     "310: perigo abstrato",
+     "Súmula 575 STJ"
+    ]
+   },
+   {
+    "label": "Outros",
+    "items": [
+     "307: violar suspensão",
+     "311: velocidade",
+     "312: fraude"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O condutor que presta pronto e integral socorro à vítima não será preso em flagrante.",
+    "comment": "**Certo.** Art. 301.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O homicídio culposo de trânsito com embriaguez é punido com detenção.",
+    "comment": "**Errado.** Reclusão de 5 a 8 anos (art. 302, § 3º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A embriaguez ao volante pode ser provada por vídeo ou prova testemunhal.",
+    "comment": "**Certo.** Art. 306, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O art. 310 do CTB exige perigo concreto.",
+    "comment": "**Errado.** É de perigo abstrato (Súmula 575 do STJ).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Dirigir sem habilitação só é crime se gerar perigo de dano.",
+    "comment": "**Certo.** Art. 309.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "A lesão corporal culposa na direção de veículo automotor é punida com",
+    "options": [
+     "reclusão de 2 a 5 anos.",
+     "detenção de 6 meses a 2 anos.",
+     "detenção de 2 a 4 anos.",
+     "multa, apenas.",
+     "reclusão de 5 a 8 anos."
+    ],
+    "comment": "**Gabarito: B.** Art. 303.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "O art. 304 do CTB (omissão de socorro) aplica-se",
+    "options": [
+     "ao condutor que causou culposamente a lesão.",
+     "apenas se a vítima sobreviver.",
+     "apenas se ninguém socorrer a vítima.",
+     "apenas a pedestres.",
+     "ainda que a omissão seja suprida por terceiros ou que se trate de vítima com morte instantânea."
+    ],
+    "comment": "**Gabarito: E.** Art. 304, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "Segundo a Súmula 720 do STF, o art. 309 do CTB",
+    "options": [
+     "derrogou o art. 32 da Lei das Contravenções Penais no tocante à direção sem habilitação em vias terrestres.",
+     "é inconstitucional.",
+     "é crime de perigo abstrato.",
+     "foi revogado.",
+     "aplica-se apenas a motocicletas."
+    ],
+    "comment": "**Gabarito: A.** Súmula 720 do STF.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "C",
+    "text": "A embriaguez ao volante é punida com",
+    "options": [
+     "detenção de 1 a 3 meses.",
+     "reclusão de 5 a 8 anos.",
+     "detenção de 6 meses a 3 anos, multa e suspensão ou proibição de dirigir.",
+     "multa, apenas.",
+     "reclusão de 2 a 4 anos."
+    ],
+    "comment": "**Gabarito: C.** Art. 306.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Nos crimes de homicídio culposo com álcool (art. 302, § 3º), a substituição da pena por restritiva de direitos",
+    "options": [
+     "é obrigatória.",
+     "cabe se a pena for inferior a 4 anos.",
+     "depende de parecer do MP.",
+     "é vedada.",
+     "cabe apenas ao primário."
+    ],
+    "comment": "**Gabarito: D.** Art. 312-B.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CTB, arts. 291 a 312-B; Súmula 720 do STF; Súmula 575 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

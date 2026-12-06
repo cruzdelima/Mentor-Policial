@@ -1,0 +1,254 @@
+{
+ "id": "lpe-transito-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "PMPE26_TEN:crimes-de-transito-lei-9-503-1997"
+ ],
+ "kind": "resumo",
+ "title": "Crimes de trânsito (Lei 9.503/1997)",
+ "subtitle": "Legislação Penal Especial · Código de Trânsito",
+ "minutes": 20,
+ "pdf": "legislacao_penal_transito.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Penas**, **perigo abstrato x concreto** e o **art. 301**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Lesão culposa",
+       "Lei 9.099, **salvo** álcool, racha, **+50 km/h**"
+      ],
+      [
+       "Art. 301",
+       "Socorro pronto e integral: **sem flagrante, sem fiança**"
+      ],
+      [
+       "Homicídio culposo (302)",
+       "Detenção **2 a 4**; álcool: reclusão **5 a 8**"
+      ],
+      [
+       "Lesão culposa (303)",
+       "Detenção **6 meses a 2**; álcool + grave: reclusão **2 a 5**"
+      ],
+      [
+       "Aumentos",
+       "Sem CNH, faixa/calçada, sem socorro, transporte de passageiros: **1/3 a 1/2**"
+      ],
+      [
+       "Omissão (304)",
+       "Subsidiária; vale com morte instantânea"
+      ],
+      [
+       "Fuga (305)",
+       "**Constitucional** (Tema 907)"
+      ],
+      [
+       "Embriaguez (306)",
+       "**6 meses a 3**; perigo **abstrato**; vídeo e testemunha valem"
+      ],
+      [
+       "Racha (308)",
+       "Lesão grave: **3 a 6**; morte: **5 a 10**"
+      ],
+      [
+       "309 x 310",
+       "Dirigir sem CNH: perigo **concreto**; entregar: **abstrato** (Súm. **575**)"
+      ],
+      [
+       "Súm. 720 STF",
+       "309 derrogou o art. 32 da LCP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Socorreu: **sem flagrante**.",
+      "Homicídio culposo: **detenção**.",
+      "Com álcool: **reclusão 5 a 8**.",
+      "Embriaguez: **perigo abstrato**.",
+      "Racha com morte: **5 a 10**.",
+      "Sem CNH: precisa de **perigo**.",
+      "Entregar a direção: **basta entregar**.",
+      "Fuga do local: **constitucional**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CRIMES DE TRÂNSITO",
+  "rootSub": "CTB, arts. 291 a 312-B",
+  "left": [
+   {
+    "label": "Gerais",
+    "items": [
+     "CP, CPP, Lei 9.099",
+     "Exceções: álcool, racha",
+     "Art. 301: socorro"
+    ]
+   },
+   {
+    "label": "Homicídio",
+    "items": [
+     "Culposo: 2 a 4",
+     "Álcool: 5 a 8",
+     "Aumento 1/3 a 1/2"
+    ]
+   },
+   {
+    "label": "Lesão",
+    "items": [
+     "Culposa: 6m a 2",
+     "Álcool + grave: 2 a 5",
+     "Sem restritiva"
+    ]
+   },
+   {
+    "label": "Socorro e fuga",
+    "items": [
+     "304: subsidiário",
+     "305: constitucional",
+     "Morte instantânea"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Embriaguez",
+    "items": [
+     "6 meses a 3 anos",
+     "Perigo abstrato",
+     "Vídeo, testemunha"
+    ]
+   },
+   {
+    "label": "Racha",
+    "items": [
+     "Gera risco",
+     "Lesão grave: 3 a 6",
+     "Morte: 5 a 10"
+    ]
+   },
+   {
+    "label": "Sem CNH",
+    "items": [
+     "309: perigo concreto",
+     "310: perigo abstrato",
+     "Súmula 575 STJ"
+    ]
+   },
+   {
+    "label": "Outros",
+    "items": [
+     "307: violar suspensão",
+     "311: velocidade",
+     "312: fraude"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O condutor que presta pronto e integral socorro à vítima não será preso em flagrante.",
+    "comment": "**Certo.** Art. 301."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O homicídio culposo de trânsito com embriaguez é punido com detenção.",
+    "comment": "**Errado.** Reclusão de 5 a 8 anos (art. 302, § 3º)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A embriaguez ao volante pode ser provada por vídeo ou prova testemunhal.",
+    "comment": "**Certo.** Art. 306, § 2º."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O art. 310 do CTB exige perigo concreto.",
+    "comment": "**Errado.** É de perigo abstrato (Súmula 575 do STJ)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Dirigir sem habilitação só é crime se gerar perigo de dano.",
+    "comment": "**Certo.** Art. 309."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Na lesão culposa praticada em racha, aplicam-se a transação penal e a composição civil.",
+    "comment": "**Errado.** Exceção do art. 291, § 1º, II."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O racha de que resulta morte culposa é punido com reclusão de cinco a dez anos.",
+    "comment": "**Certo.** Art. 308, § 2º."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O crime de fuga do local do acidente foi declarado inconstitucional pelo STF.",
+    "comment": "**Errado.** Constitucional (Tema 907)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A omissão de socorro do art. 304 subsiste mesmo que a vítima seja socorrida por terceiros.",
+    "comment": "**Certo.** Art. 304, parágrafo único."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O homicídio culposo na direção de veículo automotor é punido com reclusão de dois a quatro anos.",
+    "comment": "**Errado.** Detenção de 2 a 4 anos."
+   }
+  ]
+ },
+ "sources": [
+  "CTB, arts. 291 a 312-B; Súmula 720 do STF; Súmula 575 do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "id": "lpe-henry-borel-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "PMPE26_TEN:lei-henry-borel-lei-14-344-2022"
+ ],
+ "kind": "resumo",
+ "title": "Lei Henry Borel (Lei 14.344/2022)",
+ "subtitle": "Legislação Penal Especial · Violência contra criança e adolescente",
+ "minutes": 15,
+ "pdf": "legislacao_penal_henry_borel.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Quem afasta** o agressor, os **prazos** e os **dois crimes**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Na legislação especial, o AOCP cobra a **letra da lei**: **penas**, **verbos** dos tipos, **vedações** (fiança, graça, anistia, indulto) e as **causas de aumento**. Várias leis mudaram em 2024, 2025 e 2026: confira sempre a redação atual."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Alcance",
+       "Criança e adolescente; âmbito doméstico ou familiar; **sem** exigir coabitação"
+      ],
+      [
+       "Polícia",
+       "Age **de imediato**: SUS, IML, Conselho Tutelar"
+      ],
+      [
+       "Afastamento do lar",
+       "Juiz; sem comarca: **delegado**; sem comarca e sem delegado: **policial**"
+      ],
+      [
+       "Comunicação ao juiz",
+       "**24 h**; o juiz decide em igual prazo"
+      ],
+      [
+       "Medidas protetivas",
+       "Juiz decide em **24 h**; pedem MP, polícia, Conselho Tutelar"
+      ],
+      [
+       "Art. 25",
+       "Descumprir medida: detenção **3 meses a 2 anos**; fiança **só pelo juiz**"
+      ],
+      [
+       "Art. 26",
+       "Não comunicar violência: **6 meses a 3 anos**; lesão grave **+metade**; morte **triplo**; parente **dobro**"
+      ],
+      [
+       "Lei 9.099",
+       "**Não** se aplica a crimes contra criança e adolescente"
+      ],
+      [
+       "CP",
+       "Homicídio de **menor de 14**: qualificado e **hediondo**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Sem coabitação: **aplica-se** a lei.",
+      "Sem comarca: **delegado** afasta.",
+      "Sem delegado: **policial** afasta.",
+      "Juiz: **24 horas**.",
+      "Art. 25: fiança **só pelo juiz**.",
+      "Art. 26: **dever de comunicar**.",
+      "**Sem** Lei 9.099.",
+      "Menor de 14: homicídio **qualificado**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI HENRY BOREL",
+  "rootSub": "Lei 14.344/2022",
+  "left": [
+   {
+    "label": "Alcance",
+    "items": [
+     "Criança e adolescente",
+     "Doméstico e familiar",
+     "Sem coabitação"
+    ]
+   },
+   {
+    "label": "Polícia",
+    "items": [
+     "Age de imediato",
+     "SUS e IML",
+     "Conselho Tutelar"
+    ]
+   },
+   {
+    "label": "Afastamento",
+    "items": [
+     "Juiz",
+     "Delegado sem comarca",
+     "Policial sem delegado"
+    ]
+   },
+   {
+    "label": "Medidas",
+    "items": [
+     "Decisão em 24 h",
+     "Concessão imediata",
+     "Preventiva cabível"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Art. 25",
+    "items": [
+     "Descumprir medida",
+     "3 meses a 2 anos",
+     "Fiança: só juiz"
+    ]
+   },
+   {
+    "label": "Art. 26",
+    "items": [
+     "Não comunicar",
+     "6 meses a 3 anos",
+     "Parente: dobro"
+    ]
+   },
+   {
+    "label": "Outras leis",
+    "items": [
+     "Homicídio < 14",
+     "Hediondo",
+     "Sem Lei 9.099"
+    ]
+   },
+   {
+    "label": "Dever geral",
+    "items": [
+     "Qualquer pessoa",
+     "Disque 100",
+     "Proteção ao denunciante"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na falta de comarca e de delegado disponível, o policial pode afastar o agressor do lar.",
+    "comment": "**Certo.** Art. 14, III.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Recebido o pedido de medida protetiva, o juiz tem cinco dias para decidir.",
+    "comment": "**Errado.** 24 horas (art. 15).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "No descumprimento de medida protetiva da Lei Henry Borel, só o juiz pode conceder fiança.",
+    "comment": "**Certo.** Art. 25, parágrafo único.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A Lei 9.099/1995 aplica-se aos crimes de menor potencial ofensivo contra criança.",
+    "comment": "**Errado.** ECA, art. 226, § 1º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A omissão de comunicação de violência contra criança tem a pena aplicada em dobro se praticada pela madrasta.",
+    "comment": "**Certo.** Art. 26, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "Afastado o agressor do lar pelo delegado ou pelo policial, o juiz será comunicado no prazo máximo de",
+    "options": [
+     "48 horas.",
+     "5 dias.",
+     "24 horas.",
+     "72 horas.",
+     "10 dias."
+    ],
+    "comment": "**Gabarito: C.** Art. 14, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "O crime do art. 26 da Lei Henry Borel consiste em",
+    "options": [
+     "descumprir medida protetiva.",
+     "agredir criança.",
+     "abandonar incapaz.",
+     "divulgar imagem de criança.",
+     "deixar de comunicar à autoridade a violência contra criança ou adolescente."
+    ],
+    "comment": "**Gabarito: E.** Art. 26.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "Nos casos de violência doméstica contra criança e adolescente, é vedada a aplicação de pena de",
+    "options": [
+     "cesta básica, prestação pecuniária ou multa isolada.",
+     "reclusão.",
+     "detenção.",
+     "prestação de serviços à comunidade, em qualquer caso.",
+     "suspensão de direitos."
+    ],
+    "comment": "**Gabarito: A.** ECA, art. 226, § 2º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "D",
+    "text": "Segundo a Lei Henry Borel, quem tem o dever de comunicar a violência doméstica contra criança que presenciou é",
+    "options": [
+     "apenas o professor.",
+     "apenas o médico.",
+     "apenas o Conselho Tutelar.",
+     "qualquer pessoa.",
+     "apenas os parentes."
+    ],
+    "comment": "**Gabarito: D.** Art. 23.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "O homicídio qualificado contra menor de 14 anos, após a Lei Henry Borel,",
+    "options": [
+     "não é hediondo.",
+     "é crime hediondo.",
+     "é crime culposo.",
+     "é contravenção.",
+     "é julgado pelo juiz singular."
+    ],
+    "comment": "**Gabarito: B.** Lei 8.072/1990, art. 1º, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 14.344/2022; ECA, art. 226.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

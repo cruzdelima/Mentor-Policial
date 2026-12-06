@@ -1,0 +1,258 @@
+{
+ "id": "est-probabilidade-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-06"
+ ],
+ "kind": "resumo",
+ "title": "Probabilidade e distribuições",
+ "subtitle": "Estatística · Probabilidade",
+ "minutes": 22,
+ "pdf": "estatistica_probabilidade.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**União**, **condicional**, **Bayes**, **independência** e a média e variância das distribuições."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Clássica",
+       "Favoráveis / possíveis (equiprováveis)"
+      ],
+      [
+       "Geométrica",
+       "Medida favorável / medida total (comprimento, área)"
+      ],
+      [
+       "Axiomática",
+       "P ≥ 0; P(Ω) = 1; disjuntos somam"
+      ],
+      [
+       "Complementar",
+       "P(Aᶜ) = 1 − P(A); pelo menos um = 1 − P(nenhum)"
+      ],
+      [
+       "União",
+       "P(A) + P(B) − P(A ∩ B)"
+      ],
+      [
+       "Condicional",
+       "P(A | B) = P(A ∩ B) / P(B)"
+      ],
+      [
+       "Independência",
+       "P(A ∩ B) = P(A) · P(B)"
+      ],
+      [
+       "Bayes",
+       "P(B | A) = P(B) · P(A | B) / P(A)"
+      ],
+      [
+       "Esperança e variância",
+       "E(X) = Σx·p; Var = E(X²) − E(X)²; Var(aX + b) = a²Var(X)"
+      ],
+      [
+       "Binomial",
+       "Média **np**; variância **np(1 − p)**"
+      ],
+      [
+       "Poisson",
+       "Média = variância = **λ**"
+      ],
+      [
+       "Normal",
+       "z = (x − μ)/σ; 68% / 95% / 99,7%"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "“Pelo menos um”: use o **complementar**.",
+      "União: tire a **interseção**.",
+      "Exclusivos com P > 0: **dependentes**.",
+      "Condição rara: muitos **falsos positivos**.",
+      "Contínua: P(X = a) = **0**.",
+      "Binomial: **np** e **npq**.",
+      "Poisson: média = variância."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PROBABILIDADE",
+  "rootSub": "Regras e distribuições",
+  "left": [
+   {
+    "label": "Definições",
+    "items": [
+     "Clássica",
+     "Geométrica",
+     "Axiomática"
+    ]
+   },
+   {
+    "label": "Regras",
+    "items": [
+     "Complementar",
+     "União",
+     "Produto"
+    ]
+   },
+   {
+    "label": "Condicional",
+    "items": [
+     "P(A e B) / P(B)",
+     "Prob. total",
+     "Bayes"
+    ]
+   },
+   {
+    "label": "Independência",
+    "items": [
+     "P(A)·P(B)",
+     "Exclusivos: não",
+     "P(A|B) = P(A)"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Discretas",
+    "items": [
+     "Função de prob.",
+     "Esperança",
+     "Variância"
+    ]
+   },
+   {
+    "label": "Binomial",
+    "items": [
+     "n ensaios",
+     "Média np",
+     "Variância npq"
+    ]
+   },
+   {
+    "label": "Poisson",
+    "items": [
+     "Por intervalo",
+     "Média lambda",
+     "Variância lambda"
+    ]
+   },
+   {
+    "label": "Normal",
+    "items": [
+     "Sino simétrico",
+     "z padronizado",
+     "68, 95, 99,7%"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Se P(A) = 0,3, então P(Aᶜ) = 0,7.",
+    "comment": "**Certo.** Complementar."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Se A e B são mutuamente exclusivos, P(A ∪ B) = P(A) + P(B) − P(A) · P(B).",
+    "comment": "**Errado.** Disjuntos: P(A) + P(B)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Se A e B são independentes, P(A ∩ B) = P(A) · P(B).",
+    "comment": "**Certo.** Definição."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A probabilidade condicional P(A | B) é igual a P(A ∩ B) · P(B).",
+    "comment": "**Errado.** É P(A ∩ B) / P(B)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A probabilidade de obter pelo menos uma cara em três lançamentos de uma moeda honesta é 7/8.",
+    "comment": "**Certo.** 1 − 1/8."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Na binomial com n = 20 e p = 0,5, a variância é 10.",
+    "comment": "**Errado.** np(1 − p) = 5."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Na distribuição de Poisson, média e variância são iguais.",
+    "comment": "**Certo.** λ."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A distribuição normal padrão tem média 1 e desvio padrão 0.",
+    "comment": "**Errado.** Média 0 e desvio 1."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A probabilidade geométrica é calculada pela razão entre medidas, como comprimentos ou áreas.",
+    "comment": "**Certo.** Definição geométrica."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Para uma variável contínua, P(X = 5) é igual ao valor da densidade no ponto 5.",
+    "comment": "**Errado.** P(X = 5) = 0."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "BUSSAB e MORETTIN, Estatística Básica; MEYER, Probabilidade.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

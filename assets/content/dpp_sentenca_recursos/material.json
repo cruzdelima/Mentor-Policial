@@ -1,0 +1,258 @@
+{
+ "id": "dpp-sentenca-recursos-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "PMPE26_TEN:sentenca-recursos-e-acoes-autonomas-de-impugnaca"
+ ],
+ "kind": "resumo",
+ "title": "Sentença, recursos e ações autônomas de impugnação",
+ "subtitle": "Direito Processual Penal · Sentença e recursos",
+ "minutes": 22,
+ "pdf": "dpp_sentenca_recursos.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Emendatio x mutatio**, a **tabela de prazos** e as súmulas do **HC**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Emendatio (383)",
+       "Mesmo fato, nova definição; **sem aditamento**; pena pode ser maior"
+      ],
+      [
+       "Mutatio (384)",
+       "Fato novo; MP **adita em 5 dias**; 3 testemunhas; **não** no 2º grau"
+      ],
+      [
+       "Art. 385",
+       "Juiz pode condenar mesmo com pedido de **absolvição** do MP"
+      ],
+      [
+       "Princípios",
+       "MP não desiste; **fungibilidade**; **extensão**; *non reformatio in pejus*"
+      ],
+      [
+       "RESE",
+       "**5 dias** + 2 de razões; não receber denúncia, pronúncia, ANPP"
+      ],
+      [
+       "Apelação",
+       "**5 dias** + 8 de razões; júri: novo julgamento uma vez só"
+      ],
+      [
+       "Embargos de declaração",
+       "**2 dias**"
+      ],
+      [
+       "Infringentes",
+       "**10 dias**; não unânime e **contra o réu**"
+      ],
+      [
+       "Carta testemunhável",
+       "**48 horas**; denegação do recurso"
+      ],
+      [
+       "Agravo em execução",
+       "**5 dias** (Súmula 700)"
+      ],
+      [
+       "Habeas corpus",
+       "Qualquer pessoa; não cabe: **multa**, **pena extinta**, exclusão de militar"
+      ],
+      [
+       "Revisão criminal",
+       "Só **pro réu**; **a qualquer tempo**; sem prisão (Súmula 393)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Emendatio: **sem** aditamento.",
+      "Mutatio: **com** aditamento, só no 1º grau.",
+      "Não recebeu a denúncia? **RESE**.",
+      "RESE e apelação: **5 dias**.",
+      "Declaração: **2 dias**; infringentes: **10**.",
+      "Carta: **48 horas**.",
+      "HC: **sem advogado**.",
+      "Revisão: **nunca** contra o réu."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "SENTENÇA E RECURSOS",
+  "rootSub": "CPP, arts. 381 a 667",
+  "left": [
+   {
+    "label": "Sentença",
+    "items": [
+     "Emendatio: 383",
+     "Mutatio: 384",
+     "Súmula 453 STF"
+    ]
+   },
+   {
+    "label": "Princípios",
+    "items": [
+     "MP não desiste",
+     "Fungibilidade",
+     "Sem reformatio"
+    ]
+   },
+   {
+    "label": "RESE",
+    "items": [
+     "5 dias",
+     "Rol taxativo",
+     "Juízo de retratação"
+    ]
+   },
+   {
+    "label": "Apelação",
+    "items": [
+     "5 + 8 dias",
+     "Júri: art. 593, III",
+     "Súmula 713 STF"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Embargos",
+    "items": [
+     "Declaração: 2 dias",
+     "Infringentes: 10",
+     "Só para a defesa"
+    ]
+   },
+   {
+    "label": "Outros",
+    "items": [
+     "Carta: 48 horas",
+     "Agravo: 5 dias",
+     "Sem efeito suspensivo"
+    ]
+   },
+   {
+    "label": "Habeas corpus",
+    "items": [
+     "Qualquer pessoa",
+     "Multa: não cabe",
+     "Súmula 691 STF"
+    ]
+   },
+   {
+    "label": "Revisão",
+    "items": [
+     "Só pro réu",
+     "A qualquer tempo",
+     "Sem prisão prévia"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na emendatio libelli, o juiz atribui nova definição jurídica ao fato sem modificar a sua descrição.",
+    "comment": "**Certo.** Art. 383."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A mutatio libelli pode ser aplicada pelo tribunal no julgamento da apelação.",
+    "comment": "**Errado.** Súmula 453 do STF."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O prazo para interpor apelação é de cinco dias.",
+    "comment": "**Certo.** Art. 593."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Os embargos de declaração no processo penal devem ser opostos em cinco dias.",
+    "comment": "**Errado.** Dois dias (arts. 382 e 619)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Os embargos infringentes são recurso exclusivo da defesa.",
+    "comment": "**Certo.** Cabem contra acórdão não unânime desfavorável ao réu (art. 609)."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Se somente o réu apelar, o tribunal pode agravar a pena se constatar erro na dosimetria.",
+    "comment": "**Errado.** Art. 617."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A carta testemunhável deve ser requerida em quarenta e oito horas.",
+    "comment": "**Certo.** Art. 640."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Cabe habeas corpus quando já extinta a pena privativa de liberdade.",
+    "comment": "**Errado.** Súmula 695 do STF."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A revisão criminal pode ser requerida a qualquer tempo, antes ou depois da extinção da pena.",
+    "comment": "**Certo.** Art. 622."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Admite-se revisão criminal contra sentença absolutória própria, a pedido do Ministério Público.",
+    "comment": "**Errado.** Não há revisão pro societate."
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 381 a 393 e 574 a 667; súmulas do STF e do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

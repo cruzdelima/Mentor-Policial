@@ -1,0 +1,361 @@
+{
+ "id": "est-apresentacao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-02"
+ ],
+ "kind": "aprofundado",
+ "title": "Apresentação de dados: tabelas e gráficos",
+ "subtitle": "Estatística · Estatística descritiva",
+ "minutes": 70,
+ "pdf": "estatistica_apresentacao_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "As questões trazem uma **tabela de frequências** e pedem a frequência **relativa** ou **acumulada**, o **ponto médio** de uma classe ou a leitura de um **histograma**. Saiba também qual gráfico combina com cada tipo de variável: **setores e barras** para qualitativas; **histograma** para quantitativa contínua agrupada em classes."
+    },
+    {
+     "t": "h2",
+     "text": "1. Séries e tabelas estatísticas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Uma tabela tem **título** (o quê, onde, quando), **cabeçalho**, **coluna indicadora**, **corpo** e **fonte** (no rodapé).",
+      "**Séries estatísticas**: **temporal** ou histórica (varia o **tempo**), **geográfica** (varia o **local**), **específica** ou categórica (varia o **fato**) e **mista** (combina duas ou mais, como a tabela de dupla entrada)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Distribuição de frequências"
+    },
+    {
+     "t": "p",
+     "text": "Exemplo: idades de **40 candidatos** de um curso preparatório, agrupadas em classes (o símbolo **|–** indica que o limite inferior **entra** e o superior **não entra**)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Classe (anos)",
+      "Ponto médio",
+      "fi",
+      "fr",
+      "Fi (acumulada)",
+      "Fr (acumulada)"
+     ],
+     "widths": [
+      0.2,
+      0.15,
+      0.1,
+      0.15,
+      0.2,
+      0.2
+     ],
+     "rows": [
+      [
+       "18 |– 22",
+       "20",
+       "6",
+       "15%",
+       "6",
+       "15%"
+      ],
+      [
+       "22 |– 26",
+       "24",
+       "14",
+       "35%",
+       "20",
+       "50%"
+      ],
+      [
+       "26 |– 30",
+       "28",
+       "12",
+       "30%",
+       "32",
+       "80%"
+      ],
+      [
+       "30 |– 34",
+       "32",
+       "8",
+       "20%",
+       "40",
+       "100%"
+      ],
+      [
+       "**Total**",
+       "",
+       "**40**",
+       "**100%**",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Frequência absoluta (fi)**: quantas vezes o valor ou a classe aparece. A soma é **n**.",
+      "**Frequência relativa (fr = fi/n)**: proporção ou percentual. A soma é **1 (100%)**. Ex.: 14/40 = 0,35.",
+      "**Frequência acumulada (Fi)**: soma das frequências **até aquela classe**. A última é **n**. Ex.: 50% dos candidatos têm **menos de 26 anos**.",
+      "**Amplitude da classe (h)**: diferença entre os limites (22 − 18 = **4**). **Ponto médio**: média dos limites ((18 + 22)/2 = **20**). **Amplitude total**: maior limite menos o menor (34 − 18 = **16**).",
+      "**Número de classes**: a **regra de Sturges** sugere k ≈ 1 + 3,3 · log n (para n = 40, k ≈ 6); outra regra prática é k ≈ √n."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Gráficos: qual usar"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Gráfico",
+      "Uso típico"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Setores** (pizza)",
+       "Partes de um **todo** em variável **qualitativa**; poucas categorias"
+      ],
+      [
+       "**Barras ou colunas**",
+       "Comparar categorias (qualitativas) ou valores de variável **discreta**"
+      ],
+      [
+       "**Linhas**",
+       "Evolução ao longo do **tempo** (série temporal)"
+      ],
+      [
+       "**Histograma**",
+       "Variável **contínua** agrupada em classes: retângulos **justapostos** (sem espaço), com **área proporcional à frequência**"
+      ],
+      [
+       "**Polígono de frequências**",
+       "Une os **pontos médios** do topo dos retângulos do histograma"
+      ],
+      [
+       "**Ogiva** (polígono de frequências **acumuladas**)",
+       "Mostra quantos valores estão **abaixo** de cada limite; útil para achar mediana e quartis"
+      ],
+      [
+       "**Diagrama de dispersão**",
+       "Relação entre **duas variáveis quantitativas** (base da correlação)"
+      ],
+      [
+       "**Boxplot**",
+       "Resumo em **cinco números** e identificação de **valores atípicos**"
+      ],
+      [
+       "**Ramo-e-folhas**",
+       "Mostra a forma da distribuição **preservando os dados originais**"
+      ],
+      [
+       "**Pictograma** e **cartograma**",
+       "Figuras ilustrativas; dados sobre **mapas**"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: histograma x gráfico de barras",
+     "text": "No **histograma**, as colunas ficam **encostadas** porque a variável é **contínua**; no gráfico de barras, há **espaço** entre as barras. Se as classes tiverem **amplitudes diferentes**, a **altura** deve ser a **densidade** (frequência ÷ amplitude), para que a área continue proporcional à frequência."
+    },
+    {
+     "t": "h2",
+     "text": "4. Boxplot e ramo-e-folhas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O **boxplot** (diagrama de caixa) usa **mínimo, Q1, mediana, Q3 e máximo**. A caixa vai de **Q1 a Q3** e contém os **50% centrais** dos dados; a linha interna é a **mediana**.",
+      "A **amplitude interquartil** é **AIQ = Q3 − Q1**. Valores abaixo de **Q1 − 1,5·AIQ** ou acima de **Q3 + 1,5·AIQ** são considerados **atípicos** (*outliers*) e aparecem como pontos isolados.",
+      "Mediana mais perto de **Q1** e “bigode” superior mais longo indicam **assimetria à direita** (positiva).",
+      "No **ramo-e-folhas**, o ramo é o dígito principal e as folhas são os últimos dígitos: 3 | 2 5 7 representa **32, 35 e 37**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Soma das fr = **100%**; última Fi = **n**.",
+      "Ponto médio = média dos limites da classe.",
+      "Histograma: barras **juntas**, área ∝ frequência.",
+      "Ogiva: frequências **acumuladas**.",
+      "Boxplot: caixa = **Q1 a Q3**; linha = **mediana**.",
+      "Setores: partes de um **todo**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na tabela do exemplo, a frequência relativa da classe 22 |– 26 é de 35%.",
+    "comment": "**Certo.** 14/40 = 0,35.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na tabela do exemplo, 80% dos candidatos têm 30 anos ou mais.",
+    "comment": "**Errado.** 80% têm menos de 30 anos (frequência acumulada).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na tabela do exemplo, o ponto médio da classe 26 |– 30 é 28 anos.",
+    "comment": "**Certo.** (26 + 30)/2.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Na tabela do exemplo, metade dos candidatos tem menos de 26 anos.",
+    "comment": "**Certo.** Fr acumulada até a 2ª classe = 50%.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "Na tabela do exemplo, a amplitude de cada classe é de 2 anos.",
+    "comment": "**Errado.** É de 4 anos.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "A soma das frequências relativas de uma distribuição é igual a 1.",
+    "comment": "**Certo.** Ou 100%.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "A frequência acumulada da última classe é igual ao número de classes.",
+    "comment": "**Errado.** É igual a n.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "Série temporal é aquela em que varia o tempo, mantendo-se fixos o local e o fato.",
+    "comment": "**Certo.** Ex.: ocorrências por ano.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "E",
+    "text": "Série geográfica é aquela em que o elemento variável é o tempo.",
+    "comment": "**Errado.** Varia o local.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "No histograma, os retângulos são justapostos, e suas áreas são proporcionais às frequências das classes.",
+    "comment": "**Certo.** Variável contínua.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "E",
+    "text": "O histograma é o gráfico mais adequado para representar uma variável qualitativa nominal.",
+    "comment": "**Errado.** Para qualitativa: barras ou setores.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "C",
+    "text": "O polígono de frequências pode ser obtido ligando-se os pontos médios das bases superiores dos retângulos do histograma.",
+    "comment": "**Certo.** Definição.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "E",
+    "text": "A ogiva representa as frequências simples de cada classe.",
+    "comment": "**Errado.** Representa as frequências acumuladas.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "C",
+    "text": "O gráfico de setores é adequado para mostrar a participação de cada categoria em um total.",
+    "comment": "**Certo.** Partes de um todo.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "O gráfico de linhas é apropriado para mostrar a evolução de uma variável ao longo do tempo.",
+    "comment": "**Certo.** Séries temporais.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "O diagrama de dispersão é usado para representar uma única variável qualitativa.",
+    "comment": "**Errado.** Relaciona duas variáveis quantitativas.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "No boxplot, a caixa central compreende os valores entre o primeiro e o terceiro quartis.",
+    "comment": "**Certo.** 50% centrais.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "No boxplot, a linha dentro da caixa representa a média aritmética dos dados.",
+    "comment": "**Errado.** Representa a mediana.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Pelo critério usual do boxplot, valores acima de Q3 + 1,5·(Q3 − Q1) são considerados atípicos.",
+    "comment": "**Certo.** Outliers.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "O diagrama de ramo-e-folhas perde os valores originais dos dados.",
+    "comment": "**Errado.** Ele preserva os dados originais.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "BUSSAB, W. O.; MORETTIN, P. A. Estatística Básica. Saraiva.",
+  "TRIOLA, M. F. Introdução à Estatística. LTC.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

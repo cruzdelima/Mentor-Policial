@@ -1,0 +1,568 @@
+{
+ "id": "le-divergencias-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LE",
+ "topicIds": [
+  "LE-07"
+ ],
+ "kind": "aprofundado",
+ "title": "Divergências entre português e espanhol (espanhol)",
+ "subtitle": "Língua Estrangeira · Espanhol",
+ "minutes": 80,
+ "pdf": "lingua_estrangeira_divergencias_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A proximidade entre as línguas é a maior armadilha: o candidato **acha que entendeu** e erra. Priorize os **heterossemânticos** (falsos amigos), depois o **gênero** e as construções que funcionam diferente do português: **gustar**, **hay**, **hace + tempo**, **muy/mucho** e a **colocação pronominal**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Língua Estrangeira, o AOCP parte de um **texto** em inglês ou espanhol e pergunta a **ideia principal**, o **sentido de uma palavra no contexto**, a que termo um **pronome** se refere e a **função gramatical** de expressões do texto (tempos verbais, modais, conectivos). Os enunciados vêm em português."
+    },
+    {
+     "t": "h2",
+     "text": "1. Heterossemânticos (falsos amigos)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espanhol",
+      "Significa",
+      "Espanhol",
+      "Significa"
+     ],
+     "widths": [
+      0.2,
+      0.3,
+      0.2,
+      0.3
+     ],
+     "rows": [
+      [
+       "*acordarse*",
+       "lembrar-se",
+       "*despertar*",
+       "acordar"
+      ],
+      [
+       "*apellido*",
+       "sobrenome",
+       "*apodo*",
+       "apelido"
+      ],
+      [
+       "*balcón*",
+       "sacada, varanda",
+       "*mostrador*",
+       "balcão"
+      ],
+      [
+       "*borrar*",
+       "apagar",
+       "*goma*",
+       "borracha"
+      ],
+      [
+       "*brincar*",
+       "pular",
+       "*jugar*",
+       "brincar"
+      ],
+      [
+       "*cachorro*",
+       "filhote",
+       "*perro*",
+       "cachorro"
+      ],
+      [
+       "*cola*",
+       "fila; rabo; cola",
+       "*fila*",
+       "fileira"
+      ],
+      [
+       "*embarazada*",
+       "grávida",
+       "*exquisito*",
+       "delicioso"
+      ],
+      [
+       "*escritorio*",
+       "escrivaninha",
+       "*oficina*",
+       "escritório"
+      ],
+      [
+       "*exprimir*",
+       "espremer",
+       "*expresar*",
+       "exprimir, expressar"
+      ],
+      [
+       "*rato*",
+       "momento",
+       "*ratón*",
+       "rato"
+      ],
+      [
+       "*salsa*",
+       "molho",
+       "*perejil*",
+       "salsinha"
+      ],
+      [
+       "*sitio*",
+       "lugar, local",
+       "*vaso*",
+       "copo"
+      ],
+      [
+       "*todavía*",
+       "ainda",
+       "*luego*",
+       "depois, logo"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Heterogenéricos (gênero diferente)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espanhol",
+      "Português",
+      "Espanhol",
+      "Português"
+     ],
+     "widths": [
+      0.22,
+      0.28,
+      0.22,
+      0.28
+     ],
+     "rows": [
+      [
+       "**el** viaje, **el** mensaje",
+       "**a** viagem, **a** mensagem",
+       "**la** leche",
+       "**o** leite"
+      ],
+      [
+       "**el** puente",
+       "**a** ponte",
+       "**la** sangre",
+       "**o** sangue"
+      ],
+      [
+       "**el** árbol",
+       "**a** árvore",
+       "**la** nariz",
+       "**o** nariz"
+      ],
+      [
+       "**el** color, **el** dolor",
+       "**a** cor, **a** dor",
+       "**la** sal, **la** miel",
+       "**o** sal, **o** mel"
+      ],
+      [
+       "**el** origen",
+       "**a** origem",
+       "**la** señal",
+       "**o** sinal"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Palavras terminadas em **-aje** são **masculinas** em espanhol (*el viaje, el garaje, el paisaje, el homenaje*); em português, **-agem** é feminino.",
+      "Os nomes das letras do alfabeto são **femininos** em espanhol: *la a, la be*.",
+      "Lembre: *el agua, el arma, el águila* são **femininos** com artigo *el* por eufonia (*el arma blanca*)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Heterotônicos (tonicidade diferente)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espanhol (sílaba tônica)",
+      "Português"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "po-li-**CÍ**-a",
+       "po-**LÍ**-cia"
+      ],
+      [
+       "a-ca-**DE**-mia",
+       "a-ca-de-**MI**-a"
+      ],
+      [
+       "de-mo-**CRA**-cia",
+       "de-mo-cra-**CI**-a"
+      ],
+      [
+       "ni-**VEL**",
+       "**NÍ**-vel"
+      ],
+      [
+       "ce-**RE**-bro",
+       "**CÉ**-re-bro"
+      ],
+      [
+       "al-co-**HOL**",
+       "**ÁL**-co-ol"
+      ],
+      [
+       "te-**LÉ**-fo-no",
+       "te-le-**FO**-ne"
+      ],
+      [
+       "**HÉ**-ro-e",
+       "he-**RÓI**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Divergências gramaticais"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Espanhol",
+      "Observação"
+     ],
+     "widths": [
+      0.2,
+      0.4,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Artigo neutro**",
+       "*lo bueno, lo importante, lo que pasó*",
+       "Não existe em português como artigo; traduz-se por “o”"
+      ],
+      [
+       "**Contrações**",
+       "Só *al* e *del*",
+       "*En el* (no), *de la* (da), *por el* (pelo) **não** se contraem"
+      ],
+      [
+       "**Apócope**",
+       "*buen, mal, gran, primer, tercer, algún, ningún, cien*",
+       "Antes de substantivo: *un **buen** policía*, *el **primer** día*, *un **gran** problema*"
+      ],
+      [
+       "**Muy x mucho**",
+       "*muy* + adjetivo/advérbio; *mucho* + substantivo/verbo",
+       "*Muy grande*; *mucho trabajo*; exceção: *mucho mejor*"
+      ],
+      [
+       "**Colocação pronominal**",
+       "Pronome **antes** do verbo conjugado (*me llamo, lo vi*); **depois, unido**, no infinitivo, gerúndio e imperativo afirmativo",
+       "Com verbo conjugado, o pronome vem antes: *Me llamo Ana* (e não *Llamo-me*); no imperativo afirmativo, vem unido: *Llámame*"
+      ],
+      [
+       "**Gustar**",
+       "*Me gusta el café*; *Me **gustan** los perros*",
+       "O que agrada é o **sujeito**: o verbo concorda com ele"
+      ],
+      [
+       "**Tratamento**",
+       "*usted/ustedes* + verbo na **3ª pessoa**",
+       "*Vosotros* (2ª plural) é usado na Espanha"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: gustar",
+     "text": "Em “Me **gustan** las películas”, o sujeito é *las películas*, por isso o verbo vai ao plural. A forma *“Yo gusto de películas”* é **errada** em espanhol."
+    },
+    {
+     "t": "h2",
+     "text": "5. Haber, hacer, eufonia e numerais"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "***Hay*** (de *haber*) indica **existência** e é **impessoal**: *Hay dos sospechosos* (há/tem dois suspeitos). Não se usa *tener* nesse sentido.",
+      "***Hace*** + tempo indica tempo decorrido: ***Hace** dos años que trabajo aquí* (há dois anos). Também indica clima: *hace calor, hace frío*.",
+      "**Eufonia**: *y → e* antes de *i-/hi-* (*policías **e** investigadores*); *o → u* antes de *o-/ho-* (*uno **u** otro*).",
+      "**Numerais**: a conjunção *y* aparece **só entre dezenas e unidades**: *treinta **y** uno*, *cuarenta **y** cinco*; mas *ciento uno*, *doscientos tres*. De 16 a 29 escreve-se junto: *dieciséis, veintiuno*. *Cien* antes de substantivo ou de *mil* (*cien policías, cien mil*); *ciento* nas demais (*ciento veinte*).",
+      "Sinais de pontuação **duplos**: *¿...?* e *¡...!*."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Leia **primeiro as perguntas** e depois o texto: assim você sabe o que procurar.",
+      "Use os **cognatos** e o **contexto** para deduzir o sentido das palavras, mas cuidado com os **falsos cognatos** (*actually*, *pretend*; *exquisito*, *embarazada*).",
+      "Nas questões de gramática, identifique a **função** da palavra no trecho: um *since* pode indicar tempo ou causa; um *should*, conselho ou obrigação.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "*Embarazada* = grávida; *oficina* = escritório; *acordarse* = lembrar-se.",
+      "*El viaje*, *la leche*, *el puente*, *la sangre*.",
+      "*Policía* tem tônica no **í**.",
+      "*Lo* neutro; só *al* e *del*.",
+      "*Un buen policía*; *el primer día*.",
+      "*Me gustan* + plural; *hay* = existe; *hace* + tempo."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Em espanhol, “acordarse” significa “lembrar-se”.",
+    "comment": "**Certo.** Acordar = despertar.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Em espanhol, “brincar” significa “brincar, divertir-se”.",
+    "comment": "**Errado.** Significa pular; brincar = jugar.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Em espanhol, “cachorro” significa “filhote”.",
+    "comment": "**Certo.** Cachorro (cão) = perro.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Em espanhol, “escritorio” significa “escritório”.",
+    "comment": "**Errado.** Escrivaninha; escritório = oficina.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Em espanhol, “sitio” pode significar “lugar, local”.",
+    "comment": "**Certo.** Heterossemântico.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Em espanhol, “rato” significa “rato, roedor”.",
+    "comment": "**Errado.** Momento; rato = ratón.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Em espanhol, “viaje” é substantivo masculino: “el viaje”.",
+    "comment": "**Certo.** -aje masculino.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Em espanhol, “leche” é substantivo masculino: “el leche”.",
+    "comment": "**Errado.** La leche.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Em espanhol, “puente” é masculino, diferentemente do português “ponte”.",
+    "comment": "**Certo.** El puente.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "Em espanhol, a palavra “policía” tem a sílaba tônica em “cí”.",
+    "comment": "**Certo.** Po-li-cí-a.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "A",
+    "text": "Em espanhol, “acordarse” significa",
+    "options": [
+     "lembrar-se.",
+     "acordar.",
+     "concordar.",
+     "deitar-se.",
+     "despertar alguém."
+    ],
+    "comment": "**Gabarito: A.** Acordar = despertar.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "D",
+    "text": "Em espanhol, “cachorro” significa",
+    "options": [
+     "cão.",
+     "gato.",
+     "lobo.",
+     "filhote.",
+     "cavalo."
+    ],
+    "comment": "**Gabarito: D.** Cão = perro.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "B",
+    "text": "Em espanhol, “rato” significa",
+    "options": [
+     "rato.",
+     "momento.",
+     "ladrão.",
+     "roedor.",
+     "rastro."
+    ],
+    "comment": "**Gabarito: B.** Rato = ratón.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "Assinale a alternativa em que o gênero está correto em espanhol.",
+    "options": [
+     "la viaje",
+     "el leche",
+     "la puente",
+     "el sangre",
+     "la nariz"
+    ],
+    "comment": "**Gabarito: E.** La nariz; el viaje; la leche; el puente; la sangre.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "Em espanhol, a palavra “policía” tem a sílaba tônica em",
+    "options": [
+     "po.",
+     "li.",
+     "cí.",
+     "a.",
+     "lí."
+    ],
+    "comment": "**Gabarito: C.** Po-li-cí-a.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "Em espanhol, a única forma correta é",
+    "options": [
+     "el primer día.",
+     "el primero día.",
+     "un bueno policía.",
+     "un grande problema.",
+     "algún vez."
+    ],
+    "comment": "**Gabarito: A.** Apócope; também alguna vez.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "E",
+    "text": "Em espanhol, a frase correta é",
+    "options": [
+     "Me gusta los perros.",
+     "Yo gusto de perros.",
+     "Me gustan el perro.",
+     "Yo gusto los perros.",
+     "Me gustan los perros."
+    ],
+    "comment": "**Gabarito: E.** O verbo concorda com o que agrada.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "B",
+    "text": "Em espanhol, para indicar existência, a forma adequada é",
+    "options": [
+     "Tiene dos heridos en la calle.",
+     "Hay dos heridos en la calle.",
+     "Ha dos heridos en la calle.",
+     "Están dos heridos.",
+     "Son dos heridos en la calle."
+    ],
+    "comment": "**Gabarito: B.** Haber impessoal.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "D",
+    "text": "Em espanhol, “Hace dos años que trabajo aquí” equivale a",
+    "options": [
+     "Faço dois anos de trabalho.",
+     "Trabalharei dois anos aqui.",
+     "Fiz dois anos aqui.",
+     "Há dois anos que trabalho aqui.",
+     "Trabalhei por dois anos."
+    ],
+    "comment": "**Gabarito: D.** Hace + tempo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "C",
+    "text": "Em espanhol, a escrita correta do número 31 é",
+    "options": [
+     "treinta uno.",
+     "treintiuno.",
+     "treinta y uno.",
+     "trenta y uno.",
+     "treinta e uno."
+    ],
+    "comment": "**Gabarito: C.** Y entre dezenas e unidades.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "REAL ACADEMIA ESPAÑOLA. Nueva gramática de la lengua española.",
+  "Diccionario de la lengua española (RAE).",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

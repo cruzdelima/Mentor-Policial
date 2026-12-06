@@ -1,0 +1,310 @@
+{
+ "id": "dpp-sentenca-recursos-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "PMPE26_TEN:sentenca-recursos-e-acoes-autonomas-de-impugnaca"
+ ],
+ "kind": "resumo",
+ "title": "Sentença, recursos e ações autônomas de impugnação",
+ "subtitle": "Direito Processual Penal · Sentença e recursos",
+ "minutes": 22,
+ "pdf": "dpp_sentenca_recursos.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Emendatio x mutatio**, a **tabela de prazos** e as súmulas do **HC**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Emendatio (383)",
+       "Mesmo fato, nova definição; **sem aditamento**; pena pode ser maior"
+      ],
+      [
+       "Mutatio (384)",
+       "Fato novo; MP **adita em 5 dias**; 3 testemunhas; **não** no 2º grau"
+      ],
+      [
+       "Art. 385",
+       "Juiz pode condenar mesmo com pedido de **absolvição** do MP"
+      ],
+      [
+       "Princípios",
+       "MP não desiste; **fungibilidade**; **extensão**; *non reformatio in pejus*"
+      ],
+      [
+       "RESE",
+       "**5 dias** + 2 de razões; não receber denúncia, pronúncia, ANPP"
+      ],
+      [
+       "Apelação",
+       "**5 dias** + 8 de razões; júri: novo julgamento uma vez só"
+      ],
+      [
+       "Embargos de declaração",
+       "**2 dias**"
+      ],
+      [
+       "Infringentes",
+       "**10 dias**; não unânime e **contra o réu**"
+      ],
+      [
+       "Carta testemunhável",
+       "**48 horas**; denegação do recurso"
+      ],
+      [
+       "Agravo em execução",
+       "**5 dias** (Súmula 700)"
+      ],
+      [
+       "Habeas corpus",
+       "Qualquer pessoa; não cabe: **multa**, **pena extinta**, exclusão de militar"
+      ],
+      [
+       "Revisão criminal",
+       "Só **pro réu**; **a qualquer tempo**; sem prisão (Súmula 393)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Emendatio: **sem** aditamento.",
+      "Mutatio: **com** aditamento, só no 1º grau.",
+      "Não recebeu a denúncia? **RESE**.",
+      "RESE e apelação: **5 dias**.",
+      "Declaração: **2 dias**; infringentes: **10**.",
+      "Carta: **48 horas**.",
+      "HC: **sem advogado**.",
+      "Revisão: **nunca** contra o réu."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "SENTENÇA E RECURSOS",
+  "rootSub": "CPP, arts. 381 a 667",
+  "left": [
+   {
+    "label": "Sentença",
+    "items": [
+     "Emendatio: 383",
+     "Mutatio: 384",
+     "Súmula 453 STF"
+    ]
+   },
+   {
+    "label": "Princípios",
+    "items": [
+     "MP não desiste",
+     "Fungibilidade",
+     "Sem reformatio"
+    ]
+   },
+   {
+    "label": "RESE",
+    "items": [
+     "5 dias",
+     "Rol taxativo",
+     "Juízo de retratação"
+    ]
+   },
+   {
+    "label": "Apelação",
+    "items": [
+     "5 + 8 dias",
+     "Júri: art. 593, III",
+     "Súmula 713 STF"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Embargos",
+    "items": [
+     "Declaração: 2 dias",
+     "Infringentes: 10",
+     "Só para a defesa"
+    ]
+   },
+   {
+    "label": "Outros",
+    "items": [
+     "Carta: 48 horas",
+     "Agravo: 5 dias",
+     "Sem efeito suspensivo"
+    ]
+   },
+   {
+    "label": "Habeas corpus",
+    "items": [
+     "Qualquer pessoa",
+     "Multa: não cabe",
+     "Súmula 691 STF"
+    ]
+   },
+   {
+    "label": "Revisão",
+    "items": [
+     "Só pro réu",
+     "A qualquer tempo",
+     "Sem prisão prévia"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na emendatio libelli, o juiz atribui nova definição jurídica ao fato sem modificar a sua descrição.",
+    "comment": "**Certo.** Art. 383.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A mutatio libelli pode ser aplicada pelo tribunal no julgamento da apelação.",
+    "comment": "**Errado.** Súmula 453 do STF.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O prazo para interpor apelação é de cinco dias.",
+    "comment": "**Certo.** Art. 593.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Os embargos de declaração no processo penal devem ser opostos em cinco dias.",
+    "comment": "**Errado.** Dois dias (arts. 382 e 619).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Os embargos infringentes são recurso exclusivo da defesa.",
+    "comment": "**Certo.** Cabem contra acórdão não unânime desfavorável ao réu (art. 609).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "Os embargos de declaração no processo penal devem ser opostos no prazo de",
+    "options": [
+     "5 dias.",
+     "10 dias.",
+     "2 dias.",
+     "8 dias.",
+     "15 dias."
+    ],
+    "comment": "**Gabarito: C.** Arts. 382 e 619.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Segundo o art. 576 do CPP, o Ministério Público",
+    "options": [
+     "não pode desistir de recurso que haja interposto.",
+     "pode desistir a qualquer tempo.",
+     "pode desistir com autorização do juiz.",
+     "não pode recorrer de absolvição.",
+     "só recorre de ofício."
+    ],
+    "comment": "**Gabarito: A.** Indisponibilidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "D",
+    "text": "NÃO cabe habeas corpus",
+    "options": [
+     "contra prisão ilegal.",
+     "contra ameaça à liberdade de locomoção.",
+     "contra prisão preventiva sem fundamentação.",
+     "quando já extinta a pena privativa de liberdade.",
+     "contra excesso de prazo da prisão."
+    ],
+    "comment": "**Gabarito: D.** Súmula 695.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Da decisão que denega a apelação cabe",
+    "options": [
+     "carta testemunhável.",
+     "recurso em sentido estrito.",
+     "agravo em execução.",
+     "embargos infringentes.",
+     "revisão criminal."
+    ],
+    "comment": "**Gabarito: B.** Art. 581, XV.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "E",
+    "text": "Se somente o réu recorrer, o tribunal",
+    "options": [
+     "pode agravar a pena.",
+     "deve anular a sentença.",
+     "pode reconhecer qualificadora não reconhecida.",
+     "deve remeter ao MP.",
+     "não pode agravar a pena."
+    ],
+    "comment": "**Gabarito: E.** Art. 617.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 381 a 393 e 574 a 667; súmulas do STF e do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

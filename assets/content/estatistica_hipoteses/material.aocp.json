@@ -1,0 +1,309 @@
+{
+ "id": "est-hipoteses-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "PMPE26_TEN:testes-de-hipoteses-teste-t-teste-f-e-analise-da"
+ ],
+ "kind": "resumo",
+ "title": "Testes de hipóteses: teste t, teste F e análise de variância",
+ "subtitle": "Estatística · Inferência",
+ "minutes": 18,
+ "pdf": "estatistica_hipoteses.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Erros I e II**, **p-valor**, **graus de liberdade** e a tabela da **ANOVA**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Estatística, o AOCP mistura **conceitos** (classificar variáveis, reconhecer a técnica de amostragem, interpretar erros tipo I e II) com **contas curtas**: média, mediana, variância, probabilidade de eventos e a reta de regressão. As alternativas erradas trazem o resultado de **erros comuns**: dividir por n em vez de n − 1, esquecer de subtrair a interseção, não ordenar os dados antes da mediana."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "H0",
+       "Igualdade; ausência de efeito"
+      ],
+      [
+       "H1",
+       "Bilateral (≠) ou unilateral (> ou <)"
+      ],
+      [
+       "Erro tipo I",
+       "Rejeitar H0 **verdadeira**; probabilidade **α**"
+      ],
+      [
+       "Erro tipo II",
+       "Não rejeitar H0 **falsa**; probabilidade **β**"
+      ],
+      [
+       "Poder",
+       "**1 − β**"
+      ],
+      [
+       "p-valor",
+       "p ≤ α → **rejeita** H0"
+      ],
+      [
+       "IC 95%",
+       "x̄ ± 1,96 · σ/√n"
+      ],
+      [
+       "Teste t",
+       "σ desconhecido; t = (x̄ − μ0)/(s/√n); gl = **n − 1**"
+      ],
+      [
+       "t x normal",
+       "Caudas mais pesadas; converge para a normal"
+      ],
+      [
+       "Teste F",
+       "s1²/s2²; positivo, assimétrico à direita"
+      ],
+      [
+       "ANOVA",
+       "3+ médias; F = QM entre / QM dentro"
+      ],
+      [
+       "gl da ANOVA",
+       "Entre **k − 1**; dentro **n − k**; total n − 1"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Tipo I: condenar **inocente**.",
+      "Tipo II: absolver **culpado**.",
+      "Menos α, mais β (n fixo).",
+      "p pequeno: **rejeita** H0.",
+      "σ desconhecido: **t**.",
+      "ANOVA compara **médias**.",
+      "ANOVA rejeitou? **Alguma** média difere."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "TESTES",
+  "rootSub": "Inferência estatística",
+  "left": [
+   {
+    "label": "Hipóteses",
+    "items": [
+     "H0: igualdade",
+     "H1: diferença",
+     "Uni ou bilateral"
+    ]
+   },
+   {
+    "label": "Erros",
+    "items": [
+     "Tipo I: alfa",
+     "Tipo II: beta",
+     "Poder: 1 - beta"
+    ]
+   },
+   {
+    "label": "p-valor",
+    "items": [
+     "p menor que alfa",
+     "Rejeita H0",
+     "Não é P(H0)"
+    ]
+   },
+   {
+    "label": "Intervalo",
+    "items": [
+     "Média ± erro",
+     "95%: z = 1,96",
+     "n maior: estreito"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Teste t",
+    "items": [
+     "Sigma desconhecido",
+     "gl = n - 1",
+     "Tende à normal"
+    ]
+   },
+   {
+    "label": "Duas médias",
+    "items": [
+     "Independentes",
+     "Pareadas",
+     "gl = n1 + n2 - 2"
+    ]
+   },
+   {
+    "label": "Teste F",
+    "items": [
+     "Duas variâncias",
+     "Só positivo",
+     "Assimétrico"
+    ]
+   },
+   {
+    "label": "ANOVA",
+    "items": [
+     "3 ou mais médias",
+     "QM entre/dentro",
+     "gl k - 1 e n - k"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O erro do tipo I ocorre quando se rejeita a hipótese nula verdadeira.",
+    "comment": "**Certo.** Probabilidade α.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O poder do teste é a probabilidade de cometer o erro do tipo II.",
+    "comment": "**Errado.** Poder = 1 − β.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Com p-valor igual a 0,01 e α = 5%, rejeita-se a hipótese nula.",
+    "comment": "**Certo.** 0,01 ≤ 0,05.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Com p-valor igual a 0,08 e α = 5%, rejeita-se a hipótese nula.",
+    "comment": "**Errado.** 0,08 > 0,05.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O teste t para uma média com amostra de 10 elementos tem 9 graus de liberdade.",
+    "comment": "**Certo.** n − 1.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "Não rejeitar a hipótese nula quando ela é falsa caracteriza o",
+    "options": [
+     "erro do tipo I.",
+     "erro do tipo II.",
+     "nível de significância.",
+     "poder do teste.",
+     "intervalo de confiança."
+    ],
+    "comment": "**Gabarito: B.** Probabilidade β.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "Com nível de significância de 5% e p-valor de 0,12, deve-se",
+    "options": [
+     "rejeitar H0.",
+     "concluir que H1 é verdadeira.",
+     "reduzir a amostra.",
+     "não rejeitar H0.",
+     "dobrar o p-valor."
+    ],
+    "comment": "**Gabarito: D.** 0,12 > 0,05.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "O teste t é preferível ao teste z para a média quando",
+    "options": [
+     "o desvio padrão populacional é desconhecido.",
+     "a população é infinita.",
+     "a amostra é muito grande e σ é conhecido.",
+     "a variável é qualitativa.",
+     "se comparam três médias."
+    ],
+    "comment": "**Gabarito: A.** Usa-se s.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "A análise de variância (ANOVA) de um fator é utilizada para",
+    "options": [
+     "comparar duas variâncias.",
+     "medir correlação.",
+     "estimar uma proporção.",
+     "ajustar uma reta.",
+     "comparar três ou mais médias."
+    ],
+    "comment": "**Gabarito: E.** H0: médias iguais.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "Mantidos os demais fatores, aumentar o tamanho da amostra",
+    "options": [
+     "aumenta o erro tipo I.",
+     "reduz o poder do teste.",
+     "aumenta o poder do teste.",
+     "alarga o intervalo de confiança.",
+     "não altera nada."
+    ],
+    "comment": "**Gabarito: C.** Mais informação.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "BUSSAB e MORETTIN; TRIOLA; MONTGOMERY e RUNGER.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

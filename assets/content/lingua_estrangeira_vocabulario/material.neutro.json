@@ -1,0 +1,257 @@
+{
+ "id": "le-vocabulario-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LE",
+ "topicIds": [
+  "LE-02"
+ ],
+ "kind": "resumo",
+ "title": "Vocabulário, sinônimos, antônimos e falsos cognatos",
+ "subtitle": "Língua Estrangeira · Inglês e espanhol",
+ "minutes": 15,
+ "pdf": "lingua_estrangeira_vocabulario.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Falsos cognatos** e o **sentido no contexto**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Palavra",
+      "Significa"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "*actually / pretend*",
+       "na verdade / fingir"
+      ],
+      [
+       "*push / pull*",
+       "empurrar / puxar"
+      ],
+      [
+       "*parents / relatives*",
+       "pais / parentes"
+      ],
+      [
+       "*policy / police*",
+       "diretriz / polícia"
+      ],
+      [
+       "*prejudice / injury*",
+       "preconceito / ferimento"
+      ],
+      [
+       "*attend / realize*",
+       "comparecer / perceber"
+      ],
+      [
+       "*-ful / -less*",
+       "cheio de / sem"
+      ],
+      [
+       "*look into / carry out*",
+       "investigar / realizar"
+      ],
+      [
+       "*give up / turn down*",
+       "desistir / recusar"
+      ],
+      [
+       "*embarazada / oficina*",
+       "grávida / escritório"
+      ],
+      [
+       "*largo / apellido*",
+       "comprido / sobrenome"
+      ],
+      [
+       "*exquisito / borracha*",
+       "delicioso / bêbada"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Parecida **não** quer dizer igual.",
+      "Phrasal verb: decore **com** a partícula.",
+      "*un-, il-, dis-*: **negação**.",
+      "*-er, -or*: **quem faz**.",
+      "*Taller* = **oficina**; *oficina* = **escritório**.",
+      "Confira o sentido **no contexto**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "VOCABULÁRIO",
+  "rootSub": "Inglês e espanhol",
+  "left": [
+   {
+    "label": "Falsos (EN)",
+    "items": [
+     "actually",
+     "pretend",
+     "push"
+    ]
+   },
+   {
+    "label": "Mais falsos",
+    "items": [
+     "policy",
+     "prejudice",
+     "eventually"
+    ]
+   },
+   {
+    "label": "Afixos",
+    "items": [
+     "un-, il-, dis-",
+     "-ful e -less",
+     "-er e -or"
+    ]
+   },
+   {
+    "label": "Antônimos",
+    "items": [
+     "arrest x release",
+     "guilty x innocent",
+     "allow x forbid"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Phrasal verbs",
+    "items": [
+     "look into",
+     "carry out",
+     "give up"
+    ]
+   },
+   {
+    "label": "Mais phrasal",
+    "items": [
+     "find out",
+     "break into",
+     "call off"
+    ]
+   },
+   {
+    "label": "Falsos (ES)",
+    "items": [
+     "embarazada",
+     "oficina",
+     "apellido"
+    ]
+   },
+   {
+    "label": "Mais (ES)",
+    "items": [
+     "largo",
+     "exquisito",
+     "borracha"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "“Actually” significa “na verdade”.",
+    "comment": "**Certo.** Falso cognato."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "“Attend” significa “atender ao telefone”.",
+    "comment": "**Errado.** Significa comparecer, frequentar."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "“Careless” significa “descuidado”.",
+    "comment": "**Certo.** -less = sem."
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Em espanhol, “taller” corresponde a “oficina mecânica”.",
+    "comment": "**Certo.** Heterossemântico."
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "Em espanhol, “borracha” significa “borracha de apagar”.",
+    "comment": "**Errado.** Significa bêbada; borracha = goma."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "“Find out” significa “sair de casa”.",
+    "comment": "**Errado.** Significa descobrir."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "“Break into” pode significar “arrombar, invadir”.",
+    "comment": "**Certo.** Break into a house."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "“Policy” e “police” são sinônimos.",
+    "comment": "**Errado.** Diretriz x polícia."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Em espanhol, “cena” significa “jantar”.",
+    "comment": "**Certo.** Cena = escena."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Em espanhol, “pelo” significa apenas “pelo de animal”, nunca “cabelo”.",
+    "comment": "**Errado.** Pelo = cabelo."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Cambridge Dictionary; Diccionario de la lengua española (RAE).",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

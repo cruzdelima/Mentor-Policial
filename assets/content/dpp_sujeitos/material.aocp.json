@@ -1,0 +1,310 @@
+{
+ "id": "dpp-sujeitos-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "PMPE26_TEN:sujeitos-do-processo-e-comunicacao-dos-atos"
+ ],
+ "kind": "resumo",
+ "title": "Sujeitos do processo e comunicação dos atos",
+ "subtitle": "Direito Processual Penal · Sujeitos e comunicação dos atos",
+ "minutes": 20,
+ "pdf": "dpp_sujeitos.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Impedimento x suspeição**, **assistente**, **art. 366** e **Súmula 710**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Impedimento (252)",
+       "Fatos do **processo**: atuou como MP, delegado, perito, **testemunha**; parente até 3º grau"
+      ],
+      [
+       "Suspeição (254)",
+       "Vínculo com as **partes**: amigo íntimo, inimigo, credor, conselheiro"
+      ],
+      [
+       "Súmula 234 STJ",
+       "MP da investigação **pode** denunciar"
+      ],
+      [
+       "Defesa técnica",
+       "Obrigatória (art. 261); falta = nulidade absoluta; deficiência = só com prejuízo"
+      ],
+      [
+       "Abandono",
+       "Só com justo motivo; **infração disciplinar** (Lei 14.752/2023)"
+      ],
+      [
+       "Assistente",
+       "Ação **pública**; ofendido ou CADI; até o trânsito; corréu **não**"
+      ],
+      [
+       "Admissão",
+       "Decisão **irrecorrível** (art. 273)"
+      ],
+      [
+       "Apelação supletiva",
+       "Não habilitado: **15 dias** após o fim do prazo do MP"
+      ],
+      [
+       "Citação",
+       "Pessoal (regra); preso: **pessoal**; militar: via **chefe**; edital: **15 dias**"
+      ],
+      [
+       "Hora certa",
+       "Réu que **se oculta**; revel: defensor dativo"
+      ],
+      [
+       "Art. 366",
+       "Edital + sem comparecer + sem advogado: suspende processo **e** prescrição"
+      ],
+      [
+       "Prazos",
+       "Da **intimação** (Súmula 710); contínuos; exclui o dia do começo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Juiz-testemunha: **impedido**.",
+      "Amigo íntimo: **suspeito**.",
+      "MP investigou? **Pode** denunciar.",
+      "Sem defensor: **nulidade absoluta**.",
+      "Assistente: só **ação pública**.",
+      "Preso: citação **pessoal**.",
+      "Edital sem resposta: **tudo suspenso**.",
+      "Prazo: da **intimação**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "SUJEITOS E ATOS",
+  "rootSub": "CPP, arts. 251 a 372",
+  "left": [
+   {
+    "label": "Juiz",
+    "items": [
+     "Impedimento: 252",
+     "Suspeição: 254",
+     "Até o 3º grau"
+    ]
+   },
+   {
+    "label": "MP",
+    "items": [
+     "Ação pública",
+     "Fiscal da lei",
+     "Súmula 234 STJ"
+    ]
+   },
+   {
+    "label": "Defesa",
+    "items": [
+     "Sempre obrigatória",
+     "Súmula 523 STF",
+     "Sem procuração"
+    ]
+   },
+   {
+    "label": "Assistente",
+    "items": [
+     "Ofendido ou CADI",
+     "Até o trânsito",
+     "Sem recurso"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Citação",
+    "items": [
+     "Mandado: regra",
+     "Preso: pessoal",
+     "Militar: chefe"
+    ]
+   },
+   {
+    "label": "Hora certa",
+    "items": [
+     "Réu se oculta",
+     "Defensor dativo",
+     "Constitucional"
+    ]
+   },
+   {
+    "label": "Edital",
+    "items": [
+     "Prazo de 15 dias",
+     "Art. 366",
+     "Súmula 415 STJ"
+    ]
+   },
+   {
+    "label": "Intimação",
+    "items": [
+     "MP: pessoal",
+     "Advogado: diário",
+     "Súmula 710 STF"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Está impedido o juiz que tiver funcionado no processo como autoridade policial.",
+    "comment": "**Certo.** Art. 252, I.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O juiz credor de uma das partes está impedido de atuar no processo.",
+    "comment": "**Errado.** É hipótese de suspeição (art. 254, V).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A participação do membro do MP na investigação não o torna impedido para oferecer a denúncia.",
+    "comment": "**Certo.** Súmula 234 do STJ.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O assistente de acusação pode intervir na ação penal privada.",
+    "comment": "**Errado.** Só na pública (art. 268).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O réu preso será citado pessoalmente.",
+    "comment": "**Certo.** Art. 360.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "O réu preso deve ser citado",
+    "options": [
+     "por edital.",
+     "por hora certa.",
+     "pessoalmente.",
+     "na pessoa do diretor do presídio.",
+     "por carta."
+    ],
+    "comment": "**Gabarito: C.** Art. 360.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "A citação com hora certa é cabível quando o réu",
+    "options": [
+     "se oculta para não ser citado.",
+     "está no estrangeiro.",
+     "está preso.",
+     "é militar.",
+     "é funcionário público."
+    ],
+    "comment": "**Gabarito: A.** Art. 362.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "A intimação do Ministério Público no processo penal é",
+    "options": [
+     "feita por edital.",
+     "feita pelo diário oficial.",
+     "dispensada.",
+     "feita por carta.",
+     "pessoal."
+    ],
+    "comment": "**Gabarito: E.** Art. 370, § 4º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "O prazo da citação por edital é de",
+    "options": [
+     "10 dias.",
+     "15 dias.",
+     "20 dias.",
+     "30 dias.",
+     "60 dias."
+    ],
+    "comment": "**Gabarito: B.** Art. 361.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Segundo a Súmula 523 do STF, a deficiência da defesa",
+    "options": [
+     "gera nulidade absoluta.",
+     "é irrelevante.",
+     "gera inexistência.",
+     "só anula o processo se houver prova de prejuízo para o réu.",
+     "anula só a sentença."
+    ],
+    "comment": "**Gabarito: D.** Súmula 523.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 251 a 372; súmulas do STF e do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

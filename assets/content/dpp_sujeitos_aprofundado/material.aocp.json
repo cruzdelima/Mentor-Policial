@@ -1,0 +1,446 @@
+{
+ "id": "dpp-sujeitos-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "PMPE26_TEN:sujeitos-do-processo-e-comunicacao-dos-atos"
+ ],
+ "kind": "aprofundado",
+ "title": "Sujeitos do processo e comunicação dos atos",
+ "subtitle": "Direito Processual Penal · Sujeitos e comunicação dos atos",
+ "minutes": 90,
+ "pdf": "dpp_sujeitos_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "As questões mais comuns: diferença entre **impedimento** (fatos **objetivos** ligados ao processo, art. 252) e **suspeição** (vínculos **subjetivos** com as partes, art. 254); **Súmula 234 do STJ**; poderes do **assistente**; espécies de **citação** e o **art. 366** (edital + não comparecimento = suspensão do processo **e** da prescrição); contagem do prazo **da intimação** (Súmula 710 do STF)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "h2",
+     "text": "1. Juiz: impedimento e suspeição"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Impedimento (art. 252)",
+      "Suspeição (art. 254)"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Cônjuge ou parente até o **3º grau** atuou no processo como defensor, MP, autoridade policial, auxiliar ou perito",
+       "For **amigo íntimo ou inimigo capital** de qualquer das partes"
+      ],
+      [
+       "O próprio juiz atuou nessas funções ou foi **testemunha**",
+       "Ele, cônjuge, ascendente ou descendente responder a processo por **fato análogo**"
+      ],
+      [
+       "Atuou como juiz de **outra instância**, pronunciando-se sobre a questão",
+       "Tiver **aconselhado** qualquer das partes"
+      ],
+      [
+       "Ele, cônjuge ou parente até o 3º grau for **parte** ou **diretamente interessado**",
+       "For **credor ou devedor**, tutor ou curador de qualquer das partes"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Nos **juízos coletivos**, não podem servir no mesmo processo juízes **parentes** entre si até o 3º grau (art. 253).",
+      "A suspeição **não** será declarada nem reconhecida quando a parte **injuriar o juiz** ou **de propósito der motivo** para criá-la (art. 256).",
+      "As regras de impedimento e suspeição aplicam-se, no que couber, aos **membros do MP** (art. 258), aos **peritos** e **intérpretes** e aos **serventuários**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Ministério Público (arts. 257 e 258)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cabe ao MP **promover, privativamente, a ação penal pública** e **fiscalizar a execução da lei** (art. 257).",
+      "Os órgãos do MP não funcionam nos processos em que o juiz ou qualquer das partes for seu **cônjuge** ou **parente** até o 3º grau (art. 258)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Súmula 234 do STJ",
+     "text": "A **participação** de membro do MP na **fase investigatória** criminal **não acarreta** o seu impedimento ou suspeição para o oferecimento da denúncia."
+    },
+    {
+     "t": "h2",
+     "text": "3. Acusado e defensor (arts. 259 a 267)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A impossibilidade de identificar o acusado pelo **verdadeiro nome** não retarda a ação penal quando **certa a identidade física** (art. 259).",
+      "**Nenhum acusado, ainda que ausente ou foragido**, será processado ou julgado **sem defensor** (art. 261). A defesa do defensor público ou dativo deve ser sempre exercida por **manifestação fundamentada**.",
+      "Se o acusado não tiver defensor, o juiz **nomeia** um, ressalvado o direito de, a todo tempo, **nomear outro de sua confiança** ou **defender-se sozinho**, se tiver habilitação (art. 263). O acusado que **não for pobre** paga os honorários do dativo.",
+      "O defensor **não pode abandonar** o processo sem **justo motivo**, previamente comunicado ao juiz, sob pena de responder por **infração disciplinar** perante o órgão correicional competente (art. 265, redação da Lei 14.752/2023).",
+      "A constituição de defensor **independe de procuração** se o acusado o indicar no **interrogatório** (art. 266).",
+      "O STF declarou **não recepcionada** a **condução coercitiva** do investigado ou réu para **interrogatório** (ADPFs 395 e 444)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Súmula 523 do STF",
+     "text": "No processo penal, a **falta** da defesa constitui nulidade **absoluta**, mas a sua **deficiência** só o anulará se houver **prova de prejuízo** para o réu."
+    },
+    {
+     "t": "h2",
+     "text": "4. Assistente de acusação (arts. 268 a 273)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Pode intervir como assistente do MP, **na ação penal pública**, o **ofendido** ou seu representante legal ou, na falta, o **cônjuge, ascendente, descendente ou irmão** (art. 268 c/c art. 31).",
+      "É admitido **enquanto não passar em julgado** a sentença e recebe a causa **no estado em que se achar** (art. 269). **Não** cabe na fase de inquérito.",
+      "O **corréu** no mesmo processo **não pode** intervir como assistente (art. 270).",
+      "Pode **propor meios de prova**, **fazer perguntas** às testemunhas, **participar do debate oral** e **arrazoar os recursos** interpostos pelo MP ou por ele próprio (art. 271).",
+      "O MP é ouvido sobre a admissão; **do despacho que admitir ou não o assistente, não cabe recurso** (art. 273).",
+      "Pode **apelar supletivamente** se o MP não apelar (art. 598): para o ofendido **não habilitado**, o prazo é de **15 dias** e corre do dia em que **terminar o prazo do MP** (Súmula 448 do STF); para o assistente **já habilitado**, a jurisprudência aplica o prazo comum de **5 dias**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Citação (arts. 351 a 369)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Espécie",
+      "Regra"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Pessoal (mandado)**",
+       "Regra (art. 351). Fora da jurisdição do juiz: **carta precatória** (art. 353). **Militar**: por intermédio do **chefe do serviço** (art. 358). **Preso**: sempre **pessoalmente** (art. 360)"
+      ],
+      [
+       "**Por hora certa**",
+       "Quando o acusado **se oculta** para não ser citado (art. 362). Se não comparecer, nomeia-se **defensor dativo**. O STF julgou o instituto **constitucional** (Tema 613)"
+      ],
+      [
+       "**Por edital**",
+       "Acusado **não encontrado**: prazo de **15 dias** (art. 361)"
+      ],
+      [
+       "**Carta rogatória**",
+       "Acusado no **estrangeiro**, em lugar sabido: **suspende a prescrição** até o cumprimento (art. 368)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Art. 366: citação por edital sem comparecimento",
+     "text": "Se o acusado, citado por **edital**, **não comparecer nem constituir advogado**, ficam **suspensos o processo e o prazo prescricional**. O juiz pode determinar a **produção antecipada de provas urgentes** e, se for o caso, decretar a **preventiva** (art. 312). A suspensão da prescrição é regulada pelo **máximo da pena** cominada (Súmula 415 do STJ), e a antecipação de provas exige **fundamentação concreta**, não bastando o mero decurso do tempo (Súmula 455 do STJ)."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "É **nula** a citação por edital de réu **preso na mesma unidade da Federação** em que o juiz exerce a jurisdição (Súmula 351 do STF).",
+      "Não é nula a citação por edital que indica o **dispositivo da lei penal**, embora não transcreva a denúncia (Súmula 366 do STF).",
+      "O processo segue **sem a presença** do acusado que, citado ou intimado **pessoalmente**, deixar de comparecer sem motivo justificado ou mudar de residência sem comunicar o novo endereço (art. 367)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Intimações e prazos (arts. 370 a 372 e 798)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A intimação do **defensor constituído**, do advogado do querelante e do **assistente** faz-se por **publicação** no órgão oficial, com o **nome do acusado**, sob pena de nulidade (art. 370, § 1º).",
+      "A intimação do **MP** e do **defensor nomeado** (dativo) é **pessoal** (art. 370, § 4º). A Defensoria Pública também tem intimação pessoal (LC 80/1994).",
+      "Os prazos são **contínuos e peremptórios**, não se interrompendo por férias, domingo ou feriado; **não se computa o dia do começo**, incluindo-se o do vencimento (art. 798)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Súmula 710 do STF",
+     "text": "No processo penal, contam-se os prazos da **data da intimação**, e **não da juntada** aos autos do mandado ou da carta precatória ou de ordem."
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: precatória",
+     "text": "Intimada a defesa da **expedição** da carta precatória, é **desnecessária** a intimação da data da audiência no juízo deprecado (Súmula 273 do STJ). A falta de intimação da expedição gera nulidade **relativa** (Súmula 155 do STF)."
+    },
+    {
+     "t": "h2",
+     "text": "7. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Monte uma tabela de **prazos**: inquérito (10 preso, 30 solto; federal 15 + 15 e 30), denúncia (5 preso, 15 solto), temporária (5 + 5; hediondos 30 + 30), decadência (6 meses; 12 na violência doméstica contra a mulher).",
+      "Nas prisões, a alternativa errada troca **um requisito**: a preventiva **não** pode ser decretada de ofício; a temporária só cabe no **inquérito**; o flagrante **presumido** exige ser encontrado logo depois com objetos.",
+      "Na ação penal, ache a **regra**: pública incondicionada (regra), condicionada (representação ou requisição) ou privada (queixa).",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Juiz que foi **testemunha** no processo: **impedido**. Amigo íntimo da parte: **suspeito**.",
+      "MP que atuou na investigação **pode** oferecer a denúncia (Súmula 234 do STJ).",
+      "Assistente: só na **ação pública**, após o recebimento e até o trânsito; decisão sobre a admissão é **irrecorrível**.",
+      "Edital + não comparecimento + sem advogado: suspende processo **e** prescrição.",
+      "Réu preso: citação **pessoal**.",
+      "Prazo conta da **intimação**, não da juntada."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O juiz que tiver servido como testemunha no processo está impedido de nele exercer a jurisdição.",
+    "comment": "**Certo.** Art. 252, II.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A amizade íntima entre o juiz e o réu é causa de impedimento.",
+    "comment": "**Errado.** É causa de suspeição (art. 254, I).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Não se reconhece a suspeição quando a parte, de propósito, der motivo para criá-la.",
+    "comment": "**Certo.** Art. 256.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O membro do MP que participou da investigação criminal fica impedido de oferecer a denúncia.",
+    "comment": "**Errado.** Súmula 234 do STJ.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Nenhum acusado, ainda que ausente ou foragido, será processado ou julgado sem defensor.",
+    "comment": "**Certo.** Art. 261.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "No processo penal, a deficiência da defesa constitui nulidade absoluta, independentemente de prejuízo.",
+    "comment": "**Errado.** Súmula 523 do STF: só se houver prova de prejuízo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A constituição de defensor independe de instrumento de mandato se o acusado o indicar por ocasião do interrogatório.",
+    "comment": "**Certo.** Art. 266.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O acusado que tenha habilitação técnica não pode defender-se a si mesmo no processo penal.",
+    "comment": "**Errado.** Pode (art. 263).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O corréu no mesmo processo não poderá intervir como assistente do Ministério Público.",
+    "comment": "**Certo.** Art. 270.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O assistente de acusação pode ser admitido durante o inquérito policial.",
+    "comment": "**Errado.** Só na ação penal, até o trânsito em julgado (art. 269).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "Está impedido de exercer jurisdição no processo o juiz que",
+    "options": [
+     "for amigo íntimo do réu.",
+     "tiver servido como testemunha no processo.",
+     "for credor da vítima.",
+     "tiver aconselhado a parte.",
+     "for inimigo capital do réu."
+    ],
+    "comment": "**Gabarito: B.** Art. 252, II.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "D",
+    "text": "É hipótese de suspeição do juiz",
+    "options": [
+     "ter atuado como perito no processo.",
+     "ter atuado como delegado no caso.",
+     "ser parente da parte até o 3º grau.",
+     "ser amigo íntimo ou inimigo capital de qualquer das partes.",
+     "ter funcionado como juiz de outra instância."
+    ],
+    "comment": "**Gabarito: D.** Art. 254, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "Segundo a Súmula 234 do STJ, a participação do membro do MP na fase investigatória",
+    "options": [
+     "não acarreta seu impedimento ou suspeição para o oferecimento da denúncia.",
+     "gera impedimento.",
+     "gera suspeição.",
+     "anula o inquérito.",
+     "exige designação de outro promotor."
+    ],
+    "comment": "**Gabarito: A.** Súmula 234 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "Após a Lei 14.752/2023, o defensor que abandona o processo sem justo motivo, previamente comunicado ao juiz,",
+    "options": [
+     "paga multa de 10 a 100 salários mínimos.",
+     "comete crime de abandono.",
+     "fica impedido de advogar por 1 ano.",
+     "tem sua inscrição cancelada.",
+     "responde por infração disciplinar perante o órgão correicional competente."
+    ],
+    "comment": "**Gabarito: E.** Art. 265.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "Pode intervir como assistente do MP",
+    "options": [
+     "o corréu no mesmo processo.",
+     "o delegado que presidiu o inquérito.",
+     "o ofendido ou, na sua falta, o cônjuge, ascendente, descendente ou irmão.",
+     "qualquer cidadão.",
+     "o perito oficial."
+    ],
+    "comment": "**Gabarito: C.** Arts. 268 e 31.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "Do despacho que admitir ou não o assistente de acusação",
+    "options": [
+     "cabe RESE.",
+     "não cabe recurso.",
+     "cabe apelação.",
+     "cabe carta testemunhável.",
+     "cabem embargos infringentes."
+    ],
+    "comment": "**Gabarito: B.** Art. 273.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "E",
+    "text": "O militar será citado",
+    "options": [
+     "por edital.",
+     "por hora certa.",
+     "pelo correio.",
+     "por carta rogatória.",
+     "por intermédio do chefe do respectivo serviço."
+    ],
+    "comment": "**Gabarito: E.** Art. 358.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "Citado por edital, se o acusado não comparecer nem constituir advogado,",
+    "options": [
+     "ficarão suspensos o processo e o curso do prazo prescricional.",
+     "o processo segue à revelia.",
+     "será nomeado defensor dativo e o processo prossegue.",
+     "a punibilidade será extinta.",
+     "será decretada a prisão temporária."
+    ],
+    "comment": "**Gabarito: A.** Art. 366.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "D",
+    "text": "Segundo a Súmula 415 do STJ, o período de suspensão do prazo prescricional do art. 366 do CPP",
+    "options": [
+     "é indeterminado.",
+     "é de 4 anos.",
+     "é de 2 anos.",
+     "é regulado pelo máximo da pena cominada.",
+     "é regulado pela pena mínima."
+    ],
+    "comment": "**Gabarito: D.** Súmula 415 do STJ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "C",
+    "text": "No processo penal, segundo a Súmula 710 do STF, os prazos contam-se",
+    "options": [
+     "da juntada do mandado.",
+     "da juntada da precatória.",
+     "da data da intimação.",
+     "do primeiro dia útil após a juntada.",
+     "da publicação da pauta."
+    ],
+    "comment": "**Gabarito: C.** Súmula 710.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 251 a 273, 351 a 372, 598 e 798; Lei 14.752/2023.",
+  "Súmulas 155, 351, 366, 448, 523 e 710 do STF; Súmulas 234, 273, 415 e 455 do STJ; ADPFs 395 e 444.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "id": "le-divergencias-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LE",
+ "topicIds": [
+  "LE-07"
+ ],
+ "kind": "resumo",
+ "title": "Divergências entre português e espanhol (espanhol)",
+ "subtitle": "Língua Estrangeira · Espanhol",
+ "minutes": 15,
+ "pdf": "lingua_estrangeira_divergencias.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Falsos amigos**, **gênero** e as construções **gustar**, **hay** e **hace**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Falsos amigos",
+       "*embarazada* grávida; *oficina* escritório; *acordarse* lembrar-se"
+      ],
+      [
+       "Mais falsos",
+       "*brincar* pular; *cachorro* filhote; *rato* momento; *sitio* lugar"
+      ],
+      [
+       "Masculinos",
+       "*el viaje, el puente, el árbol, el color, el origen*"
+      ],
+      [
+       "Femininos",
+       "*la leche, la sangre, la nariz, la sal, la señal*"
+      ],
+      [
+       "Tonicidade",
+       "*policía, democracia, nivel, cerebro, alcohol*"
+      ],
+      [
+       "Lo neutro",
+       "*lo bueno, lo importante*"
+      ],
+      [
+       "Contrações",
+       "Só **al** e **del**"
+      ],
+      [
+       "Apócope",
+       "*buen, mal, gran, primer, tercer, algún, ningún*"
+      ],
+      [
+       "Gustar",
+       "*Me gustan los perros* (concorda com o que agrada)"
+      ],
+      [
+       "Hay",
+       "Existência: *hay dos heridos*"
+      ],
+      [
+       "Hace",
+       "Tempo decorrido: *hace dos años*"
+      ],
+      [
+       "Numerais",
+       "*treinta y uno*; *ciento uno*; *dieciséis*"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Parece português? **Desconfie**.",
+      "*-aje* é **masculino**.",
+      "*La leche*, *la sangre*.",
+      "*Un buen día*, *el primer día*.",
+      "*Me gustan* + plural.",
+      "*Hay* para existência, não *tiene*."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "DIVERGÊNCIAS",
+  "rootSub": "Português x espanhol",
+  "left": [
+   {
+    "label": "Falsos amigos",
+    "items": [
+     "embarazada",
+     "oficina",
+     "acordarse"
+    ]
+   },
+   {
+    "label": "Mais falsos",
+    "items": [
+     "brincar: pular",
+     "cachorro: filhote",
+     "rato: momento"
+    ]
+   },
+   {
+    "label": "Masculinos",
+    "items": [
+     "el viaje",
+     "el puente",
+     "el árbol"
+    ]
+   },
+   {
+    "label": "Femininos",
+    "items": [
+     "la leche",
+     "la sangre",
+     "la nariz"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Tonicidade",
+    "items": [
+     "policía",
+     "nivel",
+     "cerebro"
+    ]
+   },
+   {
+    "label": "Gramática",
+    "items": [
+     "lo neutro",
+     "al e del",
+     "buen, primer"
+    ]
+   },
+   {
+    "label": "Construções",
+    "items": [
+     "me gustan",
+     "hay",
+     "hace dos años"
+    ]
+   },
+   {
+    "label": "Numerais",
+    "items": [
+     "treinta y uno",
+     "ciento uno",
+     "dieciséis"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Em espanhol, “embarazada” significa “grávida”.",
+    "comment": "**Certo.** Falso amigo."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Em espanhol, “cachorro” é o termo usual para “cão adulto”.",
+    "comment": "**Errado.** Filhote; cão = perro."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Em espanhol, “el viaje” é masculino.",
+    "comment": "**Certo.** -aje."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Em espanhol, “sangre” é masculino.",
+    "comment": "**Errado.** La sangre."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Em espanhol, “policía” tem acento na sílaba “cí”.",
+    "comment": "**Certo.** Heterotônico."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Em espanhol, a contração “pelo” é usada como em português.",
+    "comment": "**Errado.** Só al e del: por el."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Em espanhol, “un gran problema” apresenta apócope de “grande”.",
+    "comment": "**Certo.** Gran."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Em espanhol, a frase “Me gusta los perros” está correta.",
+    "comment": "**Errado.** Me gustan los perros."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Em espanhol, “Hay dos heridos” indica a existência de dois feridos.",
+    "comment": "**Certo.** Haber impessoal."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Em espanhol, escreve-se “ciento y uno”.",
+    "comment": "**Errado.** Ciento uno."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Real Academia Española.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

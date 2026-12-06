@@ -1,0 +1,308 @@
+{
+ "id": "le-vocabulario-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LE",
+ "topicIds": [
+  "LE-02"
+ ],
+ "kind": "resumo",
+ "title": "Vocabulário, sinônimos, antônimos e falsos cognatos",
+ "subtitle": "Língua Estrangeira · Inglês e espanhol",
+ "minutes": 15,
+ "pdf": "lingua_estrangeira_vocabulario.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Falsos cognatos** e o **sentido no contexto**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Língua Estrangeira, o AOCP parte de um **texto** em inglês ou espanhol e pergunta a **ideia principal**, o **sentido de uma palavra no contexto**, a que termo um **pronome** se refere e a **função gramatical** de expressões do texto (tempos verbais, modais, conectivos). Os enunciados vêm em português."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Palavra",
+      "Significa"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "*actually / pretend*",
+       "na verdade / fingir"
+      ],
+      [
+       "*push / pull*",
+       "empurrar / puxar"
+      ],
+      [
+       "*parents / relatives*",
+       "pais / parentes"
+      ],
+      [
+       "*policy / police*",
+       "diretriz / polícia"
+      ],
+      [
+       "*prejudice / injury*",
+       "preconceito / ferimento"
+      ],
+      [
+       "*attend / realize*",
+       "comparecer / perceber"
+      ],
+      [
+       "*-ful / -less*",
+       "cheio de / sem"
+      ],
+      [
+       "*look into / carry out*",
+       "investigar / realizar"
+      ],
+      [
+       "*give up / turn down*",
+       "desistir / recusar"
+      ],
+      [
+       "*embarazada / oficina*",
+       "grávida / escritório"
+      ],
+      [
+       "*largo / apellido*",
+       "comprido / sobrenome"
+      ],
+      [
+       "*exquisito / borracha*",
+       "delicioso / bêbada"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Parecida **não** quer dizer igual.",
+      "Phrasal verb: decore **com** a partícula.",
+      "*un-, il-, dis-*: **negação**.",
+      "*-er, -or*: **quem faz**.",
+      "*Taller* = **oficina**; *oficina* = **escritório**.",
+      "Confira o sentido **no contexto**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "VOCABULÁRIO",
+  "rootSub": "Inglês e espanhol",
+  "left": [
+   {
+    "label": "Falsos (EN)",
+    "items": [
+     "actually",
+     "pretend",
+     "push"
+    ]
+   },
+   {
+    "label": "Mais falsos",
+    "items": [
+     "policy",
+     "prejudice",
+     "eventually"
+    ]
+   },
+   {
+    "label": "Afixos",
+    "items": [
+     "un-, il-, dis-",
+     "-ful e -less",
+     "-er e -or"
+    ]
+   },
+   {
+    "label": "Antônimos",
+    "items": [
+     "arrest x release",
+     "guilty x innocent",
+     "allow x forbid"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Phrasal verbs",
+    "items": [
+     "look into",
+     "carry out",
+     "give up"
+    ]
+   },
+   {
+    "label": "Mais phrasal",
+    "items": [
+     "find out",
+     "break into",
+     "call off"
+    ]
+   },
+   {
+    "label": "Falsos (ES)",
+    "items": [
+     "embarazada",
+     "oficina",
+     "apellido"
+    ]
+   },
+   {
+    "label": "Mais (ES)",
+    "items": [
+     "largo",
+     "exquisito",
+     "borracha"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "“Actually” significa “na verdade”.",
+    "comment": "**Certo.** Falso cognato.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "“Attend” significa “atender ao telefone”.",
+    "comment": "**Errado.** Significa comparecer, frequentar.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "“Careless” significa “descuidado”.",
+    "comment": "**Certo.** -less = sem.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Em espanhol, “taller” corresponde a “oficina mecânica”.",
+    "comment": "**Certo.** Heterossemântico.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "Em espanhol, “borracha” significa “borracha de apagar”.",
+    "comment": "**Errado.** Significa bêbada; borracha = goma.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "A palavra inglesa “parents” significa",
+    "options": [
+     "parentes.",
+     "pais.",
+     "padrinhos.",
+     "vizinhos.",
+     "colegas."
+    ],
+    "comment": "**Gabarito: B.** Parentes = relatives.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "O phrasal verb “give up” significa",
+    "options": [
+     "entregar.",
+     "levantar.",
+     "descobrir.",
+     "desistir.",
+     "devolver."
+    ],
+    "comment": "**Gabarito: D.** Entregar = hand over.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "A palavra inglesa “eventually” significa",
+    "options": [
+     "finalmente, por fim.",
+     "eventualmente.",
+     "raramente.",
+     "imediatamente.",
+     "às vezes."
+    ],
+    "comment": "**Gabarito: A.** Falso cognato.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "Em espanhol, a palavra “largo” significa",
+    "options": [
+     "largo.",
+     "lento.",
+     "pesado.",
+     "alto.",
+     "comprido."
+    ],
+    "comment": "**Gabarito: E.** Largo (PT) = ancho.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "Em espanhol, a palavra “exquisito” significa",
+    "options": [
+     "esquisito.",
+     "estranho.",
+     "delicioso, requintado.",
+     "exagerado.",
+     "escasso."
+    ],
+    "comment": "**Gabarito: C.** Heterossemântico.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Cambridge Dictionary; Diccionario de la lengua española (RAE).",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

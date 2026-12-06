@@ -1,0 +1,309 @@
+{
+ "id": "est-probabilidade-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-06"
+ ],
+ "kind": "resumo",
+ "title": "Probabilidade e distribuições",
+ "subtitle": "Estatística · Probabilidade",
+ "minutes": 22,
+ "pdf": "estatistica_probabilidade.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**União**, **condicional**, **Bayes**, **independência** e a média e variância das distribuições."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Estatística, o AOCP mistura **conceitos** (classificar variáveis, reconhecer a técnica de amostragem, interpretar erros tipo I e II) com **contas curtas**: média, mediana, variância, probabilidade de eventos e a reta de regressão. As alternativas erradas trazem o resultado de **erros comuns**: dividir por n em vez de n − 1, esquecer de subtrair a interseção, não ordenar os dados antes da mediana."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Clássica",
+       "Favoráveis / possíveis (equiprováveis)"
+      ],
+      [
+       "Geométrica",
+       "Medida favorável / medida total (comprimento, área)"
+      ],
+      [
+       "Axiomática",
+       "P ≥ 0; P(Ω) = 1; disjuntos somam"
+      ],
+      [
+       "Complementar",
+       "P(Aᶜ) = 1 − P(A); pelo menos um = 1 − P(nenhum)"
+      ],
+      [
+       "União",
+       "P(A) + P(B) − P(A ∩ B)"
+      ],
+      [
+       "Condicional",
+       "P(A | B) = P(A ∩ B) / P(B)"
+      ],
+      [
+       "Independência",
+       "P(A ∩ B) = P(A) · P(B)"
+      ],
+      [
+       "Bayes",
+       "P(B | A) = P(B) · P(A | B) / P(A)"
+      ],
+      [
+       "Esperança e variância",
+       "E(X) = Σx·p; Var = E(X²) − E(X)²; Var(aX + b) = a²Var(X)"
+      ],
+      [
+       "Binomial",
+       "Média **np**; variância **np(1 − p)**"
+      ],
+      [
+       "Poisson",
+       "Média = variância = **λ**"
+      ],
+      [
+       "Normal",
+       "z = (x − μ)/σ; 68% / 95% / 99,7%"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "“Pelo menos um”: use o **complementar**.",
+      "União: tire a **interseção**.",
+      "Exclusivos com P > 0: **dependentes**.",
+      "Condição rara: muitos **falsos positivos**.",
+      "Contínua: P(X = a) = **0**.",
+      "Binomial: **np** e **npq**.",
+      "Poisson: média = variância."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PROBABILIDADE",
+  "rootSub": "Regras e distribuições",
+  "left": [
+   {
+    "label": "Definições",
+    "items": [
+     "Clássica",
+     "Geométrica",
+     "Axiomática"
+    ]
+   },
+   {
+    "label": "Regras",
+    "items": [
+     "Complementar",
+     "União",
+     "Produto"
+    ]
+   },
+   {
+    "label": "Condicional",
+    "items": [
+     "P(A e B) / P(B)",
+     "Prob. total",
+     "Bayes"
+    ]
+   },
+   {
+    "label": "Independência",
+    "items": [
+     "P(A)·P(B)",
+     "Exclusivos: não",
+     "P(A|B) = P(A)"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Discretas",
+    "items": [
+     "Função de prob.",
+     "Esperança",
+     "Variância"
+    ]
+   },
+   {
+    "label": "Binomial",
+    "items": [
+     "n ensaios",
+     "Média np",
+     "Variância npq"
+    ]
+   },
+   {
+    "label": "Poisson",
+    "items": [
+     "Por intervalo",
+     "Média lambda",
+     "Variância lambda"
+    ]
+   },
+   {
+    "label": "Normal",
+    "items": [
+     "Sino simétrico",
+     "z padronizado",
+     "68, 95, 99,7%"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Se P(A) = 0,3, então P(Aᶜ) = 0,7.",
+    "comment": "**Certo.** Complementar.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Se A e B são mutuamente exclusivos, P(A ∪ B) = P(A) + P(B) − P(A) · P(B).",
+    "comment": "**Errado.** Disjuntos: P(A) + P(B).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Se A e B são independentes, P(A ∩ B) = P(A) · P(B).",
+    "comment": "**Certo.** Definição.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A probabilidade condicional P(A | B) é igual a P(A ∩ B) · P(B).",
+    "comment": "**Errado.** É P(A ∩ B) / P(B).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A probabilidade de obter pelo menos uma cara em três lançamentos de uma moeda honesta é 7/8.",
+    "comment": "**Certo.** 1 − 1/8.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "A probabilidade de obter pelo menos uma cara em dois lançamentos de uma moeda honesta é",
+    "options": [
+     "3/4.",
+     "1/2.",
+     "1/4.",
+     "1.",
+     "2/3."
+    ],
+    "comment": "**Gabarito: A.** 1 − 1/4.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "Dois eventos A e B, com P(A) > 0 e P(B) > 0, são mutuamente exclusivos. Então eles são",
+    "options": [
+     "independentes.",
+     "complementares.",
+     "equiprováveis.",
+     "dependentes.",
+     "certos."
+    ],
+    "comment": "**Gabarito: D.** P(A ∩ B) = 0 ≠ P(A)·P(B).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "B",
+    "text": "Na distribuição de Poisson com média 4, a variância é",
+    "options": [
+     "2.",
+     "4.",
+     "16.",
+     "8.",
+     "1/4."
+    ],
+    "comment": "**Gabarito: B.** Média = variância.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "Para uma variável aleatória contínua X, P(X = 3) é",
+    "options": [
+     "igual à densidade em 3.",
+     "igual a 1/3.",
+     "maior que zero.",
+     "igual à média.",
+     "igual a zero."
+    ],
+    "comment": "**Gabarito: E.** Área nula.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "A definição de probabilidade que usa a razão entre comprimentos, áreas ou volumes é a",
+    "options": [
+     "clássica.",
+     "frequentista.",
+     "geométrica.",
+     "subjetiva.",
+     "axiomática."
+    ],
+    "comment": "**Gabarito: C.** Geométrica.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "BUSSAB e MORETTIN, Estatística Básica; MEYER, Probabilidade.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

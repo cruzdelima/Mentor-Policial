@@ -1,0 +1,309 @@
+{
+ "id": "dpp-nulidades-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "PMPE26_TEN:nulidades"
+ ],
+ "kind": "resumo",
+ "title": "Nulidades",
+ "subtitle": "Direito Processual Penal · Nulidades",
+ "minutes": 18,
+ "pdf": "dpp_nulidades.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Prejuízo**, **absoluta x relativa** e as **súmulas**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Prejuízo (563)",
+       "Sem prejuízo, **não há** nulidade"
+      ],
+      [
+       "Interesse (565)",
+       "Quem **deu causa** não pode arguir"
+      ],
+      [
+       "Instrumentalidade (566)",
+       "Ato que não influiu na decisão **não** é anulado"
+      ],
+      [
+       "Incompetência (567)",
+       "Anula **só atos decisórios**"
+      ],
+      [
+       "Convalidação",
+       "Ratificação (568), suprimento até a sentença (569), comparecimento (570)"
+      ],
+      [
+       "Relativa",
+       "Prejuízo **provado**; **preclui** se não arguida a tempo (572)"
+      ],
+      [
+       "Absoluta",
+       "Interesse público; **de ofício** e a **qualquer tempo**"
+      ],
+      [
+       "Causalidade (573)",
+       "Contamina os atos **dependentes**"
+      ],
+      [
+       "Inquérito",
+       "Vícios **não** anulam a ação penal"
+      ],
+      [
+       "Súmula 523",
+       "**Falta** de defesa: absoluta; **deficiência**: com prejuízo"
+      ],
+      [
+       "Súmulas 706 e 155",
+       "Prevenção e precatória: **relativas**"
+      ],
+      [
+       "Súmula 160",
+       "Tribunal **não** reconhece, contra o réu, nulidade não arguida"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "*Pas de nullité sans grief*.",
+      "Quem causou **não alega**.",
+      "Incompetência: só **decisórios**.",
+      "Relativa: **preclui**.",
+      "Absoluta: **a qualquer tempo**.",
+      "Inquérito viciado: ação **válida**.",
+      "Contra o réu, de ofício: **não**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "NULIDADES",
+  "rootSub": "CPP, arts. 563 a 573",
+  "left": [
+   {
+    "label": "Princípios",
+    "items": [
+     "Prejuízo",
+     "Interesse",
+     "Causalidade"
+    ]
+   },
+   {
+    "label": "Absoluta",
+    "items": [
+     "Interesse público",
+     "De ofício",
+     "A qualquer tempo"
+    ]
+   },
+   {
+    "label": "Relativa",
+    "items": [
+     "Interesse da parte",
+     "Prejuízo provado",
+     "Preclusão"
+    ]
+   },
+   {
+    "label": "Convalidação",
+    "items": [
+     "Ratificação",
+     "Suprir omissões",
+     "Comparecimento"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Incompetência",
+    "items": [
+     "Só decisórios",
+     "Remessa dos autos",
+     "Juiz competente"
+    ]
+   },
+   {
+    "label": "Inquérito",
+    "items": [
+     "Peça informativa",
+     "Não contamina",
+     "Prova ilícita: sai"
+    ]
+   },
+   {
+    "label": "Súmulas STF",
+    "items": [
+     "523: defesa",
+     "706: prevenção",
+     "712: desaforamento"
+    ]
+   },
+   {
+    "label": "Mais súmulas",
+    "items": [
+     "707: contrarrazões",
+     "708: renúncia",
+     "160: contra o réu"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Não se declara nulidade de ato que não resultou prejuízo para a acusação ou para a defesa.",
+    "comment": "**Certo.** Art. 563.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A incompetência do juízo anula todos os atos praticados, decisórios ou não.",
+    "comment": "**Errado.** Só os decisórios (art. 567).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A parte não pode arguir nulidade a que tenha dado causa.",
+    "comment": "**Certo.** Art. 565.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A nulidade relativa pode ser arguida a qualquer tempo, sem preclusão.",
+    "comment": "**Errado.** Art. 572.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Vícios do inquérito policial não anulam a ação penal.",
+    "comment": "**Certo.** O inquérito é peça informativa.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "Segundo a Súmula 523 do STF, a falta de defesa no processo penal constitui nulidade",
+    "options": [
+     "relativa.",
+     "sanável.",
+     "inexistente.",
+     "absoluta.",
+     "dependente de prova de prejuízo."
+    ],
+    "comment": "**Gabarito: D.** Súmula 523.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "As omissões da denúncia poderão ser supridas",
+    "options": [
+     "a todo tempo, antes da sentença final.",
+     "somente até o recebimento.",
+     "apenas na resposta à acusação.",
+     "só pelo tribunal.",
+     "nunca."
+    ],
+    "comment": "**Gabarito: A.** Art. 569.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "A nulidade absoluta",
+    "options": [
+     "preclui se não arguida.",
+     "depende de requerimento da parte.",
+     "pode ser reconhecida de ofício e a qualquer tempo.",
+     "só pode ser arguida pelo MP.",
+     "não existe no processo penal."
+    ],
+    "comment": "**Gabarito: C.** Interesse público.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "A nulidade por ilegitimidade do representante da parte pode ser sanada",
+    "options": [
+     "somente pelo juiz.",
+     "apenas antes da denúncia.",
+     "por novo processo.",
+     "pelo tribunal.",
+     "a todo tempo, mediante ratificação dos atos processuais."
+    ],
+    "comment": "**Gabarito: E.** Art. 568.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "Segundo a Súmula 155 do STF, a falta de intimação da expedição de precatória para inquirição de testemunha gera nulidade",
+    "options": [
+     "absoluta.",
+     "relativa.",
+     "inexistente.",
+     "insanável.",
+     "de ofício."
+    ],
+    "comment": "**Gabarito: B.** Súmula 155.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 563 a 573; súmulas do STF.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

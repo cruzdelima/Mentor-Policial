@@ -1,0 +1,308 @@
+{
+ "id": "le-divergencias-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LE",
+ "topicIds": [
+  "LE-07"
+ ],
+ "kind": "resumo",
+ "title": "Divergências entre português e espanhol (espanhol)",
+ "subtitle": "Língua Estrangeira · Espanhol",
+ "minutes": 15,
+ "pdf": "lingua_estrangeira_divergencias.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Falsos amigos**, **gênero** e as construções **gustar**, **hay** e **hace**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Língua Estrangeira, o AOCP parte de um **texto** em inglês ou espanhol e pergunta a **ideia principal**, o **sentido de uma palavra no contexto**, a que termo um **pronome** se refere e a **função gramatical** de expressões do texto (tempos verbais, modais, conectivos). Os enunciados vêm em português."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Falsos amigos",
+       "*embarazada* grávida; *oficina* escritório; *acordarse* lembrar-se"
+      ],
+      [
+       "Mais falsos",
+       "*brincar* pular; *cachorro* filhote; *rato* momento; *sitio* lugar"
+      ],
+      [
+       "Masculinos",
+       "*el viaje, el puente, el árbol, el color, el origen*"
+      ],
+      [
+       "Femininos",
+       "*la leche, la sangre, la nariz, la sal, la señal*"
+      ],
+      [
+       "Tonicidade",
+       "*policía, democracia, nivel, cerebro, alcohol*"
+      ],
+      [
+       "Lo neutro",
+       "*lo bueno, lo importante*"
+      ],
+      [
+       "Contrações",
+       "Só **al** e **del**"
+      ],
+      [
+       "Apócope",
+       "*buen, mal, gran, primer, tercer, algún, ningún*"
+      ],
+      [
+       "Gustar",
+       "*Me gustan los perros* (concorda com o que agrada)"
+      ],
+      [
+       "Hay",
+       "Existência: *hay dos heridos*"
+      ],
+      [
+       "Hace",
+       "Tempo decorrido: *hace dos años*"
+      ],
+      [
+       "Numerais",
+       "*treinta y uno*; *ciento uno*; *dieciséis*"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Parece português? **Desconfie**.",
+      "*-aje* é **masculino**.",
+      "*La leche*, *la sangre*.",
+      "*Un buen día*, *el primer día*.",
+      "*Me gustan* + plural.",
+      "*Hay* para existência, não *tiene*."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "DIVERGÊNCIAS",
+  "rootSub": "Português x espanhol",
+  "left": [
+   {
+    "label": "Falsos amigos",
+    "items": [
+     "embarazada",
+     "oficina",
+     "acordarse"
+    ]
+   },
+   {
+    "label": "Mais falsos",
+    "items": [
+     "brincar: pular",
+     "cachorro: filhote",
+     "rato: momento"
+    ]
+   },
+   {
+    "label": "Masculinos",
+    "items": [
+     "el viaje",
+     "el puente",
+     "el árbol"
+    ]
+   },
+   {
+    "label": "Femininos",
+    "items": [
+     "la leche",
+     "la sangre",
+     "la nariz"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Tonicidade",
+    "items": [
+     "policía",
+     "nivel",
+     "cerebro"
+    ]
+   },
+   {
+    "label": "Gramática",
+    "items": [
+     "lo neutro",
+     "al e del",
+     "buen, primer"
+    ]
+   },
+   {
+    "label": "Construções",
+    "items": [
+     "me gustan",
+     "hay",
+     "hace dos años"
+    ]
+   },
+   {
+    "label": "Numerais",
+    "items": [
+     "treinta y uno",
+     "ciento uno",
+     "dieciséis"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Em espanhol, “embarazada” significa “grávida”.",
+    "comment": "**Certo.** Falso amigo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Em espanhol, “cachorro” é o termo usual para “cão adulto”.",
+    "comment": "**Errado.** Filhote; cão = perro.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Em espanhol, “el viaje” é masculino.",
+    "comment": "**Certo.** -aje.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Em espanhol, “sangre” é masculino.",
+    "comment": "**Errado.** La sangre.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Em espanhol, “policía” tem acento na sílaba “cí”.",
+    "comment": "**Certo.** Heterotônico.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "E",
+    "text": "Em espanhol, “brincar” significa",
+    "options": [
+     "brincar.",
+     "jogar.",
+     "sorrir.",
+     "correr.",
+     "pular."
+    ],
+    "comment": "**Gabarito: E.** Brincar = jugar.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Em espanhol, o substantivo “viaje” é",
+    "options": [
+     "masculino.",
+     "feminino.",
+     "neutro.",
+     "comum de dois gêneros.",
+     "sempre plural."
+    ],
+    "comment": "**Gabarito: A.** -aje masculino.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "Em espanhol, a única contração obrigatória, além de “al”, é",
+    "options": [
+     "pelo.",
+     "no.",
+     "del.",
+     "num.",
+     "dela."
+    ],
+    "comment": "**Gabarito: C.** De + el.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Em espanhol, a forma apocopada correta é",
+    "options": [
+     "un bueno día.",
+     "un buen día.",
+     "un buen dia bueno.",
+     "un bon día.",
+     "un buena día."
+    ],
+    "comment": "**Gabarito: B.** Buen.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Em espanhol, “sitio” significa",
+    "options": [
+     "fazenda.",
+     "chácara.",
+     "cerco militar apenas.",
+     "lugar, local.",
+     "sítio arqueológico apenas."
+    ],
+    "comment": "**Gabarito: D.** Heterossemântico.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Real Academia Española.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

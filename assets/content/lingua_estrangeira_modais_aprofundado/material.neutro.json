@@ -1,0 +1,431 @@
+{
+ "id": "le-modais-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LE",
+ "topicIds": [
+  "LE-05"
+ ],
+ "kind": "aprofundado",
+ "title": "Verbos modais, voz passiva e question tags (inglês)",
+ "subtitle": "Língua Estrangeira · Inglês",
+ "minutes": 80,
+ "pdf": "lingua_estrangeira_modais_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca pergunta **o sentido do modal no contexto** (o *must* da frase indica obrigação ou dedução?), a diferença entre **mustn't** (proibição) e **don't have to** (não é necessário) e a **transformação para a voz passiva** (o tempo do *be* acompanha o tempo da ativa). Nas **question tags**, basta aplicar a regra do auxiliar e da polaridade invertida."
+    },
+    {
+     "t": "h2",
+     "text": "1. Características dos modais"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Não** recebem **-s** na 3ª pessoa: *She **can** drive* (e não *cans*).",
+      "São seguidos do **infinitivo sem to** (forma base): *You **must stop***, e não *must to stop*. Exceções: *ought **to***, *have **to***.",
+      "**Não** usam *do/does/did*: negativa com *not* (*cannot / can't, mustn't, shouldn't*); pergunta com inversão (*Can I go?*).",
+      "Não têm infinitivo nem particípio: para outros tempos usam-se equivalentes (*be able to, have to*): *She **will be able to** come*."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Sentidos dos modais"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Modal",
+      "Sentidos principais",
+      "Exemplo"
+     ],
+     "widths": [
+      0.18,
+      0.4,
+      0.42
+     ],
+     "rows": [
+      [
+       "**can**",
+       "habilidade; permissão informal; possibilidade",
+       "*He can speak Spanish.* / *You can park here.*"
+      ],
+      [
+       "**could**",
+       "habilidade no passado; pedido educado; possibilidade",
+       "*Could you show me your ID?*"
+      ],
+      [
+       "**may**",
+       "permissão formal; possibilidade",
+       "*May I come in?* / *It may rain.*"
+      ],
+      [
+       "**might**",
+       "possibilidade **menor**",
+       "*The suspect might be armed.*"
+      ],
+      [
+       "**must**",
+       "**obrigação** (do falante, normas); **dedução** certa",
+       "*You must wear a seat belt.* / *He must be tired.*"
+      ],
+      [
+       "**mustn't**",
+       "**proibição**",
+       "*You mustn't smoke here.*"
+      ],
+      [
+       "**don't have to**",
+       "**ausência de obrigação** (não precisa)",
+       "*You don't have to come tomorrow.*"
+      ],
+      [
+       "**should / ought to**",
+       "**conselho**, recomendação",
+       "*You should call a lawyer.*"
+      ],
+      [
+       "**would**",
+       "pedido educado; hipótese; hábito passado",
+       "*Would you open the door?*"
+      ],
+      [
+       "**had better**",
+       "advertência forte (melhor fazer, senão...)",
+       "*You'd better leave now.*"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: mustn't x don't have to",
+     "text": "*You **mustn't** enter* = é **proibido** entrar. *You **don't have to** enter* = você **não precisa** entrar (mas pode). Na negativa, os sentidos se separam, embora *must* e *have to* sejam próximos na afirmativa."
+    },
+    {
+     "t": "h2",
+     "text": "3. Modais no passado (modal + have + particípio)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Forma",
+      "Sentido",
+      "Exemplo"
+     ],
+     "widths": [
+      0.24,
+      0.36,
+      0.4
+     ],
+     "rows": [
+      [
+       "**must have** + part.",
+       "**dedução** quase certa sobre o passado",
+       "*The door is broken; someone must have forced it.*"
+      ],
+      [
+       "**can't have** + part.",
+       "dedução **negativa** (impossível que tenha)",
+       "*He can't have done it; he was in jail.*"
+      ],
+      [
+       "**should have** + part.",
+       "**crítica** ou arrependimento (devia ter feito, mas não fez)",
+       "*You should have called me.*"
+      ],
+      [
+       "**could / might have** + part.",
+       "**possibilidade** no passado",
+       "*The thief might have used the back door.*"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Voz passiva"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Forma: verbo *be* no **mesmo tempo** do verbo da ativa + **particípio passado** do verbo principal. O **objeto** da ativa vira **sujeito** da passiva; o agente, se necessário, vem com *by*.",
+      "Usa-se quando o **agente é desconhecido, óbvio ou irrelevante**, ou quando o foco está na **ação**: *The car **was stolen** last night*."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tempo",
+      "Ativa",
+      "Passiva"
+     ],
+     "widths": [
+      0.24,
+      0.38,
+      0.38
+     ],
+     "rows": [
+      [
+       "Simple present",
+       "*They arrest many people.*",
+       "*Many people **are arrested**.*"
+      ],
+      [
+       "Present continuous",
+       "*They are questioning him.*",
+       "*He **is being questioned**.*"
+      ],
+      [
+       "Simple past",
+       "*The police caught the thief.*",
+       "*The thief **was caught** by the police.*"
+      ],
+      [
+       "Present perfect",
+       "*Someone has stolen my car.*",
+       "*My car **has been stolen**.*"
+      ],
+      [
+       "Future (will)",
+       "*They will open an inquiry.*",
+       "*An inquiry **will be opened**.*"
+      ],
+      [
+       "Modal",
+       "*You must report the incident.*",
+       "*The incident **must be reported**.*"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Passiva impessoal**: *It is said that he is dangerous* = *He **is said to be** dangerous*.",
+      "**Causativo**: ***have/get something done*** (mandar fazer): *I **had my car repaired*** (mandei consertar meu carro; outra pessoa consertou)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Question tags"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Regra: frase **afirmativa** → tag **negativa**; frase **negativa** → tag **afirmativa**, com o **mesmo auxiliar** e o **pronome** do sujeito.",
+      "Sem auxiliar na frase, usa-se ***do/does/did***: *She works here, **doesn't she**?*; *He called you, **didn't he**?*",
+      "Casos especiais: *I am* → ***aren't I***; *Let's* → ***shall we***; imperativo → ***will you***; *There is* → ***isn't there***; *Nobody/nothing* (sentido negativo) → tag **afirmativa** (*Nobody called, **did they**?*)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Frase",
+      "Tag"
+     ],
+     "widths": [
+      0.6,
+      0.4
+     ],
+     "rows": [
+      [
+       "*You are a police officer,*",
+       "*aren't you?*"
+      ],
+      [
+       "*They can't stay,*",
+       "*can they?*"
+      ],
+      [
+       "*She has finished the report,*",
+       "*hasn't she?*"
+      ],
+      [
+       "*He never lies,*",
+       "*does he?* (never é negativo)"
+      ],
+      [
+       "*I'm right,*",
+       "*aren't I?*"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Modal: sem -s, sem *do*, + forma **base**.",
+      "*Must* = obrigação **ou** dedução, conforme o contexto.",
+      "*Mustn't* = **proibição**; *don't have to* = **não precisa**.",
+      "*Should have done* = devia ter feito (**não fez**).",
+      "Passiva: *be* no tempo da ativa + **particípio**.",
+      "Tag: polaridade **invertida**, mesmo auxiliar."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A frase “She can drive a truck” está correta, pois os verbos modais não recebem -s na terceira pessoa do singular.",
+    "comment": "**Certo.** Sem -s.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A frase “You must to wear a seat belt” está gramaticalmente correta.",
+    "comment": "**Errado.** Must + forma base: must wear.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na frase “He must be tired after the night shift”, o modal “must” expressa uma dedução.",
+    "comment": "**Certo.** Conclusão lógica.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Na frase “You mustn't park here”, há ideia de proibição.",
+    "comment": "**Certo.** Mustn't.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "As frases “You mustn't come” e “You don't have to come” têm o mesmo sentido.",
+    "comment": "**Errado.** Proibição x ausência de obrigação.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Na frase “You should call a lawyer”, o modal expressa conselho.",
+    "comment": "**Certo.** Should.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "Na frase “The suspect might be armed”, o modal indica certeza absoluta.",
+    "comment": "**Errado.** Indica possibilidade.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "Em “May I come in?”, o modal é usado para pedir permissão de forma polida.",
+    "comment": "**Certo.** May.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Na frase “Someone must have forced the door”, expressa-se uma dedução sobre o passado.",
+    "comment": "**Certo.** Must have + particípio.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Na frase “You should have called me”, entende-se que a pessoa telefonou, como era recomendado.",
+    "comment": "**Errado.** Indica que não telefonou.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A voz passiva de “The police caught the thief” é “The thief was caught by the police”.",
+    "comment": "**Certo.** Simple past: was + particípio.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "A voz passiva de “Someone has stolen my car” é “My car was been stolen”.",
+    "comment": "**Errado.** Has been stolen.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "A frase “The incident must be reported” está na voz passiva com verbo modal.",
+    "comment": "**Certo.** Modal + be + particípio.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Na frase “He is being questioned”, a voz é ativa.",
+    "comment": "**Errado.** Passiva no present continuous.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Na frase “I had my car repaired”, entende-se que outra pessoa consertou o carro.",
+    "comment": "**Certo.** Causativo.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "A question tag adequada para “She works here” é “doesn't she?”.",
+    "comment": "**Certo.** Do/does quando não há auxiliar.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "E",
+    "text": "A question tag adequada para “They can't stay” é “can't they?”.",
+    "comment": "**Errado.** Frase negativa → tag afirmativa: can they?",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "C",
+    "text": "A question tag adequada para “I'm right” é “aren't I?”.",
+    "comment": "**Certo.** Caso especial.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "E",
+    "text": "A question tag adequada para “Let's go” é “don't we?”.",
+    "comment": "**Errado.** Shall we?",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "C",
+    "text": "A question tag adequada para “He never lies” é “does he?”, pois “never” tem sentido negativo.",
+    "comment": "**Certo.** Tag afirmativa.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "MURPHY, R. English Grammar in Use. Cambridge.",
+  "SWAN, M. Practical English Usage. Oxford.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

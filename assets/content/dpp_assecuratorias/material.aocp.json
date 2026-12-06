@@ -1,0 +1,309 @@
+{
+ "id": "dpp-assecuratorias-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "PMPE26_TEN:medidas-assecuratorias"
+ ],
+ "kind": "resumo",
+ "title": "Medidas assecuratórias",
+ "subtitle": "Direito Processual Penal · Medidas assecuratórias",
+ "minutes": 18,
+ "pdf": "dpp_assecuratorias.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Origem do bem** (ilícita ou lícita) e os prazos de **60** e **15 dias**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Sequestro",
+       "Bens adquiridos com os **proventos** do crime, ainda que com terceiro"
+      ],
+      [
+       "Requisito",
+       "**Indícios veementes** da origem ilícita"
+      ],
+      [
+       "Momento",
+       "Qualquer fase, **até antes da denúncia**; MP, ofendido, representação do delegado"
+      ],
+      [
+       "Levantamento",
+       "Sem ação penal em **60 dias**; caução do terceiro; absolvição ou extinção"
+      ],
+      [
+       "Embargos",
+       "Acusado e terceiro de boa-fé: julgados **após o trânsito**"
+      ],
+      [
+       "Hipoteca legal",
+       "**Imóveis lícitos**; certeza da infração + indícios suficientes de autoria"
+      ],
+      [
+       "Arresto prévio",
+       "Revogado se a hipoteca não for inscrita em **15 dias**"
+      ],
+      [
+       "Arresto de móveis",
+       "Sem imóveis ou imóveis insuficientes"
+      ],
+      [
+       "MP promove",
+       "Interesse da Fazenda ou ofendido **pobre**"
+      ],
+      [
+       "Após a condenação",
+       "Leilão (sequestro); autos ao **cível** (hipoteca/arresto)"
+      ],
+      [
+       "Art. 133-A",
+       "Uso do bem pelos **órgãos de segurança pública**"
+      ],
+      [
+       "Alienação antecipada",
+       "Deterioração; 2º leilão em 10 dias, mínimo **80%**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Dinheiro do crime: **sequestro**.",
+      "Bem lícito: **hipoteca** ou **arresto**.",
+      "Sequestro sem ação em **60 dias**: cai.",
+      "Arresto sem hipoteca em **15 dias**: cai.",
+      "Absolvição: levanta tudo.",
+      "Bem pode servir à **polícia** (133-A).",
+      "Leilão antecipado: mínimo **80%**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ASSECURATÓRIAS",
+  "rootSub": "CPP, arts. 125 a 144-A",
+  "left": [
+   {
+    "label": "Sequestro",
+    "items": [
+     "Origem ilícita",
+     "Indícios veementes",
+     "Até com terceiro"
+    ]
+   },
+   {
+    "label": "Levantamento",
+    "items": [
+     "Sem ação: 60 dias",
+     "Caução do terceiro",
+     "Absolvição"
+    ]
+   },
+   {
+    "label": "Embargos",
+    "items": [
+     "Acusado",
+     "Terceiro de boa-fé",
+     "Após o trânsito"
+    ]
+   },
+   {
+    "label": "Destino",
+    "items": [
+     "Leilão público",
+     "Uso pela polícia",
+     "Fundo Penitenciário"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Hipoteca legal",
+    "items": [
+     "Imóveis lícitos",
+     "Certeza da infração",
+     "Pedido do ofendido"
+    ]
+   },
+   {
+    "label": "Arresto",
+    "items": [
+     "Prévio: 15 dias",
+     "Móveis penhoráveis",
+     "Falta de imóveis"
+    ]
+   },
+   {
+    "label": "MP promove",
+    "items": [
+     "Fazenda Pública",
+     "Ofendido pobre",
+     "A requerimento"
+    ]
+   },
+   {
+    "label": "Alienação",
+    "items": [
+     "Deterioração",
+     "Leilão eletrônico",
+     "Mínimo de 80%"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O sequestro recai sobre bens adquiridos com os proventos da infração, ainda que transferidos a terceiro.",
+    "comment": "**Certo.** Art. 125.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A hipoteca legal exige apenas indícios veementes da origem ilícita do imóvel.",
+    "comment": "**Errado.** Exige certeza da infração e indícios suficientes de autoria (art. 134).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O sequestro será levantado se a ação penal não for intentada em sessenta dias da conclusão da diligência.",
+    "comment": "**Certo.** Art. 131, I.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O arresto prévio do imóvel é revogado se a hipoteca legal não for inscrita em trinta dias.",
+    "comment": "**Errado.** Quinze dias (art. 136).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A absolvição do réu por sentença irrecorrível leva ao levantamento do arresto e ao cancelamento da hipoteca.",
+    "comment": "**Certo.** Art. 141.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "E",
+    "text": "O bem lícito do acusado, para garantir a reparação do dano, pode ser objeto de",
+    "options": [
+     "sequestro.",
+     "perdimento.",
+     "confisco.",
+     "leilão imediato.",
+     "hipoteca legal ou arresto."
+    ],
+    "comment": "**Gabarito: E.** Arts. 134 a 137.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "O sequestro pode ser decretado",
+    "options": [
+     "ainda antes de oferecida a denúncia.",
+     "somente após a sentença.",
+     "apenas após o trânsito.",
+     "somente na execução.",
+     "apenas pelo tribunal."
+    ],
+    "comment": "**Gabarito: A.** Art. 127.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "O sequestro é levantado se a ação penal não for intentada em",
+    "options": [
+     "15 dias.",
+     "30 dias.",
+     "60 dias.",
+     "90 dias.",
+     "120 dias."
+    ],
+    "comment": "**Gabarito: C.** Art. 131, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "O MP promove a hipoteca legal quando",
+    "options": [
+     "o réu requerer.",
+     "houver interesse da Fazenda Pública ou o ofendido for pobre e o requerer.",
+     "o delegado representar.",
+     "o crime for de menor potencial ofensivo.",
+     "o réu for revel."
+    ],
+    "comment": "**Gabarito: B.** Art. 142.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A absolvição do réu por sentença irrecorrível acarreta",
+    "options": [
+     "a manutenção do arresto.",
+     "a venda dos bens.",
+     "a conversão do arresto em penhora.",
+     "o levantamento do arresto e o cancelamento da hipoteca.",
+     "a remessa dos bens à União."
+    ],
+    "comment": "**Gabarito: D.** Art. 141.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 125 a 144-A.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

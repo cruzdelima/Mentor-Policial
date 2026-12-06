@@ -1,0 +1,493 @@
+{
+ "id": "info-apresentacoes-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "PMPE26_TEN:apresentacoes-powerpoint-e-impress"
+ ],
+ "kind": "aprofundado",
+ "title": "Apresentações (PowerPoint e Impress)",
+ "subtitle": "Informática · Editores de apresentação",
+ "minutes": 75,
+ "pdf": "informatica_apresentacoes_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "As questões mais comuns: **transição** (efeito **entre slides**) x **animação** (efeito **em objetos** dentro do slide); **F5** (do início) x **Shift + F5** (do slide atual); o **slide mestre** (muda o visual de todos os slides de uma vez); **ocultar slide** (fica no arquivo, mas não aparece na apresentação); e as **extensões** de arquivo de cada programa."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceitos e formatos de arquivo"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Arquivo",
+      "PowerPoint 2019",
+      "Impress (LibreOffice 7)"
+     ],
+     "widths": [
+      0.3,
+      0.35,
+      0.35
+     ],
+     "rows": [
+      [
+       "Apresentação padrão",
+       "**.pptx**",
+       "**.odp** (formato ODF)"
+      ],
+      [
+       "Modelo",
+       "**.potx**",
+       "**.otp**"
+      ],
+      [
+       "Abre direto em apresentação",
+       "**.ppsx**",
+       "—"
+      ],
+      [
+       "Com macros",
+       "**.pptm**",
+       "—"
+      ],
+      [
+       "Versão antiga (97-2003)",
+       "**.ppt**",
+       "—"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O **Impress abre e salva** arquivos do PowerPoint (.pptx e .ppt), e o PowerPoint abre arquivos **.odp**; formatações complexas podem mudar na conversão.",
+      "Ambos **exportam para PDF**: no PowerPoint, **Arquivo > Exportar > Criar PDF/XPS**; no Impress, **Arquivo > Exportar como PDF**. O PowerPoint também **cria vídeo** da apresentação (Arquivo > Exportar > Criar um Vídeo)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Modos de exibição"
+    },
+    {
+     "t": "table",
+     "head": [
+      "PowerPoint (guia Exibir)",
+      "Impress (menu Exibir)",
+      "Para que serve"
+     ],
+     "widths": [
+      0.32,
+      0.3,
+      0.38
+     ],
+     "rows": [
+      [
+       "**Normal**",
+       "**Normal**",
+       "Edição do slide, com miniaturas e painel de anotações"
+      ],
+      [
+       "**Modo de Exibição de Estrutura de Tópicos**",
+       "**Estrutura de tópicos**",
+       "Edita apenas os **textos** (títulos e tópicos)"
+      ],
+      [
+       "**Classificação de Slides**",
+       "**Organizador de slides**",
+       "Miniaturas para **reordenar**, copiar e excluir slides"
+      ],
+      [
+       "**Anotações**",
+       "**Notas**",
+       "Slide com as **anotações do orador** abaixo"
+      ],
+      [
+       "**Modo de Exibição de Leitura**",
+       "—",
+       "Apresentação dentro da janela do programa"
+      ],
+      [
+       "**Slide Mestre**, Folheto Mestre, Anotações Mestras",
+       "**Slide mestre**, Notas mestre, Folheto mestre",
+       "Modelos que controlam a aparência de todos os slides, folhetos e notas"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Slides, layouts, temas e mestre"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Novo slide**: no PowerPoint, **Ctrl + M** ou Página Inicial > Novo Slide; no Impress, **Slide > Novo slide**.",
+      "**Layout** é a disposição dos espaços reservados no slide (Título; Título e Conteúdo; Duas Partes; Em branco...).",
+      "**Temas** (guia **Design**) aplicam cores, fontes e efeitos combinados; **variantes** mudam a paleta do tema.",
+      "**Tamanho do slide** (Design > Tamanho do Slide): **Widescreen 16:9** é o padrão; também há **Padrão 4:3** e tamanhos personalizados.",
+      "O **slide mestre** guarda o modelo de formatação: uma alteração nele (logotipo, fonte do título, plano de fundo) **reflete em todos os slides** baseados nele.",
+      "**Cabeçalho e rodapé** (Inserir > Cabeçalho e Rodapé): nos **slides**, há **data e hora**, **número do slide** e **rodapé**; o **cabeçalho** existe apenas em **anotações e folhetos**. É possível **não mostrar no slide de título**."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: mudar um slide x mudar todos",
+     "text": "Formatar um slide no modo **Normal** muda **só aquele slide**. Para mudar **todos** de uma vez, use o **slide mestre** ou aplique um **tema**."
+    },
+    {
+     "t": "h2",
+     "text": "4. Transições x animações"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Transição",
+      "Animação"
+     ],
+     "widths": [
+      0.2,
+      0.4,
+      0.4
+     ],
+     "rows": [
+      [
+       "**O que é**",
+       "Efeito na **passagem de um slide para outro**",
+       "Efeito aplicado a um **objeto** (texto, imagem, forma) dentro do slide"
+      ],
+      [
+       "**Onde fica**",
+       "PowerPoint: guia **Transições**; Impress: **Slide > Transição de slides**",
+       "PowerPoint: guia **Animações** e **Painel de Animação**; Impress: painel **Animação**"
+      ],
+      [
+       "**Opções**",
+       "Som, duração, avançar **ao clicar** ou **após** um tempo, **Aplicar a todos**",
+       "Tipos: **entrada**, **ênfase**, **saída** e **trajetória** (caminho de movimento)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A ordem e o início das animações (**ao clicar**, **com a anterior**, **após a anterior**) são ajustados no **Painel de Animação**.",
+      "O **Pincel de Animação** copia a animação de um objeto para outro."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Apresentação de slides"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ação",
+      "Como fazer"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "Iniciar do **primeiro** slide",
+       "**F5** (PowerPoint e Impress)"
+      ],
+      [
+       "Iniciar do slide **atual**",
+       "**Shift + F5** (PowerPoint e Impress)"
+      ],
+      [
+       "Avançar / voltar",
+       "Clique, Enter, Espaço, seta para a direita, **N** / Backspace, seta para a esquerda, **P**"
+      ],
+      [
+       "Ir para um slide",
+       "Digitar o **número** e **Enter**"
+      ],
+      [
+       "Tela preta / branca (PowerPoint)",
+       "**B** ou ponto / **W** ou vírgula"
+      ],
+      [
+       "Encerrar",
+       "**Esc**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Ocultar slide**: o slide **continua no arquivo** e aparece na edição, mas é **pulado** na apresentação.",
+      "**Modo de Exibição do Apresentador**: no monitor do orador, mostra o slide atual, o **próximo slide**, as **anotações** e o **tempo**; o público vê só o slide.",
+      "**Testar Intervalos** (ensaiar) grava o tempo de cada slide; **Gravar** registra narração e anotações a tinta.",
+      "**Configurar Apresentação**: apresentada por um **orador** (tela inteira), **navegada por indivíduo** (janela) ou **apresentada em quiosque** (tela inteira, reinicia sozinha).",
+      "**Apresentação personalizada**: mostra só uma seleção de slides, na ordem escolhida, sem alterar o arquivo.",
+      "**Hiperlinks** e **botões de ação** levam a outro slide, arquivo ou página da web."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cada alternativa costuma trazer a definição de um termo diferente: identifique o termo pedido e procure a definição exata.",
+      "Sem desconto por erro: elimine as alternativas absurdas e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Transição: **entre** slides; animação: **objetos**.",
+      "**F5** do início; **Shift + F5** do atual.",
+      "Slide **mestre** muda todos os slides.",
+      "Slide **oculto** fica no arquivo.",
+      "**.pptx** (PowerPoint) x **.odp** (Impress); **.ppsx** abre direto na apresentação.",
+      "Cabeçalho: só em **anotações e folhetos**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No PowerPoint 2019, o formato padrão de gravação de uma apresentação é o .pptx.",
+    "comment": "**Certo.** Formato Open XML.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O formato nativo de apresentação do LibreOffice Impress é o .ods.",
+    "comment": "**Errado.** É .odp; .ods é planilha do Calc.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O LibreOffice Impress permite abrir e salvar apresentações no formato do PowerPoint.",
+    "comment": "**Certo.** Compatibilidade com .pptx e .ppt.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Arquivos com extensão .potx são apresentações que se abrem diretamente no modo de apresentação de slides.",
+    "comment": "**Errado.** .potx é modelo; .ppsx abre direto na apresentação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "No PowerPoint, o modo de exibição Classificação de Slides exibe miniaturas dos slides, facilitando a sua reorganização.",
+    "comment": "**Certo.** Guia Exibir.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O modo de exibição Anotações é utilizado para editar o slide mestre da apresentação.",
+    "comment": "**Errado.** Anotações mostra o slide com as notas do orador.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Alterações feitas no slide mestre refletem-se em todos os slides baseados nele.",
+    "comment": "**Certo.** Modelo de formatação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Para alterar a fonte dos títulos de todos os slides de uma vez, o usuário deve editar cada slide no modo Normal.",
+    "comment": "**Errado.** Use o slide mestre ou o tema.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Transição é o efeito aplicado na passagem de um slide para outro durante a apresentação.",
+    "comment": "**Certo.** Guia Transições.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Animação é o efeito exibido na passagem de um slide para o slide seguinte.",
+    "comment": "**Errado.** Isso é transição; animação é aplicada a objetos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "A",
+    "text": "No PowerPoint 2019, o formato padrão de gravação de uma apresentação é",
+    "options": [
+     ".pptx",
+     ".ppsx",
+     ".potx",
+     ".odp",
+     ".docx"
+    ],
+    "comment": "**Gabarito: A.** .pptx.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "C",
+    "text": "O formato nativo de apresentação do LibreOffice Impress é",
+    "options": [
+     ".odt",
+     ".ods",
+     ".odp",
+     ".otp",
+     ".pptm"
+    ],
+    "comment": "**Gabarito: C.** .odp; .otp é modelo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "O arquivo do PowerPoint que, ao ser aberto, inicia diretamente no modo de apresentação de slides tem a extensão",
+    "options": [
+     ".pptx",
+     ".potx",
+     ".pptm",
+     ".ppt",
+     ".ppsx"
+    ],
+    "comment": "**Gabarito: E.** .ppsx.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "Para alterar o logotipo e a fonte dos títulos de todos os slides de uma vez, o usuário deve editar o(a)",
+    "options": [
+     "modo Anotações.",
+     "slide mestre.",
+     "Classificação de Slides.",
+     "Painel de Animação.",
+     "modo de Leitura."
+    ],
+    "comment": "**Gabarito: B.** O mestre controla a formatação de todos os slides baseados nele.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "O modo de exibição que mostra miniaturas de todos os slides, facilitando reordená-los, é o",
+    "options": [
+     "Normal.",
+     "Anotações.",
+     "Leitura.",
+     "Classificação de Slides.",
+     "Folheto Mestre."
+    ],
+    "comment": "**Gabarito: D.** No Impress, Organizador de slides.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "O efeito aplicado na passagem de um slide para o seguinte durante a apresentação denomina-se",
+    "options": [
+     "transição.",
+     "animação de entrada.",
+     "trajetória.",
+     "ênfase.",
+     "hiperlink."
+    ],
+    "comment": "**Gabarito: A.** Guia Transições.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "NÃO é um tipo de animação do PowerPoint",
+    "options": [
+     "entrada.",
+     "ênfase.",
+     "transição.",
+     "saída.",
+     "trajetória."
+    ],
+    "comment": "**Gabarito: C.** Transição é efeito entre slides, não animação de objeto.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "No PowerPoint e no Impress, para iniciar a apresentação a partir do slide atualmente selecionado, usa-se",
+    "options": [
+     "F5.",
+     "Ctrl + F5.",
+     "F7.",
+     "Alt + F5.",
+     "Shift + F5."
+    ],
+    "comment": "**Gabarito: E.** F5 inicia do primeiro slide.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "Um slide oculto",
+    "options": [
+     "é excluído do arquivo.",
+     "permanece no arquivo, mas não é exibido na apresentação de slides.",
+     "aparece apenas no final da apresentação.",
+     "é exibido em tela preta.",
+     "não pode mais ser editado."
+    ],
+    "comment": "**Gabarito: B.** Ocultar Slide.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "O recurso que mostra ao orador as anotações, o próximo slide e o tempo decorrido, enquanto o público vê apenas o slide atual, é o",
+    "options": [
+     "modo de Leitura.",
+     "Folheto Mestre.",
+     "Classificação de Slides.",
+     "Modo de Exibição do Apresentador.",
+     "Painel de Seleção."
+    ],
+    "comment": "**Gabarito: D.** Presenter View.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Suporte da Microsoft: PowerPoint 2019 (modos de exibição, transições, animações e atalhos de teclado).",
+  "Ajuda do LibreOffice 7: Impress.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

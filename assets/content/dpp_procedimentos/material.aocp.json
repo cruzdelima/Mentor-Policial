@@ -1,0 +1,309 @@
+{
+ "id": "dpp-procedimentos-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "PMPE26_TEN:procedimentos-ordinario-sumario-e-sumarissimo"
+ ],
+ "kind": "resumo",
+ "title": "Procedimentos ordinário, sumário e sumaríssimo",
+ "subtitle": "Direito Processual Penal · Procedimentos",
+ "minutes": 20,
+ "pdf": "dpp_procedimentos.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Os **números** de cada rito e as hipóteses de **absolvição sumária**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Processo Penal, o AOCP cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de **flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Ordinário",
+       "Pena máxima **≥ 4 anos**"
+      ],
+      [
+       "Sumário",
+       "Pena máxima **< 4 anos**"
+      ],
+      [
+       "Sumaríssimo",
+       "Contravenções e crimes com pena máxima **até 2 anos**"
+      ],
+      [
+       "Rejeição (395)",
+       "Inépcia, falta de pressuposto ou condição, falta de **justa causa**"
+      ],
+      [
+       "Resposta (396)",
+       "**10 dias**, obrigatória; até **8** testemunhas"
+      ],
+      [
+       "Absolvição sumária",
+       "Excludente de ilicitude ou de culpabilidade (**salvo inimputabilidade**), fato atípico, punibilidade extinta"
+      ],
+      [
+       "AIJ",
+       "Ordinário **60 dias**; sumário **30 dias**"
+      ],
+      [
+       "Ordem",
+       "Ofendido, testemunhas (acusação e defesa), peritos, acareação, reconhecimento, **interrogatório**"
+      ],
+      [
+       "Testemunhas",
+       "Ordinário **8**; sumário **5**"
+      ],
+      [
+       "Alegações",
+       "20 + 10 min; assistente 10; memoriais **5 dias**; sentença **10 dias**"
+      ],
+      [
+       "Juizado",
+       "TCO; composição civil; transação; denúncia **oral**; sem edital"
+      ],
+      [
+       "Recursos no JECrim",
+       "Apelação **10 dias** com razões; embargos **5 dias**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**4 anos**: divisor entre ordinário e sumário.",
+      "**2 anos**: Juizado.",
+      "Resposta: **10 dias**.",
+      "Inimputável: **sem** absolvição sumária.",
+      "Interrogatório: **por último**.",
+      "**60/8** no ordinário; **30/5** no sumário.",
+      "Juizado: apelação em **10 dias**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PROCEDIMENTOS",
+  "rootSub": "CPP e Lei 9.099/1995",
+  "left": [
+   {
+    "label": "Escolha",
+    "items": [
+     "Ordinário: 4+ anos",
+     "Sumário: menos de 4",
+     "Juizado: até 2"
+    ]
+   },
+   {
+    "label": "Início",
+    "items": [
+     "Rejeição: art. 395",
+     "Resposta: 10 dias",
+     "Defensor se omisso"
+    ]
+   },
+   {
+    "label": "Absolvição",
+    "items": [
+     "Excludentes",
+     "Fato atípico",
+     "Punibilidade extinta"
+    ]
+   },
+   {
+    "label": "Ordinário",
+    "items": [
+     "AIJ em 60 dias",
+     "8 testemunhas",
+     "Memoriais: 5 dias"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Audiência",
+    "items": [
+     "Ofendido primeiro",
+     "Testemunhas",
+     "Interrogatório final"
+    ]
+   },
+   {
+    "label": "Sumário",
+    "items": [
+     "AIJ em 30 dias",
+     "5 testemunhas",
+     "Alegações orais"
+    ]
+   },
+   {
+    "label": "Juizado",
+    "items": [
+     "TCO",
+     "Composição civil",
+     "Transação penal"
+    ]
+   },
+   {
+    "label": "Recursos",
+    "items": [
+     "Apelação: 10 dias",
+     "Razões junto",
+     "Embargos: 5 dias"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O rito ordinário aplica-se a crime com pena máxima cominada igual ou superior a quatro anos.",
+    "comment": "**Certo.** Art. 394, § 1º, I.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A resposta à acusação deve ser apresentada no prazo de cinco dias.",
+    "comment": "**Errado.** Dez dias (art. 396).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A existência manifesta de causa excludente da ilicitude autoriza a absolvição sumária.",
+    "comment": "**Certo.** Art. 397, I.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "No rito ordinário, o interrogatório é o primeiro ato da audiência de instrução.",
+    "comment": "**Errado.** É o último (art. 400).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "No procedimento sumário, podem ser ouvidas até cinco testemunhas de acusação e cinco de defesa.",
+    "comment": "**Certo.** Art. 532.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "São infrações de menor potencial ofensivo as contravenções e os crimes com pena máxima",
+    "options": [
+     "inferior a 4 anos.",
+     "não superior a 2 anos.",
+     "não superior a 1 ano.",
+     "inferior a 3 anos.",
+     "não superior a 6 meses."
+    ],
+    "comment": "**Gabarito: B.** Lei 9.099/1995, art. 61.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "No procedimento sumário, cada parte pode arrolar até",
+    "options": [
+     "3 testemunhas.",
+     "8 testemunhas.",
+     "10 testemunhas.",
+     "2 testemunhas.",
+     "5 testemunhas."
+    ],
+    "comment": "**Gabarito: E.** Art. 532.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "Autoriza a rejeição da denúncia",
+    "options": [
+     "a confissão do réu.",
+     "a primariedade do acusado.",
+     "a falta de justa causa para o exercício da ação penal.",
+     "a revelia.",
+     "o arrependimento posterior."
+    ],
+    "comment": "**Gabarito: C.** Art. 395, III.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "A",
+    "text": "As alegações finais orais no procedimento ordinário serão de",
+    "options": [
+     "20 minutos para cada parte, prorrogáveis por mais 10.",
+     "10 minutos, prorrogáveis por mais 5.",
+     "30 minutos improrrogáveis.",
+     "1 hora para cada parte.",
+     "15 minutos para cada parte."
+    ],
+    "comment": "**Gabarito: A.** Art. 403.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "No Juizado Especial Criminal, não encontrado o acusado para citação pessoal,",
+    "options": [
+     "cita-se por edital.",
+     "cita-se por hora certa.",
+     "suspende-se o processo.",
+     "o juiz encaminha as peças ao juízo comum.",
+     "arquiva-se o TCO."
+    ],
+    "comment": "**Gabarito: D.** Lei 9.099/1995, art. 66, parágrafo único.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 394 a 405 e 531 a 538; Lei 9.099/1995.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

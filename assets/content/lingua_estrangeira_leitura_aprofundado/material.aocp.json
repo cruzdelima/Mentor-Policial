@@ -1,0 +1,509 @@
+{
+ "id": "le-leitura-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LE",
+ "topicIds": [
+  "LE-01"
+ ],
+ "kind": "aprofundado",
+ "title": "Leitura e compreensão de textos",
+ "subtitle": "Língua Estrangeira · Inglês e espanhol",
+ "minutes": 70,
+ "pdf": "lingua_estrangeira_leitura_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "O candidato escolhe **inglês ou espanhol**: estude a parte da sua língua e use a outra só como reforço. As questões de leitura pedem a **ideia principal**, uma **informação específica**, o **sentido de uma palavra no contexto** e o **referente de um pronome**. A técnica é sempre a mesma: leia primeiro as perguntas, localize o trecho no texto e **releia a frase inteira** antes de responder."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Língua Estrangeira, o AOCP parte de um **texto** em inglês ou espanhol e pergunta a **ideia principal**, o **sentido de uma palavra no contexto**, a que termo um **pronome** se refere e a **função gramatical** de expressões do texto (tempos verbais, modais, conectivos). Os enunciados vêm em português."
+    },
+    {
+     "t": "h2",
+     "text": "1. Estratégias de leitura"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Estratégia",
+      "Como usar"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**Skimming**",
+       "Leitura **rápida** para captar a **ideia geral**: título, primeiro e último períodos de cada parágrafo"
+      ],
+      [
+       "**Scanning**",
+       "Busca de uma **informação específica** (data, número, nome) sem ler tudo"
+      ],
+      [
+       "**Cognatos**",
+       "Palavras parecidas com o português e de mesmo sentido: *strategy*, *problem*, *community*; *prevención*, *institución*"
+      ],
+      [
+       "**Falsos cognatos**",
+       "Parecidas, mas de **sentido diferente**: *actually* (na verdade), *pretend* (fingir); *exquisito* (delicioso), *oficina* (escritório)"
+      ],
+      [
+       "**Palavras-chave e repetidas**",
+       "Mostram o **tema** do texto"
+      ],
+      [
+       "**Inferência**",
+       "Deduzir o sentido de uma palavra desconhecida pelo **contexto** e pela **classe gramatical**"
+      ],
+      [
+       "**Pistas tipográficas**",
+       "Títulos, números, datas, aspas, negrito e a **fonte** do texto"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: extrapolação",
+     "text": "A alternativa errada costuma dizer **mais** do que o texto diz (“sempre”, “todos”, “comprova”) ou trazer uma informação **verdadeira no mundo** que o texto **não menciona**. Responda só com base no texto."
+    },
+    {
+     "t": "h2",
+     "text": "2. Referência e coesão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Pronomes retomam termos já citados: em inglês, *it*, *they*, *this*, *which*, *who*; em espanhol, *lo*, *la*, *los*, *les*, *que*, *quien*, *cuyo*.",
+      "Para achar o referente, **substitua** o pronome pelo termo candidato e veja se a frase mantém o sentido. Ex.: “critics point out that **it** requires more staff” → **it** = *this approach* (o policiamento comunitário).",
+      "Em espanhol, os pronomes átonos vêm **antes** do verbo conjugado e **unidos** ao infinitivo, ao gerúndio e ao imperativo afirmativo: “acercar**los**” = aproximar **os jovens**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Marcadores do discurso"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Função",
+      "Inglês",
+      "Espanhol"
+     ],
+     "widths": [
+      0.2,
+      0.4,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Adição**",
+       "*and, also, moreover, furthermore, in addition, besides*",
+       "*y (e), además, también, asimismo*"
+      ],
+      [
+       "**Contraste**",
+       "*but, however, although, though, despite, nevertheless, whereas*",
+       "*pero, sin embargo, aunque, no obstante, sino*"
+      ],
+      [
+       "**Causa**",
+       "*because, since, as, due to, because of*",
+       "*porque, ya que, puesto que, debido a*"
+      ],
+      [
+       "**Conclusão / consequência**",
+       "*so, therefore, thus, hence, consequently*",
+       "*así que, por lo tanto, por eso, por consiguiente*"
+      ],
+      [
+       "**Exemplo**",
+       "*for example, for instance, such as*",
+       "*por ejemplo, como*"
+      ],
+      [
+       "**Alternativa à ideia anterior**",
+       "*instead of* (em vez de), *rather than*",
+       "*en lugar de, en vez de*"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: sino x si no; despite x although",
+     "text": "Em espanhol, **sino** corrige uma negação (“no es vigilar, **sino** acercar” = não é vigiar, **mas sim** aproximar); **si no** é “se não”. Em inglês, **despite** e **in spite of** pedem **substantivo ou -ing** (*despite these limitations*); **although** pede **oração** (*although it is expensive*)."
+    },
+    {
+     "t": "h2",
+     "text": "4. Texto em inglês"
+    },
+    {
+     "t": "p",
+     "text": "**Community policing in small towns**\nIn many small towns, police officers are no longer seen only as law enforcers. Over the last two decades, departments have adopted community policing, a strategy that encourages officers to build long-term relationships with residents. Instead of simply responding to calls, officers attend neighborhood meetings, visit schools and work with local businesses to identify problems before they turn into crimes. Supporters argue that this approach increases trust and makes people more willing to report suspicious activity. However, critics point out that it requires more staff and time, which smaller departments often lack. Despite these limitations, several studies suggest that towns that invest in community policing tend to see a gradual decline in property crime.\n(Texto inédito, escrito para o Taticum.)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Expressão do texto",
+      "Sentido"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "*no longer*",
+       "não mais"
+      ],
+      [
+       "*law enforcers*",
+       "aplicadores da lei, agentes de fiscalização"
+      ],
+      [
+       "*long-term relationships*",
+       "relações de longo prazo"
+      ],
+      [
+       "*instead of simply responding to calls*",
+       "**em vez de** apenas atender a chamados"
+      ],
+      [
+       "*turn into crimes*",
+       "**transformar-se** em crimes"
+      ],
+      [
+       "*willing to report*",
+       "**dispostos** a denunciar"
+      ],
+      [
+       "*point out*",
+       "salientam, apontam"
+      ],
+      [
+       "*which smaller departments often lack*",
+       "que os departamentos menores muitas vezes **não têm** (*lack* = carecer de)"
+      ],
+      [
+       "*a gradual decline in property crime*",
+       "uma **queda gradual** nos crimes contra o patrimônio"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Texto em espanhol"
+    },
+    {
+     "t": "p",
+     "text": "**La prevención empieza en la escuela**\nEn varias ciudades latinoamericanas, la policía ha puesto en marcha programas de prevención en las escuelas. Los agentes visitan las aulas una vez por semana y hablan con los alumnos sobre temas como el acoso escolar, el consumo de drogas y la seguridad en internet. Según los organizadores, el objetivo no es vigilar a los jóvenes, sino acercarlos a las instituciones. Aunque los resultados todavía son preliminares, los docentes afirman que los estudiantes se sienten más cómodos para pedir ayuda cuando tienen algún problema.\n(Texto inédito, escrito para o Taticum.)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Expressão do texto",
+      "Sentido"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "*ha puesto en marcha*",
+       "**pôs em prática**, implantou"
+      ],
+      [
+       "*las aulas*",
+       "as **salas de aula** (falso cognato)"
+      ],
+      [
+       "*acoso escolar*",
+       "**bullying** (assédio escolar)"
+      ],
+      [
+       "*no es vigilar ... sino acercarlos*",
+       "não é vigiar, **mas sim** aproximá-los"
+      ],
+      [
+       "*aunque*",
+       "**embora**"
+      ],
+      [
+       "*todavía*",
+       "**ainda**"
+      ],
+      [
+       "*los docentes*",
+       "os **professores**"
+      ],
+      [
+       "*pedir ayuda*",
+       "pedir **ajuda**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Leia **primeiro as perguntas** e depois o texto: assim você sabe o que procurar.",
+      "Use os **cognatos** e o **contexto** para deduzir o sentido das palavras, mas cuidado com os **falsos cognatos** (*actually*, *pretend*; *exquisito*, *embarazada*).",
+      "Nas questões de gramática, identifique a **função** da palavra no trecho: um *since* pode indicar tempo ou causa; um *should*, conselho ou obrigação.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Responda **com base no texto**, não no seu conhecimento prévio.",
+      "Desconfie de **generalizações** (“sempre”, “todos”).",
+      "Ache o referente **substituindo** o pronome.",
+      "*However*, *although*, *sin embargo*, *aunque*: **contraste**.",
+      "*Therefore*, *thus*, *por lo tanto*: **conclusão**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "De acordo com o texto em inglês, o policiamento comunitário incentiva os policiais a construir relações de longo prazo com os moradores.",
+    "comment": "**Certo.** “build long-term relationships with residents”.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Segundo o texto em inglês, no policiamento comunitário os policiais limitam-se a responder a chamados.",
+    "comment": "**Errado.** “Instead of simply responding to calls”.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "No texto em inglês, a expressão “no longer” poderia ser traduzida por “não mais”.",
+    "comment": "**Certo.** Sentido.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "No texto em inglês, o termo “However” introduz uma ideia de contraste em relação ao que foi dito antes.",
+    "comment": "**Certo.** Apresenta as críticas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "No texto em inglês, o pronome “it”, em “it requires more staff and time”, refere-se à abordagem do policiamento comunitário.",
+    "comment": "**Certo.** “this approach”.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "No texto em inglês, o verbo “lack” tem sentido equivalente a “possuir em abundância”.",
+    "comment": "**Errado.** Lack = carecer de, não ter.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Segundo o texto em espanhol, os agentes visitam as escolas semanalmente.",
+    "comment": "**Certo.** “una vez por semana”.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "No texto em espanhol, “aulas” corresponde, em português, a “salas de aula”.",
+    "comment": "**Certo.** Falso cognato.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "E",
+    "text": "De acordo com o texto em espanhol, o objetivo principal do programa é vigiar os jovens.",
+    "comment": "**Errado.** “no es vigilar a los jóvenes, sino acercarlos”.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "No texto em espanhol, “sino” introduz uma ideia que substitui a negada anteriormente.",
+    "comment": "**Certo.** Não é X, mas sim Y.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "De acordo com o texto “Community policing in small towns”, o policiamento comunitário",
+    "options": [
+     "substitui o atendimento de chamados por patrulhas a pé.",
+     "incentiva relações de longo prazo entre policiais e moradores.",
+     "foi abandonado pelas cidades pequenas.",
+     "exige menos pessoal que o policiamento tradicional.",
+     "elimina os crimes contra o patrimônio."
+    ],
+    "comment": "**Gabarito: B.** “build long-term relationships with residents”.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "D",
+    "text": "No texto “Community policing in small towns”, o termo “However” estabelece, em relação ao período anterior, uma relação de",
+    "options": [
+     "causa.",
+     "conclusão.",
+     "adição.",
+     "contraste.",
+     "finalidade."
+    ],
+    "comment": "**Gabarito: D.** Introduz as críticas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "No texto “Community policing in small towns”, o pronome “it”, em “it requires more staff and time”, refere-se a",
+    "options": [
+     "this approach (o policiamento comunitário).",
+     "trust.",
+     "suspicious activity.",
+     "small towns.",
+     "property crime."
+    ],
+    "comment": "**Gabarito: A.** Referência anafórica.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "No texto “Community policing in small towns”, a palavra “lack”, em “which smaller departments often lack”, pode ser traduzida por",
+    "options": [
+     "possuem.",
+     "contratam.",
+     "dispensam.",
+     "treinam.",
+     "carecem de."
+    ],
+    "comment": "**Gabarito: E.** Lack = não ter.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "Segundo o texto “Community policing in small towns”, os estudos sugerem",
+    "options": [
+     "aumento dos crimes violentos.",
+     "fim imediato dos furtos.",
+     "queda gradual dos crimes contra o patrimônio.",
+     "redução do efetivo.",
+     "aumento das denúncias falsas."
+    ],
+    "comment": "**Gabarito: C.** “a gradual decline in property crime”.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "A estratégia de leitura que busca rapidamente a ideia geral de um texto, observando título e frases iniciais, chama-se",
+    "options": [
+     "scanning.",
+     "skimming.",
+     "inferência lexical.",
+     "tradução literal.",
+     "parafraseamento."
+    ],
+    "comment": "**Gabarito: B.** Scanning = informação específica.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "Segundo o texto “La prevención empieza en la escuela”, o objetivo do programa é",
+    "options": [
+     "aproximar os jovens das instituições.",
+     "vigiar os alunos.",
+     "punir o acoso escolar.",
+     "substituir os professores.",
+     "controlar o uso da internet."
+    ],
+    "comment": "**Gabarito: A.** “no es vigilar a los jóvenes, sino acercarlos a las instituciones”.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "D",
+    "text": "No texto “La prevención empieza en la escuela”, a conjunção “Aunque” pode ser traduzida por",
+    "options": [
+     "porque.",
+     "portanto.",
+     "além disso.",
+     "embora.",
+     "quando."
+    ],
+    "comment": "**Gabarito: D.** Concessiva.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "C",
+    "text": "No texto “La prevención empieza en la escuela”, a palavra “todavía” significa",
+    "options": [
+     "contudo.",
+     "sempre.",
+     "ainda.",
+     "nunca.",
+     "também."
+    ],
+    "comment": "**Gabarito: C.** Todavía = ainda.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "E",
+    "text": "No texto “La prevención empieza en la escuela”, “aulas” corresponde, em português, a",
+    "options": [
+     "aulas (lições).",
+     "alunos.",
+     "professores.",
+     "corredores.",
+     "salas de aula."
+    ],
+    "comment": "**Gabarito: E.** Falso cognato.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Textos inéditos escritos para o Taticum.",
+  "MURPHY, R. English Grammar in Use. Cambridge.",
+  "REAL ACADEMIA ESPAÑOLA. Nueva gramática de la lengua española.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

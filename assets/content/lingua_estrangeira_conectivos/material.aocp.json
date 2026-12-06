@@ -1,0 +1,308 @@
+{
+ "id": "le-conectivos-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LE",
+ "topicIds": [
+  "LE-06"
+ ],
+ "kind": "resumo",
+ "title": "Preposições, conjunções e orações condicionais e relativas",
+ "subtitle": "Língua Estrangeira · Inglês e espanhol",
+ "minutes": 16,
+ "pdf": "lingua_estrangeira_conectivos.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Sentido dos conectivos**, os **4 condicionais** e os **relativos**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Língua Estrangeira, o AOCP parte de um **texto** em inglês ou espanhol e pergunta a **ideia principal**, o **sentido de uma palavra no contexto**, a que termo um **pronome** se refere e a **função gramatical** de expressões do texto (tempos verbais, modais, conectivos). Os enunciados vêm em português."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "at / on / in",
+       "Hora / dia e data / mês e ano"
+      ],
+      [
+       "Contraste",
+       "*but, however, although* (+ oração); *despite* (+ substantivo)"
+      ],
+      [
+       "Causa / conclusão",
+       "*because, since, due to* / *so, therefore, thus*"
+      ],
+      [
+       "Zero / first",
+       "*if* + present, present / *if* + present, *will*"
+      ],
+      [
+       "Second",
+       "*if* + past (*were*), *would*: irreal no presente"
+      ],
+      [
+       "Third",
+       "*if* + *had* + particípio, *would have*: irreal no passado"
+      ],
+      [
+       "Unless",
+       "= *if not*"
+      ],
+      [
+       "Relativos",
+       "*who* (pessoas), *which* (coisas), *that* (só restritiva), *whose* (cujo)"
+      ],
+      [
+       "Explicativa",
+       "Entre vírgulas; **sem** *that*"
+      ],
+      [
+       "Por x para",
+       "Causa, meio x finalidade, destino"
+      ],
+      [
+       "Pero x sino",
+       "Mas x mas sim (após negação)"
+      ],
+      [
+       "Eufonia",
+       "*y → e* (antes de i-/hi-); *o → u* (antes de o-/ho-)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "*However* ≠ *therefore*.",
+      "*Although* + oração; *despite* + nome.",
+      "*If I were*: hipótese irreal.",
+      "*Had* + particípio: passado irreal.",
+      "*That* não entra entre vírgulas.",
+      "*Padres e hijos*; *siete u ocho*."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CONECTIVOS",
+  "rootSub": "Inglês e espanhol",
+  "left": [
+   {
+    "label": "Preposições",
+    "items": [
+     "at: hora",
+     "on: dia",
+     "in: mês, ano"
+    ]
+   },
+   {
+    "label": "Contraste",
+    "items": [
+     "however",
+     "although",
+     "despite"
+    ]
+   },
+   {
+    "label": "Causa e fim",
+    "items": [
+     "because, since",
+     "therefore, thus",
+     "in order to"
+    ]
+   },
+   {
+    "label": "Condicionais",
+    "items": [
+     "first: will",
+     "second: would",
+     "third: would have"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Relativos",
+    "items": [
+     "who e which",
+     "that: restritiva",
+     "whose: cujo"
+    ]
+   },
+   {
+    "label": "Por x para",
+    "items": [
+     "por: causa",
+     "para: finalidade",
+     "a + pessoa"
+    ]
+   },
+   {
+    "label": "Conjunções ES",
+    "items": [
+     "pero x sino",
+     "y vira e",
+     "o vira u"
+    ]
+   },
+   {
+    "label": "Si e relativos",
+    "items": [
+     "si + presente",
+     "si tuviera",
+     "cuyo: possuído"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Em inglês, usa-se “in” com anos, como em “in 2026”.",
+    "comment": "**Certo.** In + ano.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "“Therefore” introduz ideia de contraste.",
+    "comment": "**Errado.** Introduz conclusão.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "“Despite” deve ser seguido de substantivo ou de forma em -ing.",
+    "comment": "**Certo.** Despite the danger.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Em espanhol, “para” pode indicar finalidade.",
+    "comment": "**Certo.** Estudio para aprobar.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "Em espanhol, a forma correta é “siete o ocho”.",
+    "comment": "**Errado.** Eufonia: siete u ocho.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "O conectivo “therefore” expressa",
+    "options": [
+     "contraste.",
+     "condição.",
+     "conclusão.",
+     "adição.",
+     "tempo."
+    ],
+    "comment": "**Gabarito: C.** Portanto.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Complete: “If he ___, we will catch him.”",
+    "options": [
+     "runs",
+     "ran",
+     "had run",
+     "would run",
+     "will run"
+    ],
+    "comment": "**Gabarito: A.** First conditional.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "O pronome relativo usado para indicar posse é",
+    "options": [
+     "who.",
+     "which.",
+     "that.",
+     "where.",
+     "whose."
+    ],
+    "comment": "**Gabarito: E.** Cujo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Em espanhol, a preposição que indica finalidade em “Estudio ___ aprobar” é",
+    "options": [
+     "por.",
+     "para.",
+     "de.",
+     "en.",
+     "con."
+    ],
+    "comment": "**Gabarito: B.** Finalidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Em espanhol, o relativo “cuyo” concorda com",
+    "options": [
+     "o sujeito da oração.",
+     "o possuidor.",
+     "o verbo.",
+     "o termo possuído.",
+     "o antecedente sempre masculino."
+    ],
+    "comment": "**Gabarito: D.** El testigo cuya declaración...",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Murphy, English Grammar in Use; RAE, Nueva gramática.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

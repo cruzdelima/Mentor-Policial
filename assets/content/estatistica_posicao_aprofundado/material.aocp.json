@@ -1,0 +1,479 @@
+{
+ "id": "est-posicao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-03"
+ ],
+ "kind": "aprofundado",
+ "title": "Medidas de posição",
+ "subtitle": "Estatística · Estatística descritiva",
+ "minutes": 80,
+ "pdf": "estatistica_posicao_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "As questões pedem **cálculos curtos** (média, mediana e moda de uma lista ou de uma tabela) e **propriedades**: o que acontece com a média se somo ou multiplico todos os valores por uma constante, e qual medida é **robusta** a valores extremos (a **mediana**). Refaça os exemplos à mão."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Estatística, o AOCP mistura **conceitos** (classificar variáveis, reconhecer a técnica de amostragem, interpretar erros tipo I e II) com **contas curtas**: média, mediana, variância, probabilidade de eventos e a reta de regressão. As alternativas erradas trazem o resultado de **erros comuns**: dividir por n em vez de n − 1, esquecer de subtrair a interseção, não ordenar os dados antes da mediana."
+    },
+    {
+     "t": "h2",
+     "text": "1. Média aritmética"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Simples**: soma dos valores dividida pela quantidade: x̄ = Σxi / n.",
+      "**Ponderada**: cada valor multiplicado pelo seu **peso**: x̄ = Σ(xi · pi) / Σpi. Ex.: nota 6 com peso 2 e nota 8 com peso 3 → (12 + 24)/5 = **7,2**.",
+      "Exemplo da apostila: dados **2, 3, 3, 5, 7, 9, 13** (n = 7). Soma = 42; **média = 6**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Propriedade",
+      "Efeito"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "Somar (ou subtrair) uma constante k a todos os valores",
+       "A média **soma (ou subtrai) k**"
+      ],
+      [
+       "Multiplicar (ou dividir) todos os valores por k",
+       "A média fica **multiplicada (ou dividida) por k**"
+      ],
+      [
+       "Soma dos desvios em relação à média",
+       "É sempre **zero**: Σ(xi − x̄) = 0"
+      ],
+      [
+       "Soma dos quadrados dos desvios",
+       "É **mínima** quando calculada em relação à média"
+      ],
+      [
+       "Valores extremos",
+       "A média é **sensível** a eles (não é robusta)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Mediana e moda"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Mediana (Md)**: valor **central** dos dados **ordenados**; divide o conjunto em duas metades. Com **n ímpar**, é o termo de posição (n + 1)/2; com **n par**, é a **média dos dois termos centrais**. No exemplo (n = 7), o 4º termo: **Md = 5**.",
+      "**Moda (Mo)**: valor **mais frequente**. No exemplo, **Mo = 3**. Um conjunto pode ser **amodal** (nenhum valor se repete mais), **bimodal** ou **multimodal**.",
+      "A mediana e a moda **não** são afetadas por valores extremos: são medidas **robustas**. A moda é a única que serve para variáveis **qualitativas nominais**.",
+      "Somar ou multiplicar todos os valores por uma constante afeta mediana e moda **da mesma forma** que a média."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: ordenar antes",
+     "text": "A mediana exige os dados **em ordem**. Em 8, 1, 5, 3, 9 a mediana **não** é 5 por estar no meio da lista escrita; ordenando (1, 3, 5, 8, 9), aí sim Md = 5. Com n par, como 1, 3, 5, 8, a mediana é (3 + 5)/2 = 4."
+    },
+    {
+     "t": "h2",
+     "text": "3. Médias geométrica e harmônica"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Geométrica**: raiz n-ésima do produto. Ex.: de 2 e 8, √16 = **4**. Usada para **taxas de crescimento** (juros, inflação).",
+      "**Harmônica**: n dividido pela soma dos inversos. Ex.: de 2 e 8, 2/(1/2 + 1/8) = **3,2**. Usada para **velocidades médias** em percursos iguais.",
+      "Para valores positivos: **média aritmética ≥ geométrica ≥ harmônica** (5 ≥ 4 ≥ 3,2), com igualdade só quando todos os valores são iguais."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Separatrizes: quartis, decis e percentis"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Medida",
+      "Divide os dados em",
+      "Destaques"
+     ],
+     "widths": [
+      0.22,
+      0.3,
+      0.48
+     ],
+     "rows": [
+      [
+       "**Quartis**",
+       "4 partes iguais",
+       "Q1 (25%), **Q2 = mediana** (50%), Q3 (75%)"
+      ],
+      [
+       "**Decis**",
+       "10 partes iguais",
+       "D5 = mediana"
+      ],
+      [
+       "**Percentis**",
+       "100 partes iguais",
+       "P25 = Q1; **P50 = mediana**; P75 = Q3"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Há mais de um método para calcular quartis em dados não agrupados; os resultados podem diferir ligeiramente. Nas provas, siga o método do enunciado ou use a ideia de posição: Q1 deixa 25% dos dados abaixo dele."
+    },
+    {
+     "t": "h2",
+     "text": "5. Dados agrupados em classes"
+    },
+    {
+     "t": "p",
+     "text": "Usando a tabela de idades de 40 candidatos (classes 18 |– 22: 6; 22 |– 26: 14; 26 |– 30: 12; 30 |– 34: 8):"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Medida",
+      "Cálculo",
+      "Resultado"
+     ],
+     "widths": [
+      0.18,
+      0.6,
+      0.22
+     ],
+     "rows": [
+      [
+       "**Média**",
+       "Σ(ponto médio · fi)/n = (20·6 + 24·14 + 28·12 + 32·8)/40 = 1.048/40",
+       "**26,2 anos**"
+      ],
+      [
+       "**Mediana**",
+       "Posição n/2 = 20 → classe 22 |– 26. Md = Li + [(n/2 − Fant)/fMd] · h = 22 + [(20 − 6)/14] · 4",
+       "**26 anos**"
+      ],
+      [
+       "**Moda (Czuber)**",
+       "Classe modal 22 |– 26. Mo = Li + [d1/(d1 + d2)] · h, com d1 = 14 − 6 = 8 e d2 = 14 − 12 = 2: 22 + 0,8 · 4",
+       "**25,2 anos**"
+      ],
+      [
+       "**Moda bruta**",
+       "Ponto médio da classe modal",
+       "**24 anos**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Média, mediana, moda e assimetria"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Distribuição",
+      "Relação",
+      "Forma"
+     ],
+     "widths": [
+      0.3,
+      0.35,
+      0.35
+     ],
+     "rows": [
+      [
+       "**Simétrica**",
+       "Média = mediana = moda",
+       "Sino centrado"
+      ],
+      [
+       "**Assimétrica à direita** (positiva)",
+       "**Moda < mediana < média**",
+       "Cauda longa para a **direita** (valores altos puxam a média)"
+      ],
+      [
+       "**Assimétrica à esquerda** (negativa)",
+       "**Média < mediana < moda**",
+       "Cauda longa para a **esquerda**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "No exemplo 2, 3, 3, 5, 7, 9, 13: Mo = 3 < Md = 5 < x̄ = 6 → assimetria **à direita**, provocada pelo valor 13.",
+      "**Fórmula empírica de Pearson** (distribuições moderadamente assimétricas): Mo ≈ 3·Md − 2·x̄."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "7. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Antes de calcular, **identifique o que se pede**: população ou amostra (N ou n − 1)? Eventos exclusivos ou não (subtrair a interseção)?",
+      "Decore as **propriedades**: somar constante não muda a variância; multiplicar por k multiplica a variância por k²; a reta de regressão passa por (x̄, ȳ); na regressão simples, R² = r².",
+      "Use as alternativas a seu favor: estime a ordem de grandeza e elimine as **impossíveis** (probabilidade maior que 1, variância negativa, correlação fora de −1 a 1).",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Somou k a todos? Média, mediana e moda **somam k**.",
+      "Multiplicou por k? Todas **multiplicam por k**.",
+      "Σ(xi − x̄) = **0**.",
+      "Valor extremo afeta a **média**, não a mediana.",
+      "MA ≥ MG ≥ MH.",
+      "Cauda à direita: **média > mediana > moda**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A média aritmética do conjunto 2, 3, 3, 5, 7, 9, 13 é igual a 6.",
+    "comment": "**Certo.** 42/7.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A mediana do conjunto 2, 3, 3, 5, 7, 9, 13 é igual a 6.",
+    "comment": "**Errado.** É 5 (4º termo).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A moda do conjunto 2, 3, 3, 5, 7, 9, 13 é igual a 3.",
+    "comment": "**Certo.** Valor mais frequente.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A mediana do conjunto 1, 3, 5, 8 é igual a 5.",
+    "comment": "**Errado.** (3 + 5)/2 = 4.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Um aluno que obteve nota 6 com peso 2 e nota 8 com peso 3 tem média ponderada igual a 7,2.",
+    "comment": "**Certo.** 36/5.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Se a cada valor de um conjunto for somada a constante 10, a média do novo conjunto será a média original acrescida de 10.",
+    "comment": "**Certo.** Propriedade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "Multiplicando-se todos os valores de um conjunto por 3, a média permanece inalterada.",
+    "comment": "**Errado.** A média é multiplicada por 3.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "A soma dos desvios dos valores em relação à média aritmética é igual a zero.",
+    "comment": "**Certo.** Σ(xi − x̄) = 0.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "E",
+    "text": "A média aritmética é uma medida de posição pouco sensível a valores extremos.",
+    "comment": "**Errado.** É sensível; a mediana é robusta.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "A moda pode ser determinada para variáveis qualitativas nominais.",
+    "comment": "**Certo.** Única medida de posição aplicável.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "A",
+    "text": "A média aritmética do conjunto 3, 5, 6, 8, 13 é",
+    "options": [
+     "7.",
+     "6.",
+     "8.",
+     "35.",
+     "5."
+    ],
+    "comment": "**Gabarito: A.** 35/5.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "C",
+    "text": "A mediana do conjunto 9, 2, 7, 4, 12, 6 é",
+    "options": [
+     "6.",
+     "7.",
+     "6,5.",
+     "5,5.",
+     "8."
+    ],
+    "comment": "**Gabarito: C.** Ordenado: 2, 4, 6, 7, 9, 12; (6 + 7)/2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "A moda do conjunto 4, 7, 7, 9, 10, 10, 10, 12 é",
+    "options": [
+     "7.",
+     "9.",
+     "8,6.",
+     "12.",
+     "10."
+    ],
+    "comment": "**Gabarito: E.** Valor mais frequente.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "Um candidato obteve 8 na prova objetiva (peso 3) e 6 na discursiva (peso 2). Sua média ponderada é",
+    "options": [
+     "7.",
+     "7,2.",
+     "7,5.",
+     "6,8.",
+     "7,4."
+    ],
+    "comment": "**Gabarito: B.** (24 + 12)/5.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "Se a todos os valores de um conjunto com média 20 for somado 5 e o resultado for multiplicado por 2, a nova média será",
+    "options": [
+     "25.",
+     "40.",
+     "45.",
+     "50.",
+     "30."
+    ],
+    "comment": "**Gabarito: D.** (20 + 5) · 2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "A soma dos desvios dos valores de um conjunto em relação à sua média aritmética é sempre",
+    "options": [
+     "igual a zero.",
+     "positiva.",
+     "negativa.",
+     "igual à variância.",
+     "igual à média."
+    ],
+    "comment": "**Gabarito: A.** Σ(xi − x̄) = 0.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "A medida de posição MENOS afetada pela presença de um valor extremamente alto é a",
+    "options": [
+     "média aritmética.",
+     "média ponderada.",
+     "mediana.",
+     "média quadrática.",
+     "soma dos valores."
+    ],
+    "comment": "**Gabarito: C.** Robusta.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "A média geométrica dos números 3 e 12 é",
+    "options": [
+     "7,5.",
+     "4,8.",
+     "15.",
+     "9.",
+     "6."
+    ],
+    "comment": "**Gabarito: E.** √36.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "O segundo quartil de uma distribuição coincide com",
+    "options": [
+     "o primeiro decil.",
+     "a mediana.",
+     "a moda.",
+     "a média.",
+     "o percentil 25."
+    ],
+    "comment": "**Gabarito: B.** Q2 = P50 = Md.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "Em uma distribuição assimétrica à direita (positiva), em geral, vale a relação",
+    "options": [
+     "média = mediana = moda.",
+     "média < mediana < moda.",
+     "moda < média < mediana.",
+     "moda < mediana < média.",
+     "mediana < moda < média."
+    ],
+    "comment": "**Gabarito: D.** Cauda à direita puxa a média.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "BUSSAB, W. O.; MORETTIN, P. A. Estatística Básica. Saraiva.",
+  "TRIOLA, M. F. Introdução à Estatística. LTC.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

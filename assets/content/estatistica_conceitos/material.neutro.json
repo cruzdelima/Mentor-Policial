@@ -1,0 +1,258 @@
+{
+ "id": "est-conceitos-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-01"
+ ],
+ "kind": "resumo",
+ "title": "Conceitos básicos: população, amostra e variáveis",
+ "subtitle": "Estatística · Fundamentos",
+ "minutes": 15,
+ "pdf": "estatistica_conceitos.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "Classificar **variáveis** e reconhecer a **técnica de amostragem**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Descritiva x inferencial",
+       "Resume dados x conclui sobre a **população** pela amostra"
+      ],
+      [
+       "Censo",
+       "Todos os elementos; **sem erro amostral**"
+      ],
+      [
+       "Parâmetro",
+       "Da **população** (μ, σ, p); fixo"
+      ],
+      [
+       "Estatística",
+       "Da **amostra** (x̄, s, p̂); varia"
+      ],
+      [
+       "Aleatória simples",
+       "Mesma chance para todos"
+      ],
+      [
+       "Sistemática",
+       "Início sorteado; **um a cada k**"
+      ],
+      [
+       "Estratificada",
+       "Estratos homogêneos; sorteio **em cada** estrato"
+      ],
+      [
+       "Conglomerados",
+       "Sorteio de **grupos inteiros**"
+      ],
+      [
+       "Não probabilísticas",
+       "Conveniência, julgamento, **cotas**, bola de neve"
+      ],
+      [
+       "Qualitativa",
+       "**Nominal** (sem ordem) ou **ordinal** (com ordem)"
+      ],
+      [
+       "Quantitativa",
+       "**Discreta** (contagem) ou **contínua** (medição)"
+      ],
+      [
+       "Erros",
+       "Amostral cai com n maior; **viés** não"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Parâmetro: **população**.",
+      "Estatística: **amostra**.",
+      "Censo: **sem** erro amostral.",
+      "Cotas: **não** probabilística.",
+      "Contou? **Discreta**. Mediu? **Contínua**.",
+      "Matrícula e CEP: **qualitativas**.",
+      "Amostra maior **não** cura viés."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CONCEITOS",
+  "rootSub": "Estatística básica",
+  "left": [
+   {
+    "label": "Ramos",
+    "items": [
+     "Descritiva",
+     "Inferencial",
+     "Probabilidade"
+    ]
+   },
+   {
+    "label": "População",
+    "items": [
+     "Todos os elementos",
+     "Censo",
+     "Parâmetro"
+    ]
+   },
+   {
+    "label": "Amostra",
+    "items": [
+     "Subconjunto",
+     "Estatística",
+     "Erro amostral"
+    ]
+   },
+   {
+    "label": "Probabilísticas",
+    "items": [
+     "Aleatória simples",
+     "Sistemática",
+     "Estratificada"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Conglomerados",
+    "items": [
+     "Grupos inteiros",
+     "Heterogêneos",
+     "Ex.: quarteirões"
+    ]
+   },
+   {
+    "label": "Não probabilísticas",
+    "items": [
+     "Conveniência",
+     "Cotas",
+     "Bola de neve"
+    ]
+   },
+   {
+    "label": "Qualitativas",
+    "items": [
+     "Nominal",
+     "Ordinal",
+     "Ex.: posto"
+    ]
+   },
+   {
+    "label": "Quantitativas",
+    "items": [
+     "Discreta: contagem",
+     "Contínua: medição",
+     "Ex.: tempo"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Parâmetro é uma característica numérica da população.",
+    "comment": "**Certo.** μ, σ, p."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No censo, há erro amostral, pois nem todos respondem corretamente.",
+    "comment": "**Errado.** Censo não tem erro amostral; respostas erradas são erro não amostral."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na amostragem sistemática, após um início aleatório, seleciona-se um elemento a cada k.",
+    "comment": "**Certo.** k = N/n."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Na amostragem por conglomerados, os grupos devem ser homogêneos internamente.",
+    "comment": "**Errado.** Isso caracteriza estratos; conglomerados são heterogêneos por dentro."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A amostragem por conveniência é não probabilística.",
+    "comment": "**Certo.** Escolhe os mais acessíveis."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A altura de uma pessoa é variável quantitativa discreta.",
+    "comment": "**Errado.** Contínua."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A escolaridade é variável qualitativa ordinal.",
+    "comment": "**Certo.** Há ordem."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O estado civil é variável qualitativa ordinal.",
+    "comment": "**Errado.** Nominal."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O número de filhos é variável quantitativa discreta.",
+    "comment": "**Certo.** Contagem."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Aumentar a amostra elimina qualquer tipo de erro da pesquisa.",
+    "comment": "**Errado.** Reduz o erro amostral, não o viés nem os erros não amostrais."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "BUSSAB e MORETTIN, Estatística Básica; TRIOLA, Introdução à Estatística.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

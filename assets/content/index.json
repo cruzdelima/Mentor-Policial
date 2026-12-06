@@ -990,6 +990,82 @@
    ]
   },
   {
+   "id": "info-prompt-02",
+   "folder": "informatica_prompt_aprofundado",
+   "title": "Windows 11: Prompt de Comando",
+   "subtitle": "Informática · Sistemas operacionais",
+   "subjectId": "INFO",
+   "topicIds": [
+    "PMPE26_TEN:windows-11-prompt-de-comando"
+   ],
+   "kind": "aprofundado",
+   "minutes": 75,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-prompt-01",
+   "folder": "informatica_prompt",
+   "title": "Windows 11: Prompt de Comando",
+   "subtitle": "Informática · Sistemas operacionais",
+   "subjectId": "INFO",
+   "topicIds": [
+    "PMPE26_TEN:windows-11-prompt-de-comando"
+   ],
+   "kind": "resumo",
+   "minutes": 18,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-apresentacoes-02",
+   "folder": "informatica_apresentacoes_aprofundado",
+   "title": "Apresentações (PowerPoint e Impress)",
+   "subtitle": "Informática · Editores de apresentação",
+   "subjectId": "INFO",
+   "topicIds": [
+    "PMPE26_TEN:apresentacoes-powerpoint-e-impress"
+   ],
+   "kind": "aprofundado",
+   "minutes": 75,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "info-apresentacoes-01",
+   "folder": "informatica_apresentacoes",
+   "title": "Apresentações (PowerPoint e Impress)",
+   "subtitle": "Informática · Editores de apresentação",
+   "subjectId": "INFO",
+   "topicIds": [
+    "PMPE26_TEN:apresentacoes-powerpoint-e-impress"
+   ],
+   "kind": "resumo",
+   "minutes": 16,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
    "id": "info-hardware-02",
    "folder": "informatica_hardware_aprofundado",
    "title": "Hardware e software: conceitos básicos",
@@ -5284,6 +5360,234 @@
    ]
   },
   {
+   "id": "dpp-incidentes-02",
+   "folder": "dpp_incidentes_aprofundado",
+   "title": "Questões e processos incidentes",
+   "subtitle": "Direito Processual Penal · Incidentes",
+   "subjectId": "DPP",
+   "topicIds": [
+    "PMPE26_TEN:questoes-e-processos-incidentes"
+   ],
+   "kind": "aprofundado",
+   "minutes": 85,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-incidentes-01",
+   "folder": "dpp_incidentes",
+   "title": "Questões e processos incidentes",
+   "subtitle": "Direito Processual Penal · Incidentes",
+   "subjectId": "DPP",
+   "topicIds": [
+    "PMPE26_TEN:questoes-e-processos-incidentes"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-assecuratorias-02",
+   "folder": "dpp_assecuratorias_aprofundado",
+   "title": "Medidas assecuratórias",
+   "subtitle": "Direito Processual Penal · Medidas assecuratórias",
+   "subjectId": "DPP",
+   "topicIds": [
+    "PMPE26_TEN:medidas-assecuratorias"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-assecuratorias-01",
+   "folder": "dpp_assecuratorias",
+   "title": "Medidas assecuratórias",
+   "subtitle": "Direito Processual Penal · Medidas assecuratórias",
+   "subjectId": "DPP",
+   "topicIds": [
+    "PMPE26_TEN:medidas-assecuratorias"
+   ],
+   "kind": "resumo",
+   "minutes": 18,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-sujeitos-02",
+   "folder": "dpp_sujeitos_aprofundado",
+   "title": "Sujeitos do processo e comunicação dos atos",
+   "subtitle": "Direito Processual Penal · Sujeitos e comunicação dos atos",
+   "subjectId": "DPP",
+   "topicIds": [
+    "PMPE26_TEN:sujeitos-do-processo-e-comunicacao-dos-atos"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-sujeitos-01",
+   "folder": "dpp_sujeitos",
+   "title": "Sujeitos do processo e comunicação dos atos",
+   "subtitle": "Direito Processual Penal · Sujeitos e comunicação dos atos",
+   "subjectId": "DPP",
+   "topicIds": [
+    "PMPE26_TEN:sujeitos-do-processo-e-comunicacao-dos-atos"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-procedimentos-02",
+   "folder": "dpp_procedimentos_aprofundado",
+   "title": "Procedimentos ordinário, sumário e sumaríssimo",
+   "subtitle": "Direito Processual Penal · Procedimentos",
+   "subjectId": "DPP",
+   "topicIds": [
+    "PMPE26_TEN:procedimentos-ordinario-sumario-e-sumarissimo"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-procedimentos-01",
+   "folder": "dpp_procedimentos",
+   "title": "Procedimentos ordinário, sumário e sumaríssimo",
+   "subtitle": "Direito Processual Penal · Procedimentos",
+   "subjectId": "DPP",
+   "topicIds": [
+    "PMPE26_TEN:procedimentos-ordinario-sumario-e-sumarissimo"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-nulidades-02",
+   "folder": "dpp_nulidades_aprofundado",
+   "title": "Nulidades",
+   "subtitle": "Direito Processual Penal · Nulidades",
+   "subjectId": "DPP",
+   "topicIds": [
+    "PMPE26_TEN:nulidades"
+   ],
+   "kind": "aprofundado",
+   "minutes": 85,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-nulidades-01",
+   "folder": "dpp_nulidades",
+   "title": "Nulidades",
+   "subtitle": "Direito Processual Penal · Nulidades",
+   "subjectId": "DPP",
+   "topicIds": [
+    "PMPE26_TEN:nulidades"
+   ],
+   "kind": "resumo",
+   "minutes": 18,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-sentenca-recursos-02",
+   "folder": "dpp_sentenca_recursos_aprofundado",
+   "title": "Sentença, recursos e ações autônomas de impugnação",
+   "subtitle": "Direito Processual Penal · Sentença e recursos",
+   "subjectId": "DPP",
+   "topicIds": [
+    "PMPE26_TEN:sentenca-recursos-e-acoes-autonomas-de-impugnaca"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "dpp-sentenca-recursos-01",
+   "folder": "dpp_sentenca_recursos",
+   "title": "Sentença, recursos e ações autônomas de impugnação",
+   "subtitle": "Direito Processual Penal · Sentença e recursos",
+   "subjectId": "DPP",
+   "topicIds": [
+    "PMPE26_TEN:sentenca-recursos-e-acoes-autonomas-de-impugnaca"
+   ],
+   "kind": "resumo",
+   "minutes": 22,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
    "id": "lpe-drogas-02",
    "folder": "lpe_drogas_aprofundado",
    "title": "Lei de Drogas (Lei 11.343/2006)",
@@ -5664,6 +5968,158 @@
    ]
   },
   {
+   "id": "lpe-racismo-02",
+   "folder": "legislacao_penal_racismo_aprofundado",
+   "title": "Racismo e injúria racial (Lei 7.716/1989)",
+   "subtitle": "Legislação Penal Especial · Crimes de preconceito",
+   "subjectId": "LPE",
+   "topicIds": [
+    "PMPE26_TEN:racismo-e-injuria-racial-lei-7-716-1989"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-racismo-01",
+   "folder": "legislacao_penal_racismo",
+   "title": "Racismo e injúria racial (Lei 7.716/1989)",
+   "subtitle": "Legislação Penal Especial · Crimes de preconceito",
+   "subjectId": "LPE",
+   "topicIds": [
+    "PMPE26_TEN:racismo-e-injuria-racial-lei-7-716-1989"
+   ],
+   "kind": "resumo",
+   "minutes": 15,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-transito-02",
+   "folder": "legislacao_penal_transito_aprofundado",
+   "title": "Crimes de trânsito (Lei 9.503/1997)",
+   "subtitle": "Legislação Penal Especial · Código de Trânsito",
+   "subjectId": "LPE",
+   "topicIds": [
+    "PMPE26_TEN:crimes-de-transito-lei-9-503-1997"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-transito-01",
+   "folder": "legislacao_penal_transito",
+   "title": "Crimes de trânsito (Lei 9.503/1997)",
+   "subtitle": "Legislação Penal Especial · Código de Trânsito",
+   "subjectId": "LPE",
+   "topicIds": [
+    "PMPE26_TEN:crimes-de-transito-lei-9-503-1997"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-henry-borel-02",
+   "folder": "legislacao_penal_henry_borel_aprofundado",
+   "title": "Lei Henry Borel (Lei 14.344/2022)",
+   "subtitle": "Legislação Penal Especial · Violência contra criança e adolescente",
+   "subjectId": "LPE",
+   "topicIds": [
+    "PMPE26_TEN:lei-henry-borel-lei-14-344-2022"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-henry-borel-01",
+   "folder": "legislacao_penal_henry_borel",
+   "title": "Lei Henry Borel (Lei 14.344/2022)",
+   "subtitle": "Legislação Penal Especial · Violência contra criança e adolescente",
+   "subjectId": "LPE",
+   "topicIds": [
+    "PMPE26_TEN:lei-henry-borel-lei-14-344-2022"
+   ],
+   "kind": "resumo",
+   "minutes": 15,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-marco-legal-02",
+   "folder": "legislacao_penal_marco_legal_aprofundado",
+   "title": "Marco Legal do Combate ao Crime Organizado (Lei 15.358/2026)",
+   "subtitle": "Legislação Penal Especial · Crime organizado",
+   "subjectId": "LPE",
+   "topicIds": [
+    "PMPE26_TEN:marco-legal-do-combate-ao-crime-organizado-lei-1"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "lpe-marco-legal-01",
+   "folder": "legislacao_penal_marco_legal",
+   "title": "Marco Legal do Combate ao Crime Organizado (Lei 15.358/2026)",
+   "subtitle": "Legislação Penal Especial · Crime organizado",
+   "subjectId": "LPE",
+   "topicIds": [
+    "PMPE26_TEN:marco-legal-do-combate-ao-crime-organizado-lei-1"
+   ],
+   "kind": "resumo",
+   "minutes": 15,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
    "id": "rlm-proposicoes-02",
    "folder": "raciocinio_proposicoes_aprofundado",
    "title": "Proposições e conectivos lógicos",
@@ -5997,6 +6453,538 @@
    ],
    "kind": "resumo",
    "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-conceitos-02",
+   "folder": "estatistica_conceitos_aprofundado",
+   "title": "Conceitos básicos: população, amostra e variáveis",
+   "subtitle": "Estatística · Fundamentos",
+   "subjectId": "EST",
+   "topicIds": [
+    "EST-01"
+   ],
+   "kind": "aprofundado",
+   "minutes": 60,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-conceitos-01",
+   "folder": "estatistica_conceitos",
+   "title": "Conceitos básicos: população, amostra e variáveis",
+   "subtitle": "Estatística · Fundamentos",
+   "subjectId": "EST",
+   "topicIds": [
+    "EST-01"
+   ],
+   "kind": "resumo",
+   "minutes": 15,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-apresentacao-02",
+   "folder": "estatistica_apresentacao_aprofundado",
+   "title": "Apresentação de dados: tabelas e gráficos",
+   "subtitle": "Estatística · Estatística descritiva",
+   "subjectId": "EST",
+   "topicIds": [
+    "EST-02"
+   ],
+   "kind": "aprofundado",
+   "minutes": 70,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-apresentacao-01",
+   "folder": "estatistica_apresentacao",
+   "title": "Apresentação de dados: tabelas e gráficos",
+   "subtitle": "Estatística · Estatística descritiva",
+   "subjectId": "EST",
+   "topicIds": [
+    "EST-02"
+   ],
+   "kind": "resumo",
+   "minutes": 15,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-posicao-02",
+   "folder": "estatistica_posicao_aprofundado",
+   "title": "Medidas de posição",
+   "subtitle": "Estatística · Estatística descritiva",
+   "subjectId": "EST",
+   "topicIds": [
+    "EST-03"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-posicao-01",
+   "folder": "estatistica_posicao",
+   "title": "Medidas de posição",
+   "subtitle": "Estatística · Estatística descritiva",
+   "subjectId": "EST",
+   "topicIds": [
+    "EST-03"
+   ],
+   "kind": "resumo",
+   "minutes": 16,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-dispersao-02",
+   "folder": "estatistica_dispersao_aprofundado",
+   "title": "Medidas de dispersão",
+   "subtitle": "Estatística · Estatística descritiva",
+   "subjectId": "EST",
+   "topicIds": [
+    "EST-04"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-dispersao-01",
+   "folder": "estatistica_dispersao",
+   "title": "Medidas de dispersão",
+   "subtitle": "Estatística · Estatística descritiva",
+   "subjectId": "EST",
+   "topicIds": [
+    "EST-04"
+   ],
+   "kind": "resumo",
+   "minutes": 16,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-probabilidade-02",
+   "folder": "estatistica_probabilidade_aprofundado",
+   "title": "Probabilidade e distribuições",
+   "subtitle": "Estatística · Probabilidade",
+   "subjectId": "EST",
+   "topicIds": [
+    "EST-06"
+   ],
+   "kind": "aprofundado",
+   "minutes": 120,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-probabilidade-01",
+   "folder": "estatistica_probabilidade",
+   "title": "Probabilidade e distribuições",
+   "subtitle": "Estatística · Probabilidade",
+   "subjectId": "EST",
+   "topicIds": [
+    "EST-06"
+   ],
+   "kind": "resumo",
+   "minutes": 22,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-hipoteses-02",
+   "folder": "estatistica_hipoteses_aprofundado",
+   "title": "Testes de hipóteses: teste t, teste F e análise de variância",
+   "subtitle": "Estatística · Inferência",
+   "subjectId": "EST",
+   "topicIds": [
+    "PMPE26_TEN:testes-de-hipoteses-teste-t-teste-f-e-analise-da"
+   ],
+   "kind": "aprofundado",
+   "minutes": 100,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-hipoteses-01",
+   "folder": "estatistica_hipoteses",
+   "title": "Testes de hipóteses: teste t, teste F e análise de variância",
+   "subtitle": "Estatística · Inferência",
+   "subjectId": "EST",
+   "topicIds": [
+    "PMPE26_TEN:testes-de-hipoteses-teste-t-teste-f-e-analise-da"
+   ],
+   "kind": "resumo",
+   "minutes": 18,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-regressao-02",
+   "folder": "estatistica_regressao_aprofundado",
+   "title": "Correlação e regressão linear",
+   "subtitle": "Estatística · Relação entre variáveis",
+   "subjectId": "EST",
+   "topicIds": [
+    "EST-07"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-regressao-01",
+   "folder": "estatistica_regressao",
+   "title": "Correlação e regressão linear",
+   "subtitle": "Estatística · Relação entre variáveis",
+   "subjectId": "EST",
+   "topicIds": [
+    "EST-07"
+   ],
+   "kind": "resumo",
+   "minutes": 16,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "le-leitura-02",
+   "folder": "lingua_estrangeira_leitura_aprofundado",
+   "title": "Leitura e compreensão de textos",
+   "subtitle": "Língua Estrangeira · Inglês e espanhol",
+   "subjectId": "LE",
+   "topicIds": [
+    "LE-01"
+   ],
+   "kind": "aprofundado",
+   "minutes": 70,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "le-leitura-01",
+   "folder": "lingua_estrangeira_leitura",
+   "title": "Leitura e compreensão de textos",
+   "subtitle": "Língua Estrangeira · Inglês e espanhol",
+   "subjectId": "LE",
+   "topicIds": [
+    "LE-01"
+   ],
+   "kind": "resumo",
+   "minutes": 16,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "le-vocabulario-02",
+   "folder": "lingua_estrangeira_vocabulario_aprofundado",
+   "title": "Vocabulário, sinônimos, antônimos e falsos cognatos",
+   "subtitle": "Língua Estrangeira · Inglês e espanhol",
+   "subjectId": "LE",
+   "topicIds": [
+    "LE-02"
+   ],
+   "kind": "aprofundado",
+   "minutes": 75,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "le-vocabulario-01",
+   "folder": "lingua_estrangeira_vocabulario",
+   "title": "Vocabulário, sinônimos, antônimos e falsos cognatos",
+   "subtitle": "Língua Estrangeira · Inglês e espanhol",
+   "subjectId": "LE",
+   "topicIds": [
+    "LE-02"
+   ],
+   "kind": "resumo",
+   "minutes": 15,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "le-classes-02",
+   "folder": "lingua_estrangeira_classes_aprofundado",
+   "title": "Classes de palavras: substantivos, adjetivos, artigos, pronomes e advérbios",
+   "subtitle": "Língua Estrangeira · Inglês e espanhol",
+   "subjectId": "LE",
+   "topicIds": [
+    "LE-03"
+   ],
+   "kind": "aprofundado",
+   "minutes": 85,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "le-classes-01",
+   "folder": "lingua_estrangeira_classes",
+   "title": "Classes de palavras: substantivos, adjetivos, artigos, pronomes e advérbios",
+   "subtitle": "Língua Estrangeira · Inglês e espanhol",
+   "subjectId": "LE",
+   "topicIds": [
+    "LE-03"
+   ],
+   "kind": "resumo",
+   "minutes": 16,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "le-tempos-02",
+   "folder": "lingua_estrangeira_tempos_aprofundado",
+   "title": "Tempos e modos verbais; verbos regulares e irregulares",
+   "subtitle": "Língua Estrangeira · Inglês e espanhol",
+   "subjectId": "LE",
+   "topicIds": [
+    "LE-04"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "le-tempos-01",
+   "folder": "lingua_estrangeira_tempos",
+   "title": "Tempos e modos verbais; verbos regulares e irregulares",
+   "subtitle": "Língua Estrangeira · Inglês e espanhol",
+   "subjectId": "LE",
+   "topicIds": [
+    "LE-04"
+   ],
+   "kind": "resumo",
+   "minutes": 18,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "le-modais-02",
+   "folder": "lingua_estrangeira_modais_aprofundado",
+   "title": "Verbos modais, voz passiva e question tags (inglês)",
+   "subtitle": "Língua Estrangeira · Inglês",
+   "subjectId": "LE",
+   "topicIds": [
+    "LE-05"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "le-modais-01",
+   "folder": "lingua_estrangeira_modais",
+   "title": "Verbos modais, voz passiva e question tags (inglês)",
+   "subtitle": "Língua Estrangeira · Inglês",
+   "subjectId": "LE",
+   "topicIds": [
+    "LE-05"
+   ],
+   "kind": "resumo",
+   "minutes": 15,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "le-conectivos-02",
+   "folder": "lingua_estrangeira_conectivos_aprofundado",
+   "title": "Preposições, conjunções e orações condicionais e relativas",
+   "subtitle": "Língua Estrangeira · Inglês e espanhol",
+   "subjectId": "LE",
+   "topicIds": [
+    "LE-06"
+   ],
+   "kind": "aprofundado",
+   "minutes": 85,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "le-conectivos-01",
+   "folder": "lingua_estrangeira_conectivos",
+   "title": "Preposições, conjunções e orações condicionais e relativas",
+   "subtitle": "Língua Estrangeira · Inglês e espanhol",
+   "subjectId": "LE",
+   "topicIds": [
+    "LE-06"
+   ],
+   "kind": "resumo",
+   "minutes": 16,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "le-divergencias-02",
+   "folder": "lingua_estrangeira_divergencias_aprofundado",
+   "title": "Divergências entre português e espanhol (espanhol)",
+   "subtitle": "Língua Estrangeira · Espanhol",
+   "subjectId": "LE",
+   "topicIds": [
+    "LE-07"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "le-divergencias-01",
+   "folder": "lingua_estrangeira_divergencias",
+   "title": "Divergências entre português e espanhol (espanhol)",
+   "subtitle": "Língua Estrangeira · Espanhol",
+   "subjectId": "LE",
+   "topicIds": [
+    "LE-07"
+   ],
+   "kind": "resumo",
+   "minutes": 15,
    "questions": 10,
    "version": "0.1.0",
    "status": "Em revisão pelo autor",

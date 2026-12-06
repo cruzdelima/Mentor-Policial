@@ -1,0 +1,459 @@
+{
+ "id": "dpp-sentenca-recursos-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "PMPE26_TEN:sentenca-recursos-e-acoes-autonomas-de-impugnaca"
+ ],
+ "kind": "aprofundado",
+ "title": "Sentença, recursos e ações autônomas de impugnação",
+ "subtitle": "Direito Processual Penal · Sentença e recursos",
+ "minutes": 110,
+ "pdf": "dpp_sentenca_recursos_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Monte uma **tabela de prazos**: RESE **5 dias** (razões em 2), apelação **5 dias** (razões em 8), embargos de declaração **2 dias**, infringentes **10 dias**, carta testemunhável **48 horas**, agravo em execução **5 dias** (Súmula 700). Depois, a diferença entre **emendatio** (só muda a classificação, art. 383) e **mutatio** (fato novo surgido na instrução, aditamento do MP, art. 384). Revisão criminal: **só a favor do réu** e a **qualquer tempo**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Sentença (arts. 381 a 393)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Requisitos** (art. 381): nomes das partes; **relatório** (exposição sucinta da acusação e da defesa); **fundamentação** (motivos de fato e de direito); artigos de lei aplicados; **dispositivo**; data e assinatura do juiz.",
+      "Cabem **embargos de declaração** da sentença em **2 dias**, por obscuridade, ambiguidade, contradição ou omissão (art. 382)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Instituto",
+      "Emendatio libelli (art. 383)",
+      "Mutatio libelli (art. 384)"
+     ],
+     "widths": [
+      0.2,
+      0.4,
+      0.4
+     ],
+     "rows": [
+      [
+       "Fato",
+       "**O mesmo** descrito na denúncia",
+       "Surge **elemento ou circunstância nova**, provada na instrução"
+      ],
+      [
+       "O que muda",
+       "Só a **definição jurídica**, ainda que a pena fique **mais grave**",
+       "A própria **imputação fática**"
+      ],
+      [
+       "Providência",
+       "O juiz decide **sem aditamento**",
+       "O MP **adita** a denúncia em **5 dias**; defesa em 5; até **3 testemunhas** por parte"
+      ],
+      [
+       "2º grau",
+       "**Aplica-se**, respeitada a vedação da *reformatio in pejus*",
+       "**Não se aplica** (Súmula 453 do STF)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Na emendatio, se a nova definição permitir **suspensão condicional do processo**, o juiz procede conforme a lei; se a infração for de competência de **outro juízo**, remete os autos (art. 383, §§ 1º e 2º).",
+      "Na mutatio, se o MP **não aditar**, aplica-se o **art. 28**; o juiz fica **adstrito aos termos do aditamento** (art. 384, § 4º).",
+      "Nos crimes de **ação pública**, o juiz pode **condenar** ainda que o MP tenha pedido a **absolvição** e reconhecer **agravantes** não alegadas (art. 385).",
+      "Na condenação, o juiz fixa **valor mínimo** para a **reparação dos danos** e decide, fundamentadamente, sobre a **preventiva** (art. 387, IV e § 1º)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Absolvição (art. 386)",
+      "Efeito na esfera cível"
+     ],
+     "widths": [
+      0.6,
+      0.4
+     ],
+     "rows": [
+      [
+       "I. Provada a **inexistência do fato**",
+       "**Impede** a ação civil"
+      ],
+      [
+       "II. Não houver prova da existência do fato",
+       "Não impede"
+      ],
+      [
+       "III. O fato **não constitui infração penal**",
+       "Não impede"
+      ],
+      [
+       "IV. Provado que o réu **não concorreu**",
+       "**Impede** a ação civil"
+      ],
+      [
+       "V. Não existir prova de ter o réu concorrido",
+       "Não impede"
+      ],
+      [
+       "VI. Excludentes de crime ou de pena, ou fundada dúvida sobre elas",
+       "Excludente de ilicitude faz coisa julgada no cível (art. 65)"
+      ],
+      [
+       "VII. Prova **insuficiente** para a condenação",
+       "Não impede"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Teoria geral dos recursos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Princípio",
+      "Regra"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Voluntariedade** (art. 574)",
+       "Os recursos são voluntários. **Recurso de ofício**: sentença que **concede *habeas corpus***; decisão que concede **reabilitação** (art. 746)"
+      ],
+      [
+       "**Indisponibilidade**",
+       "O **MP não pode desistir** do recurso que interpôs (art. 576)"
+      ],
+      [
+       "**Interesse**",
+       "Não se admite recurso de quem **não tem interesse** na reforma (art. 577, parágrafo único)"
+      ],
+      [
+       "**Fungibilidade** (art. 579)",
+       "Salvo **má-fé**, a parte não é prejudicada por interpor um recurso por outro"
+      ],
+      [
+       "**Extensão** (art. 580)",
+       "No concurso de agentes, a decisão do recurso de um réu **aproveita aos outros**, se não fundada em motivos **exclusivamente pessoais**"
+      ],
+      [
+       "***Non reformatio in pejus*** (art. 617)",
+       "Se **só o réu** recorreu, a pena **não pode ser agravada**; vale também a vedação **indireta** (novo julgamento após anulação)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Recurso em sentido estrito e apelação"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Recurso",
+      "Cabimento",
+      "Prazo"
+     ],
+     "widths": [
+      0.16,
+      0.6,
+      0.24
+     ],
+     "rows": [
+      [
+       "**RESE** (art. 581)",
+       "Rol **taxativo**: **não receber** a denúncia; incompetência; exceções procedentes (salvo suspeição); **pronúncia**; fiança, indeferimento ou revogação da preventiva, liberdade provisória e **relaxamento** do flagrante; extinção da punibilidade; *habeas corpus*; denegação da apelação; recusa de homologação do **ANPP**",
+       "**5 dias**; razões em **2 dias**; lista de jurados: **20 dias**"
+      ],
+      [
+       "**Apelação** (art. 593)",
+       "Sentenças **definitivas** de condenação ou absolvição do juiz singular; decisões definitivas ou com força de definitivas não previstas no art. 581; decisões do **júri** (nulidade posterior à pronúncia, sentença contrária à lei ou aos jurados, erro na pena, decisão **manifestamente contrária à prova**)",
+       "**5 dias**; razões em **8 dias** (contravenção: 3)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O RESE tem **efeito regressivo**: o juiz pode **reformar** a decisão em **2 dias** (art. 589).",
+      "**Recebimento** da denúncia não comporta recurso (cabe *habeas corpus*); a **rejeição** comporta RESE. No **Juizado**, a rejeição desafia **apelação** (Lei 9.099/1995, art. 82).",
+      "Quando couber **apelação**, não se usa o RESE, ainda que se recorra de **parte** da decisão (art. 593, § 4º).",
+      "Apelação contra o júri por decisão **manifestamente contrária à prova**: provida, o réu vai a **novo júri**, e **não se admite segunda apelação** pelo mesmo motivo (art. 593, § 3º). O efeito devolutivo fica **adstrito aos fundamentos** da interposição (Súmula 713 do STF).",
+      "O conhecimento da apelação do réu **independe de sua prisão** (Súmula 347 do STJ)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Outros recursos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Recurso",
+      "Cabimento",
+      "Prazo"
+     ],
+     "widths": [
+      0.22,
+      0.56,
+      0.22
+     ],
+     "rows": [
+      [
+       "**Embargos de declaração** (art. 619)",
+       "Ambiguidade, obscuridade, contradição ou omissão do acórdão",
+       "**2 dias**"
+      ],
+      [
+       "**Embargos infringentes e de nulidade** (art. 609)",
+       "Acórdão de 2ª instância **não unânime** e **desfavorável ao réu**; limitados à **divergência**; recurso **exclusivo da defesa**",
+       "**10 dias**"
+      ],
+      [
+       "**Carta testemunhável** (art. 639)",
+       "Decisão que **denega** o recurso ou que, admitindo-o, **obsta** seu seguimento",
+       "**48 horas**"
+      ],
+      [
+       "**Agravo em execução** (LEP, art. 197)",
+       "Decisões do **juiz da execução**; **sem efeito suspensivo**",
+       "**5 dias** (Súmula 700 do STF)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: denegação da apelação",
+     "text": "Se o juiz **denegar a apelação** ou julgá-la deserta, cabe **RESE** (art. 581, XV), **não** carta testemunhável. A carta é para a denegação do **RESE** e de outros recursos sem previsão própria."
+    },
+    {
+     "t": "h2",
+     "text": "5. Ações autônomas de impugnação"
+    },
+    {
+     "t": "h3",
+     "text": "5.1 Habeas corpus (arts. 647 a 667)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cabe sempre que alguém sofrer ou se achar **ameaçado** de sofrer **violência ou coação ilegal** na sua **liberdade de ir e vir** (preventivo ou liberatório).",
+      "Pode ser impetrado por **qualquer pessoa**, em seu favor ou de outrem, e pelo **MP**, **sem necessidade de advogado** (art. 654). O juiz ou tribunal pode concedê-lo **de ofício**.",
+      "**Não cabe**: contra condenação a **pena de multa** ou processo por infração em que a multa seja a única pena (Súmula 693); contra a pena de **exclusão de militar** ou **perda de patente** ou de função pública (Súmula 694); quando **já extinta** a pena privativa de liberdade (Súmula 695).",
+      "Não compete ao STF conhecer de HC contra decisão de **relator** que, em HC a tribunal superior, **indefere a liminar** (Súmula 691), salvo flagrante ilegalidade.",
+      "Nas **punições disciplinares militares**, não cabe HC quanto ao **mérito** (CF, art. 142, § 2º), mas cabe quanto à **legalidade** (competência, previsão legal, pena cabível)."
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "5.2 Revisão criminal (arts. 621 a 631)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cabe contra sentença **condenatória** (ou absolutória **imprópria**) **transitada em julgado**: contrária ao **texto expresso da lei** ou à **evidência dos autos**; fundada em depoimentos, exames ou documentos **comprovadamente falsos**; ou quando surgirem **novas provas de inocência** ou de circunstância que autorize **diminuição** da pena (art. 621).",
+      "Pode ser requerida **a qualquer tempo**, **antes ou depois** da extinção da pena; não se admite **reiteração**, salvo com **novas provas** (art. 622).",
+      "Legitimados: o **próprio réu** (sem advogado), procurador habilitado ou, se morto, **cônjuge, ascendente, descendente ou irmão** (art. 623).",
+      "**Não** há revisão *pro societate*, e a pena **não pode ser agravada** (art. 626, parágrafo único). O condenado **não precisa** recolher-se à prisão para requerê-la (Súmula 393 do STF). O tribunal pode reconhecer o direito a **indenização** (art. 630)."
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "5.3 Mandado de segurança em matéria criminal"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Protege **direito líquido e certo** não amparado por *habeas corpus* (ex.: acesso do advogado aos autos, restituição de bem).",
+      "No MS impetrado pelo **MP** contra decisão em processo penal, é **obrigatória** a citação do **réu** como litisconsorte passivo (Súmula 701 do STF).",
+      "O MS **não se presta** a atribuir **efeito suspensivo** a recurso criminal interposto pelo MP (Súmula 604 do STJ)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Emendatio: **mesmo fato**, nova classificação, **sem** aditamento. Mutatio: **fato novo**, **com** aditamento, **não** no 2º grau.",
+      "Não receber denúncia: **RESE**; receber: **sem recurso**.",
+      "Infringentes: só da **defesa**, voto vencido **favorável** ao réu, **10 dias**.",
+      "Revisão: **só pro réu**, a **qualquer tempo**, sem prisão prévia.",
+      "HC: qualquer pessoa, sem advogado; **não** cabe para multa nem pena extinta."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O juiz, sem modificar a descrição do fato contida na denúncia, poderá atribuir-lhe definição jurídica diversa, ainda que, em consequência, tenha de aplicar pena mais grave.",
+    "comment": "**Certo.** Art. 383.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na emendatio libelli, o Ministério Público deve aditar a denúncia no prazo de cinco dias.",
+    "comment": "**Errado.** O aditamento é próprio da mutatio (art. 384).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A mutatio libelli não se aplica em segunda instância.",
+    "comment": "**Certo.** Súmula 453 do STF.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Nos crimes de ação pública, o juiz não pode condenar o réu se o Ministério Público tiver opinado pela absolvição.",
+    "comment": "**Errado.** Art. 385.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A absolvição fundada na prova da inexistência do fato impede a propositura da ação civil.",
+    "comment": "**Certo.** Art. 386, I, e art. 66.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O Ministério Público pode desistir do recurso que haja interposto.",
+    "comment": "**Errado.** Art. 576.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Salvo hipótese de má-fé, a parte não será prejudicada pela interposição de um recurso por outro.",
+    "comment": "**Certo.** Art. 579.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A decisão do recurso interposto por um dos réus, ainda que fundada em motivos de caráter exclusivamente pessoal, aproveitará aos demais.",
+    "comment": "**Errado.** Art. 580.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Cabe recurso em sentido estrito da decisão que não receber a denúncia.",
+    "comment": "**Certo.** Art. 581, I.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Cabe recurso em sentido estrito da decisão que recebe a denúncia.",
+    "comment": "**Errado.** Não há recurso; cabe habeas corpus.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Cabe recurso em sentido estrito da decisão que recusar homologação à proposta de acordo de não persecução penal.",
+    "comment": "**Certo.** Art. 581, XXV.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "O prazo para interposição do recurso em sentido estrito é de dez dias.",
+    "comment": "**Errado.** Cinco dias (art. 586).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Quando cabível a apelação, não poderá ser usado o recurso em sentido estrito, ainda que somente de parte da decisão se recorra.",
+    "comment": "**Certo.** Art. 593, § 4º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Provida a apelação contra decisão dos jurados manifestamente contrária à prova dos autos, admite-se segunda apelação pelo mesmo motivo.",
+    "comment": "**Errado.** Art. 593, § 3º.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Os embargos infringentes e de nulidade são cabíveis quando não for unânime a decisão de segunda instância desfavorável ao réu.",
+    "comment": "**Certo.** Art. 609, parágrafo único.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "A carta testemunhável é o recurso cabível contra a decisão que denega a apelação.",
+    "comment": "**Errado.** Cabe RESE (art. 581, XV).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "O prazo para interposição de agravo contra decisão do juiz da execução penal é de cinco dias.",
+    "comment": "**Certo.** Súmula 700 do STF.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "O habeas corpus só pode ser impetrado por advogado regularmente inscrito na OAB.",
+    "comment": "**Errado.** Qualquer pessoa pode impetrar (art. 654).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Não cabe habeas corpus contra decisão condenatória a pena de multa.",
+    "comment": "**Certo.** Súmula 693 do STF.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "A revisão criminal deve ser requerida antes da extinção da pena, e o condenado deve recolher-se à prisão para requerê-la.",
+    "comment": "**Errado.** Art. 622 e Súmula 393 do STF.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CPP, arts. 381 a 393, 574 a 667; LEP, art. 197; Lei 9.099/1995, art. 82; CF, art. 142, § 2º.",
+  "Súmulas 393, 453, 691, 693, 694, 695, 700, 701 e 713 do STF; Súmulas 347 e 604 do STJ.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

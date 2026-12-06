@@ -1,0 +1,257 @@
+{
+ "id": "info-prompt-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "PMPE26_TEN:windows-11-prompt-de-comando"
+ ],
+ "kind": "resumo",
+ "title": "Windows 11: Prompt de Comando",
+ "subtitle": "Informática · Sistemas operacionais",
+ "minutes": 18,
+ "pdf": "informatica_prompt.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**O que cada comando faz** e as **opções** mais comuns."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Comando",
+      "Função"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "**dir** /a /s",
+       "Lista; ocultos; subpastas"
+      ],
+      [
+       "**cd ..** / **cd \\**",
+       "Sobe um nível / vai à raiz"
+      ],
+      [
+       "**md** / **rd** / **rd /s**",
+       "Cria / remove vazia / remove com conteúdo"
+      ],
+      [
+       "**copy** / **xcopy** / **robocopy**",
+       "Arquivos / árvores / cópia robusta"
+      ],
+      [
+       "**move** / **ren** / **del**",
+       "Move / renomeia / exclui **sem Lixeira**"
+      ],
+      [
+       "**type** / **attrib**",
+       "Mostra texto / atributos (+h oculto, +r leitura)"
+      ],
+      [
+       "**ipconfig /all** / **/flushdns**",
+       "MAC e DNS / limpa cache DNS"
+      ],
+      [
+       "**ping** / **tracert**",
+       "ICMP, 4 pacotes / rota"
+      ],
+      [
+       "**netstat** / **nslookup**",
+       "Conexões e portas / consulta DNS"
+      ],
+      [
+       "**tasklist** / **taskkill**",
+       "Lista / encerra processos"
+      ],
+      [
+       "**shutdown** /s /r /a",
+       "Desliga / reinicia / cancela"
+      ],
+      [
+       "Símbolos: * ? > >> |",
+       "Curingas; sobrescreve; acrescenta; pipe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**/?** mostra a ajuda de qualquer comando.",
+      "Prompt **não** diferencia maiúsculas.",
+      "**del**: **sem** Lixeira.",
+      "**rd** comum: só pasta **vazia**.",
+      "**ping**: **ICMP**.",
+      "**>** apaga e grava; **>>** soma.",
+      "**sfc**: exige **administrador**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PROMPT",
+  "rootSub": "Windows 11 · cmd.exe",
+  "left": [
+   {
+    "label": "Navegação",
+    "items": [
+     "dir /a /s",
+     "cd .. e cd \\",
+     "tree"
+    ]
+   },
+   {
+    "label": "Pastas",
+    "items": [
+     "md cria",
+     "rd: só vazia",
+     "rd /s: tudo"
+    ]
+   },
+   {
+    "label": "Arquivos",
+    "items": [
+     "copy e xcopy",
+     "move e ren",
+     "del: sem Lixeira"
+    ]
+   },
+   {
+    "label": "Atributos",
+    "items": [
+     "attrib +h oculto",
+     "+r leitura",
+     "type mostra"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Rede",
+    "items": [
+     "ipconfig /all",
+     "ping: ICMP",
+     "tracert: rota"
+    ]
+   },
+   {
+    "label": "Mais rede",
+    "items": [
+     "netstat: portas",
+     "nslookup: DNS",
+     "/flushdns"
+    ]
+   },
+   {
+    "label": "Sistema",
+    "items": [
+     "tasklist",
+     "taskkill /F",
+     "sfc /scannow"
+    ]
+   },
+   {
+    "label": "Símbolos",
+    "items": [
+     "* e ?",
+     "> e >>",
+     "pipe e &&"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O comando cd \\ torna ativa a pasta raiz da unidade atual.",
+    "comment": "**Certo.** Raiz."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O comando del envia os arquivos excluídos para a Lixeira.",
+    "comment": "**Errado.** Remove diretamente."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O comando ipconfig /flushdns limpa o cache DNS do computador.",
+    "comment": "**Certo.** Opção /flushdns."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O comando tracert lista as conexões e portas abertas no computador.",
+    "comment": "**Errado.** Isso é netstat."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O comando tasklist exibe os processos em execução.",
+    "comment": "**Certo.** Equivale à lista do Gerenciador de Tarefas."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O operador >> substitui todo o conteúdo do arquivo de destino.",
+    "comment": "**Errado.** Acrescenta ao fim; > substitui."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O comando shutdown /s desliga o computador.",
+    "comment": "**Certo.** /s = shutdown."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O comando md remove uma pasta vazia.",
+    "comment": "**Errado.** md cria; rd remove."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Digitar o nome de um comando seguido de /? exibe a ajuda desse comando.",
+    "comment": "**Certo.** Ex.: copy /?."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O comando ping -t envia exatamente dez pacotes ao destino.",
+    "comment": "**Errado.** -t envia até ser interrompido (Ctrl + C)."
+   }
+  ]
+ },
+ "sources": [
+  "Microsoft Learn: Windows commands.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

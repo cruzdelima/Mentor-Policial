@@ -1,0 +1,302 @@
+{
+ "id": "lpe-racismo-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LPE",
+ "topicIds": [
+  "PMPE26_TEN:racismo-e-injuria-racial-lei-7-716-1989"
+ ],
+ "kind": "resumo",
+ "title": "Racismo e injúria racial (Lei 7.716/1989)",
+ "subtitle": "Legislação Penal Especial · Crimes de preconceito",
+ "minutes": 15,
+ "pdf": "legislacao_penal_racismo.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "A **injúria racial** na Lei 7.716 e as **penas** do art. 20."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Na legislação especial, o AOCP cobra a **letra da lei**: **penas**, **verbos** dos tipos, **vedações** (fiança, graça, anistia, indulto) e as **causas de aumento**. Várias leis mudaram em 2024, 2025 e 2026: confira sempre a redação atual."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "CF, art. 5º, XLII",
+       "Racismo: **inafiançável**, **imprescritível**, reclusão"
+      ],
+      [
+       "Injúria racial (2º-A)",
+       "Raça, cor, etnia, procedência: **2 a 5**; 2 ou mais agentes: **+ metade**"
+      ],
+      [
+       "Injúria (CP, 140, § 3º)",
+       "Religião, idade, deficiência: **1 a 3**"
+      ],
+      [
+       "Racismo (art. 20)",
+       "Praticar, induzir, incitar: **1 a 3**"
+      ],
+      [
+       "Qualificadas",
+       "Nazismo, redes sociais, esporte: **2 a 5**"
+      ],
+      [
+       "Recreativo (20-A)",
+       "**+1/3 a 1/2**"
+      ],
+      [
+       "Funcionário (20-B)",
+       "**+1/3**"
+      ],
+      [
+       "Ação penal",
+       "**Incondicionada**"
+      ],
+      [
+       "Efeitos (16 e 18)",
+       "Perda do cargo, suspensão até **3 meses**; **não** automáticos"
+      ],
+      [
+       "STF",
+       "Injúria racial imprescritível (HC **154.248**); homotransfobia = racismo (ADO **26**)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Injúria racial: **Lei 7.716**.",
+      "Pena: **2 a 5 anos**.",
+      "Pessoa determinada x **coletividade**.",
+      "Religião na injúria: **CP**.",
+      "Redes sociais: **2 a 5**.",
+      "Recreativo: **+1/3 a 1/2**.",
+      "**Imprescritível**, não hediondo.",
+      "Efeitos: **declarados** na sentença."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LEI 7.716/1989",
+  "rootSub": "racismo",
+  "left": [
+   {
+    "label": "Constituição",
+    "items": [
+     "Inafiançável",
+     "Imprescritível",
+     "Reclusão"
+    ]
+   },
+   {
+    "label": "Injúria racial",
+    "items": [
+     "Art. 2º-A",
+     "2 a 5 anos",
+     "Concurso: + metade"
+    ]
+   },
+   {
+    "label": "Injúria no CP",
+    "items": [
+     "Religião",
+     "Idade",
+     "Deficiência"
+    ]
+   },
+   {
+    "label": "Discriminação",
+    "items": [
+     "Impedir acesso",
+     "Negar emprego",
+     "Recusar atendimento"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Art. 20",
+    "items": [
+     "Praticar, incitar",
+     "1 a 3 anos",
+     "Coletividade"
+    ]
+   },
+   {
+    "label": "Qualificadas",
+    "items": [
+     "Nazismo",
+     "Redes sociais",
+     "Esporte e cultura"
+    ]
+   },
+   {
+    "label": "Aumentos",
+    "items": [
+     "Recreativo: 1/3 a 1/2",
+     "Funcionário: 1/3",
+     "Ação incondicionada"
+    ]
+   },
+   {
+    "label": "STF",
+    "items": [
+     "HC 154.248",
+     "ADO 26",
+     "Homotransfobia"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A injúria racial é punida com reclusão de dois a cinco anos e multa.",
+    "comment": "**Certo.** Art. 2º-A da Lei 7.716/1989.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A injúria em razão da idade da vítima é crime da Lei 7.716/1989.",
+    "comment": "**Errado.** Continua no CP (art. 140, § 3º).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O racismo praticado por meio de redes sociais é punido com reclusão de dois a cinco anos.",
+    "comment": "**Certo.** Art. 20, § 2º.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O racismo é crime prescritível, embora inafiançável.",
+    "comment": "**Errado.** É imprescritível (CF, art. 5º, XLII).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O racismo recreativo tem a pena aumentada de um terço até a metade.",
+    "comment": "**Certo.** Art. 20-A.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "Na injúria racial, a ofensa é dirigida",
+    "options": [
+     "à coletividade indeterminada.",
+     "a pessoa jurídica.",
+     "ao Estado.",
+     "a pessoa determinada.",
+     "a grupo religioso, apenas."
+    ],
+    "comment": "**Gabarito: D.** No racismo do art. 20, atinge-se a coletividade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "A ação penal nos crimes da Lei 7.716/1989, inclusive na injúria racial, é",
+    "options": [
+     "pública incondicionada.",
+     "privada.",
+     "pública condicionada à representação.",
+     "privada subsidiária, apenas.",
+     "condicionada à requisição do Ministro da Justiça."
+    ],
+    "comment": "**Gabarito: A.** Regra do art. 100 do CP.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "Fabricar ou veicular símbolos com a cruz suástica para divulgação do nazismo é punido com",
+    "options": [
+     "detenção de 1 a 3 anos.",
+     "multa, apenas.",
+     "reclusão de 1 a 3 anos.",
+     "reclusão de 4 a 10 anos.",
+     "reclusão de 2 a 5 anos e multa."
+    ],
+    "comment": "**Gabarito: E.** Art. 20, § 1º.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "C",
+    "text": "Para o STF (HC 154.248), a injúria racial",
+    "options": [
+     "é prescritível.",
+     "é contravenção.",
+     "é espécie de racismo e, portanto, imprescritível.",
+     "depende de queixa.",
+     "não admite prisão."
+    ],
+    "comment": "**Gabarito: C.** STF, HC 154.248.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "O crime de racismo cometido em evento esportivo destinado ao público sujeita o agente, além da reclusão, à",
+    "options": [
+     "perda dos direitos políticos.",
+     "proibição de frequência a esses locais por 3 anos.",
+     "cassação da CNH.",
+     "pena de morte.",
+     "prestação pecuniária obrigatória."
+    ],
+    "comment": "**Gabarito: B.** Art. 20, § 2º-A.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Lei 7.716/1989 (Lei 14.532/2023); STF, HC 154.248 e ADO 26.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -1,0 +1,358 @@
+{
+ "id": "dpp-nulidades-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "PMPE26_TEN:nulidades"
+ ],
+ "kind": "aprofundado",
+ "title": "Nulidades",
+ "subtitle": "Direito Processual Penal · Nulidades",
+ "minutes": 85,
+ "pdf": "dpp_nulidades_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "O centro do tema é o **princípio do prejuízo** (*pas de nullité sans grief*, art. 563). Depois, saiba distinguir **absoluta** (interesse público, arguível a qualquer tempo e de ofício) de **relativa** (interesse da parte, prejuízo demonstrado, **preclusão** se não arguida a tempo) e decore as **súmulas** do STF. Lembre também: **vícios do inquérito não anulam a ação penal**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Vícios do ato processual"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Vício",
+      "Consequência"
+     ],
+     "widths": [
+      0.24,
+      0.76
+     ],
+     "rows": [
+      [
+       "**Mera irregularidade**",
+       "Desatende formalidade sem relevância; **não** gera nulidade (ex.: denúncia oferecida fora do prazo)"
+      ],
+      [
+       "**Nulidade relativa**",
+       "Viola norma de **interesse da parte**; exige **arguição oportuna** e **prova do prejuízo**"
+      ],
+      [
+       "**Nulidade absoluta**",
+       "Viola norma de **interesse público** ou garantia constitucional; pode ser reconhecida **de ofício** e **a qualquer tempo**"
+      ],
+      [
+       "**Inexistência**",
+       "Falta elemento essencial à própria existência do ato (ex.: sentença proferida por quem **não é juiz**); dispensa declaração"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Os tribunais superiores vêm exigindo a demonstração de **prejuízo** também nas nulidades absolutas, mas a regra de prova continua diferente: na relativa, o prejuízo deve ser **provado** pela parte."
+    },
+    {
+     "t": "h2",
+     "text": "2. Princípios (arts. 563 a 573)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Princípio",
+      "Regra"
+     ],
+     "widths": [
+      0.27,
+      0.73
+     ],
+     "rows": [
+      [
+       "**Prejuízo** (art. 563)",
+       "Nenhum ato será declarado nulo se da nulidade **não resultar prejuízo** para a acusação ou para a defesa"
+      ],
+      [
+       "**Interesse** (art. 565)",
+       "Nenhuma parte pode arguir nulidade a que **deu causa** ou para a qual **concorreu**, nem a referente a formalidade que só interesse à **parte contrária**"
+      ],
+      [
+       "**Instrumentalidade** (art. 566)",
+       "Não se declara nulo o ato que **não influiu** na apuração da verdade substancial ou na decisão da causa"
+      ],
+      [
+       "**Causalidade** (art. 573, § 1º)",
+       "A nulidade de um ato causa a dos atos que dele **diretamente dependam** ou sejam sua **consequência**; o juiz declara a extensão"
+      ],
+      [
+       "**Convalidação** (arts. 568 a 570 e 572)",
+       "Vícios podem ser **sanados**: ratificação, suprimento de omissões, comparecimento do interessado, preclusão"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A **incompetência do juízo** anula **somente os atos decisórios**; o processo é remetido ao juiz competente (art. 567).",
+      "A nulidade por **ilegitimidade do representante** da parte pode ser **sanada a todo tempo** por **ratificação** (art. 568).",
+      "As **omissões** da denúncia ou queixa podem ser **supridas a todo tempo**, **antes da sentença** final (art. 569).",
+      "A falta ou nulidade da **citação, intimação ou notificação** fica **sanada** se o interessado **comparecer** antes de o ato consumar-se, ainda que para argui-la (art. 570).",
+      "As nulidades **relativas** consideram-se **sanadas** se não arguidas em tempo oportuno, se o ato, praticado de outra forma, **atingiu o seu fim**, ou se a parte **aceitou** seus efeitos, ainda que tacitamente (art. 572)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Hipóteses (art. 564) e momento de arguição (art. 571)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Incompetência, suspeição ou suborno** do juiz (I); **ilegitimidade de parte** (II).",
+      "Falta de: denúncia, queixa ou representação; **exame de corpo de delito** nos crimes que deixam vestígios, ressalvado o art. 167; **nomeação de defensor**; intervenção do **MP**; **citação**, **interrogatório** do réu presente e **prazos** das partes; **sentença**; **recurso de ofício**; **intimação** para ciência de decisões recorríveis; **quórum** legal no julgamento dos tribunais (III).",
+      "Omissão de formalidade que constitua **elemento essencial** do ato (IV).",
+      "Decisão **carente de fundamentação** (V, incluído pela Lei 13.964/2019).",
+      "**Momento** (art. 571): as da instrução, nos prazos da **resposta e das alegações finais**; as ocorridas **após a pronúncia**, logo depois de anunciado o julgamento; as do **plenário do júri**, **logo depois de ocorrerem**; as da instância superior, nas razões ou logo após anunciado o julgamento."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Vícios do inquérito",
+     "text": "O inquérito é **peça informativa**: eventuais irregularidades **não contaminam** a ação penal. Diferente é a **prova ilícita**, que é **inadmissível** e deve ser **desentranhada** (art. 157), com as que dela derivem."
+    },
+    {
+     "t": "h2",
+     "text": "4. Súmulas mais cobradas"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Súmula",
+      "Conteúdo"
+     ],
+     "widths": [
+      0.16,
+      0.84
+     ],
+     "rows": [
+      [
+       "**523 STF**",
+       "**Falta** de defesa: nulidade **absoluta**; **deficiência**: só com **prova de prejuízo**"
+      ],
+      [
+       "**706 STF**",
+       "É **relativa** a nulidade por inobservância da competência por **prevenção**"
+      ],
+      [
+       "**707 STF**",
+       "É nula a falta de intimação do denunciado para **contrarrazões** ao recurso contra a **rejeição da denúncia**; não a supre a nomeação de dativo"
+      ],
+      [
+       "**708 STF**",
+       "É nulo o julgamento da apelação se, após a **renúncia do único defensor**, o réu não foi intimado para constituir outro"
+      ],
+      [
+       "**712 STF**",
+       "É nula a decisão que determina o **desaforamento** sem **audiência da defesa**"
+      ],
+      [
+       "**155 STF**",
+       "É **relativa** a nulidade por falta de intimação da **expedição de precatória** para inquirir testemunha"
+      ],
+      [
+       "**160 STF**",
+       "É nula a decisão do tribunal que acolhe, **contra o réu**, nulidade **não arguida** no recurso da acusação, salvo recurso de ofício"
+      ],
+      [
+       "**156 STF**",
+       "É **absoluta** a nulidade do julgamento pelo júri por falta de **quesito obrigatório**"
+      ],
+      [
+       "**431 STF**",
+       "É nulo o julgamento de recurso criminal sem prévia **intimação ou publicação da pauta**, salvo em *habeas corpus*"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: Súmula 160",
+     "text": "O tribunal **não pode** reconhecer **de ofício** nulidade **contra o réu** que a acusação não alegou. Em **favor** do réu, pode."
+    },
+    {
+     "t": "h2",
+     "text": "5. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Sem **prejuízo**, sem nulidade.",
+      "Quem **deu causa** não pode alegar.",
+      "Incompetência: anula **só os atos decisórios**.",
+      "Relativa não arguida a tempo: **preclui**.",
+      "Vício do inquérito **não** anula a ação.",
+      "Prevenção: nulidade **relativa** (Súmula 706)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Nenhum ato será declarado nulo se da nulidade não resultar prejuízo para a acusação ou para a defesa.",
+    "comment": "**Certo.** Art. 563.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A parte pode arguir nulidade a que tenha dado causa, desde que demonstre prejuízo.",
+    "comment": "**Errado.** Art. 565.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Não será declarada a nulidade de ato processual que não houver influído na apuração da verdade substancial ou na decisão da causa.",
+    "comment": "**Certo.** Art. 566.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A incompetência do juízo anula todos os atos do processo, inclusive os instrutórios.",
+    "comment": "**Errado.** Só os decisórios (art. 567).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A nulidade por ilegitimidade do representante da parte pode ser sanada a todo tempo, mediante ratificação dos atos processuais.",
+    "comment": "**Certo.** Art. 568.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "As omissões da denúncia somente podem ser supridas até o recebimento da peça acusatória.",
+    "comment": "**Errado.** A todo tempo, antes da sentença (art. 569).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A falta de citação fica sanada se o acusado comparecer antes de o ato consumar-se, ainda que apenas para arguir a nulidade.",
+    "comment": "**Certo.** Art. 570.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A nulidade de um ato não se estende aos atos que dele dependam diretamente.",
+    "comment": "**Errado.** Princípio da causalidade (art. 573, § 1º).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A nulidade relativa considera-se sanada se não for arguida em tempo oportuno.",
+    "comment": "**Certo.** Art. 572, I.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A nulidade absoluta deve ser arguida no primeiro momento, sob pena de preclusão.",
+    "comment": "**Errado.** Pode ser reconhecida a qualquer tempo e de ofício.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A decisão carente de fundamentação é causa de nulidade prevista expressamente no CPP.",
+    "comment": "**Certo.** Art. 564, V.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Irregularidades ocorridas no inquérito policial contaminam a ação penal dele decorrente.",
+    "comment": "**Errado.** O inquérito é peça informativa.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Nas nulidades ocorridas em plenário do júri, a arguição deve ser feita logo depois de ocorrerem.",
+    "comment": "**Certo.** Art. 571, VIII.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "A falta de defesa técnica gera nulidade relativa, que depende de prova de prejuízo.",
+    "comment": "**Errado.** Falta: absoluta; deficiência: depende de prejuízo (Súmula 523).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "É relativa a nulidade decorrente da inobservância da competência penal por prevenção.",
+    "comment": "**Certo.** Súmula 706 do STF.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "A nomeação de defensor dativo supre a falta de intimação do denunciado para oferecer contrarrazões ao recurso interposto da rejeição da denúncia.",
+    "comment": "**Errado.** Súmula 707 do STF.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "É nula a decisão que determina o desaforamento do processo do júri sem audiência da defesa.",
+    "comment": "**Certo.** Súmula 712 do STF.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "É absoluta a nulidade por falta de intimação da expedição de carta precatória para inquirição de testemunha.",
+    "comment": "**Errado.** É relativa (Súmula 155 do STF).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "É nula a decisão do tribunal que acolhe, contra o réu, nulidade não arguida no recurso da acusação, ressalvados os casos de recurso de ofício.",
+    "comment": "**Certo.** Súmula 160 do STF.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "É válido o julgamento da apelação quando, após a renúncia do único defensor, o réu não foi intimado para constituir outro, se o tribunal nomear dativo.",
+    "comment": "**Errado.** Súmula 708 do STF.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 157 e 563 a 573.",
+  "Súmulas 155, 156, 160, 431, 523, 706, 707, 708 e 712 do STF.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "id": "est-dispersao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-04"
+ ],
+ "kind": "resumo",
+ "title": "Medidas de dispersão",
+ "subtitle": "Estatística · Estatística descritiva",
+ "minutes": 16,
+ "pdf": "estatistica_dispersao.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Propriedades** da variância e o **coeficiente de variação**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Estatística, o AOCP mistura **conceitos** (classificar variáveis, reconhecer a técnica de amostragem, interpretar erros tipo I e II) com **contas curtas**: média, mediana, variância, probabilidade de eventos e a reta de regressão. As alternativas erradas trazem o resultado de **erros comuns**: dividir por n em vez de n − 1, esquecer de subtrair a interseção, não ordenar os dados antes da mediana."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Amplitude",
+       "Máximo − mínimo; sensível a extremos"
+      ],
+      [
+       "Desvio médio",
+       "Média dos |xi − x̄|"
+      ],
+      [
+       "Variância populacional",
+       "Σ(xi − μ)² / **N**"
+      ],
+      [
+       "Variância amostral",
+       "Σ(xi − x̄)² / **(n − 1)**"
+      ],
+      [
+       "Fórmula prática",
+       "Média dos quadrados − quadrado da média"
+      ],
+      [
+       "Desvio padrão",
+       "Raiz da variância; mesma unidade dos dados"
+      ],
+      [
+       "+ k em todos",
+       "Variância e DP **não mudam**"
+      ],
+      [
+       "× k em todos",
+       "DP × |k|; variância × **k²**"
+      ],
+      [
+       "CV",
+       "DP / média; adimensional; menor CV = mais homogêneo"
+      ],
+      [
+       "Escore z",
+       "(x − média) / DP; z tem média 0 e DP 1"
+      ],
+      [
+       "AIQ",
+       "Q3 − Q1; robusta"
+      ],
+      [
+       "Normal",
+       "68% (1 DP), 95% (2 DP), 99,7% (3 DP)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Somou? Dispersão **igual**.",
+      "Multiplicou por k? Variância × **k²**.",
+      "Amostra: **n − 1**.",
+      "DP volta à **unidade** dos dados.",
+      "CV compara grupos **diferentes**.",
+      "Todos iguais: variância **zero**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "DISPERSÃO",
+  "rootSub": "Variabilidade dos dados",
+  "left": [
+   {
+    "label": "Simples",
+    "items": [
+     "Amplitude",
+     "Desvio médio",
+     "Usa módulos"
+    ]
+   },
+   {
+    "label": "Variância",
+    "items": [
+     "População: N",
+     "Amostra: n - 1",
+     "Unidade ao quadrado"
+    ]
+   },
+   {
+    "label": "Desvio padrão",
+    "items": [
+     "Raiz da variância",
+     "Unidade original",
+     "Nunca negativo"
+    ]
+   },
+   {
+    "label": "Somar k",
+    "items": [
+     "Média muda",
+     "Variância igual",
+     "DP igual"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Multiplicar k",
+    "items": [
+     "Média vezes k",
+     "DP vezes k",
+     "Variância vezes k²"
+    ]
+   },
+   {
+    "label": "CV",
+    "items": [
+     "DP / média",
+     "Adimensional",
+     "Compara grupos"
+    ]
+   },
+   {
+    "label": "Escore z",
+    "items": [
+     "Desvios da média",
+     "Média 0",
+     "DP 1"
+    ]
+   },
+   {
+    "label": "Robustas",
+    "items": [
+     "AIQ = Q3 - Q1",
+     "Boxplot",
+     "Regra 68-95-99,7"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A variância populacional de 1, 3, 5 é igual a 8/3.",
+    "comment": "**Certo.** Média 3; desvios² = 4, 0, 4; 8/3.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A variância amostral é calculada dividindo-se a soma dos quadrados dos desvios por n.",
+    "comment": "**Errado.** Por n − 1.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Somar 10 a todos os valores não altera o desvio padrão.",
+    "comment": "**Certo.** Translação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Multiplicar todos os valores por 2 multiplica a variância por 2.",
+    "comment": "**Errado.** Por 4.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O desvio padrão é expresso na mesma unidade dos dados.",
+    "comment": "**Certo.** Raiz da variância.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "A variância de um conjunto cujos valores são todos iguais a 7 é",
+    "options": [
+     "7.",
+     "0.",
+     "1.",
+     "49.",
+     "indefinida."
+    ],
+    "comment": "**Gabarito: B.** Sem dispersão.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "Se todos os valores forem multiplicados por 5, a variância ficará multiplicada por",
+    "options": [
+     "1.",
+     "5.",
+     "10.",
+     "√5.",
+     "25."
+    ],
+    "comment": "**Gabarito: E.** k².",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "O coeficiente de variação é obtido pela razão entre",
+    "options": [
+     "o desvio padrão e a média.",
+     "a variância e a média.",
+     "a média e o desvio padrão.",
+     "a amplitude e a mediana.",
+     "a média e a moda."
+    ],
+    "comment": "**Gabarito: A.** CV = s/x̄.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "D",
+    "text": "Sobre o desvio padrão, é correto afirmar que",
+    "options": [
+     "pode ser negativo.",
+     "é expresso no quadrado da unidade dos dados.",
+     "não depende da média.",
+     "é a raiz quadrada da variância.",
+     "é sempre maior que a média."
+    ],
+    "comment": "**Gabarito: D.** Mesma unidade dos dados.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "Somar 10 a todos os valores de um conjunto",
+    "options": [
+     "aumenta a variância em 10.",
+     "aumenta o desvio padrão em 10.",
+     "não altera a variância.",
+     "multiplica a média por 10.",
+     "zera o desvio padrão."
+    ],
+    "comment": "**Gabarito: C.** Translação.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "BUSSAB e MORETTIN, Estatística Básica; TRIOLA, Introdução à Estatística.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

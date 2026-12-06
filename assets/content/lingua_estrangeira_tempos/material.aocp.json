@@ -1,0 +1,308 @@
+{
+ "id": "le-tempos-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LE",
+ "topicIds": [
+  "LE-04"
+ ],
+ "kind": "resumo",
+ "title": "Tempos e modos verbais; verbos regulares e irregulares",
+ "subtitle": "Língua Estrangeira · Inglês e espanhol",
+ "minutes": 18,
+ "pdf": "lingua_estrangeira_tempos.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Simple past x present perfect**, **irregulares**, **verb patterns** e o **indefinido** espanhol."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Língua Estrangeira, o AOCP parte de um **texto** em inglês ou espanhol e pergunta a **ideia principal**, o **sentido de uma palavra no contexto**, a que termo um **pronome** se refere e a **função gramatical** de expressões do texto (tempos verbais, modais, conectivos). Os enunciados vêm em português."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Simple present",
+       "Hábitos; -s na 3ª pessoa; *do/does*"
+      ],
+      [
+       "Present continuous",
+       "Agora; planos marcados"
+      ],
+      [
+       "Simple past",
+       "Tempo **terminado**: *yesterday, ago, last, in 2019*"
+      ],
+      [
+       "Present perfect",
+       "*have* + particípio; *ever, never, already, yet, for, since*"
+      ],
+      [
+       "Past perfect",
+       "*had* + particípio; anterior a outro passado"
+      ],
+      [
+       "Will x going to",
+       "Decisão na hora x plano/evidência"
+      ],
+      [
+       "+ -ing",
+       "*enjoy, avoid, deny, finish, mind*; após preposição"
+      ],
+      [
+       "+ to",
+       "*want, decide, refuse, hope, plan*"
+      ],
+      [
+       "Haber",
+       "Auxiliar dos compostos: *he visto*"
+      ],
+      [
+       "Indefinido",
+       "*canté, comí; fui, tuve, hice, dije*"
+      ],
+      [
+       "Subjuntivo",
+       "*cante, coma*; após desejo, dúvida, finalidade"
+      ],
+      [
+       "Si irreal",
+       "*Si tuviera ..., iría*"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "*Did* + forma **base**.",
+      "*Yesterday*: **simple past**.",
+      "*Since* + **início**; *for* + **período**.",
+      "*Stop smoking* ≠ *stop to smoke*.",
+      "*Ayer fui*, não *ayer he ido*.",
+      "Negativo: *¡No hables!*"
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "VERBOS",
+  "rootSub": "Tempos e modos",
+  "left": [
+   {
+    "label": "Presente",
+    "items": [
+     "Simple: hábito",
+     "Continuous: agora",
+     "Estado: sem -ing"
+    ]
+   },
+   {
+    "label": "Passado",
+    "items": [
+     "Simple: terminado",
+     "Continuous",
+     "did + base"
+    ]
+   },
+   {
+    "label": "Perfeitos",
+    "items": [
+     "have + particípio",
+     "for e since",
+     "had: anterior"
+    ]
+   },
+   {
+    "label": "Padrões",
+    "items": [
+     "enjoy + -ing",
+     "want + to",
+     "stop: muda sentido"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Futuro",
+    "items": [
+     "will: na hora",
+     "going to: plano",
+     "continuous: marcado"
+    ]
+   },
+   {
+    "label": "Indicativo",
+    "items": [
+     "he cantado",
+     "canté, fui",
+     "cantaba"
+    ]
+   },
+   {
+    "label": "Irregulares",
+    "items": [
+     "hice, hizo",
+     "tuve, dije",
+     "hecho, escrito"
+    ]
+   },
+   {
+    "label": "Subjuntivo",
+    "items": [
+     "quiero que vengas",
+     "si tuviera",
+     "no hables"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "“I saw him two days ago” está corretamente construída no simple past.",
+    "comment": "**Certo.** Ago = tempo terminado.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "“She has finished the report yesterday” está correta.",
+    "comment": "**Errado.** Yesterday pede simple past.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "“They have lived here for five years” indica situação que continua no presente.",
+    "comment": "**Certo.** Present perfect + for.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Em espanhol, “fui” pode ser passado tanto de “ser” quanto de “ir”.",
+    "comment": "**Certo.** Formas iguais no indefinido.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "Em espanhol, os tempos compostos são formados com o verbo “tener”.",
+    "comment": "**Errado.** Com haber.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "Com o marcador “for ten years”, indicando situação que continua até hoje, usa-se o",
+    "options": [
+     "simple past.",
+     "past continuous.",
+     "simple future.",
+     "present perfect.",
+     "past perfect."
+    ],
+    "comment": "**Gabarito: D.** They have lived here for ten years.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "O passado de “catch” é",
+    "options": [
+     "caught.",
+     "catched.",
+     "catch.",
+     "cought.",
+     "catching."
+    ],
+    "comment": "**Gabarito: A.** Caught / caught.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "Na frase “He stopped smoking”, entende-se que ele",
+    "options": [
+     "parou para fumar.",
+     "começou a fumar.",
+     "fuma muito.",
+     "nunca fumou.",
+     "deixou de fumar."
+    ],
+    "comment": "**Gabarito: E.** Stop + -ing.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Em espanhol, a frase adequada para uma ação concluída ontem é",
+    "options": [
+     "Ayer he ido.",
+     "Ayer fui.",
+     "Ayer iré.",
+     "Ayer voy.",
+     "Ayer iba a ir."
+    ],
+    "comment": "**Gabarito: B.** Ayer + indefinido.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "Em espanhol, o imperativo negativo de “hablar” (tú) é",
+    "options": [
+     "¡No habla!",
+     "¡No hablar!",
+     "¡No hables!",
+     "¡No hablas!",
+     "¡No habló!"
+    ],
+    "comment": "**Gabarito: C.** Subjuntivo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Murphy, English Grammar in Use; RAE, Nueva gramática.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

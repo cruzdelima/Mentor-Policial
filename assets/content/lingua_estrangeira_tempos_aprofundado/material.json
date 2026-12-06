@@ -1,0 +1,490 @@
+{
+ "id": "le-tempos-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LE",
+ "topicIds": [
+  "LE-04"
+ ],
+ "kind": "aprofundado",
+ "title": "Tempos e modos verbais; verbos regulares e irregulares",
+ "subtitle": "Língua Estrangeira · Inglês e espanhol",
+ "minutes": 90,
+ "pdf": "lingua_estrangeira_tempos_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Em inglês, o ponto mais cobrado é a diferença entre **simple past** (tempo **terminado e definido**: *yesterday, in 2020, ago*) e **present perfect** (passado **sem tempo definido** ou que **chega até agora**: *ever, never, already, yet, since, for*). Depois vêm os **irregulares** e os **verb patterns**. Em espanhol, a banca cobra o **pretérito indefinido** (*canté, fui, tuve*), o **perfecto compuesto** (*he cantado*) e o **subjuntivo**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Presente e passado (inglês)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tempo",
+      "Forma",
+      "Uso",
+      "Exemplo"
+     ],
+     "widths": [
+      0.2,
+      0.22,
+      0.28,
+      0.3
+     ],
+     "rows": [
+      [
+       "**Simple present**",
+       "verbo; **-s** na 3ª pessoa; *do/does*",
+       "hábitos, verdades, rotinas",
+       "*She patrols the area every day.*"
+      ],
+      [
+       "**Present continuous**",
+       "*am/is/are* + **-ing**",
+       "ação **em andamento**; planos combinados",
+       "*They are interviewing the witness now.*"
+      ],
+      [
+       "**Simple past**",
+       "**-ed** ou forma irregular; *did*",
+       "ação **concluída** em tempo **definido**",
+       "*The suspect escaped yesterday.*"
+      ],
+      [
+       "**Past continuous**",
+       "*was/were* + **-ing**",
+       "ação em andamento no passado, muitas vezes **interrompida**",
+       "*I was driving when the radio rang.*"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Nas negativas e perguntas do simple present e do simple past, o auxiliar carrega o tempo e o verbo principal volta à **forma base**: *He **doesn't** work*; *Did she **call**?* (e não *Did she called?*).",
+      "**Verbos de estado** (*know, believe, want, own, need, understand*) normalmente **não** vão para o continuous: *I know the answer* (e não *I am knowing*)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Tempos perfeitos (inglês)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tempo",
+      "Forma",
+      "Uso"
+     ],
+     "widths": [
+      0.24,
+      0.3,
+      0.46
+     ],
+     "rows": [
+      [
+       "**Present perfect**",
+       "*have/has* + **particípio**",
+       "Passado **sem tempo definido**, experiência, ação que **continua** ou tem efeito no presente: *I have **never** been there*; *She has worked here **for** ten years / **since** 2016*"
+      ],
+      [
+       "**Present perfect continuous**",
+       "*have/has been* + **-ing**",
+       "Ação que começou no passado e **continua**, com ênfase na duração: *They have been searching for hours*"
+      ],
+      [
+       "**Past perfect**",
+       "*had* + **particípio**",
+       "Ação **anterior a outra** no passado: *When the police **arrived**, the thieves **had left***"
+      ],
+      [
+       "**Future perfect**",
+       "*will have* + **particípio**",
+       "Ação concluída **antes** de um momento futuro: *By June, we will have finished*"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: for x since; present perfect x simple past",
+     "text": "*For* + **período** (*for two years*); *since* + **ponto de início** (*since 2020, since Monday*). Com marcadores de tempo **terminado** (*yesterday, last week, in 2019, ago*), use o **simple past**: *I **saw** him yesterday* (e não *I have seen him yesterday*)."
+    },
+    {
+     "t": "h2",
+     "text": "3. Futuro (inglês)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "***Will*** + verbo: decisões **no momento da fala**, previsões, promessas: *I'll help you*.",
+      "***Be going to*** + verbo: **planos** já decididos e previsões com **evidência**: *Look at the clouds, it's going to rain*.",
+      "**Present continuous**: compromissos **marcados**: *I'm meeting the commander at 9*.",
+      "**Simple present**: horários fixos (*The bus leaves at 6*)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Verbos irregulares e verb patterns"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Base",
+      "Passado",
+      "Particípio",
+      "Base",
+      "Passado",
+      "Particípio"
+     ],
+     "widths": [
+      0.16,
+      0.17,
+      0.17,
+      0.16,
+      0.17,
+      0.17
+     ],
+     "rows": [
+      [
+       "go",
+       "went",
+       "gone",
+       "catch",
+       "caught",
+       "caught"
+      ],
+      [
+       "take",
+       "took",
+       "taken",
+       "steal",
+       "stole",
+       "stolen"
+      ],
+      [
+       "see",
+       "saw",
+       "seen",
+       "shoot",
+       "shot",
+       "shot"
+      ],
+      [
+       "write",
+       "wrote",
+       "written",
+       "run",
+       "ran",
+       "run"
+      ],
+      [
+       "bring",
+       "brought",
+       "brought",
+       "leave",
+       "left",
+       "left"
+      ],
+      [
+       "buy",
+       "bought",
+       "bought",
+       "put / hit",
+       "put / hit",
+       "put / hit"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Padrão",
+      "Verbos",
+      "Exemplo"
+     ],
+     "widths": [
+      0.22,
+      0.43,
+      0.35
+     ],
+     "rows": [
+      [
+       "Verbo + **-ing**",
+       "*enjoy, avoid, finish, mind, deny, admit, keep, suggest, consider*",
+       "*He denied **stealing** the car.*"
+      ],
+      [
+       "Verbo + **to** + infinitivo",
+       "*want, decide, plan, hope, refuse, agree, promise, need, manage*",
+       "*She refused **to answer**.*"
+      ],
+      [
+       "Muda o sentido",
+       "*stop, remember, forget, try*",
+       "*He stopped **smoking*** (parou de fumar) x *He stopped **to smoke*** (parou para fumar)"
+      ],
+      [
+       "Preposição + **-ing**",
+       "Depois de preposição, sempre **-ing**",
+       "*He is accused **of robbing** a bank.*"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Espanhol"
+    },
+    {
+     "t": "h3",
+     "text": "5.1 Modos e tempos do indicativo"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tempo",
+      "-ar (cantar)",
+      "-er (comer)",
+      "Uso"
+     ],
+     "widths": [
+      0.25,
+      0.2,
+      0.2,
+      0.35
+     ],
+     "rows": [
+      [
+       "**Presente**",
+       "canto, cantas, canta",
+       "como, comes, come",
+       "hábitos, presente"
+      ],
+      [
+       "**Pretérito perfecto compuesto**",
+       "he cantado",
+       "he comido",
+       "passado ligado ao presente (*hoy, esta semana*); auxiliar **haber**"
+      ],
+      [
+       "**Pretérito indefinido**",
+       "canté, cantaste, cantó",
+       "comí, comiste, comió",
+       "ação **concluída** em tempo **terminado** (*ayer, en 2020*)"
+      ],
+      [
+       "**Pretérito imperfecto**",
+       "cantaba",
+       "comía",
+       "hábitos e descrições no passado"
+      ],
+      [
+       "**Futuro / condicional**",
+       "cantaré / cantaría",
+       "comeré / comería",
+       "futuro / hipótese, cortesia"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O auxiliar dos tempos compostos é **haber** (*he visto, había salido*), e **não** *tener*: “**tenho visto**” em português (ação repetida) não corresponde a “*he visto*”.",
+      "**Irregulares** frequentes no indefinido: *ser/ir → fui, fue*; *tener → tuve*; *estar → estuve*; *hacer → hice, **hizo***; *decir → dije*; *poder → pude*; *poner → puse*; *venir → vine*.",
+      "**Ditongação** no presente: e → **ie** (*querer → quiero, cerrar → cierro*); o → **ue** (*poder → puedo, volver → vuelvo*); e → **i** (*pedir → pido*).",
+      "**Particípios irregulares**: *hecho, dicho, escrito, visto, puesto, vuelto, roto, muerto, abierto*.",
+      "**Gerúndio**: *cantando, comiendo, viviendo*; irregulares: *diciendo, durmiendo, leyendo, **yendo** (ir)*."
+     ]
+    },
+    {
+     "t": "h3",
+     "text": "5.2 Subjuntivo e imperativo"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Presente de subjuntivo**: -ar → **-e** (*cante*); -er/-ir → **-a** (*coma, viva*). Usado após expressões de desejo, dúvida, ordem e finalidade: *Quiero que **vengas***; *Es posible que **llueva***; *para que **entiendan***.",
+      "**Imperfecto de subjuntivo**: *cantara* ou *cantase*; usado nas condicionais irreais: *Si **tuviera** tiempo, **iría*** (Se eu tivesse tempo, iria).",
+      "**Imperativo**: afirmativo *¡Habla! ¡Hable usted!*; negativo usa o subjuntivo: *¡No **hables**!*. Pronomes unidos no afirmativo: *¡Dígamelo!*"
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "*Yesterday, ago, last*: **simple past**.",
+      "*Ever, never, already, yet, for, since*: **present perfect**.",
+      "Ação anterior a outra no passado: **past perfect**.",
+      "*Enjoy, avoid, deny* + **-ing**; *want, decide, refuse* + **to**.",
+      "Espanhol: auxiliar **haber**; *ayer* pede **indefinido**.",
+      "*Si tuviera ... iría*: imperfeito do subjuntivo + condicional."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na frase “She patrols the area every day”, o simple present indica uma ação habitual.",
+    "comment": "**Certo.** Rotina.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A frase “Did she called the station?” está gramaticalmente correta.",
+    "comment": "**Errado.** Did she call...? O verbo volta à forma base.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na frase “I was driving when the radio rang”, o past continuous indica uma ação em andamento interrompida por outra.",
+    "comment": "**Certo.** Uso típico.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A frase “I am knowing the answer” é a forma usual de expressar conhecimento no momento presente.",
+    "comment": "**Errado.** Know é verbo de estado: I know.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na frase “She has worked here since 2016”, o present perfect indica uma situação que começou no passado e continua no presente.",
+    "comment": "**Certo.** Since + ponto de início.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A frase “I have seen him yesterday” está correta, pois o present perfect pode ser usado com “yesterday”.",
+    "comment": "**Errado.** Yesterday pede simple past.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Em espanhol, o auxiliar dos tempos compostos é o verbo “haber”, como em “he visto”.",
+    "comment": "**Certo.** Não tener.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Em espanhol, a frase “Ayer he ido a la comisaría” é a forma padrão recomendada para ação ocorrida ontem.",
+    "comment": "**Errado.** Ayer pede indefinido: ayer fui.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Em espanhol, “hizo” é a forma do pretérito indefinido do verbo “hacer” na terceira pessoa do singular.",
+    "comment": "**Certo.** Hice, hiciste, hizo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "Na frase “When the police arrived, the thieves had left”, os ladrões saíram antes da chegada da polícia.",
+    "comment": "**Certo.** Past perfect = anterioridade.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Em inglês, usa-se “for” com períodos de tempo, como em “for ten years”.",
+    "comment": "**Certo.** Since = ponto de início.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Em “Look at those clouds! It's going to rain”, o “going to” expressa uma decisão tomada no momento da fala.",
+    "comment": "**Errado.** Previsão com evidência.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "O passado e o particípio de “catch” são, ambos, “caught”.",
+    "comment": "**Certo.** Irregular.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "O particípio de “steal” é “stealed”.",
+    "comment": "**Errado.** Stolen.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Na frase “He denied stealing the car”, o verbo “deny” é seguido de forma em -ing.",
+    "comment": "**Certo.** Deny + -ing.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Na frase “He stopped to smoke”, entende-se que ele deixou de fumar.",
+    "comment": "**Errado.** Parou para fumar; deixou de fumar = stopped smoking.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Em espanhol, o verbo “poder” sofre ditongação no presente: “yo puedo”.",
+    "comment": "**Certo.** o → ue.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "Em espanhol, o particípio de “escribir” é “escribido”.",
+    "comment": "**Errado.** Escrito.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Em espanhol, na frase “Quiero que vengas”, “vengas” está no presente do subjuntivo.",
+    "comment": "**Certo.** Desejo + que + subjuntivo.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Em espanhol, o imperativo negativo de “hablar” (tú) é “¡No habla!”.",
+    "comment": "**Errado.** ¡No hables! (subjuntivo).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "MURPHY, R. English Grammar in Use. Cambridge.",
+  "REAL ACADEMIA ESPAÑOLA. Nueva gramática de la lengua española.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

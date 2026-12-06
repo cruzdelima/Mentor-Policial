@@ -1,0 +1,308 @@
+{
+ "id": "est-posicao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-03"
+ ],
+ "kind": "resumo",
+ "title": "Medidas de posição",
+ "subtitle": "Estatística · Estatística descritiva",
+ "minutes": 16,
+ "pdf": "estatistica_posicao.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Cálculos rápidos** e **propriedades** da média."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Estatística, o AOCP mistura **conceitos** (classificar variáveis, reconhecer a técnica de amostragem, interpretar erros tipo I e II) com **contas curtas**: média, mediana, variância, probabilidade de eventos e a reta de regressão. As alternativas erradas trazem o resultado de **erros comuns**: dividir por n em vez de n − 1, esquecer de subtrair a interseção, não ordenar os dados antes da mediana."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Média simples",
+       "Σxi / n"
+      ],
+      [
+       "Média ponderada",
+       "Σ(xi · pi) / Σpi"
+      ],
+      [
+       "Mediana",
+       "Termo central dos dados **ordenados**; n par: média dos dois centrais"
+      ],
+      [
+       "Moda",
+       "Mais frequente; pode haver nenhuma ou várias"
+      ],
+      [
+       "+ k em todos",
+       "Média, mediana e moda **+ k**"
+      ],
+      [
+       "× k em todos",
+       "Média, mediana e moda **× k**"
+      ],
+      [
+       "Σ(xi − x̄)",
+       "Sempre **zero**"
+      ],
+      [
+       "Robustez",
+       "Mediana e moda **resistem** a extremos; a média não"
+      ],
+      [
+       "Outras médias",
+       "MA ≥ MG ≥ MH"
+      ],
+      [
+       "Quartis",
+       "Q1 = P25; **Q2 = Md = P50**; Q3 = P75"
+      ],
+      [
+       "Agrupados",
+       "Média pelos pontos médios; Md e Mo por interpolação"
+      ],
+      [
+       "Assimetria à direita",
+       "Moda < mediana < **média**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Mediana: **ordene** primeiro.",
+      "Desvios em torno da média somam **zero**.",
+      "Extremos puxam a **média**.",
+      "Q2 = mediana = P50.",
+      "Cauda à direita: média **maior**.",
+      "Moda vale para **qualitativas**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "POSIÇÃO",
+  "rootSub": "Medidas de tendência central",
+  "left": [
+   {
+    "label": "Média",
+    "items": [
+     "Soma / n",
+     "Ponderada",
+     "Sensível a extremos"
+    ]
+   },
+   {
+    "label": "Propriedades",
+    "items": [
+     "Soma k: soma k",
+     "Vezes k: vezes k",
+     "Desvios somam 0"
+    ]
+   },
+   {
+    "label": "Mediana",
+    "items": [
+     "Dados ordenados",
+     "Termo central",
+     "Robusta"
+    ]
+   },
+   {
+    "label": "Moda",
+    "items": [
+     "Mais frequente",
+     "Bimodal",
+     "Qualitativas"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Outras médias",
+    "items": [
+     "Geométrica",
+     "Harmônica",
+     "MA, MG, MH"
+    ]
+   },
+   {
+    "label": "Separatrizes",
+    "items": [
+     "Quartis",
+     "Decis",
+     "Percentis"
+    ]
+   },
+   {
+    "label": "Agrupados",
+    "items": [
+     "Ponto médio",
+     "Classe mediana",
+     "Classe modal"
+    ]
+   },
+   {
+    "label": "Assimetria",
+    "items": [
+     "Simétrica: iguais",
+     "Direita: média maior",
+     "Esquerda: moda maior"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A mediana do conjunto 4, 9, 1, 7, 3 é igual a 4.",
+    "comment": "**Certo.** Ordenado: 1, 3, 4, 7, 9.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A média do conjunto 4, 9, 1, 7, 3 é igual a 5,5.",
+    "comment": "**Errado.** 24/5 = 4,8.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Somando-se 5 a cada valor de um conjunto, a mediana também aumenta 5.",
+    "comment": "**Certo.** Propriedade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Dividindo-se todos os valores por 2, a média não se altera.",
+    "comment": "**Errado.** Fica dividida por 2.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A soma dos desvios em relação à média é nula.",
+    "comment": "**Certo.** Σ(xi − x̄) = 0.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "E",
+    "text": "A média do conjunto 2, 4, 6, 8 é",
+    "options": [
+     "4.",
+     "4,5.",
+     "6.",
+     "20.",
+     "5."
+    ],
+    "comment": "**Gabarito: E.** 20/4.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "A mediana do conjunto 1, 8, 3, 10, 5 é",
+    "options": [
+     "5.",
+     "3.",
+     "8.",
+     "5,4.",
+     "10."
+    ],
+    "comment": "**Gabarito: A.** Ordenado: 1, 3, 5, 8, 10.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "Multiplicando-se todos os valores de um conjunto por 4, a média fica",
+    "options": [
+     "inalterada.",
+     "somada de 4.",
+     "multiplicada por 4.",
+     "multiplicada por 16.",
+     "dividida por 4."
+    ],
+    "comment": "**Gabarito: C.** Propriedade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "A única medida de posição aplicável a uma variável qualitativa nominal é a",
+    "options": [
+     "média.",
+     "moda.",
+     "mediana.",
+     "média geométrica.",
+     "média harmônica."
+    ],
+    "comment": "**Gabarito: B.** Moda.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Para números positivos, a relação entre as médias aritmética (MA), geométrica (MG) e harmônica (MH) é",
+    "options": [
+     "MH ≥ MG ≥ MA.",
+     "MG ≥ MA ≥ MH.",
+     "MA = MG = MH sempre.",
+     "MA ≥ MG ≥ MH.",
+     "MG ≥ MH ≥ MA."
+    ],
+    "comment": "**Gabarito: D.** Igualdade só se todos iguais.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "BUSSAB e MORETTIN, Estatística Básica; TRIOLA, Introdução à Estatística.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

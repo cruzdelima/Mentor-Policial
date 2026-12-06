@@ -1,0 +1,357 @@
+{
+ "id": "est-hipoteses-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "PMPE26_TEN:testes-de-hipoteses-teste-t-teste-f-e-analise-da"
+ ],
+ "kind": "aprofundado",
+ "title": "Testes de hipóteses: teste t, teste F e análise de variância",
+ "subtitle": "Estatística · Inferência",
+ "minutes": 100,
+ "pdf": "estatistica_hipoteses_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra mais **conceitos** do que contas: o que são os **erros tipo I e II**, o que é o **p-valor** e como decidir com ele, quando usar **t** em vez de **z**, quantos **graus de liberdade** tem cada teste e como se monta a **tabela da ANOVA**. Os cálculos, quando aparecem, são curtos: estatística t = (x̄ − μ0)/(s/√n) e F = QM entre / QM dentro."
+    },
+    {
+     "t": "h2",
+     "text": "1. Lógica do teste de hipóteses"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Hipótese nula (H0)**: afirmação de “nenhuma diferença” ou “nenhum efeito”, sempre com **igualdade** (μ = 50). É a hipótese **testada**.",
+      "**Hipótese alternativa (H1 ou Ha)**: o que se quer evidenciar. **Bilateral** (μ ≠ 50) ou **unilateral** (μ > 50 ou μ < 50).",
+      "**Estatística de teste**: mede a distância entre o dado amostral e o valor de H0, em unidades de erro padrão.",
+      "**Região crítica** (de rejeição): valores da estatística que levam a **rejeitar H0**. No teste bilateral, ela se divide entre as **duas caudas** (α/2 em cada).",
+      "Conclusões corretas: “**rejeita-se H0**” ou “**não se rejeita H0**” (não se diz “aceita-se H0 como verdadeira”: faltou evidência contra ela)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Erros e poder"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "H0 verdadeira",
+      "H0 falsa"
+     ],
+     "widths": [
+      0.3,
+      0.35,
+      0.35
+     ],
+     "rows": [
+      [
+       "**Rejeitar H0**",
+       "**Erro tipo I** (probabilidade **α**)",
+       "Decisão correta (**poder** = 1 − β)"
+      ],
+      [
+       "**Não rejeitar H0**",
+       "Decisão correta (1 − α)",
+       "**Erro tipo II** (probabilidade **β**)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Nível de significância (α)**: probabilidade **máxima** de erro tipo I que o pesquisador aceita (usualmente 5% ou 1%). É fixado **antes** do teste.",
+      "Para um tamanho de amostra fixo, **diminuir α aumenta β** (e vice-versa).",
+      "**Aumentar o tamanho da amostra** permite reduzir **os dois** erros e aumenta o **poder** do teste."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Analogia do julgamento",
+     "text": "H0 = “o réu é inocente”. **Erro tipo I**: condenar um inocente. **Erro tipo II**: absolver um culpado. Como o sistema quer evitar condenar inocentes, fixa-se α **pequeno**."
+    },
+    {
+     "t": "h2",
+     "text": "3. p-valor e intervalo de confiança"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**p-valor**: probabilidade de obter um resultado **tão ou mais extremo** que o observado, **supondo H0 verdadeira**.",
+      "**Regra de decisão**: se **p-valor ≤ α**, **rejeita-se H0**; se p-valor > α, não se rejeita. Quanto **menor** o p-valor, **mais forte** a evidência contra H0.",
+      "O p-valor **não** é a probabilidade de H0 ser verdadeira.",
+      "**Intervalo de confiança** para a média (σ conhecido): x̄ ± z · σ/√n; com 95% de confiança, z = **1,96**. Maior confiança → intervalo **mais largo**; amostra maior → intervalo **mais estreito**.",
+      "Relação com o teste bilateral: se o valor de H0 **não está** no intervalo de confiança de (1 − α), rejeita-se H0 ao nível α."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Teste t de Student"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Usado para testar **médias** quando o **desvio padrão populacional (σ) é desconhecido** e estimado por s, com população aproximadamente **normal** (especialmente em amostras pequenas). Se σ é conhecido, usa-se o teste **z**.",
+      "**Uma amostra**: t = (x̄ − μ0)/(s/√n), com **n − 1** graus de liberdade.",
+      "Exemplo: n = 16, x̄ = 52, s = 8, H0: μ = 50 (bilateral, α = 5%). t = (52 − 50)/(8/4) = **1**. Com 15 graus de liberdade, o valor crítico é cerca de **2,13**. Como 1 < 2,13, **não se rejeita H0**.",
+      "**Duas amostras independentes**: compara μ1 e μ2; com variâncias iguais, gl = **n1 + n2 − 2**.",
+      "**Amostras pareadas** (antes e depois nas mesmas pessoas): trabalha com as **diferenças**, com gl = n − 1.",
+      "A distribuição t é **simétrica**, em forma de sino, com **caudas mais pesadas** que a normal; quando os graus de liberdade **aumentam**, ela se **aproxima da normal padrão**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Teste F para duas variâncias"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Testa se duas populações normais têm a **mesma variância**: F = s1²/s2², com (n1 − 1) e (n2 − 1) graus de liberdade.",
+      "A distribuição F é **assimétrica à direita** e só assume valores **positivos**; tem **dois** parâmetros de graus de liberdade (numerador e denominador).",
+      "Se H0 (σ1² = σ2²) é verdadeira, espera-se F **próximo de 1**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Análise de variância (ANOVA) de um fator"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Compara as **médias de três ou mais grupos** de uma só vez. **H0**: todas as médias são iguais; **H1**: **pelo menos uma** é diferente.",
+      "Fazer vários testes t, dois a dois, **inflaria o erro tipo I**; a ANOVA controla esse erro.",
+      "Pressupostos: observações **independentes**, populações **normais** e **variâncias iguais** (homocedasticidade).",
+      "Decomposição: **SQ total = SQ entre grupos + SQ dentro dos grupos** (resíduo)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Fonte",
+      "SQ",
+      "gl",
+      "QM",
+      "F"
+     ],
+     "widths": [
+      0.24,
+      0.16,
+      0.18,
+      0.2,
+      0.22
+     ],
+     "rows": [
+      [
+       "Entre grupos",
+       "40",
+       "k − 1 = **2**",
+       "40/2 = **20**",
+       "20/5 = **4**"
+      ],
+      [
+       "Dentro (resíduo)",
+       "60",
+       "n − k = **12**",
+       "60/12 = **5**",
+       ""
+      ],
+      [
+       "Total",
+       "100",
+       "n − 1 = **14**",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "No exemplo (k = 3 grupos, n = 15 observações), F = 4. O valor crítico de F(2; 12) a 5% é cerca de **3,89**: como 4 > 3,89, **rejeita-se H0**, ou seja, há evidência de que **pelo menos uma média** difere. A ANOVA **não diz qual**: para isso, usam-se testes de **comparações múltiplas** (Tukey, Bonferroni)."
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: o que a ANOVA compara",
+     "text": "Apesar do nome “análise de **variância**”, a ANOVA testa a igualdade de **médias**, comparando a variabilidade **entre** os grupos com a variabilidade **dentro** deles."
+    },
+    {
+     "t": "h2",
+     "text": "7. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Erro tipo I: rejeitar H0 **verdadeira** (α). Tipo II: não rejeitar H0 **falsa** (β).",
+      "Poder = **1 − β**.",
+      "p-valor ≤ α → **rejeita** H0.",
+      "σ desconhecido → teste **t**, gl = n − 1.",
+      "t tende à **normal** quando gl cresce.",
+      "ANOVA: F = QM entre / QM dentro; gl = k − 1 e n − k."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Em um teste de hipóteses, a hipótese nula costuma expressar a ausência de efeito ou de diferença e contém a igualdade.",
+    "comment": "**Certo.** Ex.: μ = 50.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O erro do tipo I consiste em não rejeitar a hipótese nula quando ela é falsa.",
+    "comment": "**Errado.** Isso é o erro tipo II; o tipo I é rejeitar H0 verdadeira.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O nível de significância de um teste corresponde à probabilidade máxima de cometer o erro do tipo I.",
+    "comment": "**Certo.** α.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "O poder de um teste é a probabilidade de rejeitar a hipótese nula quando ela é falsa.",
+    "comment": "**Certo.** 1 − β.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "Mantido o tamanho da amostra, reduzir o nível de significância diminui também a probabilidade do erro do tipo II.",
+    "comment": "**Errado.** Reduzir α aumenta β.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Aumentar o tamanho da amostra pode reduzir simultaneamente as probabilidades dos erros dos tipos I e II.",
+    "comment": "**Certo.** Mais informação.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Se o p-valor de um teste for 0,02 e o nível de significância for 5%, a hipótese nula deve ser rejeitada.",
+    "comment": "**Certo.** 0,02 ≤ 0,05.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O p-valor é a probabilidade de a hipótese nula ser verdadeira.",
+    "comment": "**Errado.** É a probabilidade de um resultado tão extremo, supondo H0 verdadeira.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "E",
+    "text": "Em um teste bilateral ao nível α, a região crítica fica inteira em uma das caudas da distribuição.",
+    "comment": "**Errado.** Divide-se: α/2 em cada cauda.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "Mantidos os demais fatores, aumentar o nível de confiança torna o intervalo de confiança mais largo.",
+    "comment": "**Certo.** z maior.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "O teste t é indicado para testar a média quando o desvio padrão populacional é desconhecido e estimado pela amostra.",
+    "comment": "**Certo.** Usa s.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "No teste t para uma amostra de tamanho 16, utilizam-se 16 graus de liberdade.",
+    "comment": "**Errado.** n − 1 = 15.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Com n = 16, x̄ = 52, s = 8 e H0: μ = 50, a estatística t vale 1.",
+    "comment": "**Certo.** (52 − 50)/(8/4).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "À medida que os graus de liberdade aumentam, a distribuição t afasta-se da distribuição normal padrão.",
+    "comment": "**Errado.** Aproxima-se da normal.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "No teste t para duas amostras independentes com variâncias iguais, os graus de liberdade são n1 + n2 − 2.",
+    "comment": "**Certo.** Variância combinada.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "O teste F pode ser usado para comparar as variâncias de duas populações normais.",
+    "comment": "**Certo.** F = s1²/s2².",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "E",
+    "text": "A distribuição F é simétrica e pode assumir valores negativos.",
+    "comment": "**Errado.** É assimétrica à direita e só tem valores positivos.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "C",
+    "text": "Na ANOVA de um fator, a hipótese nula afirma que todas as médias populacionais dos grupos são iguais.",
+    "comment": "**Certo.** H1: pelo menos uma difere.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "E",
+    "text": "Na ANOVA com 3 grupos e 15 observações, os graus de liberdade entre grupos e dentro dos grupos são, respectivamente, 3 e 15.",
+    "comment": "**Errado.** k − 1 = 2 e n − k = 12.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "C",
+    "text": "A rejeição da hipótese nula na ANOVA indica que pelo menos uma média difere, mas não identifica qual.",
+    "comment": "**Certo.** Exige comparações múltiplas.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "BUSSAB, W. O.; MORETTIN, P. A. Estatística Básica. Saraiva.",
+  "TRIOLA, M. F. Introdução à Estatística. LTC.",
+  "MONTGOMERY, D. C.; RUNGER, G. C. Estatística aplicada e probabilidade para engenheiros. LTC.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "id": "dpp-sujeitos-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "PMPE26_TEN:sujeitos-do-processo-e-comunicacao-dos-atos"
+ ],
+ "kind": "resumo",
+ "title": "Sujeitos do processo e comunicação dos atos",
+ "subtitle": "Direito Processual Penal · Sujeitos e comunicação dos atos",
+ "minutes": 20,
+ "pdf": "dpp_sujeitos.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Impedimento x suspeição**, **assistente**, **art. 366** e **Súmula 710**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Impedimento (252)",
+       "Fatos do **processo**: atuou como MP, delegado, perito, **testemunha**; parente até 3º grau"
+      ],
+      [
+       "Suspeição (254)",
+       "Vínculo com as **partes**: amigo íntimo, inimigo, credor, conselheiro"
+      ],
+      [
+       "Súmula 234 STJ",
+       "MP da investigação **pode** denunciar"
+      ],
+      [
+       "Defesa técnica",
+       "Obrigatória (art. 261); falta = nulidade absoluta; deficiência = só com prejuízo"
+      ],
+      [
+       "Abandono",
+       "Só com justo motivo; **infração disciplinar** (Lei 14.752/2023)"
+      ],
+      [
+       "Assistente",
+       "Ação **pública**; ofendido ou CADI; até o trânsito; corréu **não**"
+      ],
+      [
+       "Admissão",
+       "Decisão **irrecorrível** (art. 273)"
+      ],
+      [
+       "Apelação supletiva",
+       "Não habilitado: **15 dias** após o fim do prazo do MP"
+      ],
+      [
+       "Citação",
+       "Pessoal (regra); preso: **pessoal**; militar: via **chefe**; edital: **15 dias**"
+      ],
+      [
+       "Hora certa",
+       "Réu que **se oculta**; revel: defensor dativo"
+      ],
+      [
+       "Art. 366",
+       "Edital + sem comparecer + sem advogado: suspende processo **e** prescrição"
+      ],
+      [
+       "Prazos",
+       "Da **intimação** (Súmula 710); contínuos; exclui o dia do começo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Juiz-testemunha: **impedido**.",
+      "Amigo íntimo: **suspeito**.",
+      "MP investigou? **Pode** denunciar.",
+      "Sem defensor: **nulidade absoluta**.",
+      "Assistente: só **ação pública**.",
+      "Preso: citação **pessoal**.",
+      "Edital sem resposta: **tudo suspenso**.",
+      "Prazo: da **intimação**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "SUJEITOS E ATOS",
+  "rootSub": "CPP, arts. 251 a 372",
+  "left": [
+   {
+    "label": "Juiz",
+    "items": [
+     "Impedimento: 252",
+     "Suspeição: 254",
+     "Até o 3º grau"
+    ]
+   },
+   {
+    "label": "MP",
+    "items": [
+     "Ação pública",
+     "Fiscal da lei",
+     "Súmula 234 STJ"
+    ]
+   },
+   {
+    "label": "Defesa",
+    "items": [
+     "Sempre obrigatória",
+     "Súmula 523 STF",
+     "Sem procuração"
+    ]
+   },
+   {
+    "label": "Assistente",
+    "items": [
+     "Ofendido ou CADI",
+     "Até o trânsito",
+     "Sem recurso"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Citação",
+    "items": [
+     "Mandado: regra",
+     "Preso: pessoal",
+     "Militar: chefe"
+    ]
+   },
+   {
+    "label": "Hora certa",
+    "items": [
+     "Réu se oculta",
+     "Defensor dativo",
+     "Constitucional"
+    ]
+   },
+   {
+    "label": "Edital",
+    "items": [
+     "Prazo de 15 dias",
+     "Art. 366",
+     "Súmula 415 STJ"
+    ]
+   },
+   {
+    "label": "Intimação",
+    "items": [
+     "MP: pessoal",
+     "Advogado: diário",
+     "Súmula 710 STF"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Está impedido o juiz que tiver funcionado no processo como autoridade policial.",
+    "comment": "**Certo.** Art. 252, I."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O juiz credor de uma das partes está impedido de atuar no processo.",
+    "comment": "**Errado.** É hipótese de suspeição (art. 254, V)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A participação do membro do MP na investigação não o torna impedido para oferecer a denúncia.",
+    "comment": "**Certo.** Súmula 234 do STJ."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O assistente de acusação pode intervir na ação penal privada.",
+    "comment": "**Errado.** Só na pública (art. 268)."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O réu preso será citado pessoalmente.",
+    "comment": "**Certo.** Art. 360."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A citação com hora certa é cabível quando o réu não é encontrado em local sabido.",
+    "comment": "**Errado.** Cabe quando ele se oculta; não encontrado, edital (arts. 361 e 362)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Citado por edital, o réu que não comparece nem constitui advogado tem o processo e a prescrição suspensos.",
+    "comment": "**Certo.** Art. 366."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A intimação do Ministério Público é feita por publicação no diário oficial.",
+    "comment": "**Errado.** É pessoal (art. 370, § 4º)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "No processo penal, os prazos contam-se da data da intimação, e não da juntada do mandado.",
+    "comment": "**Certo.** Súmula 710 do STF."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Cabe recurso em sentido estrito da decisão que não admite o assistente de acusação.",
+    "comment": "**Errado.** Não cabe recurso (art. 273)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "CPP, arts. 251 a 372; súmulas do STF e do STJ.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

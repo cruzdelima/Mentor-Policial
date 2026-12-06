@@ -1,0 +1,565 @@
+{
+ "id": "info-prompt-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "INFO",
+ "topicIds": [
+  "PMPE26_TEN:windows-11-prompt-de-comando"
+ ],
+ "kind": "aprofundado",
+ "title": "Windows 11: Prompt de Comando",
+ "subtitle": "Informática · Sistemas operacionais",
+ "minutes": 75,
+ "pdf": "informatica_prompt_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca pergunta **o que cada comando faz** e **qual opção** muda o seu comportamento: **dir /a** mostra ocultos, **ipconfig /all** traz o endereço físico (MAC), **ping -t** repete até ser interrompido, **shutdown /r** reinicia, **del** **não** envia para a Lixeira. Abra o Prompt no seu computador e **digite cada comando**: é a forma mais rápida de fixar."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Informática, o AOCP cobra **conceitos e definições** (“assinale a alternativa que apresenta o conceito de…”) e situações práticas curtas. Associe cada termo à sua definição exata: as alternativas erradas costumam trazer a definição de um termo vizinho."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceitos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O **Prompt de Comando** (**cmd.exe**) é o interpretador de comandos do Windows, herdeiro do MS-DOS. No Windows 11, ele costuma abrir dentro do **Terminal do Windows**, que reúne em abas o Prompt, o **PowerShell** e outros shells.",
+      "Formas de abrir: **Windows + R** e digitar **cmd**; pesquisar “cmd” no menu Iniciar; **Windows + X** e escolher **Terminal** ou **Terminal (Administrador)**.",
+      "Comandos que alteram o sistema (como **sfc /scannow**) exigem o Prompt **como administrador**.",
+      "Os comandos **não diferenciam maiúsculas de minúsculas**: **DIR** e **dir** são iguais.",
+      "Ajuda: **help** lista os comandos; **comando /?** mostra a sintaxe e as opções (ex.: **copy /?**).",
+      "Atalhos úteis: **seta para cima** repete comandos anteriores; **F7** mostra o histórico; **Tab** completa nomes de arquivos e pastas; **Ctrl + C** interrompe o comando em execução; **cls** limpa a tela; **exit** fecha a janela."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Navegação"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Comando",
+      "Função"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**dir**",
+       "Lista arquivos e pastas da pasta atual. **/a** inclui **ocultos** e de sistema; **/s** inclui **subpastas**; **/w** formato **largo**; **/p** pausa a cada tela"
+      ],
+      [
+       "**cd** (ou **chdir**)",
+       "Mostra ou muda a pasta atual. **cd ..** sobe **um nível**; **cd \\** vai para a **raiz** da unidade"
+      ],
+      [
+       "**D:**",
+       "Muda para a **unidade D:**. Para mudar de unidade e de pasta ao mesmo tempo: **cd /d D:\\Dados**"
+      ],
+      [
+       "**tree**",
+       "Mostra a estrutura de pastas em forma de **árvore**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Caminho absoluto** começa pela unidade (**C:\\Users\\Ana\\Documentos**); **relativo** parte da pasta atual (**Documentos\\Provas**).",
+      "Nomes com **espaço** devem ficar **entre aspas**: **cd \"Meus Arquivos\"**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Arquivos e pastas"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Comando",
+      "Função"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**md** (ou **mkdir**)",
+       "Cria pasta"
+      ],
+      [
+       "**rd** (ou **rmdir**)",
+       "Remove pasta **vazia**. **rd /s** remove a pasta **com todo o conteúdo**; **/q** não pede confirmação"
+      ],
+      [
+       "**copy**",
+       "Copia arquivos (não copia subpastas)"
+      ],
+      [
+       "**xcopy**",
+       "Copia arquivos **e árvores de pastas** (**/s** subpastas não vazias; **/e** inclusive vazias)"
+      ],
+      [
+       "**robocopy**",
+       "Cópia **robusta** de pastas, com retomada e espelhamento (**/mir**); indicada para grandes volumes e backups"
+      ],
+      [
+       "**move**",
+       "Move arquivos ou renomeia pastas"
+      ],
+      [
+       "**ren** (ou **rename**)",
+       "Renomeia arquivos ou pastas"
+      ],
+      [
+       "**del** (ou **erase**)",
+       "Exclui arquivos **sem passar pela Lixeira**. **/p** pede confirmação; **/s** inclui subpastas; **/q** modo silencioso; **/f** força a exclusão de arquivos somente leitura"
+      ],
+      [
+       "**type**",
+       "Exibe o **conteúdo** de um arquivo de texto"
+      ],
+      [
+       "**attrib**",
+       "Mostra ou altera **atributos**: **+h** oculto, **+r** somente leitura, **+s** sistema (o sinal **-** remove)"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: del e Lixeira",
+     "text": "Arquivos apagados com **del** ou **rd** **não vão para a Lixeira**: são removidos diretamente. A Lixeira é um recurso do **Explorador de Arquivos**."
+    },
+    {
+     "t": "h2",
+     "text": "4. Comandos de rede"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Comando",
+      "Função"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**ipconfig**",
+       "Mostra IP, máscara e gateway. **/all** inclui **endereço físico (MAC)**, DNS e DHCP; **/release** e **/renew** liberam e renovam o IP; **/flushdns** limpa o **cache DNS**"
+      ],
+      [
+       "**ping**",
+       "Testa se um host responde (protocolo **ICMP**). No Windows, envia **4 pacotes** por padrão; **-t** envia até **Ctrl + C**; **-n** define a quantidade"
+      ],
+      [
+       "**tracert**",
+       "Mostra a **rota** (os saltos/roteadores) até o destino"
+      ],
+      [
+       "**netstat**",
+       "Lista **conexões** e **portas** abertas (**-a** todas; **-n** em números; **-o** com o PID do processo)"
+      ],
+      [
+       "**nslookup**",
+       "Consulta o **DNS**: descobre o IP de um nome e vice-versa"
+      ],
+      [
+       "**hostname**, **getmac**",
+       "Nome do computador; endereços MAC das placas"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Comandos de sistema"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Comando",
+      "Função"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**tasklist**",
+       "Lista os **processos** em execução (equivale ao Gerenciador de Tarefas)"
+      ],
+      [
+       "**taskkill**",
+       "Encerra processos: **/PID 1234** ou **/IM notepad.exe**; **/F** força"
+      ],
+      [
+       "**shutdown**",
+       "**/s** **desliga**; **/r** **reinicia**; **/l** faz **logoff**; **/t 60** define o tempo em segundos; **/a** **cancela** o desligamento agendado"
+      ],
+      [
+       "**sfc /scannow**",
+       "Verifica e **repara arquivos protegidos do sistema** (exige administrador)"
+      ],
+      [
+       "**chkdsk**",
+       "Verifica o **disco**; **/f** corrige erros; **/r** localiza setores defeituosos"
+      ],
+      [
+       "**systeminfo**",
+       "Mostra configuração do sistema: versão do Windows, memória, atualizações"
+      ],
+      [
+       "**ver**, **whoami**",
+       "Versão do Windows; usuário conectado"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Pelo Executar (Windows + R)",
+      "Abre"
+     ],
+     "widths": [
+      0.35,
+      0.65
+     ],
+     "rows": [
+      [
+       "**control**",
+       "**Painel de Controle**"
+      ],
+      [
+       "**taskmgr**",
+       "Gerenciador de Tarefas"
+      ],
+      [
+       "**msconfig**",
+       "Configuração do Sistema (inicialização)"
+      ],
+      [
+       "**regedit**",
+       "Editor do Registro"
+      ],
+      [
+       "**services.msc**, **devmgmt.msc**, **diskmgmt.msc**",
+       "Serviços, Gerenciador de Dispositivos, Gerenciamento de Disco"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Curingas e redirecionamento"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Símbolo",
+      "Significado",
+      "Exemplo"
+     ],
+     "widths": [
+      0.2,
+      0.42,
+      0.38
+     ],
+     "rows": [
+      [
+       "asterisco: *",
+       "Qualquer sequência de caracteres (inclusive nenhum)",
+       "**del *.tmp** apaga todos os .tmp"
+      ],
+      [
+       "interrogação: ?",
+       "**Um** caractere qualquer",
+       "**dir prova?.pdf** acha prova1.pdf, provaA.pdf"
+      ],
+      [
+       "**>**",
+       "Envia a saída para um arquivo, **sobrescrevendo**",
+       "**dir > lista.txt**"
+      ],
+      [
+       "**>>**",
+       "Envia a saída **acrescentando** ao fim do arquivo",
+       "**ipconfig >> rede.txt**"
+      ],
+      [
+       "**|** (pipe)",
+       "Envia a saída de um comando como **entrada** de outro",
+       "**tasklist | find \"chrome\"**"
+      ],
+      [
+       "**&&**",
+       "Executa o segundo comando **só se o primeiro der certo**",
+       "**md Nova && cd Nova**"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "7. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cada alternativa costuma trazer a definição de um termo diferente: identifique o termo pedido e procure a definição exata.",
+      "Sem desconto por erro: elimine as alternativas absurdas e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**cd ..** sobe um nível; **cd \\** vai à raiz.",
+      "**rd** sem **/s** só apaga pasta **vazia**.",
+      "**del** **não** usa a Lixeira.",
+      "**ipconfig /all** mostra o **MAC**; **/flushdns** limpa o cache DNS.",
+      "**ping** usa **ICMP**; **tracert** mostra a **rota**.",
+      "**>** sobrescreve; **>>** acrescenta.",
+      "**shutdown /a** **cancela** o desligamento agendado."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No Prompt de Comando do Windows 11, o comando cd .. torna ativa a pasta de nível imediatamente superior.",
+    "comment": "**Certo.** Sobe um nível.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No Prompt de Comando, o comando dir exibe, por padrão, os arquivos ocultos e de sistema.",
+    "comment": "**Errado.** Só com a opção /a.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O comando dir /s lista o conteúdo da pasta atual e de todas as suas subpastas.",
+    "comment": "**Certo.** Opção /s.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O comando rd, sem opções, remove a pasta e todo o seu conteúdo.",
+    "comment": "**Errado.** Sem /s, só remove pasta vazia.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Arquivos excluídos com o comando del no Prompt de Comando não são enviados para a Lixeira.",
+    "comment": "**Certo.** São removidos diretamente.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O comando copy é o mais indicado para copiar uma pasta com toda a sua árvore de subpastas.",
+    "comment": "**Errado.** Para árvores: xcopy ou robocopy.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O comando type exibe o conteúdo de um arquivo de texto na tela.",
+    "comment": "**Certo.** Ex.: type leia.txt.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O comando attrib +r arquivo.txt torna o arquivo oculto.",
+    "comment": "**Errado.** +r é somente leitura; oculto é +h.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O comando ipconfig /all exibe, entre outras informações, o endereço físico (MAC) dos adaptadores de rede.",
+    "comment": "**Certo.** Opção /all.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O comando ipconfig /renew limpa o cache de resolução de nomes DNS.",
+    "comment": "**Errado.** Isso é /flushdns; /renew renova o IP.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "No Prompt de Comando do Windows 11, o comando que torna ativa a pasta de nível imediatamente superior é",
+    "options": [
+     "cd \\",
+     "cd ..",
+     "dir ..",
+     "md ..",
+     "rd .."
+    ],
+    "comment": "**Gabarito: B.** cd .. sobe um nível; cd \\ vai à raiz.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "Para listar também os arquivos ocultos e de sistema da pasta atual, usa-se o comando",
+    "options": [
+     "dir /w",
+     "dir /p",
+     "tree",
+     "type /a",
+     "dir /a"
+    ],
+    "comment": "**Gabarito: E.** A opção /a mostra todos os atributos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "O comando que remove uma pasta com todo o seu conteúdo, incluindo subpastas, é",
+    "options": [
+     "rd /s",
+     "rd",
+     "del",
+     "md /s",
+     "move /s"
+    ],
+    "comment": "**Gabarito: A.** Sem /s, o rd só remove pasta vazia.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "D",
+    "text": "Sobre os arquivos apagados com o comando del no Prompt de Comando, é correto afirmar que",
+    "options": [
+     "vão para a Lixeira.",
+     "ficam ocultos na pasta.",
+     "vão para a pasta Temp.",
+     "são removidos sem passar pela Lixeira.",
+     "são compactados."
+    ],
+    "comment": "**Gabarito: D.** A Lixeira é recurso do Explorador de Arquivos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "C",
+    "text": "O comando que exibe o endereço físico (MAC) dos adaptadores de rede, entre outras informações, é",
+    "options": [
+     "ping /all",
+     "netstat -a",
+     "ipconfig /all",
+     "tracert",
+     "nslookup"
+    ],
+    "comment": "**Gabarito: C.** ipconfig /all.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "O comando ping testa a comunicação com outro host utilizando o protocolo",
+    "options": [
+     "ICMP.",
+     "TCP.",
+     "UDP.",
+     "FTP.",
+     "SMTP."
+    ],
+    "comment": "**Gabarito: A.** Mensagens de eco ICMP.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "E",
+    "text": "O comando que mostra a rota, salto a salto, percorrida pelos pacotes até um destino é",
+    "options": [
+     "ipconfig",
+     "netstat",
+     "nslookup",
+     "hostname",
+     "tracert"
+    ],
+    "comment": "**Gabarito: E.** tracert.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "B",
+    "text": "O comando que encerra à força o processo do Bloco de Notas é",
+    "options": [
+     "tasklist /IM notepad.exe",
+     "taskkill /IM notepad.exe /F",
+     "shutdown /IM notepad.exe",
+     "del notepad.exe",
+     "sfc /notepad"
+    ],
+    "comment": "**Gabarito: B.** taskkill com /F força o encerramento.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "D",
+    "text": "O comando shutdown /a serve para",
+    "options": [
+     "desligar o computador.",
+     "reiniciar o computador.",
+     "fazer logoff.",
+     "cancelar um desligamento agendado.",
+     "hibernar o computador."
+    ],
+    "comment": "**Gabarito: D.** /a = abortar.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "C",
+    "text": "No Prompt de Comando, o operador que acrescenta a saída de um comando ao final de um arquivo, sem apagar o conteúdo anterior, é",
+    "options": [
+     "|",
+     ">",
+     ">>",
+     "&&",
+     "<"
+    ],
+    "comment": "**Gabarito: C.** > sobrescreve; >> acrescenta.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Microsoft Learn: Windows commands (referência dos comandos do cmd).",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

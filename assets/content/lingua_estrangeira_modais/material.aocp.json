@@ -1,0 +1,308 @@
+{
+ "id": "le-modais-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LE",
+ "topicIds": [
+  "LE-05"
+ ],
+ "kind": "resumo",
+ "title": "Verbos modais, voz passiva e question tags (inglês)",
+ "subtitle": "Língua Estrangeira · Inglês",
+ "minutes": 15,
+ "pdf": "lingua_estrangeira_modais.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Sentido do modal**, **mustn't x don't have to**, **passiva** e **tags**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Língua Estrangeira, o AOCP parte de um **texto** em inglês ou espanhol e pergunta a **ideia principal**, o **sentido de uma palavra no contexto**, a que termo um **pronome** se refere e a **função gramatical** de expressões do texto (tempos verbais, modais, conectivos). Os enunciados vêm em português."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Modais",
+       "Sem -s; sem *do*; + forma base"
+      ],
+      [
+       "can / could",
+       "Habilidade, permissão; pedido educado"
+      ],
+      [
+       "may / might",
+       "Permissão formal; possibilidade (menor em *might*)"
+      ],
+      [
+       "must",
+       "Obrigação ou **dedução**"
+      ],
+      [
+       "mustn't",
+       "**Proibição**"
+      ],
+      [
+       "don't have to",
+       "**Não precisa**"
+      ],
+      [
+       "should",
+       "Conselho"
+      ],
+      [
+       "must have done",
+       "Dedução sobre o passado"
+      ],
+      [
+       "should have done",
+       "Devia ter feito (e **não fez**)"
+      ],
+      [
+       "Passiva",
+       "*be* (tempo da ativa) + particípio; agente com *by*"
+      ],
+      [
+       "Causativo",
+       "*have something done*: mandar fazer"
+      ],
+      [
+       "Tags",
+       "Afirmativa → negativa; *I'm → aren't I*; *Let's → shall we*"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "*Must to*: **errado**.",
+      "*Mustn't* proíbe; *don't have to* dispensa.",
+      "*Might*: possibilidade **menor**.",
+      "*Has been stolen*: passiva no present perfect.",
+      "*Had my car repaired*: **outro** consertou.",
+      "*Never* pede tag **afirmativa**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "MODAIS E PASSIVA",
+  "rootSub": "Inglês",
+  "left": [
+   {
+    "label": "Regras",
+    "items": [
+     "Sem -s",
+     "Sem do",
+     "Forma base"
+    ]
+   },
+   {
+    "label": "Possibilidade",
+    "items": [
+     "can",
+     "may",
+     "might"
+    ]
+   },
+   {
+    "label": "Obrigação",
+    "items": [
+     "must",
+     "have to",
+     "mustn't: proíbe"
+    ]
+   },
+   {
+    "label": "Conselho",
+    "items": [
+     "should",
+     "ought to",
+     "had better"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Passado",
+    "items": [
+     "must have",
+     "should have",
+     "might have"
+    ]
+   },
+   {
+    "label": "Passiva",
+    "items": [
+     "be + particípio",
+     "by + agente",
+     "must be done"
+    ]
+   },
+   {
+    "label": "Causativo",
+    "items": [
+     "have it done",
+     "get it done",
+     "outro faz"
+    ]
+   },
+   {
+    "label": "Tags",
+    "items": [
+     "Polaridade inversa",
+     "aren't I?",
+     "shall we?"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Os modais não recebem -s na terceira pessoa do singular.",
+    "comment": "**Certo.** She can.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "“You don't have to smoke here” expressa proibição.",
+    "comment": "**Errado.** Expressa que não é necessário.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "“He must be at home” pode expressar uma dedução.",
+    "comment": "**Certo.** Conclusão.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "“Should have done” indica que a ação foi realizada.",
+    "comment": "**Errado.** Indica que não foi.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A passiva de “They will open an inquiry” é “An inquiry will be opened”.",
+    "comment": "**Certo.** Will be + particípio.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "Na frase “The suspect might be armed”, o modal indica",
+    "options": [
+     "certeza.",
+     "possibilidade.",
+     "obrigação.",
+     "proibição.",
+     "habilidade passada."
+    ],
+    "comment": "**Gabarito: B.** Might.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "A voz passiva de “They will open an inquiry” é",
+    "options": [
+     "An inquiry is opened.",
+     "An inquiry was opened.",
+     "An inquiry will opened.",
+     "An inquiry will be open.",
+     "An inquiry will be opened."
+    ],
+    "comment": "**Gabarito: E.** Will be + particípio.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "A question tag correta para “They can't stay” é",
+    "options": [
+     "can they?",
+     "can't they?",
+     "do they?",
+     "don't they?",
+     "are they?"
+    ],
+    "comment": "**Gabarito: A.** Negativa → afirmativa.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "C",
+    "text": "A question tag correta para “Let's go” é",
+    "options": [
+     "don't we?",
+     "will we?",
+     "shall we?",
+     "let we?",
+     "do we?"
+    ],
+    "comment": "**Gabarito: C.** Let's → shall we.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Na frase “May I come in?”, o modal expressa",
+    "options": [
+     "obrigação.",
+     "dedução.",
+     "conselho.",
+     "pedido de permissão.",
+     "proibição."
+    ],
+    "comment": "**Gabarito: D.** May.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Murphy, English Grammar in Use; Swan, Practical English Usage.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

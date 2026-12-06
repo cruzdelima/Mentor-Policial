@@ -1,0 +1,319 @@
+{
+ "id": "dpp-assecuratorias-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "DPP",
+ "topicIds": [
+  "PMPE26_TEN:medidas-assecuratorias"
+ ],
+ "kind": "aprofundado",
+ "title": "Medidas assecuratórias",
+ "subtitle": "Direito Processual Penal · Medidas assecuratórias",
+ "minutes": 80,
+ "pdf": "dpp_assecuratorias_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A chave é separar a **origem do bem**: o **sequestro** recai sobre bens **adquiridos com o proveito do crime** (origem **ilícita**); a **hipoteca legal** e o **arresto** recaem sobre o **patrimônio lícito** do acusado, para garantir a **reparação do dano**, as custas e a multa. Decore também os prazos: **60 dias** para a ação penal após o sequestro e **15 dias** para inscrever a hipoteca após o arresto prévio."
+    },
+    {
+     "t": "h2",
+     "text": "1. Visão geral"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Medida",
+      "Recai sobre",
+      "Requisito",
+      "Finalidade"
+     ],
+     "widths": [
+      0.18,
+      0.3,
+      0.27,
+      0.25
+     ],
+     "rows": [
+      [
+       "**Sequestro**",
+       "Bens **imóveis ou móveis** adquiridos com os **proventos** da infração, ainda que transferidos a terceiro",
+       "**Indícios veementes** da proveniência ilícita",
+       "Perdimento em favor da União e reparação"
+      ],
+      [
+       "**Hipoteca legal**",
+       "**Imóveis** do acusado (patrimônio lícito)",
+       "**Certeza da infração** e **indícios suficientes** de autoria",
+       "Reparação do dano"
+      ],
+      [
+       "**Arresto**",
+       "Imóvel (prévio à hipoteca) ou **móveis penhoráveis**",
+       "Os mesmos da hipoteca",
+       "Garantir a hipoteca ou suprir a falta de imóveis"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Sequestro (arts. 125 a 133-A)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cabe o sequestro dos **bens imóveis** adquiridos com os proventos da infração, **ainda que já transferidos a terceiro** (art. 125), e também dos **bens móveis** quando não couber a busca e apreensão (art. 132).",
+      "Basta a existência de **indícios veementes** da proveniência ilícita dos bens (art. 126).",
+      "Pode ser decretado **em qualquer fase do processo** ou **ainda antes** de oferecida a denúncia ou queixa, a requerimento do **MP** ou do **ofendido**, ou mediante **representação da autoridade policial** (art. 127). O texto do art. 127 ainda menciona a decretação **de ofício**, ponto que se discute após o sistema acusatório do art. 3º-A.",
+      "Realizado o sequestro, o juiz manda **inscrevê-lo no registro de imóveis** (art. 128).",
+      "Cabem **embargos**: do **terceiro** (art. 129), do **acusado**, sob o fundamento de que os bens não foram adquiridos com os proventos do crime, e do **terceiro de boa-fé** que adquiriu o bem a **título oneroso** (art. 130). Esses embargos só são julgados **depois do trânsito em julgado** da sentença condenatória."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Levantamento do sequestro (art. 131)",
+      ""
+     ],
+     "widths": [
+      0.6,
+      0.4
+     ],
+     "rows": [
+      [
+       "A ação penal **não for intentada** no prazo de **60 dias**, contado da conclusão da diligência",
+       "Inciso I"
+      ],
+      [
+       "O **terceiro** a quem os bens foram transferidos prestar **caução**",
+       "Inciso II"
+      ],
+      [
+       "For julgada **extinta a punibilidade** ou **absolvido** o réu, por sentença transitada em julgado",
+       "Inciso III"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Transitada em julgado a condenação**, o juiz determina a **avaliação e a venda em leilão público** dos bens cujo perdimento foi decretado (art. 133). O que não couber ao lesado ou ao terceiro de boa-fé vai para o **Fundo Penitenciário Nacional**, salvo previsão diversa em lei especial.",
+      "**Uso pelos órgãos públicos** (art. 133-A, Pacote Anticrime): o juiz pode autorizar, constatado o **interesse público**, o uso de bem sequestrado, apreendido ou sujeito a medida assecuratória pelos **órgãos de segurança pública** do art. 144 da CF, do sistema prisional e socioeducativo, da Força Nacional e do Instituto Geral de Perícias. Tem **prioridade** o órgão que participou da investigação ou da repressão."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "CP, art. 91, §§ 1º e 2º",
+     "text": "Se o produto ou o proveito do crime **não forem encontrados** ou estiverem no exterior, a perda pode recair sobre **bens ou valores equivalentes**, e as medidas assecuratórias podem abranger esses bens equivalentes."
+    },
+    {
+     "t": "h2",
+     "text": "3. Hipoteca legal e arresto (arts. 134 a 144)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A **hipoteca legal** sobre os imóveis do acusado pode ser requerida pelo **ofendido** em qualquer fase do processo, desde que haja **certeza da infração** e **indícios suficientes da autoria** (art. 134).",
+      "O **arresto do imóvel** pode ser decretado **de início**, antes da hipoteca, mas é **revogado** se, em **15 dias**, não for promovido o processo de inscrição da hipoteca legal (art. 136).",
+      "Se o responsável **não possuir imóveis** ou os possuir de valor **insuficiente**, podem ser arrestados **bens móveis suscetíveis de penhora** (art. 137).",
+      "O **MP** promove as medidas se houver interesse da **Fazenda Pública** ou se o ofendido for **pobre** e o requerer (art. 142).",
+      "O arresto é **levantado** e a hipoteca **cancelada** se o réu for **absolvido** ou julgada **extinta a punibilidade**, por sentença irrecorrível (art. 141).",
+      "Passada em julgado a condenação, os autos de hipoteca ou arresto são remetidos ao **juízo cível** (art. 143), onde se executa a reparação."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: sequestro x arresto",
+     "text": "Bem comprado **com o dinheiro do crime** → **sequestro**. Bem **lícito** do acusado, para garantir a indenização → **hipoteca** (imóvel) ou **arresto** (móvel ou imóvel, provisoriamente). A banca troca os nomes."
+    },
+    {
+     "t": "h2",
+     "text": "4. Alienação antecipada (art. 144-A)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O juiz determina a **alienação antecipada** para preservar o valor dos bens sujeitos a qualquer grau de **deterioração ou depreciação**, ou quando houver **dificuldade para sua manutenção**.",
+      "O leilão é feito **preferencialmente por meio eletrônico**; os bens são vendidos pelo valor da **avaliação judicial** ou por valor maior.",
+      "Não alcançado esse valor, faz-se **novo leilão em até 10 dias**, e os bens podem ser vendidos por valor **não inferior a 80%** da avaliação.",
+      "O valor apurado fica **depositado em conta vinculada ao juízo** até a decisão final do processo."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Sequestro: origem **ilícita**; hipoteca e arresto: patrimônio **lícito**.",
+      "Sequestro exige **indícios veementes**; hipoteca exige **certeza da infração** e **indícios suficientes** de autoria.",
+      "Sequestro pode ser decretado **antes da denúncia**; levantado se a ação não vier em **60 dias**.",
+      "Arresto prévio: hipoteca em **15 dias**, sob pena de revogação.",
+      "Embargos do acusado e do terceiro de boa-fé: julgados só **após o trânsito**.",
+      "Segundo leilão na alienação antecipada: **mínimo de 80%**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Cabe o sequestro dos bens imóveis adquiridos pelo indiciado com os proventos da infração, ainda que já tenham sido transferidos a terceiro.",
+    "comment": "**Certo.** Art. 125.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Para a decretação do sequestro, exige-se prova cabal da origem ilícita dos bens.",
+    "comment": "**Errado.** Bastam indícios veementes (art. 126).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O sequestro pode ser decretado antes de oferecida a denúncia, inclusive mediante representação da autoridade policial.",
+    "comment": "**Certo.** Art. 127.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O sequestro será levantado se a ação penal não for intentada no prazo de trinta dias, contado da data em que ficar concluída a diligência.",
+    "comment": "**Errado.** Sessenta dias (art. 131, I).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O sequestro será levantado se o terceiro a quem os bens foram transferidos prestar caução.",
+    "comment": "**Certo.** Art. 131, II.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Os embargos opostos pelo terceiro de boa-fé que adquiriu o bem a título oneroso devem ser julgados antes da sentença condenatória.",
+    "comment": "**Errado.** Só após o trânsito em julgado da condenação (art. 130, parágrafo único).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Os bens móveis adquiridos com os proventos da infração podem ser sequestrados quando não for cabível a busca e apreensão.",
+    "comment": "**Certo.** Art. 132.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A hipoteca legal recai sobre os bens adquiridos com o proveito do crime.",
+    "comment": "**Errado.** Recai sobre o patrimônio lícito; o bem de origem ilícita é objeto de sequestro.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A hipoteca legal pode ser requerida pelo ofendido em qualquer fase do processo, desde que haja certeza da infração e indícios suficientes da autoria.",
+    "comment": "**Certo.** Art. 134.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O arresto prévio do imóvel subsistirá até o fim do processo, ainda que não promovida a inscrição da hipoteca legal.",
+    "comment": "**Errado.** É revogado se em 15 dias não for promovida (art. 136).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Se o acusado não possuir imóveis, podem ser arrestados bens móveis suscetíveis de penhora.",
+    "comment": "**Certo.** Art. 137.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "C",
+    "text": "O Ministério Público promoverá a hipoteca legal e o arresto se houver interesse da Fazenda Pública ou se o ofendido for pobre e o requerer.",
+    "comment": "**Certo.** Art. 142.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "E",
+    "text": "A absolvição do réu não interfere no arresto, que permanece até a execução cível.",
+    "comment": "**Errado.** O arresto é levantado (art. 141).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "C",
+    "text": "Transitada em julgado a sentença condenatória, os autos de hipoteca ou arresto serão remetidos ao juízo cível.",
+    "comment": "**Certo.** Art. 143.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "E",
+    "text": "Após o trânsito em julgado da condenação, os bens cujo perdimento foi decretado são doados a entidades assistenciais.",
+    "comment": "**Errado.** Avaliação e leilão (art. 133).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "O juiz pode autorizar, constatado o interesse público, a utilização de bem sequestrado pelos órgãos de segurança pública.",
+    "comment": "**Certo.** Art. 133-A.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "E",
+    "text": "Na utilização de bens sequestrados, não há preferência entre os órgãos de segurança pública.",
+    "comment": "**Errado.** Prioridade para o órgão que participou da investigação (art. 133-A, § 1º).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "C",
+    "text": "A alienação antecipada destina-se a preservar o valor de bens sujeitos a deterioração ou depreciação ou de difícil manutenção.",
+    "comment": "**Certo.** Art. 144-A.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "E",
+    "text": "Na alienação antecipada, não alcançado o valor da avaliação, os bens podem ser vendidos no segundo leilão por qualquer preço.",
+    "comment": "**Errado.** Não inferior a 80% (art. 144-A, § 2º).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "C",
+    "text": "Não encontrado o produto do crime, a perda pode recair sobre bens ou valores equivalentes, que podem ser alcançados por medidas assecuratórias.",
+    "comment": "**Certo.** CP, art. 91, §§ 1º e 2º.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "CPP, arts. 125 a 144-A; CP, art. 91.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

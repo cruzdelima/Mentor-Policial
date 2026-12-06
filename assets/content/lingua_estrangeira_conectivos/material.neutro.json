@@ -1,0 +1,257 @@
+{
+ "id": "le-conectivos-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "LE",
+ "topicIds": [
+  "LE-06"
+ ],
+ "kind": "resumo",
+ "title": "Preposições, conjunções e orações condicionais e relativas",
+ "subtitle": "Língua Estrangeira · Inglês e espanhol",
+ "minutes": 16,
+ "pdf": "lingua_estrangeira_conectivos.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Sentido dos conectivos**, os **4 condicionais** e os **relativos**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "at / on / in",
+       "Hora / dia e data / mês e ano"
+      ],
+      [
+       "Contraste",
+       "*but, however, although* (+ oração); *despite* (+ substantivo)"
+      ],
+      [
+       "Causa / conclusão",
+       "*because, since, due to* / *so, therefore, thus*"
+      ],
+      [
+       "Zero / first",
+       "*if* + present, present / *if* + present, *will*"
+      ],
+      [
+       "Second",
+       "*if* + past (*were*), *would*: irreal no presente"
+      ],
+      [
+       "Third",
+       "*if* + *had* + particípio, *would have*: irreal no passado"
+      ],
+      [
+       "Unless",
+       "= *if not*"
+      ],
+      [
+       "Relativos",
+       "*who* (pessoas), *which* (coisas), *that* (só restritiva), *whose* (cujo)"
+      ],
+      [
+       "Explicativa",
+       "Entre vírgulas; **sem** *that*"
+      ],
+      [
+       "Por x para",
+       "Causa, meio x finalidade, destino"
+      ],
+      [
+       "Pero x sino",
+       "Mas x mas sim (após negação)"
+      ],
+      [
+       "Eufonia",
+       "*y → e* (antes de i-/hi-); *o → u* (antes de o-/ho-)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "*However* ≠ *therefore*.",
+      "*Although* + oração; *despite* + nome.",
+      "*If I were*: hipótese irreal.",
+      "*Had* + particípio: passado irreal.",
+      "*That* não entra entre vírgulas.",
+      "*Padres e hijos*; *siete u ocho*."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CONECTIVOS",
+  "rootSub": "Inglês e espanhol",
+  "left": [
+   {
+    "label": "Preposições",
+    "items": [
+     "at: hora",
+     "on: dia",
+     "in: mês, ano"
+    ]
+   },
+   {
+    "label": "Contraste",
+    "items": [
+     "however",
+     "although",
+     "despite"
+    ]
+   },
+   {
+    "label": "Causa e fim",
+    "items": [
+     "because, since",
+     "therefore, thus",
+     "in order to"
+    ]
+   },
+   {
+    "label": "Condicionais",
+    "items": [
+     "first: will",
+     "second: would",
+     "third: would have"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Relativos",
+    "items": [
+     "who e which",
+     "that: restritiva",
+     "whose: cujo"
+    ]
+   },
+   {
+    "label": "Por x para",
+    "items": [
+     "por: causa",
+     "para: finalidade",
+     "a + pessoa"
+    ]
+   },
+   {
+    "label": "Conjunções ES",
+    "items": [
+     "pero x sino",
+     "y vira e",
+     "o vira u"
+    ]
+   },
+   {
+    "label": "Si e relativos",
+    "items": [
+     "si + presente",
+     "si tuviera",
+     "cuyo: possuído"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Em inglês, usa-se “in” com anos, como em “in 2026”.",
+    "comment": "**Certo.** In + ano."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "“Therefore” introduz ideia de contraste.",
+    "comment": "**Errado.** Introduz conclusão."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "“Despite” deve ser seguido de substantivo ou de forma em -ing.",
+    "comment": "**Certo.** Despite the danger."
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Em espanhol, “para” pode indicar finalidade.",
+    "comment": "**Certo.** Estudio para aprobar."
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "Em espanhol, a forma correta é “siete o ocho”.",
+    "comment": "**Errado.** Eufonia: siete u ocho."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "“If I had money, I will buy a car” é a forma correta da second conditional.",
+    "comment": "**Errado.** If I had money, I would buy."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "“Unless you hurry, you will miss the bus” equivale a “If you don't hurry...”.",
+    "comment": "**Certo.** Unless = if not."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O relativo “that” pode iniciar oração explicativa entre vírgulas.",
+    "comment": "**Errado.** Não pode."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Em espanhol, “sino” é usado após uma negação para introduzir a ideia correta.",
+    "comment": "**Certo.** No X, sino Y."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Em espanhol, depois de “si” condicional usa-se o futuro: “Si lloverá, cancelaremos”.",
+    "comment": "**Errado.** Si llueve, cancelaremos."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Murphy, English Grammar in Use; RAE, Nueva gramática.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}
