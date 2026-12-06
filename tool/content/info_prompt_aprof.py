@@ -4,6 +4,8 @@ from common import *
 
 TOPIC = "PMPE26_TEN:windows-11-prompt-de-comando"
 
+TOPIC_BM = "CBMPE26_TEN:windows-11-prompt-de-comando"
+
 MATERIAL = material(
     "info-prompt-02", "INFO", TOPIC, "aprofundado",
     "Windows 11: Prompt de Comando", "Informática · Sistemas operacionais",
@@ -21,6 +23,8 @@ MATERIAL = material(
      ("07", "Questões", "20 itens certo/errado + gabarito comentado")],
     "Tópico do edital: Windows 11: Prompt de Comando — Informática",
     "Base: documentação oficial da Microsoft (comandos do Windows).", 75)
+
+MATERIAL["topicIds"].append(TOPIC_BM)
 
 THEORY = [
     exam("Como estudar este material",

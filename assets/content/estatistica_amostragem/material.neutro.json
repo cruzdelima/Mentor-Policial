@@ -1,0 +1,257 @@
+{
+ "id": "est-amostragem-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-08"
+ ],
+ "kind": "resumo",
+ "title": "Amostragem e inferência (noções)",
+ "subtitle": "Estatística · Inferência",
+ "minutes": 15,
+ "pdf": "estatistica_amostragem.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Erro padrão**, **TCL**, **intervalo de confiança** e o efeito de **n** e da **confiança**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Parâmetro x estimador",
+       "Fixo x variável aleatória"
+      ],
+      [
+       "Erro padrão da média",
+       "σ/√n"
+      ],
+      [
+       "Erro padrão da proporção",
+       "√(p(1 − p)/n)"
+      ],
+      [
+       "4 × n",
+       "Erro padrão **÷ 2**"
+      ],
+      [
+       "TCL",
+       "x̄ ≈ normal para n grande (n ≥ 30)"
+      ],
+      [
+       "Não viesado",
+       "x̄, p̂, s² com n − 1"
+      ],
+      [
+       "Consistente",
+       "Variância → 0 quando n cresce"
+      ],
+      [
+       "IC da média",
+       "x̄ ± z · σ/√n (σ desconhecido: t)"
+      ],
+      [
+       "z",
+       "90%: 1,645; 95%: 1,96; 99%: 2,576"
+      ],
+      [
+       "Mais confiança",
+       "Intervalo **mais largo**"
+      ],
+      [
+       "n para a média",
+       "(zσ/E)², arredonda **para cima**"
+      ],
+      [
+       "n para proporção",
+       "Sem informação: p = 0,5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Erro padrão = **σ/√n**.",
+      "Quer metade do erro? **4 vezes** a amostra.",
+      "TCL dispensa população normal.",
+      "95%: **1,96**.",
+      "Parâmetro **fixo**; intervalo **varia**.",
+      "Arredonde n **para cima**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INFERÊNCIA",
+  "rootSub": "Amostragem e estimação",
+  "left": [
+   {
+    "label": "Conceitos",
+    "items": [
+     "Parâmetro: fixo",
+     "Estimador: varia",
+     "Estimativa: número"
+    ]
+   },
+   {
+    "label": "Erro padrão",
+    "items": [
+     "Sigma / raiz de n",
+     "4n: metade",
+     "Proporção"
+    ]
+   },
+   {
+    "label": "TCL",
+    "items": [
+     "n grande",
+     "Média normal",
+     "Qualquer população"
+    ]
+   },
+   {
+    "label": "Estimadores",
+    "items": [
+     "Não viesado",
+     "Consistente",
+     "Eficiente"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Intervalo",
+    "items": [
+     "Média ± z·EP",
+     "Sigma ignorado: t",
+     "Proporção"
+    ]
+   },
+   {
+    "label": "Valores de z",
+    "items": [
+     "90%: 1,645",
+     "95%: 1,96",
+     "99%: 2,576"
+    ]
+   },
+   {
+    "label": "Margem",
+    "items": [
+     "Confiança sobe",
+     "n sobe: cai",
+     "Sigma sobe: sobe"
+    ]
+   },
+   {
+    "label": "Tamanho",
+    "items": [
+     "(z·sigma/E)²",
+     "p = 0,5",
+     "Para cima"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O erro padrão da média amostral é σ/√n.",
+    "comment": "**Certo.** Definição."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Para reduzir o erro padrão à metade, basta dobrar o tamanho da amostra.",
+    "comment": "**Errado.** É preciso quadruplicar."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O teorema central do limite garante normalidade aproximada da média amostral para n grande.",
+    "comment": "**Certo.** TCL."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A variância amostral com divisor n é estimador não viesado de σ².",
+    "comment": "**Errado.** Com divisor n − 1."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Para 95% de confiança, usa-se z ≈ 1,96.",
+    "comment": "**Certo.** Valor tabelado."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Aumentar o nível de confiança estreita o intervalo.",
+    "comment": "**Errado.** Alarga."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Aumentar o tamanho da amostra reduz a margem de erro.",
+    "comment": "**Certo.** Proporcional a 1/√n."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O parâmetro populacional é uma variável aleatória.",
+    "comment": "**Errado.** É fixo."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Se σ = 20 e n = 100, o erro padrão da média é 2.",
+    "comment": "**Certo.** 20/10."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Sem estimativa prévia da proporção, usa-se p = 0,1 para obter a maior amostra.",
+    "comment": "**Errado.** Usa-se p = 0,5."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Bussab e Morettin; Triola.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

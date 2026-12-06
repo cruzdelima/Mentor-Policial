@@ -206,6 +206,7 @@ MODULES = [
     'est_dispersao_aprof', 'est_dispersao_resumo',
     'est_probabilidade_aprof', 'est_probabilidade_resumo',
     'est_hipoteses_aprof', 'est_hipoteses_resumo',
+    'est_amostragem_aprof', 'est_amostragem_resumo',
     'est_regressao_aprof', 'est_regressao_resumo',
     'le_leitura_aprof', 'le_leitura_resumo',
     'le_vocabulario_aprof', 'le_vocabulario_resumo',
@@ -219,6 +220,8 @@ MODULES = [
     'rlm_probabilidade_aprof', 'rlm_probabilidade_resumo',
     'rlm_funcoes_aprof', 'rlm_funcoes_resumo',
     'rlm_geometria_aprof', 'rlm_geometria_resumo',
+    'rlm_equacoes_trig_aprof', 'rlm_equacoes_trig_resumo',
+    'rlm_analitica_aprof', 'rlm_analitica_resumo',
     # Legislação de Trânsito (PRF).
     'tran_snt_aprof', 'tran_snt_resumo',
     'tran_circulacao_aprof', 'tran_circulacao_resumo',

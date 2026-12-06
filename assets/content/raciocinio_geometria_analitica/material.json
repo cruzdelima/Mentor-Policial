@@ -1,0 +1,255 @@
+{
+ "id": "rlm-analitica-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "RLM",
+ "topicIds": [
+  "CBMPE26_TEN:geometria-analitica-plano-cartesiano-retas-e-cir"
+ ],
+ "kind": "resumo",
+ "title": "Geometria analítica: plano cartesiano, retas e circunferências",
+ "subtitle": "Raciocínio Lógico e Matemática · Geometria analítica",
+ "minutes": 15,
+ "pdf": "raciocinio_geometria_analitica.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Reta por dois pontos**, **paralelismo/perpendicularidade** e **centro e raio**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Distância",
+       "√[(Δx)² + (Δy)²]"
+      ],
+      [
+       "Ponto médio",
+       "Média das coordenadas"
+      ],
+      [
+       "Alinhamento",
+       "Determinante = 0; área = |D|/2"
+      ],
+      [
+       "Coeficiente angular",
+       "m = Δy/Δx = tg α"
+      ],
+      [
+       "Equação fundamental",
+       "y − y0 = m(x − x0)"
+      ],
+      [
+       "Reduzida",
+       "y = mx + n (n: corte no eixo y)"
+      ],
+      [
+       "Paralelas",
+       "m1 = m2"
+      ],
+      [
+       "Perpendiculares",
+       "m1 · m2 = −1"
+      ],
+      [
+       "Ponto a reta",
+       "|ax0 + by0 + c| / √(a² + b²)"
+      ],
+      [
+       "Circunferência",
+       "(x − a)² + (y − b)² = r²"
+      ],
+      [
+       "Forma geral",
+       "Complete quadrados para achar centro e raio"
+      ],
+      [
+       "Reta e circunferência",
+       "d < r secante; d = r tangente; d > r exterior"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Reta vertical: **sem** m.",
+      "Perpendicular: **inverso com sinal trocado**.",
+      "Sobre o eixo: **nenhum** quadrante.",
+      "x² e y² com coeficientes iguais e sem xy.",
+      "Tangente: distância centro–reta = **r**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ANALÍTICA",
+  "rootSub": "Plano cartesiano",
+  "left": [
+   {
+    "label": "Ponto",
+    "items": [
+     "Quadrantes",
+     "Distância",
+     "Ponto médio"
+    ]
+   },
+   {
+    "label": "Alinhamento",
+    "items": [
+     "Determinante 0",
+     "Área: D/2",
+     "Baricentro"
+    ]
+   },
+   {
+    "label": "Reta",
+    "items": [
+     "m = tg alfa",
+     "y = mx + n",
+     "ax + by + c = 0"
+    ]
+   },
+   {
+    "label": "Inclinação",
+    "items": [
+     "m > 0 sobe",
+     "m < 0 desce",
+     "Vertical: sem m"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Posições",
+    "items": [
+     "Paralelas",
+     "Perpendiculares",
+     "Concorrentes"
+    ]
+   },
+   {
+    "label": "Distância",
+    "items": [
+     "Ponto a reta",
+     "Módulo",
+     "Raiz de a² + b²"
+    ]
+   },
+   {
+    "label": "Circunferência",
+    "items": [
+     "Centro (a, b)",
+     "Raio r",
+     "Completar quadrados"
+    ]
+   },
+   {
+    "label": "Reta x círculo",
+    "items": [
+     "Secante",
+     "Tangente",
+     "Exterior"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A distância entre (0, 0) e (6, 8) é 10.",
+    "comment": "**Certo.** √100."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O coeficiente angular da reta que passa por (0, 1) e (2, 5) é 1/2.",
+    "comment": "**Errado.** m = 4/2 = 2."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A reta y = −x + 4 é decrescente.",
+    "comment": "**Certo.** m < 0."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "As retas y = 4x e y = 4x + 2 são concorrentes.",
+    "comment": "**Errado.** São paralelas."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Retas com coeficientes angulares 3 e −1/3 são perpendiculares.",
+    "comment": "**Certo.** Produto −1."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A circunferência x² + y² = 9 tem raio 9.",
+    "comment": "**Errado.** Raio 3."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A circunferência (x + 1)² + (y − 4)² = 4 tem centro (−1, 4).",
+    "comment": "**Certo.** Sinais trocados."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Os pontos (1, 1), (2, 2) e (3, 5) estão alinhados.",
+    "comment": "**Errado.** (3, 5) não está em y = x."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Se a distância do centro a uma reta é menor que o raio, a reta é secante à circunferência.",
+    "comment": "**Certo.** Dois pontos."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O ponto (2, −3) pertence ao segundo quadrante.",
+    "comment": "**Errado.** Quarto quadrante."
+   }
+  ]
+ },
+ "sources": [
+  "Iezzi, Fundamentos de Matemática Elementar, vol. 7.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

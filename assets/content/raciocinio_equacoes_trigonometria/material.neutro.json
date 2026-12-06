@@ -1,0 +1,257 @@
+{
+ "id": "rlm-equacoes-trig-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "RLM",
+ "topicIds": [
+  "CBMPE26_TEN:equacoes-inequacoes-e-trigonometria"
+ ],
+ "kind": "resumo",
+ "title": "Equações, inequações e trigonometria",
+ "subtitle": "Raciocínio Lógico e Matemática · Álgebra",
+ "minutes": 18,
+ "pdf": "raciocinio_equacoes_trigonometria.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Bhaskara**, **estudo do sinal**, **ângulos notáveis** e **lei dos cossenos**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Δ",
+       "b² − 4ac; > 0 duas raízes; = 0 uma; < 0 nenhuma real"
+      ],
+      [
+       "Soma e produto",
+       "S = −b/a; P = c/a"
+      ],
+      [
+       "Sistemas",
+       "Determinado, indeterminado ou impossível"
+      ],
+      [
+       "Inequação 1º grau",
+       "Multiplicou por negativo: **inverte**"
+      ],
+      [
+       "Inequação 2º grau",
+       "a > 0: negativa **entre** as raízes"
+      ],
+      [
+       "sen / cos / tg",
+       "Oposto/hip.; adjacente/hip.; oposto/adjacente"
+      ],
+      [
+       "Notáveis",
+       "sen 30 = 1/2; sen 45 = √2/2; sen 60 = √3/2"
+      ],
+      [
+       "Lei dos senos",
+       "a/sen A = b/sen B = 2R"
+      ],
+      [
+       "Lei dos cossenos",
+       "a² = b² + c² − 2bc · cos A"
+      ],
+      [
+       "Radianos",
+       "π = 180°"
+      ],
+      [
+       "Sinais",
+       "1º todos; 2º seno; 3º tangente; 4º cosseno"
+      ],
+      [
+       "Funções",
+       "sen e cos: período 2π, imagem [−1, 1]; tg: período π"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Δ negativo: **sem raiz real**.",
+      "Dividiu por negativo: **vira o sinal**.",
+      "sen 30° = cos 60° = **1/2**.",
+      "Dois lados e o ângulo entre eles: **cossenos**.",
+      "sen² + cos² = **1**.",
+      "a + b·sen(cx): imagem a ± |b|; período 2π/|c|."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ÁLGEBRA E TRIGO",
+  "rootSub": "Equações e trigonometria",
+  "left": [
+   {
+    "label": "2º grau",
+    "items": [
+     "Delta",
+     "Bhaskara",
+     "Soma e produto"
+    ]
+   },
+   {
+    "label": "Sistemas",
+    "items": [
+     "Substituição",
+     "Adição",
+     "SPD, SPI, SI"
+    ]
+   },
+   {
+    "label": "Inequações",
+    "items": [
+     "Inverte o sinal",
+     "Estudo do sinal",
+     "Quadro de sinais"
+    ]
+   },
+   {
+    "label": "Triângulo",
+    "items": [
+     "sen, cos, tg",
+     "Pitágoras",
+     "30, 45, 60 graus"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Leis",
+    "items": [
+     "Senos: 2R",
+     "Cossenos",
+     "Soma 180 graus"
+    ]
+   },
+   {
+    "label": "Ciclo",
+    "items": [
+     "pi = 180 graus",
+     "cos: abscissa",
+     "sen: ordenada"
+    ]
+   },
+   {
+    "label": "Sinais",
+    "items": [
+     "2º: seno",
+     "3º: tangente",
+     "4º: cosseno"
+    ]
+   },
+   {
+    "label": "Funções",
+    "items": [
+     "Período 2pi",
+     "Imagem -1 a 1",
+     "tg: período pi"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Se Δ = 0, a equação do 2º grau tem duas raízes reais iguais.",
+    "comment": "**Certo.** Raiz dupla."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As raízes de x² − 7x + 10 = 0 são 1 e 10.",
+    "comment": "**Errado.** São 2 e 5."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A solução de −3x ≤ 9 é x ≥ −3.",
+    "comment": "**Certo.** Divide por −3 e inverte."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A inequação x² − 9 < 0 tem solução x < −3 ou x > 3.",
+    "comment": "**Errado.** −3 < x < 3."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "cos 60° = 1/2.",
+    "comment": "**Certo.** Notável."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "tg 45° = √2/2.",
+    "comment": "**Errado.** tg 45° = 1."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "135° corresponde a 3π/4 radianos.",
+    "comment": "**Certo.** 135/180 = 3/4."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "No terceiro quadrante, o seno é positivo.",
+    "comment": "**Errado.** No 3º, só a tangente é positiva."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A função f(x) = cos x tem imagem [−1, 1].",
+    "comment": "**Certo.** Imagem."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A lei dos cossenos é a² = b² + c² + 2bc · cos A.",
+    "comment": "**Errado.** O sinal é de subtração."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Iezzi, Fundamentos de Matemática Elementar.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

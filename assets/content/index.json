@@ -996,7 +996,8 @@
    "subtitle": "Informática · Sistemas operacionais",
    "subjectId": "INFO",
    "topicIds": [
-    "PMPE26_TEN:windows-11-prompt-de-comando"
+    "PMPE26_TEN:windows-11-prompt-de-comando",
+    "CBMPE26_TEN:windows-11-prompt-de-comando"
    ],
    "kind": "aprofundado",
    "minutes": 75,
@@ -1015,7 +1016,8 @@
    "subtitle": "Informática · Sistemas operacionais",
    "subjectId": "INFO",
    "topicIds": [
-    "PMPE26_TEN:windows-11-prompt-de-comando"
+    "PMPE26_TEN:windows-11-prompt-de-comando",
+    "CBMPE26_TEN:windows-11-prompt-de-comando"
    ],
    "kind": "resumo",
    "minutes": 18,
@@ -1034,7 +1036,8 @@
    "subtitle": "Informática · Editores de apresentação",
    "subjectId": "INFO",
    "topicIds": [
-    "PMPE26_TEN:apresentacoes-powerpoint-e-impress"
+    "PMPE26_TEN:apresentacoes-powerpoint-e-impress",
+    "CBMPE26_TEN:apresentacoes-powerpoint-e-impress"
    ],
    "kind": "aprofundado",
    "minutes": 75,
@@ -1053,7 +1056,8 @@
    "subtitle": "Informática · Editores de apresentação",
    "subjectId": "INFO",
    "topicIds": [
-    "PMPE26_TEN:apresentacoes-powerpoint-e-impress"
+    "PMPE26_TEN:apresentacoes-powerpoint-e-impress",
+    "CBMPE26_TEN:apresentacoes-powerpoint-e-impress"
    ],
    "kind": "resumo",
    "minutes": 16,
@@ -6658,7 +6662,8 @@
    "subtitle": "Estatística · Inferência",
    "subjectId": "EST",
    "topicIds": [
-    "PMPE26_TEN:testes-de-hipoteses-teste-t-teste-f-e-analise-da"
+    "PMPE26_TEN:testes-de-hipoteses-teste-t-teste-f-e-analise-da",
+    "CBMPE26_TEN:testes-de-hipoteses-e-analise-de-variancia"
    ],
    "kind": "aprofundado",
    "minutes": 100,
@@ -6677,10 +6682,49 @@
    "subtitle": "Estatística · Inferência",
    "subjectId": "EST",
    "topicIds": [
-    "PMPE26_TEN:testes-de-hipoteses-teste-t-teste-f-e-analise-da"
+    "PMPE26_TEN:testes-de-hipoteses-teste-t-teste-f-e-analise-da",
+    "CBMPE26_TEN:testes-de-hipoteses-e-analise-de-variancia"
    ],
    "kind": "resumo",
    "minutes": 18,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-amostragem-02",
+   "folder": "estatistica_amostragem_aprofundado",
+   "title": "Amostragem e inferência (noções)",
+   "subtitle": "Estatística · Inferência",
+   "subjectId": "EST",
+   "topicIds": [
+    "EST-08"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "est-amostragem-01",
+   "folder": "estatistica_amostragem",
+   "title": "Amostragem e inferência (noções)",
+   "subtitle": "Estatística · Inferência",
+   "subjectId": "EST",
+   "topicIds": [
+    "EST-08"
+   ],
+   "kind": "resumo",
+   "minutes": 15,
    "questions": 10,
    "version": "0.1.0",
    "status": "Em revisão pelo autor",
@@ -7175,6 +7219,82 @@
    ],
    "kind": "resumo",
    "minutes": 25,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "rlm-equacoes-trig-02",
+   "folder": "raciocinio_equacoes_trigonometria_aprofundado",
+   "title": "Equações, inequações e trigonometria",
+   "subtitle": "Raciocínio Lógico e Matemática · Álgebra",
+   "subjectId": "RLM",
+   "topicIds": [
+    "CBMPE26_TEN:equacoes-inequacoes-e-trigonometria"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "rlm-equacoes-trig-01",
+   "folder": "raciocinio_equacoes_trigonometria",
+   "title": "Equações, inequações e trigonometria",
+   "subtitle": "Raciocínio Lógico e Matemática · Álgebra",
+   "subjectId": "RLM",
+   "topicIds": [
+    "CBMPE26_TEN:equacoes-inequacoes-e-trigonometria"
+   ],
+   "kind": "resumo",
+   "minutes": 18,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "rlm-analitica-02",
+   "folder": "raciocinio_geometria_analitica_aprofundado",
+   "title": "Geometria analítica: plano cartesiano, retas e circunferências",
+   "subtitle": "Raciocínio Lógico e Matemática · Geometria analítica",
+   "subjectId": "RLM",
+   "topicIds": [
+    "CBMPE26_TEN:geometria-analitica-plano-cartesiano-retas-e-cir"
+   ],
+   "kind": "aprofundado",
+   "minutes": 85,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "rlm-analitica-01",
+   "folder": "raciocinio_geometria_analitica",
+   "title": "Geometria analítica: plano cartesiano, retas e circunferências",
+   "subtitle": "Raciocínio Lógico e Matemática · Geometria analítica",
+   "subjectId": "RLM",
+   "topicIds": [
+    "CBMPE26_TEN:geometria-analitica-plano-cartesiano-retas-e-cir"
+   ],
+   "kind": "resumo",
+   "minutes": 15,
    "questions": 10,
    "version": "0.1.0",
    "status": "Em revisão pelo autor",

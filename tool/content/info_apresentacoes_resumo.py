@@ -1,7 +1,7 @@
 # -- coding: utf-8 --
 """Informática · Apresentações (PowerPoint e Impress) — RESUMO (revisão)."""
 from common import *
-from info_apresentacoes_aprof import TOPIC
+from info_apresentacoes_aprof import TOPIC, TOPIC_BM
 
 MATERIAL = material(
     "info-apresentacoes-01", "INFO", TOPIC, "resumo",
@@ -12,6 +12,8 @@ MATERIAL = material(
     RES_ITEMS("formatos, modos de exibição, mestre, transições, animações e atalhos"),
     "Tópico do edital: Apresentações (PowerPoint e Impress) — Informática",
     "Base: documentação da Microsoft e do LibreOffice.", 16)
+
+MATERIAL["topicIds"].append(TOPIC_BM)
 
 THEORY = [
     exam("O que a banca cobra", "**Transição x animação**, **F5 x Shift + F5** e **slide mestre**."),

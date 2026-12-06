@@ -1,0 +1,308 @@
+{
+ "id": "est-amostragem-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-08"
+ ],
+ "kind": "resumo",
+ "title": "Amostragem e inferência (noções)",
+ "subtitle": "Estatística · Inferência",
+ "minutes": 15,
+ "pdf": "estatistica_amostragem.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Erro padrão**, **TCL**, **intervalo de confiança** e o efeito de **n** e da **confiança**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Estatística, o AOCP mistura **conceitos** (classificar variáveis, reconhecer a técnica de amostragem, interpretar erros tipo I e II) com **contas curtas**: média, mediana, variância, probabilidade de eventos e a reta de regressão. As alternativas erradas trazem o resultado de **erros comuns**: dividir por n em vez de n − 1, esquecer de subtrair a interseção, não ordenar os dados antes da mediana."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Parâmetro x estimador",
+       "Fixo x variável aleatória"
+      ],
+      [
+       "Erro padrão da média",
+       "σ/√n"
+      ],
+      [
+       "Erro padrão da proporção",
+       "√(p(1 − p)/n)"
+      ],
+      [
+       "4 × n",
+       "Erro padrão **÷ 2**"
+      ],
+      [
+       "TCL",
+       "x̄ ≈ normal para n grande (n ≥ 30)"
+      ],
+      [
+       "Não viesado",
+       "x̄, p̂, s² com n − 1"
+      ],
+      [
+       "Consistente",
+       "Variância → 0 quando n cresce"
+      ],
+      [
+       "IC da média",
+       "x̄ ± z · σ/√n (σ desconhecido: t)"
+      ],
+      [
+       "z",
+       "90%: 1,645; 95%: 1,96; 99%: 2,576"
+      ],
+      [
+       "Mais confiança",
+       "Intervalo **mais largo**"
+      ],
+      [
+       "n para a média",
+       "(zσ/E)², arredonda **para cima**"
+      ],
+      [
+       "n para proporção",
+       "Sem informação: p = 0,5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Erro padrão = **σ/√n**.",
+      "Quer metade do erro? **4 vezes** a amostra.",
+      "TCL dispensa população normal.",
+      "95%: **1,96**.",
+      "Parâmetro **fixo**; intervalo **varia**.",
+      "Arredonde n **para cima**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INFERÊNCIA",
+  "rootSub": "Amostragem e estimação",
+  "left": [
+   {
+    "label": "Conceitos",
+    "items": [
+     "Parâmetro: fixo",
+     "Estimador: varia",
+     "Estimativa: número"
+    ]
+   },
+   {
+    "label": "Erro padrão",
+    "items": [
+     "Sigma / raiz de n",
+     "4n: metade",
+     "Proporção"
+    ]
+   },
+   {
+    "label": "TCL",
+    "items": [
+     "n grande",
+     "Média normal",
+     "Qualquer população"
+    ]
+   },
+   {
+    "label": "Estimadores",
+    "items": [
+     "Não viesado",
+     "Consistente",
+     "Eficiente"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Intervalo",
+    "items": [
+     "Média ± z·EP",
+     "Sigma ignorado: t",
+     "Proporção"
+    ]
+   },
+   {
+    "label": "Valores de z",
+    "items": [
+     "90%: 1,645",
+     "95%: 1,96",
+     "99%: 2,576"
+    ]
+   },
+   {
+    "label": "Margem",
+    "items": [
+     "Confiança sobe",
+     "n sobe: cai",
+     "Sigma sobe: sobe"
+    ]
+   },
+   {
+    "label": "Tamanho",
+    "items": [
+     "(z·sigma/E)²",
+     "p = 0,5",
+     "Para cima"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O erro padrão da média amostral é σ/√n.",
+    "comment": "**Certo.** Definição.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Para reduzir o erro padrão à metade, basta dobrar o tamanho da amostra.",
+    "comment": "**Errado.** É preciso quadruplicar.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O teorema central do limite garante normalidade aproximada da média amostral para n grande.",
+    "comment": "**Certo.** TCL.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A variância amostral com divisor n é estimador não viesado de σ².",
+    "comment": "**Errado.** Com divisor n − 1.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Para 95% de confiança, usa-se z ≈ 1,96.",
+    "comment": "**Certo.** Valor tabelado.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "O erro padrão da média amostral, com σ = 8 e n = 16, é",
+    "options": [
+     "8.",
+     "0,5.",
+     "2.",
+     "4.",
+     "1."
+    ],
+    "comment": "**Gabarito: C.** 8/4.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Aumentar o tamanho da amostra, mantidos os demais fatores,",
+    "options": [
+     "reduz a margem de erro.",
+     "aumenta a margem de erro.",
+     "não altera o erro padrão.",
+     "aumenta o viés.",
+     "alarga o intervalo."
+    ],
+    "comment": "**Gabarito: A.** ∝ 1/√n.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "O valor de z usado em um intervalo de 95% de confiança é, aproximadamente,",
+    "options": [
+     "1,28.",
+     "1,645.",
+     "2,33.",
+     "2,576.",
+     "1,96."
+    ],
+    "comment": "**Gabarito: E.** Tabela normal.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "O parâmetro populacional é",
+    "options": [
+     "uma variável aleatória.",
+     "um valor fixo, em geral desconhecido.",
+     "calculado na amostra.",
+     "sempre igual à média amostral.",
+     "o erro padrão."
+    ],
+    "comment": "**Gabarito: B.** Fixo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Sem informação prévia sobre a proporção, para dimensionar a amostra usa-se",
+    "options": [
+     "p = 0,1.",
+     "p = 0,9.",
+     "p = 1.",
+     "p = 0,5.",
+     "p = 0."
+    ],
+    "comment": "**Gabarito: D.** Maximiza p(1 − p).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Bussab e Morettin; Triola.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

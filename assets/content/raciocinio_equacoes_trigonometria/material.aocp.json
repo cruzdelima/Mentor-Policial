@@ -1,0 +1,308 @@
+{
+ "id": "rlm-equacoes-trig-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "RLM",
+ "topicIds": [
+  "CBMPE26_TEN:equacoes-inequacoes-e-trigonometria"
+ ],
+ "kind": "resumo",
+ "title": "Equações, inequações e trigonometria",
+ "subtitle": "Raciocínio Lógico e Matemática · Álgebra",
+ "minutes": 18,
+ "pdf": "raciocinio_equacoes_trigonometria.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Bhaskara**, **estudo do sinal**, **ângulos notáveis** e **lei dos cossenos**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Raciocínio Lógico e Matemática, o AOCP cobra sobretudo **problemas com contas** (porcentagem, proporção, combinatória, probabilidade, funções e geometria) e, na lógica, **equivalências e negações** (“assinale a alternativa que apresenta a negação de...”). As alternativas erradas costumam trazer o resultado de um **erro comum** de cálculo."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Δ",
+       "b² − 4ac; > 0 duas raízes; = 0 uma; < 0 nenhuma real"
+      ],
+      [
+       "Soma e produto",
+       "S = −b/a; P = c/a"
+      ],
+      [
+       "Sistemas",
+       "Determinado, indeterminado ou impossível"
+      ],
+      [
+       "Inequação 1º grau",
+       "Multiplicou por negativo: **inverte**"
+      ],
+      [
+       "Inequação 2º grau",
+       "a > 0: negativa **entre** as raízes"
+      ],
+      [
+       "sen / cos / tg",
+       "Oposto/hip.; adjacente/hip.; oposto/adjacente"
+      ],
+      [
+       "Notáveis",
+       "sen 30 = 1/2; sen 45 = √2/2; sen 60 = √3/2"
+      ],
+      [
+       "Lei dos senos",
+       "a/sen A = b/sen B = 2R"
+      ],
+      [
+       "Lei dos cossenos",
+       "a² = b² + c² − 2bc · cos A"
+      ],
+      [
+       "Radianos",
+       "π = 180°"
+      ],
+      [
+       "Sinais",
+       "1º todos; 2º seno; 3º tangente; 4º cosseno"
+      ],
+      [
+       "Funções",
+       "sen e cos: período 2π, imagem [−1, 1]; tg: período π"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Δ negativo: **sem raiz real**.",
+      "Dividiu por negativo: **vira o sinal**.",
+      "sen 30° = cos 60° = **1/2**.",
+      "Dois lados e o ângulo entre eles: **cossenos**.",
+      "sen² + cos² = **1**.",
+      "a + b·sen(cx): imagem a ± |b|; período 2π/|c|."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ÁLGEBRA E TRIGO",
+  "rootSub": "Equações e trigonometria",
+  "left": [
+   {
+    "label": "2º grau",
+    "items": [
+     "Delta",
+     "Bhaskara",
+     "Soma e produto"
+    ]
+   },
+   {
+    "label": "Sistemas",
+    "items": [
+     "Substituição",
+     "Adição",
+     "SPD, SPI, SI"
+    ]
+   },
+   {
+    "label": "Inequações",
+    "items": [
+     "Inverte o sinal",
+     "Estudo do sinal",
+     "Quadro de sinais"
+    ]
+   },
+   {
+    "label": "Triângulo",
+    "items": [
+     "sen, cos, tg",
+     "Pitágoras",
+     "30, 45, 60 graus"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Leis",
+    "items": [
+     "Senos: 2R",
+     "Cossenos",
+     "Soma 180 graus"
+    ]
+   },
+   {
+    "label": "Ciclo",
+    "items": [
+     "pi = 180 graus",
+     "cos: abscissa",
+     "sen: ordenada"
+    ]
+   },
+   {
+    "label": "Sinais",
+    "items": [
+     "2º: seno",
+     "3º: tangente",
+     "4º: cosseno"
+    ]
+   },
+   {
+    "label": "Funções",
+    "items": [
+     "Período 2pi",
+     "Imagem -1 a 1",
+     "tg: período pi"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Se Δ = 0, a equação do 2º grau tem duas raízes reais iguais.",
+    "comment": "**Certo.** Raiz dupla.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As raízes de x² − 7x + 10 = 0 são 1 e 10.",
+    "comment": "**Errado.** São 2 e 5.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A solução de −3x ≤ 9 é x ≥ −3.",
+    "comment": "**Certo.** Divide por −3 e inverte.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A inequação x² − 9 < 0 tem solução x < −3 ou x > 3.",
+    "comment": "**Errado.** −3 < x < 3.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "cos 60° = 1/2.",
+    "comment": "**Certo.** Notável.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "Na equação 3x² − 12x + 9 = 0, a soma das raízes é",
+    "options": [
+     "3.",
+     "−4.",
+     "4.",
+     "12.",
+     "9."
+    ],
+    "comment": "**Gabarito: C.** −b/a = 12/3.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "Ao multiplicar ambos os membros de uma inequação por um número negativo, deve-se",
+    "options": [
+     "manter o sinal.",
+     "trocar por igualdade.",
+     "somar 1.",
+     "elevar ao quadrado.",
+     "inverter o sentido da desigualdade."
+    ],
+    "comment": "**Gabarito: E.** Regra.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "O valor de sen 60° é",
+    "options": [
+     "√3/2.",
+     "1/2.",
+     "√2/2.",
+     "√3.",
+     "1."
+    ],
+    "comment": "**Gabarito: A.** Notável.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "No quarto quadrante, é positivo apenas o(a)",
+    "options": [
+     "seno.",
+     "cosseno.",
+     "tangente.",
+     "seno e a tangente.",
+     "nenhuma razão."
+    ],
+    "comment": "**Gabarito: B.** 4º: cosseno.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "O período da função f(x) = sen x é",
+    "options": [
+     "π/2.",
+     "π.",
+     "3π/2.",
+     "2π.",
+     "4π."
+    ],
+    "comment": "**Gabarito: D.** 2π.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Iezzi, Fundamentos de Matemática Elementar.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

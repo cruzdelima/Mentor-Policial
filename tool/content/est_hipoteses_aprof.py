@@ -4,6 +4,8 @@ from common import *
 
 TOPIC = "PMPE26_TEN:testes-de-hipoteses-teste-t-teste-f-e-analise-da"
 
+TOPIC_BM = "CBMPE26_TEN:testes-de-hipoteses-e-analise-de-variancia"
+
 MATERIAL = material(
     "est-hipoteses-02", "EST", TOPIC, "aprofundado",
     "Testes de hipóteses: teste t, teste F e análise de variância", "Estatística · Inferência",
@@ -21,6 +23,8 @@ MATERIAL = material(
      ("07", "Questões", "20 itens certo/errado + gabarito comentado")],
     "Tópico do edital: Testes de hipóteses: teste t, teste F e análise de variância — Estatística",
     "Base: bibliografia clássica de estatística (Bussab e Morettin; Triola; Montgomery).", 100)
+
+MATERIAL["topicIds"].append(TOPIC_BM)
 
 THEORY = [
     exam("Como estudar este material",

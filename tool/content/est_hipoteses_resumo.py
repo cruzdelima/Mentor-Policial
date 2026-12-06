@@ -1,7 +1,7 @@
 # -- coding: utf-8 --
 """Estatística · Testes de hipóteses (teste t, teste F e análise de variância) — RESUMO (revisão)."""
 from common import *
-from est_hipoteses_aprof import TOPIC
+from est_hipoteses_aprof import TOPIC, TOPIC_BM
 
 MATERIAL = material(
     "est-hipoteses-01", "EST", TOPIC, "resumo",
@@ -12,6 +12,8 @@ MATERIAL = material(
     RES_ITEMS("erros, p-valor, teste t, teste F e ANOVA"),
     "Tópico do edital: Testes de hipóteses: teste t, teste F e análise de variância — Estatística",
     "Base: bibliografia clássica de estatística.", 18)
+
+MATERIAL["topicIds"].append(TOPIC_BM)
 
 THEORY = [
     exam("O que a banca cobra", "**Erros I e II**, **p-valor**, **graus de liberdade** e a tabela da **ANOVA**."),

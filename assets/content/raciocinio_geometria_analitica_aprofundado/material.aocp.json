@@ -1,0 +1,379 @@
+{
+ "id": "rlm-analitica-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "RLM",
+ "topicIds": [
+  "CBMPE26_TEN:geometria-analitica-plano-cartesiano-retas-e-cir"
+ ],
+ "kind": "aprofundado",
+ "title": "Geometria analítica: plano cartesiano, retas e circunferências",
+ "subtitle": "Raciocínio Lógico e Matemática · Geometria analítica",
+ "minutes": 85,
+ "pdf": "raciocinio_geometria_analitica_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Quase tudo sai de **quatro fórmulas**: distância entre pontos, coeficiente angular, equação da reta e equação da circunferência. Os itens mais comuns pedem a **reta que passa por dois pontos**, se duas retas são **paralelas ou perpendiculares** (m1 = m2 ou m1 · m2 = −1) e o **centro e o raio** de uma circunferência dada na forma geral (completar quadrados)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Raciocínio Lógico e Matemática, o AOCP cobra sobretudo **problemas com contas** (porcentagem, proporção, combinatória, probabilidade, funções e geometria) e, na lógica, **equivalências e negações** (“assinale a alternativa que apresenta a negação de...”). As alternativas erradas costumam trazer o resultado de um **erro comum** de cálculo."
+    },
+    {
+     "t": "h2",
+     "text": "1. Ponto no plano cartesiano"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Um ponto P(x, y) tem **abscissa** x e **ordenada** y. Quadrantes: 1º (+, +), 2º (−, +), 3º (−, −), 4º (+, −). Pontos **sobre os eixos** não pertencem a nenhum quadrante.",
+      "**Distância** entre A(x1, y1) e B(x2, y2): d = √[(x2 − x1)² + (y2 − y1)²]. Ex.: A(1, 2) e B(4, 6) → √(9 + 16) = **5**.",
+      "**Ponto médio**: M = ((x1 + x2)/2, (y1 + y2)/2). No exemplo, M = (2,5; 4).",
+      "**Baricentro** do triângulo: média das coordenadas dos três vértices."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Alinhamento e área"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Três pontos A, B e C estão **alinhados** quando o determinante |x1 y1 1; x2 y2 1; x3 y3 1| é **zero**.",
+      "Se não estão alinhados, a **área do triângulo** é **|D|/2**. Ex.: (0, 0), (4, 0) e (0, 3) → D = 12 → área = **6**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Equações da reta"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Coeficiente angular** (inclinação): m = (y2 − y1)/(x2 − x1) = **tg α**, sendo α o ângulo da reta com o eixo x. Ex.: A(1, 2) e B(4, 6) → m = 4/3.",
+      "m > 0: reta **crescente**; m < 0: **decrescente**; m = 0: **horizontal**; reta **vertical** (x = k) **não tem** coeficiente angular.",
+      "**Equação fundamental**: y − y0 = m(x − x0). No exemplo: y − 2 = (4/3)(x − 1).",
+      "**Equação reduzida**: y = mx + n, em que **n** é o **coeficiente linear** (onde a reta corta o eixo y). No exemplo: y = (4/3)x + 2/3.",
+      "**Equação geral**: ax + by + c = 0, com m = −a/b (se b ≠ 0). No exemplo: 4x − 3y + 2 = 0.",
+      "**Equação segmentária**: x/p + y/q = 1, em que p e q são os pontos de corte nos eixos x e y."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Posições relativas e distâncias"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situação",
+      "Condição"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "**Paralelas** distintas",
+       "Mesmo coeficiente angular (m1 = m2) e coeficientes lineares diferentes"
+      ],
+      [
+       "**Coincidentes**",
+       "m1 = m2 e n1 = n2"
+      ],
+      [
+       "**Concorrentes**",
+       "m1 ≠ m2; o ponto comum é a **solução do sistema** das duas equações"
+      ],
+      [
+       "**Perpendiculares**",
+       "**m1 · m2 = −1** (ex.: m = 2 e m = −1/2)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Distância de um ponto a uma reta**: d = |a·x0 + b·y0 + c| / √(a² + b²). Ex.: da origem à reta 3x + 4y − 10 = 0 → |−10|/5 = **2**.",
+      "Retas **horizontal** (y = k) e **vertical** (x = k) são sempre perpendiculares entre si."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: perpendicular não é “sinal trocado”",
+     "text": "A perpendicular a y = 2x + 1 tem coeficiente angular **−1/2** (o **inverso** com **sinal trocado**), e não −2."
+    },
+    {
+     "t": "h2",
+     "text": "5. Circunferência"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Equação reduzida**: (x − a)² + (y − b)² = r², com **centro C(a, b)** e **raio r**.",
+      "**Equação geral**: x² + y² + Dx + Ey + F = 0. **Completando quadrados**: centro (−D/2, −E/2) e r² = a² + b² − F. Ex.: x² + y² − 4x + 6y − 12 = 0 → (x − 2)² + (y + 3)² = 25 → **centro (2, −3)** e **raio 5**.",
+      "Para ser circunferência, os coeficientes de x² e y² devem ser **iguais**, não pode haver termo em **xy** e r² deve ser **positivo**.",
+      "**Posição de um ponto**: compare a distância d do ponto ao centro com r (d < r: **interior**; d = r: **pertence**; d > r: **exterior**).",
+      "**Posição de uma reta**: compare a distância do **centro à reta** com r (d < r: **secante**, 2 pontos; d = r: **tangente**, 1 ponto; d > r: **exterior**)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Faça a conta antes de olhar as alternativas: as erradas trazem o resultado de erros comuns (somar porcentagens, usar arranjo no lugar de combinação, esquecer o C(n, k) da probabilidade).",
+      "Em lógica, simbolize a frase do enunciado e cada alternativa; a pegadinha preferida é a **recíproca** no lugar da contrapositiva.",
+      "Quando a conta é longa, **teste as alternativas** no enunciado: muitas vezes é mais rápido.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Distância: **Pitágoras** nas diferenças das coordenadas.",
+      "m = Δy/Δx = tg α.",
+      "Paralelas: **m iguais**; perpendiculares: **m1 · m2 = −1**.",
+      "Alinhados: determinante **zero**; área = |D|/2.",
+      "Circunferência: complete quadrados → **centro e raio**.",
+      "Reta tangente: distância do centro = **raio**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A distância entre os pontos A(1, 2) e B(4, 6) é igual a 5.",
+    "comment": "**Certo.** √(9 + 16).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O ponto médio do segmento de extremos A(1, 2) e B(4, 6) é (3, 4).",
+    "comment": "**Errado.** É (2,5; 4).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O ponto (−3, 5) pertence ao segundo quadrante.",
+    "comment": "**Certo.** x < 0 e y > 0.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O ponto (0, −4) pertence ao quarto quadrante.",
+    "comment": "**Errado.** Está sobre o eixo y; não pertence a quadrante.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Os pontos (0, 0), (1, 2) e (3, 6) estão alinhados.",
+    "comment": "**Certo.** Todos satisfazem y = 2x.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "A área do triângulo de vértices (0, 0), (4, 0) e (0, 3) é 6.",
+    "comment": "**Certo.** |12|/2.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O coeficiente angular da reta que passa por (1, 2) e (4, 6) é 4/3.",
+    "comment": "**Certo.** Δy/Δx.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Uma reta com coeficiente angular negativo é crescente.",
+    "comment": "**Errado.** É decrescente.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "E",
+    "text": "A reta vertical x = 3 tem coeficiente angular igual a zero.",
+    "comment": "**Errado.** Não tem coeficiente angular; m = 0 é horizontal.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "Na reta y = 2x − 5, o coeficiente linear é −5.",
+    "comment": "**Certo.** Corta o eixo y em −5.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "A distância entre os pontos A(−1, 2) e B(5, 10) é",
+    "options": [
+     "8.",
+     "6.",
+     "10.",
+     "14.",
+     "√50."
+    ],
+    "comment": "**Gabarito: C.** √(36 + 64).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "O ponto médio do segmento de extremos A(−1, 2) e B(5, 10) é",
+    "options": [
+     "(2, 6).",
+     "(3, 6).",
+     "(2, 4).",
+     "(6, 8).",
+     "(4, 12)."
+    ],
+    "comment": "**Gabarito: A.** ((−1 + 5)/2, (2 + 10)/2).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "O coeficiente angular da reta que passa por (2, 1) e (6, 9) é",
+    "options": [
+     "1/2.",
+     "4.",
+     "8.",
+     "−2.",
+     "2."
+    ],
+    "comment": "**Gabarito: E.** 8/4.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "A equação reduzida da reta que passa por (0, 3) com coeficiente angular −2 é",
+    "options": [
+     "y = 3x − 2.",
+     "y = −2x + 3.",
+     "y = 2x + 3.",
+     "y = −2x − 3.",
+     "y = −3x + 2."
+    ],
+    "comment": "**Gabarito: B.** n = 3.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "A reta perpendicular a y = 3x + 1 tem coeficiente angular",
+    "options": [
+     "3.",
+     "−3.",
+     "1/3.",
+     "−1/3.",
+     "1."
+    ],
+    "comment": "**Gabarito: D.** m1 · m2 = −1.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "As retas 2x − y + 3 = 0 e 4x − 2y + 1 = 0 são",
+    "options": [
+     "paralelas distintas.",
+     "coincidentes.",
+     "perpendiculares.",
+     "concorrentes não perpendiculares.",
+     "a mesma reta."
+    ],
+    "comment": "**Gabarito: A.** Ambas com m = 2 e coeficientes lineares 3 e 1/2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "E",
+    "text": "A distância do ponto (1, 1) à reta 3x + 4y + 3 = 0 é",
+    "options": [
+     "1.",
+     "1,5.",
+     "3.",
+     "10.",
+     "2."
+    ],
+    "comment": "**Gabarito: E.** |3 + 4 + 3|/5 = 2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "B",
+    "text": "A área do triângulo de vértices (0, 0), (6, 0) e (0, 4) é",
+    "options": [
+     "24.",
+     "12.",
+     "10.",
+     "8.",
+     "6."
+    ],
+    "comment": "**Gabarito: B.** 6 · 4/2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "C",
+    "text": "A circunferência x² + y² − 6x + 2y + 6 = 0 tem centro e raio, respectivamente,",
+    "options": [
+     "(−3, 1) e 2.",
+     "(3, −1) e 4.",
+     "(3, −1) e 2.",
+     "(6, −2) e 2.",
+     "(−3, 1) e 4."
+    ],
+    "comment": "**Gabarito: C.** (x − 3)² + (y + 1)² = 9 + 1 − 6 = 4.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "Em relação à circunferência x² + y² = 25, a reta y = 3 é",
+    "options": [
+     "exterior.",
+     "tangente.",
+     "o diâmetro.",
+     "secante.",
+     "paralela ao eixo y."
+    ],
+    "comment": "**Gabarito: D.** Distância do centro = 3 < 5.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "IEZZI, G. Fundamentos de Matemática Elementar, vol. 7: Geometria Analítica. Atual.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

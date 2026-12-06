@@ -1,0 +1,349 @@
+{
+ "id": "est-amostragem-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-08"
+ ],
+ "kind": "aprofundado",
+ "title": "Amostragem e inferência (noções)",
+ "subtitle": "Estatística · Inferência",
+ "minutes": 80,
+ "pdf": "estatistica_amostragem_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A ideia central é que a **média amostral varia** de amostra para amostra, e essa variação é medida pelo **erro padrão σ/√n**. Daí saem quase todas as questões: **quadruplicar n reduz o erro padrão à metade**; **mais confiança** alarga o intervalo; **amostra maior** o estreita. Decore os valores **1,645** (90%), **1,96** (95%) e **2,576** (99%)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Da amostra à população"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Inferência estatística**: tirar conclusões sobre a **população** a partir de uma **amostra** probabilística, com uma medida do **erro** envolvido.",
+      "**Parâmetro**: valor fixo e em geral desconhecido da população (μ, σ², p).",
+      "**Estimador**: fórmula aplicada à amostra (x̄, s², p̂); é uma **variável aleatória**. **Estimativa**: o **número** obtido numa amostra específica.",
+      "**Estimação pontual** dá um único valor (x̄ = 50); **intervalar** dá uma faixa com um **nível de confiança** (46 a 54, com 95%)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Distribuição amostral e erro padrão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A **distribuição amostral** de x̄ é a distribuição dos valores de x̄ em **todas as amostras possíveis** de tamanho n.",
+      "Ela tem **média μ** (x̄ é centrado no parâmetro) e desvio padrão **σ/√n**, chamado **erro padrão**.",
+      "Exemplo: σ = 12 e n = 36 → erro padrão = 12/6 = **2**. Com n = 144, o erro padrão cai para 12/12 = **1**: **quadruplicar** a amostra **reduz o erro padrão à metade**.",
+      "**Proporção amostral**: p̂ tem média p e erro padrão √(p(1 − p)/n).",
+      "**Teorema central do limite**: para **n grande** (regra prática n ≥ 30), x̄ tem distribuição **aproximadamente normal**, **qualquer que seja** a distribuição da população. Se a população já é normal, x̄ é normal para qualquer n.",
+      "Em populações **finitas** com amostragem **sem reposição** e fração amostral grande, usa-se o **fator de correção** √((N − n)/(N − 1))."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Função densidade e função de distribuição",
+     "text": "Numa variável **contínua**, a **função densidade** f(x) dá a probabilidade pela **área** sob a curva; a **função de distribuição acumulada** F(x) = P(X ≤ x) é **não decrescente**, vai de **0 a 1** e, nas contínuas, é a área acumulada até x. Numa variável **discreta**, a função de probabilidade dá P(X = x) diretamente."
+    },
+    {
+     "t": "h2",
+     "text": "3. Propriedades dos estimadores"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Propriedade",
+      "Significado",
+      "Exemplos"
+     ],
+     "widths": [
+      0.22,
+      0.43,
+      0.35
+     ],
+     "rows": [
+      [
+       "**Não viesado** (não tendencioso)",
+       "A **média** do estimador é igual ao parâmetro: E(θ̂) = θ",
+       "x̄ para μ; p̂ para p; s² (com **n − 1**) para σ²"
+      ],
+      [
+       "**Consistente**",
+       "Aproxima-se do parâmetro quando **n cresce** (variância tende a zero)",
+       "x̄, p̂"
+      ],
+      [
+       "**Eficiente**",
+       "Entre os não viesados, tem a **menor variância**",
+       "Em populações normais, x̄ é mais eficiente que a mediana para estimar μ"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: n ou n − 1",
+     "text": "A variância amostral com divisor **n** é **viesada** (subestima σ²); com **n − 1**, é **não viesada**. Mesmo assim, ambas são **consistentes**."
+    },
+    {
+     "t": "h2",
+     "text": "4. Intervalo de confiança"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Média, σ conhecido**: x̄ ± z · σ/√n. Exemplo: x̄ = 50, σ = 12, n = 36, 95% → 50 ± 1,96 · 2 = **[46,08; 53,92]**.",
+      "**Média, σ desconhecido** (amostra pequena, população normal): x̄ ± t · s/√n, com **n − 1** graus de liberdade.",
+      "**Proporção**: p̂ ± z · √(p̂(1 − p̂)/n). Exemplo: p̂ = 0,40 e n = 600 → erro padrão 0,02; margem a 95% ≈ **3,9 pontos percentuais**.",
+      "**Interpretação correta**: se o procedimento for repetido muitas vezes, cerca de **95% dos intervalos** construídos conterão o parâmetro. O parâmetro é **fixo**; o que varia é o **intervalo**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Confiança",
+      "z"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "90%",
+       "1,645"
+      ],
+      [
+       "95%",
+       "1,96"
+      ],
+      [
+       "99%",
+       "2,576"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Margem de erro e tamanho da amostra"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Mudança (o resto constante)",
+      "Efeito na margem de erro"
+     ],
+     "widths": [
+      0.55,
+      0.45
+     ],
+     "rows": [
+      [
+       "**Aumentar o nível de confiança**",
+       "**Aumenta** (intervalo mais largo)"
+      ],
+      [
+       "**Aumentar n**",
+       "**Diminui** (proporcional a 1/√n)"
+      ],
+      [
+       "**Maior variabilidade** (σ maior)",
+       "**Aumenta**"
+      ],
+      [
+       "Quadruplicar n",
+       "Cai **pela metade**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Tamanho da amostra para a média**: n = (z · σ / E)². Ex.: σ = 10, E = 2, 95% → (1,96 · 10/2)² = 96,04 → **97** (arredonda-se **para cima**).",
+      "**Para a proporção** (sem estimativa prévia, usa-se p = 0,5, o pior caso): n = z² · 0,25 / E². Para E = 3 pontos e 95% → **1.068** entrevistas.",
+      "O tamanho necessário **não depende** do tamanho da população quando ela é grande: uma pesquisa nacional e uma estadual podem ter amostras parecidas."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Erro padrão da média = **σ/√n**.",
+      "Quadruplicou n: erro padrão **cai pela metade**.",
+      "TCL: x̄ **aproximadamente normal** para n grande.",
+      "x̄, p̂ e s² (n − 1): **não viesados**.",
+      "Mais confiança → intervalo **mais largo**.",
+      "Tamanho da amostra: arredonde **para cima**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Um estimador é uma variável aleatória, pois seu valor depende da amostra selecionada.",
+    "comment": "**Certo.** Varia de amostra para amostra.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O parâmetro populacional varia de uma amostra para outra.",
+    "comment": "**Errado.** O parâmetro é fixo; a estimativa varia.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Se σ = 12 e n = 36, o erro padrão da média amostral é igual a 2.",
+    "comment": "**Certo.** 12/√36.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Mantidos os demais fatores, quadruplicar o tamanho da amostra reduz o erro padrão da média à metade.",
+    "comment": "**Certo.** 1/√4.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "Dobrar o tamanho da amostra reduz o erro padrão da média à metade.",
+    "comment": "**Errado.** Reduz por √2; é preciso quadruplicar.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "A média da distribuição amostral de x̄ é igual à média populacional μ.",
+    "comment": "**Certo.** x̄ é não viesado.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Pelo teorema central do limite, a média amostral tem distribuição aproximadamente normal para amostras grandes, qualquer que seja a distribuição da população.",
+    "comment": "**Certo.** TCL.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O teorema central do limite exige que a população seja normal.",
+    "comment": "**Errado.** Vale para qualquer distribuição com variância finita.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A variância amostral calculada com divisor n − 1 é um estimador não viesado da variância populacional.",
+    "comment": "**Certo.** Correção de Bessel.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Um estimador consistente é aquele cuja variância aumenta com o tamanho da amostra.",
+    "comment": "**Errado.** A variância tende a zero.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Entre estimadores não viesados, o mais eficiente é o de menor variância.",
+    "comment": "**Certo.** Eficiência.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "C",
+    "text": "Com x̄ = 50, σ = 12, n = 36 e confiança de 95%, o intervalo para a média é aproximadamente [46,08; 53,92].",
+    "comment": "**Certo.** 50 ± 1,96 · 2.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "E",
+    "text": "Um intervalo de 95% de confiança significa que há 95% de probabilidade de a média amostral estar no intervalo.",
+    "comment": "**Errado.** Refere-se ao procedimento e ao parâmetro, não à média amostral.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "C",
+    "text": "Mantidos os demais fatores, passar de 95% para 99% de confiança torna o intervalo mais largo.",
+    "comment": "**Certo.** z de 1,96 para 2,576.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "E",
+    "text": "Quanto maior a variabilidade da população, menor a margem de erro.",
+    "comment": "**Errado.** Maior σ, maior margem.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "Para estimar uma proporção sem informação prévia, usa-se p = 0,5, que fornece o maior tamanho de amostra.",
+    "comment": "**Certo.** Pior caso.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Para σ = 10, margem de erro 2 e 95% de confiança, o tamanho mínimo da amostra é 97.",
+    "comment": "**Certo.** (1,96 · 5)² = 96,04 → 97.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "No cálculo do tamanho da amostra, o resultado deve ser arredondado para baixo.",
+    "comment": "**Errado.** Para cima, para garantir a margem.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A função de distribuição acumulada F(x) = P(X ≤ x) é não decrescente e assume valores entre 0 e 1.",
+    "comment": "**Certo.** Propriedades.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Com p̂ = 0,4 e n = 600, o erro padrão da proporção amostral é 0,2.",
+    "comment": "**Errado.** √(0,24/600) = 0,02.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "BUSSAB, W. O.; MORETTIN, P. A. Estatística Básica. Saraiva.",
+  "TRIOLA, M. F. Introdução à Estatística. LTC.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

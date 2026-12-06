@@ -1,0 +1,434 @@
+{
+ "id": "est-amostragem-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "EST",
+ "topicIds": [
+  "EST-08"
+ ],
+ "kind": "aprofundado",
+ "title": "Amostragem e inferência (noções)",
+ "subtitle": "Estatística · Inferência",
+ "minutes": 80,
+ "pdf": "estatistica_amostragem_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A ideia central é que a **média amostral varia** de amostra para amostra, e essa variação é medida pelo **erro padrão σ/√n**. Daí saem quase todas as questões: **quadruplicar n reduz o erro padrão à metade**; **mais confiança** alarga o intervalo; **amostra maior** o estreita. Decore os valores **1,645** (90%), **1,96** (95%) e **2,576** (99%)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Estatística, o AOCP mistura **conceitos** (classificar variáveis, reconhecer a técnica de amostragem, interpretar erros tipo I e II) com **contas curtas**: média, mediana, variância, probabilidade de eventos e a reta de regressão. As alternativas erradas trazem o resultado de **erros comuns**: dividir por n em vez de n − 1, esquecer de subtrair a interseção, não ordenar os dados antes da mediana."
+    },
+    {
+     "t": "h2",
+     "text": "1. Da amostra à população"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Inferência estatística**: tirar conclusões sobre a **população** a partir de uma **amostra** probabilística, com uma medida do **erro** envolvido.",
+      "**Parâmetro**: valor fixo e em geral desconhecido da população (μ, σ², p).",
+      "**Estimador**: fórmula aplicada à amostra (x̄, s², p̂); é uma **variável aleatória**. **Estimativa**: o **número** obtido numa amostra específica.",
+      "**Estimação pontual** dá um único valor (x̄ = 50); **intervalar** dá uma faixa com um **nível de confiança** (46 a 54, com 95%)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Distribuição amostral e erro padrão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A **distribuição amostral** de x̄ é a distribuição dos valores de x̄ em **todas as amostras possíveis** de tamanho n.",
+      "Ela tem **média μ** (x̄ é centrado no parâmetro) e desvio padrão **σ/√n**, chamado **erro padrão**.",
+      "Exemplo: σ = 12 e n = 36 → erro padrão = 12/6 = **2**. Com n = 144, o erro padrão cai para 12/12 = **1**: **quadruplicar** a amostra **reduz o erro padrão à metade**.",
+      "**Proporção amostral**: p̂ tem média p e erro padrão √(p(1 − p)/n).",
+      "**Teorema central do limite**: para **n grande** (regra prática n ≥ 30), x̄ tem distribuição **aproximadamente normal**, **qualquer que seja** a distribuição da população. Se a população já é normal, x̄ é normal para qualquer n.",
+      "Em populações **finitas** com amostragem **sem reposição** e fração amostral grande, usa-se o **fator de correção** √((N − n)/(N − 1))."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Função densidade e função de distribuição",
+     "text": "Numa variável **contínua**, a **função densidade** f(x) dá a probabilidade pela **área** sob a curva; a **função de distribuição acumulada** F(x) = P(X ≤ x) é **não decrescente**, vai de **0 a 1** e, nas contínuas, é a área acumulada até x. Numa variável **discreta**, a função de probabilidade dá P(X = x) diretamente."
+    },
+    {
+     "t": "h2",
+     "text": "3. Propriedades dos estimadores"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Propriedade",
+      "Significado",
+      "Exemplos"
+     ],
+     "widths": [
+      0.22,
+      0.43,
+      0.35
+     ],
+     "rows": [
+      [
+       "**Não viesado** (não tendencioso)",
+       "A **média** do estimador é igual ao parâmetro: E(θ̂) = θ",
+       "x̄ para μ; p̂ para p; s² (com **n − 1**) para σ²"
+      ],
+      [
+       "**Consistente**",
+       "Aproxima-se do parâmetro quando **n cresce** (variância tende a zero)",
+       "x̄, p̂"
+      ],
+      [
+       "**Eficiente**",
+       "Entre os não viesados, tem a **menor variância**",
+       "Em populações normais, x̄ é mais eficiente que a mediana para estimar μ"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: n ou n − 1",
+     "text": "A variância amostral com divisor **n** é **viesada** (subestima σ²); com **n − 1**, é **não viesada**. Mesmo assim, ambas são **consistentes**."
+    },
+    {
+     "t": "h2",
+     "text": "4. Intervalo de confiança"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Média, σ conhecido**: x̄ ± z · σ/√n. Exemplo: x̄ = 50, σ = 12, n = 36, 95% → 50 ± 1,96 · 2 = **[46,08; 53,92]**.",
+      "**Média, σ desconhecido** (amostra pequena, população normal): x̄ ± t · s/√n, com **n − 1** graus de liberdade.",
+      "**Proporção**: p̂ ± z · √(p̂(1 − p̂)/n). Exemplo: p̂ = 0,40 e n = 600 → erro padrão 0,02; margem a 95% ≈ **3,9 pontos percentuais**.",
+      "**Interpretação correta**: se o procedimento for repetido muitas vezes, cerca de **95% dos intervalos** construídos conterão o parâmetro. O parâmetro é **fixo**; o que varia é o **intervalo**."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Confiança",
+      "z"
+     ],
+     "widths": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "90%",
+       "1,645"
+      ],
+      [
+       "95%",
+       "1,96"
+      ],
+      [
+       "99%",
+       "2,576"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Margem de erro e tamanho da amostra"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Mudança (o resto constante)",
+      "Efeito na margem de erro"
+     ],
+     "widths": [
+      0.55,
+      0.45
+     ],
+     "rows": [
+      [
+       "**Aumentar o nível de confiança**",
+       "**Aumenta** (intervalo mais largo)"
+      ],
+      [
+       "**Aumentar n**",
+       "**Diminui** (proporcional a 1/√n)"
+      ],
+      [
+       "**Maior variabilidade** (σ maior)",
+       "**Aumenta**"
+      ],
+      [
+       "Quadruplicar n",
+       "Cai **pela metade**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Tamanho da amostra para a média**: n = (z · σ / E)². Ex.: σ = 10, E = 2, 95% → (1,96 · 10/2)² = 96,04 → **97** (arredonda-se **para cima**).",
+      "**Para a proporção** (sem estimativa prévia, usa-se p = 0,5, o pior caso): n = z² · 0,25 / E². Para E = 3 pontos e 95% → **1.068** entrevistas.",
+      "O tamanho necessário **não depende** do tamanho da população quando ela é grande: uma pesquisa nacional e uma estadual podem ter amostras parecidas."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Antes de calcular, **identifique o que se pede**: população ou amostra (N ou n − 1)? Eventos exclusivos ou não (subtrair a interseção)?",
+      "Decore as **propriedades**: somar constante não muda a variância; multiplicar por k multiplica a variância por k²; a reta de regressão passa por (x̄, ȳ); na regressão simples, R² = r².",
+      "Use as alternativas a seu favor: estime a ordem de grandeza e elimine as **impossíveis** (probabilidade maior que 1, variância negativa, correlação fora de −1 a 1).",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Erro padrão da média = **σ/√n**.",
+      "Quadruplicou n: erro padrão **cai pela metade**.",
+      "TCL: x̄ **aproximadamente normal** para n grande.",
+      "x̄, p̂ e s² (n − 1): **não viesados**.",
+      "Mais confiança → intervalo **mais largo**.",
+      "Tamanho da amostra: arredonde **para cima**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Um estimador é uma variável aleatória, pois seu valor depende da amostra selecionada.",
+    "comment": "**Certo.** Varia de amostra para amostra.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O parâmetro populacional varia de uma amostra para outra.",
+    "comment": "**Errado.** O parâmetro é fixo; a estimativa varia.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Se σ = 12 e n = 36, o erro padrão da média amostral é igual a 2.",
+    "comment": "**Certo.** 12/√36.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Mantidos os demais fatores, quadruplicar o tamanho da amostra reduz o erro padrão da média à metade.",
+    "comment": "**Certo.** 1/√4.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "Dobrar o tamanho da amostra reduz o erro padrão da média à metade.",
+    "comment": "**Errado.** Reduz por √2; é preciso quadruplicar.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "A média da distribuição amostral de x̄ é igual à média populacional μ.",
+    "comment": "**Certo.** x̄ é não viesado.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Pelo teorema central do limite, a média amostral tem distribuição aproximadamente normal para amostras grandes, qualquer que seja a distribuição da população.",
+    "comment": "**Certo.** TCL.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O teorema central do limite exige que a população seja normal.",
+    "comment": "**Errado.** Vale para qualquer distribuição com variância finita.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A variância amostral calculada com divisor n − 1 é um estimador não viesado da variância populacional.",
+    "comment": "**Certo.** Correção de Bessel.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Um estimador consistente é aquele cuja variância aumenta com o tamanho da amostra.",
+    "comment": "**Errado.** A variância tende a zero.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "D",
+    "text": "Uma população tem desvio padrão σ = 15. Para amostras de tamanho n = 25, o erro padrão da média amostral é",
+    "options": [
+     "15.",
+     "0,6.",
+     "5.",
+     "3.",
+     "75."
+    ],
+    "comment": "**Gabarito: D.** 15/√25.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "Mantidos os demais fatores, para reduzir à metade o erro padrão da média amostral, o tamanho da amostra deve ser",
+    "options": [
+     "multiplicado por 4.",
+     "multiplicado por 2.",
+     "dividido por 2.",
+     "multiplicado por √2.",
+     "mantido."
+    ],
+    "comment": "**Gabarito: A.** Erro padrão ∝ 1/√n.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "C",
+    "text": "Segundo o teorema central do limite, para amostras grandes, a distribuição da média amostral é",
+    "options": [
+     "uniforme.",
+     "idêntica à da população.",
+     "aproximadamente normal.",
+     "exponencial.",
+     "sempre assimétrica."
+    ],
+    "comment": "**Gabarito: C.** Qualquer que seja a população.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "Um estimador cujo valor esperado é igual ao parâmetro estimado é chamado de",
+    "options": [
+     "consistente.",
+     "eficiente.",
+     "suficiente.",
+     "robusto.",
+     "não viesado."
+    ],
+    "comment": "**Gabarito: E.** E(θ̂) = θ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "B",
+    "text": "Para que a variância amostral seja estimador não viesado da variância populacional, a soma dos quadrados dos desvios deve ser dividida por",
+    "options": [
+     "n.",
+     "n − 1.",
+     "n + 1.",
+     "√n.",
+     "n²."
+    ],
+    "comment": "**Gabarito: B.** Correção de Bessel.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "Com x̄ = 80, σ = 10, n = 100 e confiança de 95% (z = 1,96), o intervalo de confiança para a média é, aproximadamente,",
+    "options": [
+     "[78,04; 81,96].",
+     "[79; 81].",
+     "[60,4; 99,6].",
+     "[78; 82] com 99% de confiança.",
+     "[76,08; 83,92]."
+    ],
+    "comment": "**Gabarito: A.** Erro padrão = 1; margem = 1,96.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "D",
+    "text": "Mantidos os demais fatores, passar o nível de confiança de 95% para 99%",
+    "options": [
+     "reduz a margem de erro.",
+     "não altera o intervalo.",
+     "reduz o tamanho da amostra necessário.",
+     "torna o intervalo mais largo.",
+     "torna o intervalo mais estreito."
+    ],
+    "comment": "**Gabarito: D.** z passa de 1,96 para 2,576.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "Para estimar uma média com σ = 20, margem de erro de 4 e 95% de confiança, o tamanho mínimo da amostra é",
+    "options": [
+     "25.",
+     "49.",
+     "96.",
+     "100.",
+     "97."
+    ],
+    "comment": "**Gabarito: E.** (1,96 · 20/4)² = 9,8² = 96,04 → 97.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "C",
+    "text": "Em uma pesquisa, p̂ = 0,5 e n = 400. O erro padrão da proporção amostral é",
+    "options": [
+     "0,5.",
+     "0,05.",
+     "0,025.",
+     "0,0125.",
+     "0,25."
+    ],
+    "comment": "**Gabarito: C.** √(0,25/400) = 0,5/20.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "B",
+    "text": "Sobre a interpretação de um intervalo de 95% de confiança para μ, é correto afirmar que",
+    "options": [
+     "μ varia e está no intervalo com probabilidade 0,95.",
+     "cerca de 95% dos intervalos construídos pelo mesmo procedimento conteriam μ.",
+     "95% dos dados da amostra estão no intervalo.",
+     "a média amostral pertence ao intervalo com 95% de chance.",
+     "o erro amostral é de 5%."
+    ],
+    "comment": "**Gabarito: B.** O parâmetro é fixo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "BUSSAB, W. O.; MORETTIN, P. A. Estatística Básica. Saraiva.",
+  "TRIOLA, M. F. Introdução à Estatística. LTC.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

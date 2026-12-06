@@ -1,7 +1,7 @@
 # -- coding: utf-8 --
 """Informática · Windows 11: Prompt de Comando — RESUMO (revisão)."""
 from common import *
-from info_prompt_aprof import TOPIC
+from info_prompt_aprof import TOPIC, TOPIC_BM
 
 MATERIAL = material(
     "info-prompt-01", "INFO", TOPIC, "resumo",
@@ -12,6 +12,8 @@ MATERIAL = material(
     RES_ITEMS("navegação, arquivos, rede, sistema e redirecionamento"),
     "Tópico do edital: Windows 11: Prompt de Comando — Informática",
     "Base: documentação oficial da Microsoft.", 18)
+
+MATERIAL["topicIds"].append(TOPIC_BM)
 
 THEORY = [
     exam("O que a banca cobra", "**O que cada comando faz** e as **opções** mais comuns."),

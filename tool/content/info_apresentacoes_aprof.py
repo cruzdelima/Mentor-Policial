@@ -4,6 +4,8 @@ from common import *
 
 TOPIC = "PMPE26_TEN:apresentacoes-powerpoint-e-impress"
 
+TOPIC_BM = "CBMPE26_TEN:apresentacoes-powerpoint-e-impress"
+
 MATERIAL = material(
     "info-apresentacoes-02", "INFO", TOPIC, "aprofundado",
     "Apresentações (PowerPoint e Impress)", "Informática · Editores de apresentação",
@@ -20,6 +22,8 @@ MATERIAL = material(
      ("06", "Questões", "20 itens certo/errado + gabarito comentado")],
     "Tópico do edital: Apresentações (PowerPoint e Impress) — Informática",
     "Base: documentação oficial da Microsoft (PowerPoint 2019) e ajuda do LibreOffice 7 (Impress).", 75)
+
+MATERIAL["topicIds"].append(TOPIC_BM)
 
 THEORY = [
     exam("Como estudar este material",
