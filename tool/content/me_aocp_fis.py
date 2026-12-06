@@ -338,3 +338,7 @@ ME['fis_eletricidade_resumo'] = [
       "resistência quase nula e corrente muito elevada."],
      "A resistência do trecho fica quase nula, a corrente dispara e o efeito Joule aquece os condutores."),
 ]
+
+
+from me_aocp_fis_p2 import ME as _p2
+ME.update(_p2)

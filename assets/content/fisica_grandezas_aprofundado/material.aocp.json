@@ -1,0 +1,419 @@
+{
+ "id": "fis-grandezas-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "CBMPE26_TEN:grandezas-fisicas-ordem-de-grandeza-e-vetores"
+ ],
+ "kind": "aprofundado",
+ "title": "Grandezas físicas, ordem de grandeza e vetores",
+ "subtitle": "Física · Fundamentos",
+ "minutes": 70,
+ "pdf": "fisica_grandezas_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "É o assunto de **base** da Física: as questões cobram a **ordem de grandeza** de um número, a **conversão** de km/h para m/s, as **unidades do SI** e a **resultante** de dois vetores (de mesmo sentido, opostos ou perpendiculares). Domine também a **decomposição** de um vetor em x e y: ela aparece em plano inclinado, lançamentos e equilíbrio."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Física, o AOCP cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."
+    },
+    {
+     "t": "h2",
+     "text": "1. Sistema Internacional de Unidades (SI)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Grandeza de base",
+      "Unidade",
+      "Símbolo"
+     ],
+     "widths": [
+      0.45,
+      0.3,
+      0.25
+     ],
+     "rows": [
+      [
+       "Comprimento",
+       "metro",
+       "m"
+      ],
+      [
+       "Massa",
+       "quilograma",
+       "kg"
+      ],
+      [
+       "Tempo",
+       "segundo",
+       "s"
+      ],
+      [
+       "Corrente elétrica",
+       "ampere",
+       "A"
+      ],
+      [
+       "Temperatura termodinâmica",
+       "kelvin",
+       "K"
+      ],
+      [
+       "Quantidade de substância",
+       "mol",
+       "mol"
+      ],
+      [
+       "Intensidade luminosa",
+       "candela",
+       "cd"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Derivadas**: newton (N = kg·m/s²), joule (J = N·m), watt (W = J/s), pascal (Pa = N/m²), coulomb (C = A·s), volt (V = W/A).",
+      "**Prefixos**: giga (10⁹), mega (10⁶), quilo (10³), centi (10⁻²), mili (10⁻³), micro (10⁻⁶), nano (10⁻⁹).",
+      "Grafia: símbolos **não** vão para o plural nem levam ponto (5 km, e não 5 kms.); o **k** de quilo é **minúsculo**; temperatura em **kelvin**, sem “grau”: 300 K."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Notação científica e ordem de grandeza"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Notação científica**: N = a × 10ⁿ, com **1 ≤ a < 10**. Ex.: 0,00052 = 5,2 × 10⁻⁴; 340.000 = 3,4 × 10⁵.",
+      "**Ordem de grandeza** é a potência de 10 mais próxima do número. Compara-se a mantissa com **√10 ≈ 3,16**: se a < 3,16, a ordem é **10ⁿ**; se a ≥ 3,16, é **10ⁿ⁺¹**.",
+      "Ex.: 2,8 × 10³ → ordem **10³**; 4,5 × 10⁵ → ordem **10⁶**.",
+      "**Algarismos significativos**: os certos mais o primeiro duvidoso. Numa soma, o resultado tem as casas decimais da parcela **menos precisa**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Conversões e análise dimensional"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**km/h → m/s**: divida por **3,6**; **m/s → km/h**: multiplique por 3,6. Ex.: 72 km/h = **20 m/s**; 108 km/h = 30 m/s.",
+      "Área e volume: 1 m² = 10⁴ cm²; 1 m³ = 1.000 L; 1 L = 1 dm³ = 1.000 cm³.",
+      "1 h = 3.600 s; 1 atm ≈ 10⁵ Pa; 1 cal ≈ 4,2 J.",
+      "**Análise dimensional**: as duas partes de uma equação física devem ter as **mesmas dimensões**. Ex.: em v = v0 + a·t, a·t tem unidade (m/s²)·s = m/s. Só se somam grandezas de **mesma dimensão**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Grandezas escalares e vetoriais"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Definida por",
+      "Exemplos"
+     ],
+     "widths": [
+      0.2,
+      0.4,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Escalar**",
+       "Valor numérico + **unidade**",
+       "massa, tempo, temperatura, energia, trabalho, potência, carga elétrica, volume"
+      ],
+      [
+       "**Vetorial**",
+       "**Módulo** + **direção** + **sentido**",
+       "deslocamento, velocidade, aceleração, força, peso, quantidade de movimento, impulso, campo elétrico"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: trabalho e energia são escalares",
+     "text": "Embora calculados com forças e deslocamentos (vetores), **trabalho**, **energia** e **potência** são **escalares**. E **peso** é **vetorial** (vertical, para baixo), enquanto **massa** é **escalar**."
+    },
+    {
+     "t": "h2",
+     "text": "5. Operações com vetores"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Regra do paralelogramo** ou do **polígono** (une a origem de um à extremidade do outro). O vetor **resultante** liga a origem do primeiro à extremidade do último.",
+      "Módulo da resultante de dois vetores **a** e **b** que formam ângulo θ: **R² = a² + b² + 2ab·cos θ**.",
+      "**Mesmo sentido** (θ = 0°): R = a + b (**máximo**). **Sentidos opostos** (θ = 180°): R = |a − b| (**mínimo**). **Perpendiculares** (θ = 90°): R = √(a² + b²). Sempre: **|a − b| ≤ R ≤ a + b**.",
+      "Ex.: 3 N e 4 N perpendiculares → **5 N**. 6 N e 8 N a 60° → R² = 36 + 64 + 48 = 148 → R ≈ **12,2 N**.",
+      "**Decomposição**: um vetor F que forma ângulo θ com o eixo x tem componentes **Fx = F·cos θ** e **Fy = F·sen θ**.",
+      "**Subtração**: a − b = a + (−b), em que −b tem o mesmo módulo e direção de b e **sentido oposto**. Multiplicar um vetor por um número positivo muda só o módulo; por negativo, **inverte** o sentido."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Converta as unidades **antes** da conta (km/h ÷ 3,6; gramas em kg; cm em m) e escreva a fórmula; só então olhe as alternativas.",
+      "Confira a **ordem de grandeza** do resultado: um carro não freia em 2 m a 100 km/h, nem um passageiro de 70 kg pesa 70 N.",
+      "Nos itens conceituais, procure a palavra que estraga a alternativa: “sempre”, “nunca”, “depende da massa”, “se anulam”.",
+      "Sem desconto por erro: elimine as alternativas absurdas e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "SI: **7** unidades de base; massa em **kg**, temperatura em **K**.",
+      "Ordem de grandeza: compare a mantissa com **3,16**.",
+      "km/h ÷ **3,6** = m/s.",
+      "Vetor: módulo, **direção** e **sentido**.",
+      "Resultante entre **|a − b|** e **a + b**; perpendiculares: Pitágoras.",
+      "Fx = F·cos θ; Fy = F·sen θ."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "No Sistema Internacional, a unidade de base de massa é o quilograma.",
+    "comment": "**Certo.** kg.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No Sistema Internacional, a unidade de base de temperatura é o grau Celsius.",
+    "comment": "**Errado.** É o kelvin (K).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O newton equivale a kg·m/s².",
+    "comment": "**Certo.** F = m·a.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A forma correta de escrever cinco quilômetros no SI é “5 Kms.”.",
+    "comment": "**Errado.** 5 km.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O número 0,00052 em notação científica é 5,2 × 10⁻⁴.",
+    "comment": "**Certo.** Desloca 4 casas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "A ordem de grandeza de 4,5 × 10⁵ é 10⁶.",
+    "comment": "**Certo.** 4,5 > 3,16.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "A ordem de grandeza de 2,8 × 10³ é 10⁴.",
+    "comment": "**Errado.** 2,8 < 3,16: ordem 10³.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "Uma velocidade de 72 km/h equivale a 20 m/s.",
+    "comment": "**Certo.** 72/3,6.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "E",
+    "text": "Um volume de 1 m³ corresponde a 100 litros.",
+    "comment": "**Errado.** 1 m³ = 1.000 L.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "Em uma equação física, só se podem somar grandezas de mesma dimensão.",
+    "comment": "**Certo.** Homogeneidade dimensional.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "No Sistema Internacional de Unidades, a unidade de base da intensidade de corrente elétrica é o",
+    "options": [
+     "volt.",
+     "coulomb.",
+     "ampere.",
+     "ohm.",
+     "watt."
+    ],
+    "comment": "**Gabarito: C.** A é unidade de base; as demais são derivadas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "A ordem de grandeza do número 6,2 × 10⁴ é",
+    "options": [
+     "10³.",
+     "10⁴.",
+     "10⁶.",
+     "10².",
+     "10⁵."
+    ],
+    "comment": "**Gabarito: E.** 6,2 > 3,16.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "Uma viatura a 90 km/h tem velocidade, em m/s, de",
+    "options": [
+     "25.",
+     "15.",
+     "30.",
+     "324.",
+     "9."
+    ],
+    "comment": "**Gabarito: A.** 90/3,6.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "É grandeza vetorial",
+    "options": [
+     "a massa.",
+     "o impulso.",
+     "a energia.",
+     "a temperatura.",
+     "o tempo."
+    ],
+    "comment": "**Gabarito: B.** I = F·Δt tem direção e sentido.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "Duas forças de 9 N e 12 N, perpendiculares entre si, têm resultante de módulo",
+    "options": [
+     "3 N.",
+     "21 N.",
+     "108 N.",
+     "15 N.",
+     "10,5 N."
+    ],
+    "comment": "**Gabarito: D.** √(81 + 144).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "Duas forças de módulos 5 N e 8 N podem ter resultante de",
+    "options": [
+     "10 N.",
+     "2 N.",
+     "14 N.",
+     "15 N.",
+     "1 N."
+    ],
+    "comment": "**Gabarito: A.** Entre 3 N e 13 N.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "Uma força de 20 N forma 30° com a horizontal. Sua componente vertical vale",
+    "options": [
+     "20 N.",
+     "10√3 N.",
+     "10 N.",
+     "5 N.",
+     "17 N."
+    ],
+    "comment": "**Gabarito: C.** 20 · sen 30°.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "O número 0,000038 escrito em notação científica é",
+    "options": [
+     "38 × 10⁻⁶.",
+     "3,8 × 10⁵.",
+     "0,38 × 10⁻⁴.",
+     "3,8 × 10⁻⁴.",
+     "3,8 × 10⁻⁵."
+    ],
+    "comment": "**Gabarito: E.** 1 ≤ a < 10.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "A unidade joule, no SI, equivale a",
+    "options": [
+     "kg·m/s.",
+     "kg·m²/s².",
+     "kg·m/s².",
+     "N/m.",
+     "W·h."
+    ],
+    "comment": "**Gabarito: B.** J = N·m.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "Duas forças de mesmo módulo F formam entre si ângulo de 120°. A resultante tem módulo",
+    "options": [
+     "2F.",
+     "zero.",
+     "F√3.",
+     "F.",
+     "F/2."
+    ],
+    "comment": "**Gabarito: D.** R² = F² + F² + 2F²·(−1/2) = F².",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "INMETRO. Sistema Internacional de Unidades (SI).",
+  "Física do ensino médio (Halliday, Resnick e Walker, Fundamentos de Física, para consulta).",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

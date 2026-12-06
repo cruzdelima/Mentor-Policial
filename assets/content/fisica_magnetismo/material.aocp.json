@@ -1,0 +1,308 @@
+{
+ "id": "fis-magnetismo-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "CBMPE26_TEN:magnetismo-e-eletromagnetismo"
+ ],
+ "kind": "resumo",
+ "title": "Magnetismo e eletromagnetismo",
+ "subtitle": "Física · Eletromagnetismo",
+ "minutes": 14,
+ "pdf": "fisica_magnetismo.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Conceitos de ímãs**, **Faraday/Lenz** e o **transformador**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Física, o AOCP cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Polos",
+       "Iguais repelem; opostos atraem; inseparáveis"
+      ],
+      [
+       "Linhas de campo",
+       "Saem do N e entram no S"
+      ],
+      [
+       "Terra",
+       "Norte geográfico ≈ sul magnético"
+      ],
+      [
+       "Fio",
+       "B = μ0·i/(2πd); linhas circulares"
+      ],
+      [
+       "Solenoide",
+       "B = μ0·n·i; campo uniforme; eletroímã"
+      ],
+      [
+       "Força na carga",
+       "F = |q|·v·B·sen θ; parada ou paralela: zero"
+      ],
+      [
+       "Força no fio",
+       "F = B·i·L·sen θ (motor)"
+      ],
+      [
+       "Fluxo",
+       "Φ = B·A·cos θ (weber)"
+      ],
+      [
+       "Faraday",
+       "Fluxo variável induz fem"
+      ],
+      [
+       "Lenz",
+       "Corrente induzida se opõe à variação"
+      ],
+      [
+       "Transformador",
+       "Up/Us = Np/Ns; só CA; potência conservada"
+      ],
+      [
+       "CA no Brasil",
+       "60 Hz"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Não existe **monopolo**.",
+      "Bússola: norte aponta o **norte geográfico**.",
+      "Corrente **cria** campo.",
+      "Ímã parado: **sem** indução.",
+      "Gerador: mecânica → **elétrica**.",
+      "Abaixou a tensão? A corrente **sobe**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ELETROMAGNETISMO",
+  "rootSub": "Magnetismo e indução",
+  "left": [
+   {
+    "label": "Ímãs",
+    "items": [
+     "Norte e sul",
+     "Inseparáveis",
+     "Iguais repelem"
+    ]
+   },
+   {
+    "label": "Terra",
+    "items": [
+     "Grande ímã",
+     "Bússola",
+     "Norte geográfico"
+    ]
+   },
+   {
+    "label": "Correntes",
+    "items": [
+     "Fio: circular",
+     "Solenoide",
+     "Eletroímã"
+    ]
+   },
+   {
+    "label": "Força",
+    "items": [
+     "Carga em movimento",
+     "Fio com corrente",
+     "Paralela: zero"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Faraday",
+    "items": [
+     "Fluxo variável",
+     "Fem induzida",
+     "Mais rápido, maior"
+    ]
+   },
+   {
+    "label": "Lenz",
+    "items": [
+     "Oposição",
+     "Conservação",
+     "Sinal de menos"
+    ]
+   },
+   {
+    "label": "Máquinas",
+    "items": [
+     "Gerador",
+     "Motor",
+     "Transformador"
+    ]
+   },
+   {
+    "label": "Correntes",
+    "items": [
+     "CC: pilhas",
+     "CA: 60 Hz",
+     "Transmissão"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Não existe polo magnético isolado.",
+    "comment": "**Certo.** Inseparabilidade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O norte da bússola aponta para o polo norte magnético da Terra.",
+    "comment": "**Errado.** Aponta para o sul magnético (norte geográfico).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Corrente elétrica gera campo magnético ao seu redor.",
+    "comment": "**Certo.** Oersted.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A força magnética sobre uma carga é máxima quando ela se move paralelamente ao campo.",
+    "comment": "**Errado.** É nula nesse caso.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A variação do fluxo magnético em uma espira induz força eletromotriz.",
+    "comment": "**Certo.** Faraday.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "Polos magnéticos de nomes diferentes",
+    "options": [
+     "se repelem.",
+     "não interagem.",
+     "se atraem.",
+     "se anulam.",
+     "trocam de nome."
+    ],
+    "comment": "**Gabarito: C.** Opostos se atraem.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "A unidade de campo magnético no SI é o",
+    "options": [
+     "tesla.",
+     "weber.",
+     "volt.",
+     "henry.",
+     "ampere."
+    ],
+    "comment": "**Gabarito: A.** Weber é fluxo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "O motor elétrico transforma",
+    "options": [
+     "energia mecânica em elétrica.",
+     "calor em trabalho.",
+     "energia química em elétrica.",
+     "luz em eletricidade.",
+     "energia elétrica em mecânica."
+    ],
+    "comment": "**Gabarito: E.** Força magnética sobre corrente.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Um ímã parado dentro de uma bobina fechada",
+    "options": [
+     "induz corrente alternada.",
+     "não induz corrente.",
+     "induz corrente contínua constante.",
+     "aquece a bobina.",
+     "inverte seus polos."
+    ],
+    "comment": "**Gabarito: B.** Sem variação de fluxo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A frequência da rede elétrica no Brasil é de",
+    "options": [
+     "50 Hz.",
+     "110 Hz.",
+     "220 Hz.",
+     "60 Hz.",
+     "120 Hz."
+    ],
+    "comment": "**Gabarito: D.** Padrão nacional.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Física do ensino médio.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "id": "fis-termodinamica-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "CBMPE26_TEN:termodinamica"
+ ],
+ "kind": "resumo",
+ "title": "Termodinâmica",
+ "subtitle": "Física · Termodinâmica",
+ "minutes": 14,
+ "pdf": "fisica_termodinamica.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Transformações gasosas**, **1ª lei** e **Carnot**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Física, o AOCP cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Clapeyron",
+       "PV = nRT (T em kelvin)"
+      ],
+      [
+       "Lei geral",
+       "P1V1/T1 = P2V2/T2"
+      ],
+      [
+       "Isotérmica",
+       "PV constante; ΔU = 0; Q = W"
+      ],
+      [
+       "Isobárica",
+       "V/T constante; W = P·ΔV"
+      ],
+      [
+       "Isocórica",
+       "P/T constante; W = 0; ΔU = Q"
+      ],
+      [
+       "Adiabática",
+       "Q = 0; ΔU = −W"
+      ],
+      [
+       "1ª lei",
+       "ΔU = Q − W"
+      ],
+      [
+       "Trabalho",
+       "Área sob a curva P × V"
+      ],
+      [
+       "2ª lei",
+       "Calor flui do quente para o frio; η < 100%"
+      ],
+      [
+       "Rendimento",
+       "η = W/Q1 = 1 − Q2/Q1"
+      ],
+      [
+       "Carnot",
+       "η = 1 − Tf/Tq; 2 isotérmicas + 2 adiabáticas"
+      ],
+      [
+       "Cotidiano",
+       "Extintor de CO2 esfria; bomba de pneu aquece"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Kelvin **sempre**.",
+      "Isotérmica: ΔU = **0**.",
+      "Isocórica: W = **0**.",
+      "Adiabática: Q = **0**.",
+      "Carnot: 1 − Tf/Tq.",
+      "Rendimento de **100%**: impossível."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "TERMODINÂMICA",
+  "rootSub": "Gases e máquinas",
+  "left": [
+   {
+    "label": "Gases",
+    "items": [
+     "PV = nRT",
+     "Kelvin",
+     "22,4 L na CNTP"
+    ]
+   },
+   {
+    "label": "Isotérmica",
+    "items": [
+     "PV constante",
+     "Delta U = 0",
+     "Q = W"
+    ]
+   },
+   {
+    "label": "Isobárica",
+    "items": [
+     "V/T constante",
+     "W = P·Delta V",
+     "Expansão"
+    ]
+   },
+   {
+    "label": "Isocórica",
+    "items": [
+     "P/T constante",
+     "W = 0",
+     "Botijão aquecido"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Adiabática",
+    "items": [
+     "Q = 0",
+     "Comprime: aquece",
+     "Expande: esfria"
+    ]
+   },
+   {
+    "label": "1ª lei",
+    "items": [
+     "Delta U = Q - W",
+     "Conservação",
+     "Ciclo: Delta U = 0"
+    ]
+   },
+   {
+    "label": "2ª lei",
+    "items": [
+     "Quente para frio",
+     "Nunca 100%",
+     "Entropia"
+    ]
+   },
+   {
+    "label": "Carnot",
+    "items": [
+     "1 - Tf/Tq",
+     "Isotérmicas",
+     "Adiabáticas"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na transformação isotérmica, o produto P·V permanece constante.",
+    "comment": "**Certo.** Boyle.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na transformação isobárica, o volume é inversamente proporcional à temperatura absoluta.",
+    "comment": "**Errado.** É diretamente proporcional.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Se um gás recebe 300 J de calor sem realizar trabalho, sua energia interna aumenta 300 J.",
+    "comment": "**Certo.** ΔU = Q.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Na transformação adiabática, o trabalho é sempre nulo.",
+    "comment": "**Errado.** Q é nulo; W não.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Uma máquina de Carnot entre 500 K e 400 K tem rendimento de 20%.",
+    "comment": "**Certo.** 1 − 400/500.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "E",
+    "text": "Na equação PV = nRT, a temperatura deve estar em",
+    "options": [
+     "graus Celsius.",
+     "graus Fahrenheit.",
+     "joules.",
+     "calorias.",
+     "kelvin."
+    ],
+    "comment": "**Gabarito: E.** Temperatura absoluta.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Na transformação adiabática,",
+    "options": [
+     "não há troca de calor.",
+     "a temperatura é constante.",
+     "o volume é constante.",
+     "a pressão é constante.",
+     "o trabalho é nulo."
+    ],
+    "comment": "**Gabarito: A.** Q = 0.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "Em um ciclo termodinâmico completo, a variação da energia interna é",
+    "options": [
+     "positiva.",
+     "negativa.",
+     "nula.",
+     "igual ao calor.",
+     "igual ao trabalho."
+    ],
+    "comment": "**Gabarito: C.** Estado final = inicial.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "O rendimento de uma máquina de Carnot entre 400 K e 300 K é",
+    "options": [
+     "75%.",
+     "25%.",
+     "33%.",
+     "50%.",
+     "100%."
+    ],
+    "comment": "**Gabarito: B.** 1 − 300/400.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A panela de pressão cozinha mais rápido porque",
+    "options": [
+     "reduz a pressão interna.",
+     "diminui o ponto de ebulição.",
+     "elimina o vapor.",
+     "aumenta a temperatura de ebulição da água.",
+     "aumenta o volume da água."
+    ],
+    "comment": "**Gabarito: D.** ≈ 120 °C.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Física do ensino médio.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

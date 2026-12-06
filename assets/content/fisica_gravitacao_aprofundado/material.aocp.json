@@ -1,0 +1,371 @@
+{
+ "id": "fis-gravitacao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "CBMPE26_TEN:gravitacao-e-mecanica-celeste"
+ ],
+ "kind": "aprofundado",
+ "title": "Gravitação e mecânica celeste",
+ "subtitle": "Física · Mecânica do universo",
+ "minutes": 75,
+ "pdf": "fisica_gravitacao_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Duas ideias resolvem a maioria das questões: a força gravitacional é **inversamente proporcional ao quadrado da distância** (dobrar a distância divide a força por **4**) e a **terceira lei de Kepler** (T² proporcional a a³). Além disso, a banca cobra conceitos: por que há **marés**, por que existem **estações do ano** (inclinação do eixo, e **não** a distância ao Sol) e por que o astronauta “flutua” (**queda livre**, não ausência de gravidade)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Física, o AOCP cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."
+    },
+    {
+     "t": "h2",
+     "text": "1. Modelos do universo"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Geocêntrico** (Ptolomeu): a Terra no centro, com os astros girando em torno dela.",
+      "**Heliocêntrico** (Copérnico): o Sol no centro. **Galileu** reforçou o modelo com o telescópio (luas de Júpiter, fases de Vênus). **Kepler** descreveu as órbitas, e **Newton** explicou a causa com a gravitação universal.",
+      "**Origem do universo**: pelo modelo do **Big Bang**, o universo surgiu de um estado extremamente quente e denso há cerca de **13,8 bilhões de anos** e está em **expansão** (afastamento das galáxias observado por Hubble). A **radiação cósmica de fundo** é uma das evidências."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Leis de Kepler"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Lei",
+      "Enunciado",
+      "Consequência"
+     ],
+     "widths": [
+      0.18,
+      0.42,
+      0.4
+     ],
+     "rows": [
+      [
+       "**1ª (órbitas)**",
+       "Os planetas descrevem órbitas **elípticas**, com o Sol em um dos **focos**",
+       "Há ponto mais próximo (**periélio**) e mais distante (**afélio**)"
+      ],
+      [
+       "**2ª (áreas)**",
+       "O segmento Sol–planeta varre **áreas iguais em tempos iguais**",
+       "O planeta é **mais rápido no periélio** e mais lento no afélio"
+      ],
+      [
+       "**3ª (períodos)**",
+       "**T²/a³ = constante** para todos os planetas do mesmo sistema (a = raio médio da órbita)",
+       "Quanto mais longe, **maior o período**. Se a quadruplica, T fica **8 vezes** maior"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Lei da gravitação universal"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Dois corpos se atraem com força **F = G·M·m/d²**, proporcional ao **produto das massas** e **inversamente proporcional ao quadrado da distância** entre seus centros. G = 6,67 × 10⁻¹¹ N·m²/kg² (constante universal).",
+      "**Dobrar a distância** divide a força por **4**; **triplicar** divide por **9**; dobrar **uma** das massas dobra a força.",
+      "A força é de **atração**, age **a distância** e forma um par de **ação e reação**: a Terra atrai a Lua com a mesma intensidade com que a Lua atrai a Terra."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Aceleração da gravidade e peso"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Na superfície de um planeta de massa M e raio R: **g = G·M/R²** (na Terra, ≈ 9,8 m/s², arredondado para 10 m/s²).",
+      "A uma altitude h: g' = G·M/(R + h)². A uma altura igual ao **raio da Terra** (h = R, distância 2R do centro), **g' = g/4**.",
+      "**Peso** é força: **P = m·g** (newtons). A **massa** não muda de lugar para lugar; o **peso** muda. Na Lua (g ≈ 1,6 m/s²), um corpo de 60 kg pesa cerca de 96 N."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: imponderabilidade",
+     "text": "Na Estação Espacial (≈ 400 km de altitude), a gravidade ainda vale cerca de **90%** da superfície. Os astronautas “flutuam” porque estão em **queda livre** junto com a nave, em órbita, e **não** porque a gravidade é zero."
+    },
+    {
+     "t": "h2",
+     "text": "5. Satélites, marés e estações"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Em órbita circular, a gravidade faz o papel de **força centrípeta**: v = √(G·M/r). A velocidade orbital **não depende da massa do satélite** e **diminui** quanto maior o raio.",
+      "**Satélite geoestacionário**: período de **24 horas**, órbita **equatorial**, a cerca de **36.000 km** de altitude; parece parado em relação ao solo (telecomunicações, meteorologia).",
+      "**Marés**: causadas principalmente pela **diferença de atração da Lua** entre os lados da Terra (o Sol contribui menos). Há, em geral, **duas marés altas e duas baixas por dia**. Nas luas **nova e cheia** (Sol, Terra e Lua alinhados), ocorrem as marés de **sizígia**, mais intensas; nas luas **crescente e minguante**, as de **quadratura**, mais fracas.",
+      "**Estações do ano**: decorrem da **inclinação do eixo de rotação** da Terra (≈ 23,5°) em relação ao plano da órbita, que muda a incidência dos raios solares em cada hemisfério. **Não** se devem à variação da distância Terra–Sol (a órbita é quase circular).",
+      "**Eclipses**: solar (a Lua entre o Sol e a Terra, na lua nova) e lunar (a Terra entre o Sol e a Lua, na lua cheia)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Converta as unidades **antes** da conta (km/h ÷ 3,6; gramas em kg; cm em m) e escreva a fórmula; só então olhe as alternativas.",
+      "Confira a **ordem de grandeza** do resultado: um carro não freia em 2 m a 100 km/h, nem um passageiro de 70 kg pesa 70 N.",
+      "Nos itens conceituais, procure a palavra que estraga a alternativa: “sempre”, “nunca”, “depende da massa”, “se anulam”.",
+      "Sem desconto por erro: elimine as alternativas absurdas e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Distância × 2 → força ÷ **4**.",
+      "Kepler 2: mais **rápido** no periélio.",
+      "Kepler 3: T² ∝ a³.",
+      "g em h = R: **g/4**.",
+      "Astronauta flutua: **queda livre**.",
+      "Estações: **inclinação do eixo**.",
+      "Sizígia (nova e cheia): marés **maiores**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Segundo a primeira lei de Kepler, os planetas descrevem órbitas elípticas, com o Sol ocupando um dos focos.",
+    "comment": "**Certo.** Lei das órbitas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Segundo a segunda lei de Kepler, a velocidade de um planeta é maior no afélio.",
+    "comment": "**Errado.** É maior no periélio.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Pela terceira lei de Kepler, planetas mais distantes do Sol têm períodos de translação maiores.",
+    "comment": "**Certo.** T² ∝ a³.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Se o raio médio da órbita de um planeta fosse quatro vezes maior, seu período seria oito vezes maior.",
+    "comment": "**Certo.** T² ∝ 64 → T × 8.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "A força gravitacional entre dois corpos é diretamente proporcional à distância entre eles.",
+    "comment": "**Errado.** Inversamente proporcional ao quadrado.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Dobrando-se a distância entre dois corpos, a força gravitacional entre eles fica dividida por quatro.",
+    "comment": "**Certo.** 1/d².",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "Dobrando-se a massa de um dos corpos, a força gravitacional fica quatro vezes maior.",
+    "comment": "**Errado.** Fica duas vezes maior.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "A força com que a Terra atrai a Lua tem a mesma intensidade da força com que a Lua atrai a Terra.",
+    "comment": "**Certo.** Ação e reação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A uma altura igual ao raio da Terra, a aceleração da gravidade vale um quarto do valor na superfície.",
+    "comment": "**Certo.** Distância 2R.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A massa de um corpo na Lua é menor do que a sua massa na Terra.",
+    "comment": "**Errado.** A massa é a mesma; o peso é que muda.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "D",
+    "text": "Se a distância entre dois corpos for triplicada, a força gravitacional entre eles ficará",
+    "options": [
+     "três vezes maior.",
+     "três vezes menor.",
+     "inalterada.",
+     "nove vezes menor.",
+     "nove vezes maior."
+    ],
+    "comment": "**Gabarito: D.** 1/d².",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "Segundo a segunda lei de Kepler, a velocidade de um planeta em sua órbita é",
+    "options": [
+     "maior no periélio.",
+     "constante.",
+     "maior no afélio.",
+     "nula no afélio.",
+     "independente da posição."
+    ],
+    "comment": "**Gabarito: A.** Áreas iguais em tempos iguais.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "C",
+    "text": "Pela terceira lei de Kepler, se o raio médio da órbita de um planeta for 4 vezes o de outro, seu período será",
+    "options": [
+     "4 vezes maior.",
+     "16 vezes maior.",
+     "8 vezes maior.",
+     "2 vezes maior.",
+     "64 vezes maior."
+    ],
+    "comment": "**Gabarito: C.** T² ∝ a³: T ∝ 4^1,5 = 8.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "A aceleração da gravidade a uma altitude igual a duas vezes o raio da Terra (distância 3R do centro) vale, em relação à superfície,",
+    "options": [
+     "g/2.",
+     "g/3.",
+     "g/4.",
+     "2g.",
+     "g/9."
+    ],
+    "comment": "**Gabarito: E.** 1/(3R)².",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "B",
+    "text": "Um corpo de massa 50 kg é levado à Lua, onde g ≈ 1,6 m/s². Sua massa e seu peso na Lua são, aproximadamente,",
+    "options": [
+     "50 kg e 500 N.",
+     "50 kg e 80 N.",
+     "8 kg e 80 N.",
+     "8 kg e 500 N.",
+     "31 kg e 50 N."
+    ],
+    "comment": "**Gabarito: B.** Massa não muda; P = 50 · 1,6.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "D",
+    "text": "Os astronautas parecem flutuar na Estação Espacial Internacional porque",
+    "options": [
+     "não há gravidade a 400 km de altitude.",
+     "a Estação está fora da atmosfera.",
+     "a Lua os atrai.",
+     "estão em queda livre junto com a Estação.",
+     "a massa deles diminui."
+    ],
+    "comment": "**Gabarito: D.** Imponderabilidade aparente.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "O satélite geoestacionário tem período orbital de",
+    "options": [
+     "24 horas.",
+     "12 horas.",
+     "90 minutos.",
+     "30 dias.",
+     "1 ano."
+    ],
+    "comment": "**Gabarito: A.** Acompanha a rotação.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "C",
+    "text": "As marés mais intensas (sizígia) ocorrem quando",
+    "options": [
+     "a Lua está em quarto crescente.",
+     "a Lua está em quarto minguante.",
+     "Sol, Terra e Lua estão alinhados (luas nova e cheia).",
+     "a Terra está no afélio.",
+     "é verão no hemisfério sul."
+    ],
+    "comment": "**Gabarito: C.** Efeitos somados.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "E",
+    "text": "As estações do ano são causadas principalmente",
+    "options": [
+     "pela distância variável entre a Terra e o Sol.",
+     "pela rotação da Terra.",
+     "pelas fases da Lua.",
+     "pelas marés.",
+     "pela inclinação do eixo de rotação da Terra em relação ao plano da órbita."
+    ],
+    "comment": "**Gabarito: E.** ≈ 23,5°.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "B",
+    "text": "O modelo cosmológico que descreve o universo surgindo de um estado muito quente e denso e em expansão é o",
+    "options": [
+     "geocêntrico.",
+     "Big Bang.",
+     "heliocêntrico de Copérnico.",
+     "estacionário de Aristóteles.",
+     "das esferas cristalinas."
+    ],
+    "comment": "**Gabarito: B.** Expansão e radiação cósmica de fundo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Física do ensino médio (gravitação e astronomia).",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

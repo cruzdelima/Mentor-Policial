@@ -8000,6 +8000,196 @@
    ]
   },
   {
+   "id": "fis-grandezas-02",
+   "folder": "fisica_grandezas_aprofundado",
+   "title": "Grandezas físicas, ordem de grandeza e vetores",
+   "subtitle": "Física · Fundamentos",
+   "subjectId": "FIS",
+   "topicIds": [
+    "CBMPE26_TEN:grandezas-fisicas-ordem-de-grandeza-e-vetores"
+   ],
+   "kind": "aprofundado",
+   "minutes": 70,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-grandezas-01",
+   "folder": "fisica_grandezas",
+   "title": "Grandezas físicas, ordem de grandeza e vetores",
+   "subtitle": "Física · Fundamentos",
+   "subjectId": "FIS",
+   "topicIds": [
+    "CBMPE26_TEN:grandezas-fisicas-ordem-de-grandeza-e-vetores"
+   ],
+   "kind": "resumo",
+   "minutes": 14,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-gravitacao-02",
+   "folder": "fisica_gravitacao_aprofundado",
+   "title": "Gravitação e mecânica celeste",
+   "subtitle": "Física · Mecânica do universo",
+   "subjectId": "FIS",
+   "topicIds": [
+    "CBMPE26_TEN:gravitacao-e-mecanica-celeste"
+   ],
+   "kind": "aprofundado",
+   "minutes": 75,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-gravitacao-01",
+   "folder": "fisica_gravitacao",
+   "title": "Gravitação e mecânica celeste",
+   "subtitle": "Física · Mecânica do universo",
+   "subjectId": "FIS",
+   "topicIds": [
+    "CBMPE26_TEN:gravitacao-e-mecanica-celeste"
+   ],
+   "kind": "resumo",
+   "minutes": 14,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-magnetismo-02",
+   "folder": "fisica_magnetismo_aprofundado",
+   "title": "Magnetismo e eletromagnetismo",
+   "subtitle": "Física · Eletromagnetismo",
+   "subjectId": "FIS",
+   "topicIds": [
+    "CBMPE26_TEN:magnetismo-e-eletromagnetismo"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-magnetismo-01",
+   "folder": "fisica_magnetismo",
+   "title": "Magnetismo e eletromagnetismo",
+   "subtitle": "Física · Eletromagnetismo",
+   "subjectId": "FIS",
+   "topicIds": [
+    "CBMPE26_TEN:magnetismo-e-eletromagnetismo"
+   ],
+   "kind": "resumo",
+   "minutes": 14,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-ondas-02",
+   "folder": "fisica_ondas_optica_aprofundado",
+   "title": "Ondas, óptica e radiação",
+   "subtitle": "Física · Ondas e óptica",
+   "subjectId": "FIS",
+   "topicIds": [
+    "CBMPE26_TEN:ondas-optica-e-radiacao"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-ondas-01",
+   "folder": "fisica_ondas_optica",
+   "title": "Ondas, óptica e radiação",
+   "subtitle": "Física · Ondas e óptica",
+   "subjectId": "FIS",
+   "topicIds": [
+    "CBMPE26_TEN:ondas-optica-e-radiacao"
+   ],
+   "kind": "resumo",
+   "minutes": 16,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-termodinamica-02",
+   "folder": "fisica_termodinamica_aprofundado",
+   "title": "Termodinâmica",
+   "subtitle": "Física · Termodinâmica",
+   "subjectId": "FIS",
+   "topicIds": [
+    "CBMPE26_TEN:termodinamica"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "fis-termodinamica-01",
+   "folder": "fisica_termodinamica",
+   "title": "Termodinâmica",
+   "subtitle": "Física · Termodinâmica",
+   "subjectId": "FIS",
+   "topicIds": [
+    "CBMPE26_TEN:termodinamica"
+   ],
+   "kind": "resumo",
+   "minutes": 14,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
    "id": "ger-etica-02",
    "folder": "etica_servico_publico_aprofundado",
    "title": "Ética e moral; ética no serviço público",

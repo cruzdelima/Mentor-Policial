@@ -243,6 +243,11 @@ MODULES = [
     'fis_hidrostatica_aprof', 'fis_hidrostatica_resumo',
     'fis_termologia_aprof', 'fis_termologia_resumo',
     'fis_eletricidade_aprof', 'fis_eletricidade_resumo',
+    'fis_grandezas_aprof', 'fis_grandezas_resumo',
+    'fis_gravitacao_aprof', 'fis_gravitacao_resumo',
+    'fis_magnetismo_aprof', 'fis_magnetismo_resumo',
+    'fis_ondas_aprof', 'fis_ondas_resumo',
+    'fis_termodinamica_aprof', 'fis_termodinamica_resumo',
     # Conhecimentos Gerais e Ética (PRF).
     'ger_etica_aprof', 'ger_etica_resumo',
     'ger_geopolitica_aprof', 'ger_geopolitica_resumo',

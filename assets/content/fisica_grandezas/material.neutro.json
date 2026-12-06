@@ -1,0 +1,257 @@
+{
+ "id": "fis-grandezas-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "CBMPE26_TEN:grandezas-fisicas-ordem-de-grandeza-e-vetores"
+ ],
+ "kind": "resumo",
+ "title": "Grandezas físicas, ordem de grandeza e vetores",
+ "subtitle": "Física · Fundamentos",
+ "minutes": 14,
+ "pdf": "fisica_grandezas.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Ordem de grandeza**, **conversões** e **resultante** de vetores."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "SI (base)",
+       "m, kg, s, A, K, mol, cd"
+      ],
+      [
+       "Derivadas",
+       "N = kg·m/s²; J = N·m; W = J/s; Pa = N/m²"
+      ],
+      [
+       "Notação científica",
+       "a × 10ⁿ, com 1 ≤ a < 10"
+      ],
+      [
+       "Ordem de grandeza",
+       "a < 3,16 → 10ⁿ; a ≥ 3,16 → 10ⁿ⁺¹"
+      ],
+      [
+       "km/h e m/s",
+       "÷ 3,6 e × 3,6"
+      ],
+      [
+       "Volume",
+       "1 m³ = 1.000 L"
+      ],
+      [
+       "Escalares",
+       "massa, tempo, temperatura, energia, trabalho"
+      ],
+      [
+       "Vetoriais",
+       "deslocamento, velocidade, força, peso, impulso"
+      ],
+      [
+       "Resultante",
+       "R² = a² + b² + 2ab·cos θ"
+      ],
+      [
+       "Limites",
+       "|a − b| ≤ R ≤ a + b"
+      ],
+      [
+       "Perpendiculares",
+       "R = √(a² + b²)"
+      ],
+      [
+       "Decomposição",
+       "Fx = F·cos θ; Fy = F·sen θ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Kelvin **sem** “grau”.",
+      "**3,16** decide a ordem de grandeza.",
+      "72 km/h = **20 m/s**.",
+      "Trabalho e energia: **escalares**.",
+      "3 e 4 perpendiculares: **5**.",
+      "Vetor × negativo: **inverte**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "GRANDEZAS",
+  "rootSub": "Fundamentos da Física",
+  "left": [
+   {
+    "label": "SI",
+    "items": [
+     "m, kg, s",
+     "A, K, mol, cd",
+     "Prefixos"
+    ]
+   },
+   {
+    "label": "Notação",
+    "items": [
+     "a × 10 elevado n",
+     "1 ≤ a < 10",
+     "Ordem: 3,16"
+    ]
+   },
+   {
+    "label": "Conversões",
+    "items": [
+     "km/h ÷ 3,6",
+     "1 m³ = 1.000 L",
+     "1 h = 3.600 s"
+    ]
+   },
+   {
+    "label": "Dimensões",
+    "items": [
+     "Homogeneidade",
+     "Somar iguais",
+     "Conferir fórmula"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Escalares",
+    "items": [
+     "Massa",
+     "Energia",
+     "Temperatura"
+    ]
+   },
+   {
+    "label": "Vetoriais",
+    "items": [
+     "Força",
+     "Velocidade",
+     "Peso"
+    ]
+   },
+   {
+    "label": "Resultante",
+    "items": [
+     "Mesmo sentido: soma",
+     "Opostos: diferença",
+     "90 graus: Pitágoras"
+    ]
+   },
+   {
+    "label": "Componentes",
+    "items": [
+     "Fx = F cos",
+     "Fy = F sen",
+     "Paralelogramo"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O kelvin é a unidade de base de temperatura no SI.",
+    "comment": "**Certo.** K."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A ordem de grandeza de 3,5 × 10² é 10².",
+    "comment": "**Errado.** 3,5 ≥ 3,16: 10³."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "108 km/h correspondem a 30 m/s.",
+    "comment": "**Certo.** 108/3,6."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A energia é uma grandeza vetorial.",
+    "comment": "**Errado.** Escalar."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A força é uma grandeza vetorial.",
+    "comment": "**Certo.** Módulo, direção e sentido."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A resultante de forças de 5 N e 12 N perpendiculares é 17 N.",
+    "comment": "**Errado.** √(25 + 144) = 13 N."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A resultante de duas forças de 7 N e 3 N está entre 4 N e 10 N.",
+    "comment": "**Certo.** |a − b| ≤ R ≤ a + b."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A componente vertical de uma força F que forma ângulo θ com a horizontal é F·cos θ.",
+    "comment": "**Errado.** É F·sen θ."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "1 litro equivale a 1 dm³.",
+    "comment": "**Certo.** 1.000 cm³."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "No SI, o símbolo de quilo é K maiúsculo.",
+    "comment": "**Errado.** k minúsculo."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "INMETRO, Sistema Internacional de Unidades; física do ensino médio.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

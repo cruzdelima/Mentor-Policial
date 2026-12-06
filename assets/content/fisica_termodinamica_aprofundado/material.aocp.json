@@ -1,0 +1,420 @@
+{
+ "id": "fis-termodinamica-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "CBMPE26_TEN:termodinamica"
+ ],
+ "kind": "aprofundado",
+ "title": "Termodinâmica",
+ "subtitle": "Física · Termodinâmica",
+ "minutes": 80,
+ "pdf": "fisica_termodinamica_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Duas fórmulas resolvem quase tudo: **P·V/T = constante** (com T em **kelvin**) e a **primeira lei, ΔU = Q − W**. Saiba o que acontece em cada transformação (na **isotérmica**, ΔU = 0; na **isocórica**, W = 0; na **adiabática**, Q = 0) e o rendimento de **Carnot**, η = 1 − Tfria/Tquente. Lembre-se: **nenhuma máquina** transforma todo o calor em trabalho."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Física, o AOCP cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."
+    },
+    {
+     "t": "h2",
+     "text": "1. Gases ideais"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Equação de Clapeyron**: P·V = n·R·T, com **T em kelvin** (T = θC + 273). Nas CNTP (1 atm e 273 K), 1 mol de gás ideal ocupa **22,4 L**.",
+      "**Lei geral**: P1·V1/T1 = P2·V2/T2 (massa de gás constante)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Transformação",
+      "Constante",
+      "Lei",
+      "Exemplo"
+     ],
+     "widths": [
+      0.2,
+      0.17,
+      0.25,
+      0.38
+     ],
+     "rows": [
+      [
+       "**Isotérmica**",
+       "Temperatura",
+       "P1·V1 = P2·V2 (Boyle)",
+       "2 atm e 10 L → comprimido a 5 L: **4 atm**"
+      ],
+      [
+       "**Isobárica**",
+       "Pressão",
+       "V1/T1 = V2/T2 (Charles e Gay-Lussac)",
+       "6 L a 300 K → aquecido a 450 K: **9 L**"
+      ],
+      [
+       "**Isocórica** (isovolumétrica)",
+       "Volume",
+       "P1/T1 = P2/T2",
+       "Botijão aquecido: a pressão **sobe** (risco de explosão)"
+      ],
+      [
+       "**Adiabática**",
+       "Sem troca de calor (Q = 0)",
+       "P, V e T variam",
+       "Compressão rápida aquece; expansão rápida esfria"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: use kelvin",
+     "text": "Dobrar a temperatura de 27 °C para 54 °C **não** dobra a pressão: em kelvin, vai de 300 K para 327 K (aumento de apenas 9%). Para dobrar a pressão a volume constante, seria preciso ir a **600 K** (327 °C)."
+    },
+    {
+     "t": "h2",
+     "text": "2. Trabalho de um gás"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Na transformação **isobárica**: **W = P·ΔV**. Ex.: P = 2 × 10⁵ Pa e ΔV = 3 × 10⁻³ m³ → W = **600 J**.",
+      "Em qualquer transformação, o trabalho é numericamente igual à **área sob a curva** no gráfico P × V.",
+      "**Expansão** (V aumenta): o gás **realiza** trabalho (W > 0). **Compressão**: o gás **recebe** trabalho (W < 0). **Volume constante**: **W = 0**.",
+      "Num **ciclo**, o trabalho é a **área interna** do ciclo (sentido horário: máquina; anti-horário: refrigerador)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Primeira lei da termodinâmica"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**ΔU = Q − W**: a variação da **energia interna** é o calor recebido menos o trabalho realizado pelo gás (conservação da energia).",
+      "A energia interna de um gás ideal depende **só da temperatura**: se T não muda, **ΔU = 0**.",
+      "Ex.: o gás recebe Q = 500 J e realiza W = 200 J → ΔU = **+300 J** (a temperatura sobe)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Transformação",
+      "Consequência da 1ª lei"
+     ],
+     "widths": [
+      0.3,
+      0.7
+     ],
+     "rows": [
+      [
+       "**Isotérmica**",
+       "ΔU = 0 → **Q = W** (todo calor recebido vira trabalho)"
+      ],
+      [
+       "**Isocórica**",
+       "W = 0 → **ΔU = Q** (todo calor vira energia interna)"
+      ],
+      [
+       "**Adiabática**",
+       "Q = 0 → **ΔU = −W**: na **compressão** a temperatura **sobe**; na **expansão**, **cai**"
+      ],
+      [
+       "**Ciclo**",
+       "Volta ao estado inicial → **ΔU = 0** e Q = W em cada ciclo"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Segunda lei e máquinas térmicas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O calor flui **espontaneamente** do corpo **mais quente** para o **mais frio** (Clausius). Para levar calor do frio ao quente é preciso **trabalho** (geladeira, ar-condicionado).",
+      "**Kelvin–Planck**: é impossível uma máquina cíclica que transforme **integralmente** calor em trabalho. Sempre há calor rejeitado para a fonte fria.",
+      "**Máquina térmica**: recebe Q1 da fonte quente, realiza W e rejeita Q2 à fonte fria: **W = Q1 − Q2** e **η = W/Q1 = 1 − Q2/Q1**. Ex.: Q1 = 1.000 J e W = 300 J → η = **30%** e Q2 = 700 J.",
+      "**Ciclo de Carnot**: duas **isotérmicas** e duas **adiabáticas**; é o de **maior rendimento possível** entre duas temperaturas: **η = 1 − Tf/Tq** (em kelvin). Ex.: 600 K e 300 K → **50%**. Nenhuma máquina real o atinge, e η nunca chega a 100% (seria preciso Tf = 0 K).",
+      "**Entropia**: medida da desordem; num sistema isolado, nunca diminui (processos naturais são **irreversíveis**)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Fenômenos térmicos do cotidiano"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Extintor de CO2**: o gás sai em **expansão rápida** (praticamente adiabática) e **esfria** muito, a ponto de formar “neve carbônica”; além de abafar, resfria.",
+      "**Bomba de encher pneu**: compressão rápida **aquece** o ar e a bomba.",
+      "**Panela de pressão**: a pressão maior **eleva o ponto de ebulição** da água (≈ 120 °C), cozinhando mais rápido. Em altitude, a pressão é menor e a água ferve abaixo de 100 °C.",
+      "**Botijões e cilindros** expostos ao fogo: a volume constante, a pressão **cresce** com a temperatura, com risco de ruptura (BLEVE, em gases liquefeitos).",
+      "**Ciclo da água**: a **evaporação** absorve calor (resfria a superfície); a **condensação** nas nuvens libera calor latente; a energia vem do **Sol**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Converta as unidades **antes** da conta (km/h ÷ 3,6; gramas em kg; cm em m) e escreva a fórmula; só então olhe as alternativas.",
+      "Confira a **ordem de grandeza** do resultado: um carro não freia em 2 m a 100 km/h, nem um passageiro de 70 kg pesa 70 N.",
+      "Nos itens conceituais, procure a palavra que estraga a alternativa: “sempre”, “nunca”, “depende da massa”, “se anulam”.",
+      "Sem desconto por erro: elimine as alternativas absurdas e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Temperatura **sempre em kelvin**.",
+      "Isotérmica: P·V constante e **ΔU = 0**.",
+      "Isocórica: **W = 0**; adiabática: **Q = 0**.",
+      "ΔU = Q − W.",
+      "Rendimento de Carnot: **1 − Tf/Tq**; nunca 100%.",
+      "Expansão adiabática **esfria**; compressão **aquece**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na equação de Clapeyron, a temperatura deve ser expressa em kelvin.",
+    "comment": "**Certo.** T absoluta.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "C",
+    "text": "Um gás a 2 atm ocupando 10 L, comprimido isotermicamente até 5 L, passa a ter pressão de 4 atm.",
+    "comment": "**Certo.** P1V1 = P2V2.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "E",
+    "text": "Um gás aquecido isobaricamente de 300 K para 450 K, inicialmente com 6 L, passa a ocupar 12 L.",
+    "comment": "**Errado.** V2 = 6 · 450/300 = 9 L.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Dobrando-se a temperatura de um gás de 27 °C para 54 °C, a volume constante, sua pressão dobra.",
+    "comment": "**Errado.** Em kelvin: 300 K → 327 K.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na transformação isocórica, o trabalho realizado pelo gás é nulo.",
+    "comment": "**Certo.** ΔV = 0.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Um gás que se expande sob pressão constante de 2 × 10⁵ Pa, com variação de volume de 3 × 10⁻³ m³, realiza trabalho de 600 J.",
+    "comment": "**Certo.** W = P·ΔV.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "Na compressão de um gás, o trabalho realizado pelo gás é positivo.",
+    "comment": "**Errado.** É negativo (o gás recebe trabalho).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "Se um gás recebe 500 J de calor e realiza 200 J de trabalho, sua energia interna aumenta 300 J.",
+    "comment": "**Certo.** ΔU = Q − W.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Na transformação isotérmica de um gás ideal, a variação da energia interna é nula.",
+    "comment": "**Certo.** U depende só de T.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Na transformação adiabática, o gás troca calor com o ambiente.",
+    "comment": "**Errado.** Q = 0.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "Um gás ocupa 12 L a 3 atm. Em transformação isotérmica, ao ser expandido até 18 L, sua pressão passa a ser",
+    "options": [
+     "4,5 atm.",
+     "2 atm.",
+     "3 atm.",
+     "1 atm.",
+     "6 atm."
+    ],
+    "comment": "**Gabarito: B.** 3 · 12 = P · 18.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "D",
+    "text": "Um gás ocupa 4 L a 27 °C. Aquecido isobaricamente até 177 °C, passa a ocupar",
+    "options": [
+     "8 L.",
+     "26 L.",
+     "5 L.",
+     "6 L.",
+     "4 L."
+    ],
+    "comment": "**Gabarito: D.** 300 K → 450 K: V × 1,5.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "Na transformação isocórica, é correto afirmar que",
+    "options": [
+     "o trabalho realizado pelo gás é nulo.",
+     "a temperatura é constante.",
+     "a pressão é constante.",
+     "não há troca de calor.",
+     "a energia interna não muda."
+    ],
+    "comment": "**Gabarito: A.** ΔV = 0.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "C",
+    "text": "Um gás recebe 800 J de calor e realiza 300 J de trabalho. A variação de sua energia interna é",
+    "options": [
+     "1.100 J.",
+     "−500 J.",
+     "500 J.",
+     "300 J.",
+     "800 J."
+    ],
+    "comment": "**Gabarito: C.** ΔU = Q − W.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "E",
+    "text": "Na transformação isotérmica de um gás ideal,",
+    "options": [
+     "Q = 0.",
+     "W = 0.",
+     "a pressão é constante.",
+     "a energia interna aumenta.",
+     "ΔU = 0 e Q = W."
+    ],
+    "comment": "**Gabarito: E.** U depende só de T.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "A expansão rápida do CO2 ao sair de um extintor provoca",
+    "options": [
+     "aquecimento do gás.",
+     "resfriamento do gás.",
+     "aumento da energia interna.",
+     "trabalho nulo.",
+     "combustão."
+    ],
+    "comment": "**Gabarito: B.** Expansão adiabática.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "D",
+    "text": "Uma máquina térmica recebe 2.000 J por ciclo e rejeita 1.500 J. Seu rendimento é",
+    "options": [
+     "75%.",
+     "50%.",
+     "35%.",
+     "25%.",
+     "15%."
+    ],
+    "comment": "**Gabarito: D.** W = 500 J; 500/2.000.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "O rendimento máximo de uma máquina térmica operando entre 727 °C e 27 °C é",
+    "options": [
+     "70%.",
+     "96%.",
+     "50%.",
+     "30%.",
+     "100%."
+    ],
+    "comment": "**Gabarito: A.** 1 − 300/1.000.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "C",
+    "text": "O ciclo de Carnot é composto por",
+    "options": [
+     "duas isobáricas e duas isocóricas.",
+     "duas isotérmicas e duas isobáricas.",
+     "duas isotérmicas e duas adiabáticas.",
+     "quatro adiabáticas.",
+     "duas isocóricas e duas adiabáticas."
+    ],
+    "comment": "**Gabarito: C.** Ciclo ideal.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "E",
+    "text": "O enunciado de Kelvin–Planck da segunda lei afirma que",
+    "options": [
+     "o calor flui do frio para o quente espontaneamente.",
+     "a energia se conserva.",
+     "todo calor pode virar trabalho.",
+     "a entropia diminui sempre.",
+     "nenhuma máquina cíclica converte integralmente calor em trabalho."
+    ],
+    "comment": "**Gabarito: E.** Sempre há calor rejeitado.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Física do ensino médio (termodinâmica).",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

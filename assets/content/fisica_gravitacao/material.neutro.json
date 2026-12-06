@@ -1,0 +1,257 @@
+{
+ "id": "fis-gravitacao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "CBMPE26_TEN:gravitacao-e-mecanica-celeste"
+ ],
+ "kind": "resumo",
+ "title": "Gravitação e mecânica celeste",
+ "subtitle": "Física · Mecânica do universo",
+ "minutes": 14,
+ "pdf": "fisica_gravitacao.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Inverso do quadrado**, **Kepler** e os conceitos de **marés** e **estações**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Kepler 1",
+       "Órbitas **elípticas**; Sol num foco"
+      ],
+      [
+       "Kepler 2",
+       "Áreas iguais em tempos iguais; mais rápido no **periélio**"
+      ],
+      [
+       "Kepler 3",
+       "T²/a³ constante"
+      ],
+      [
+       "Newton",
+       "F = G·M·m/d²"
+      ],
+      [
+       "Distância × 2",
+       "Força ÷ 4"
+      ],
+      [
+       "g",
+       "G·M/R²; em h = R, g/4"
+      ],
+      [
+       "Peso x massa",
+       "Peso muda com g; massa não"
+      ],
+      [
+       "Órbita",
+       "v = √(GM/r); independe da massa do satélite"
+      ],
+      [
+       "Geoestacionário",
+       "24 h; equatorial; ≈ 36.000 km"
+      ],
+      [
+       "Marés",
+       "Lua (principal); sizígia: nova e cheia"
+      ],
+      [
+       "Estações",
+       "Inclinação do eixo (≈ 23,5°)"
+      ],
+      [
+       "Big Bang",
+       "≈ 13,8 bilhões de anos; expansão"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Gravidade cai com **1/d²**.",
+      "Periélio: **mais rápido**.",
+      "Astronauta: **queda livre**.",
+      "Estações: **eixo inclinado**.",
+      "Marés vivas: lua **nova e cheia**.",
+      "Massa **não** muda na Lua."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "GRAVITAÇÃO",
+  "rootSub": "Mecânica do universo",
+  "left": [
+   {
+    "label": "Modelos",
+    "items": [
+     "Ptolomeu",
+     "Copérnico",
+     "Big Bang"
+    ]
+   },
+   {
+    "label": "Kepler",
+    "items": [
+     "Elipses",
+     "Áreas iguais",
+     "T² e a³"
+    ]
+   },
+   {
+    "label": "Newton",
+    "items": [
+     "Atração mútua",
+     "Produto das massas",
+     "1/d²"
+    ]
+   },
+   {
+    "label": "Gravidade",
+    "items": [
+     "g = GM/R²",
+     "Altitude: diminui",
+     "h = R: g/4"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Satélites",
+    "items": [
+     "Gravidade centrípeta",
+     "Geoestacionário",
+     "Queda livre"
+    ]
+   },
+   {
+    "label": "Marés",
+    "items": [
+     "Atração da Lua",
+     "Sizígia",
+     "Quadratura"
+    ]
+   },
+   {
+    "label": "Estações",
+    "items": [
+     "Eixo inclinado",
+     "Não é distância",
+     "Hemisférios"
+    ]
+   },
+   {
+    "label": "Peso",
+    "items": [
+     "P = m·g",
+     "Massa constante",
+     "Lua: 1,6 m/s²"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A órbita dos planetas é elíptica, com o Sol em um dos focos.",
+    "comment": "**Certo.** Kepler 1."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Triplicando-se a distância, a força gravitacional cai para um terço.",
+    "comment": "**Errado.** Cai para um nono."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Um planeta move-se mais rapidamente quando está mais próximo do Sol.",
+    "comment": "**Certo.** Kepler 2."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O peso de um corpo é igual em qualquer planeta.",
+    "comment": "**Errado.** Depende de g."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Satélites geoestacionários têm período de 24 horas.",
+    "comment": "**Certo.** Acompanham a rotação."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A velocidade orbital de um satélite aumenta com a sua massa.",
+    "comment": "**Errado.** Não depende da massa."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "As marés mais intensas ocorrem nas luas nova e cheia.",
+    "comment": "**Certo.** Sizígia."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "As estações do ano são causadas pela variação da distância entre a Terra e o Sol.",
+    "comment": "**Errado.** Inclinação do eixo."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A gravidade a uma altitude igual ao raio da Terra é g/4.",
+    "comment": "**Certo.** Distância 2R."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Na Estação Espacial Internacional, a gravidade terrestre é nula.",
+    "comment": "**Errado.** ≈ 90% da superfície."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Física do ensino médio.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

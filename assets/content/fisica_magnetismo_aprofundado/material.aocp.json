@@ -1,0 +1,410 @@
+{
+ "id": "fis-magnetismo-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "CBMPE26_TEN:magnetismo-e-eletromagnetismo"
+ ],
+ "kind": "aprofundado",
+ "title": "Magnetismo e eletromagnetismo",
+ "subtitle": "Física · Eletromagnetismo",
+ "minutes": 80,
+ "pdf": "fisica_magnetismo_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra mais **conceitos** do que contas: polos **inseparáveis**, o **norte geográfico** como **sul magnético**, corrente elétrica **cria** campo magnético, campo magnético **variável** induz corrente (Faraday) e o **transformador só funciona com corrente alternada**. Das contas, a mais comum é a do transformador: **Up/Us = Np/Ns**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Física, o AOCP cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."
+    },
+    {
+     "t": "h2",
+     "text": "1. Ímãs e campo magnético terrestre"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Todo ímã tem **polo norte** e **polo sul**. Polos **iguais se repelem** e **opostos se atraem**.",
+      "**Inseparabilidade**: ao quebrar um ímã, cada pedaço vira um **novo ímã**, com norte e sul. Não existe monopolo magnético isolado.",
+      "As **linhas de campo** saem do polo **norte** e entram no polo **sul** (por fora do ímã); onde estão mais próximas, o campo é **mais intenso**.",
+      "A Terra se comporta como um grande ímã: o **polo norte geográfico** fica perto do **polo sul magnético**. Por isso o norte da **bússola** aponta para o norte geográfico.",
+      "**Materiais**: **ferromagnéticos** (ferro, níquel, cobalto) são fortemente atraídos e podem ser imantados; **paramagnéticos** fracamente; **diamagnéticos** são levemente repelidos. Acima da **temperatura de Curie**, o ímã perde a magnetização."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Campo magnético criado por correntes (Oersted)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Fonte",
+      "Campo",
+      "Observação"
+     ],
+     "widths": [
+      0.22,
+      0.38,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Fio retilíneo**",
+       "B = μ0·i/(2π·d)",
+       "Linhas **circulares** em torno do fio; sentido pela **regra da mão direita**"
+      ],
+      [
+       "**Espira circular**",
+       "B = μ0·i/(2R) no centro",
+       "Comporta-se como um ímã pequeno"
+      ],
+      [
+       "**Solenoide**",
+       "B = μ0·n·i (n = espiras por metro)",
+       "Campo **uniforme** no interior; com núcleo de ferro vira **eletroímã**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Ex.: fio com i = 10 A, a 0,2 m: B = (4π × 10⁻⁷ · 10)/(2π · 0,2) = **1 × 10⁻⁵ T**.",
+      "Unidade de campo magnético no SI: **tesla (T)**.",
+      "**Eletroímã**: liga e desliga com a corrente; usado em guindastes de sucata, campainhas, relés, fechaduras eletromagnéticas e ressonância magnética."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Força magnética"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Sobre carga em movimento**: F = |q|·v·B·sen θ (θ entre v e B). Se a carga está **parada** ou se move **paralelamente** ao campo, **F = 0**.",
+      "A força magnética é **perpendicular** à velocidade: **não altera o módulo** da velocidade (não realiza trabalho), só a **direção**. Por isso, numa carga lançada perpendicularmente a um campo uniforme, o movimento é **circular uniforme**, com raio r = m·v/(|q|·B).",
+      "Ex.: q = 2 × 10⁻⁶ C, v = 3 × 10⁴ m/s, B = 0,5 T, perpendiculares → F = **3 × 10⁻² N**.",
+      "**Sobre fio com corrente**: F = B·i·L·sen θ. É o princípio do **motor elétrico**.",
+      "**Fios paralelos**: correntes no **mesmo sentido se atraem**; em sentidos **opostos se repelem**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Indução eletromagnética"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Fluxo magnético**: Φ = B·A·cos θ (unidade: weber, Wb).",
+      "**Lei de Faraday**: surge força eletromotriz (e corrente, se o circuito estiver fechado) quando o **fluxo magnético varia**: ε = −ΔΦ/Δt. Quanto **mais rápida** a variação, **maior** a fem.",
+      "O fluxo varia mudando o **campo**, a **área** ou o **ângulo** (girando a espira). Ímã **parado** perto de uma espira parada **não** induz corrente.",
+      "**Lei de Lenz** (o sinal de menos): a corrente induzida tem sentido tal que **se opõe à variação** de fluxo que a produziu (conservação da energia)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: só variação induz",
+     "text": "Um ímã forte **parado** dentro de uma bobina **não** gera corrente. É preciso **movimento relativo** ou variação do campo. E o transformador **não funciona com corrente contínua** constante, porque ela não produz fluxo variável."
+    },
+    {
+     "t": "h2",
+     "text": "5. Aplicações: geradores, motores e transformadores"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Dispositivo",
+      "Transforma",
+      "Princípio"
+     ],
+     "widths": [
+      0.22,
+      0.38,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Gerador** (dínamo, usina)",
+       "Energia **mecânica → elétrica**",
+       "Indução (espira girando no campo)"
+      ],
+      [
+       "**Motor elétrico**",
+       "Energia **elétrica → mecânica**",
+       "Força magnética sobre corrente"
+      ],
+      [
+       "**Transformador**",
+       "Muda a **tensão** de corrente **alternada**",
+       "Indução mútua entre duas bobinas"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Transformador ideal**: **Up/Us = Np/Ns** e a potência se conserva (Up·ip = Us·is). Ex.: Up = 120 V, Np = 600, Ns = 100 → Us = **20 V** (abaixador). Se a tensão **cai**, a corrente **sobe** na mesma proporção.",
+      "**Corrente contínua (CC)**: sentido constante (pilhas, baterias, painéis solares). **Corrente alternada (CA)**: sentido muda periodicamente; no Brasil, **60 Hz** (60 ciclos por segundo). A CA é usada na distribuição porque sua tensão pode ser **elevada e reduzida por transformadores**, diminuindo as perdas por efeito Joule na transmissão."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Converta as unidades **antes** da conta (km/h ÷ 3,6; gramas em kg; cm em m) e escreva a fórmula; só então olhe as alternativas.",
+      "Confira a **ordem de grandeza** do resultado: um carro não freia em 2 m a 100 km/h, nem um passageiro de 70 kg pesa 70 N.",
+      "Nos itens conceituais, procure a palavra que estraga a alternativa: “sempre”, “nunca”, “depende da massa”, “se anulam”.",
+      "Sem desconto por erro: elimine as alternativas absurdas e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Quebrou o ímã: **dois ímãs**.",
+      "Norte geográfico = **sul magnético**.",
+      "Corrente **cria** campo (Oersted).",
+      "Carga parada ou paralela ao campo: **F = 0**.",
+      "Fluxo **variável** induz corrente (Faraday); Lenz: **oposição**.",
+      "Transformador: **Up/Us = Np/Ns**; só **CA**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Ao se partir um ímã ao meio, obtêm-se dois novos ímãs, cada um com polo norte e polo sul.",
+    "comment": "**Certo.** Inseparabilidade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Polos magnéticos de mesmo nome se atraem.",
+    "comment": "**Errado.** Iguais se repelem.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Fora do ímã, as linhas de campo magnético saem do polo norte e entram no polo sul.",
+    "comment": "**Certo.** Convenção.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O polo norte geográfico da Terra coincide com o seu polo norte magnético.",
+    "comment": "**Errado.** Fica próximo do sul magnético.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Ferro, níquel e cobalto são materiais ferromagnéticos.",
+    "comment": "**Certo.** Fortemente atraídos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Uma corrente elétrica em um fio retilíneo cria campo magnético com linhas circulares em torno do fio.",
+    "comment": "**Certo.** Oersted.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Um fio percorrido por corrente de 10 A cria, a 0,2 m de distância, campo magnético de 1 × 10⁻⁵ T.",
+    "comment": "**Certo.** μ0·i/(2πd).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "No interior de um solenoide longo, o campo magnético é nulo.",
+    "comment": "**Errado.** É praticamente uniforme e intenso.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Uma carga elétrica em repouso em um campo magnético não sofre força magnética.",
+    "comment": "**Certo.** v = 0.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Uma carga que se move paralelamente às linhas de campo magnético sofre força magnética máxima.",
+    "comment": "**Errado.** sen 0° = 0: força nula.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "Ao se partir um ímã em barra ao meio, obtêm-se",
+    "options": [
+     "um polo norte e um polo sul isolados.",
+     "dois ímãs, cada um com polos norte e sul.",
+     "dois pedaços sem magnetismo.",
+     "dois polos norte.",
+     "um ímã e um pedaço de ferro comum."
+    ],
+    "comment": "**Gabarito: B.** Inseparabilidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "O polo norte da agulha de uma bússola aponta para o",
+    "options": [
+     "polo norte magnético da Terra.",
+     "leste geográfico.",
+     "centro da Terra.",
+     "polo sul geográfico.",
+     "polo sul magnético da Terra, próximo do norte geográfico."
+    ],
+    "comment": "**Gabarito: E.** Opostos se atraem.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "O físico que demonstrou que uma corrente elétrica desvia a agulha de uma bússola foi",
+    "options": [
+     "Oersted.",
+     "Newton.",
+     "Kepler.",
+     "Pascal.",
+     "Arquimedes."
+    ],
+    "comment": "**Gabarito: A.** Corrente cria campo magnético.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "C",
+    "text": "Uma carga elétrica sofre força magnética nula quando",
+    "options": [
+     "move-se perpendicularmente ao campo.",
+     "move-se a 45° do campo.",
+     "está em repouso ou move-se paralelamente ao campo.",
+     "é negativa.",
+     "é positiva."
+    ],
+    "comment": "**Gabarito: C.** F = |q|·v·B·sen θ.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "Uma carga de 4 × 10⁻⁶ C move-se a 5 × 10³ m/s perpendicularmente a um campo de 0,2 T. A força magnética vale",
+    "options": [
+     "4 × 10⁻² N.",
+     "2 × 10⁻² N.",
+     "1 × 10⁻² N.",
+     "4 × 10⁻³ N.",
+     "4 × 10⁻⁴ N."
+    ],
+    "comment": "**Gabarito: D.** 4 × 10⁻⁶ · 5 × 10³ · 0,2 = 4 × 10⁻³ N.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "E",
+    "text": "A lei segundo a qual a corrente induzida se opõe à variação do fluxo que a produziu é a lei de",
+    "options": [
+     "Coulomb.",
+     "Ohm.",
+     "Faraday.",
+     "Ampère.",
+     "Lenz."
+    ],
+    "comment": "**Gabarito: E.** Conservação da energia.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "B",
+    "text": "Segundo a lei de Faraday, a força eletromotriz induzida em uma espira é",
+    "options": [
+     "proporcional ao fluxo magnético constante.",
+     "proporcional à rapidez da variação do fluxo magnético.",
+     "nula sempre que houver ímã.",
+     "independente do tempo.",
+     "proporcional à resistência da espira."
+    ],
+    "comment": "**Gabarito: B.** ε = −ΔΦ/Δt.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "O dispositivo que transforma energia mecânica em energia elétrica por indução eletromagnética é o",
+    "options": [
+     "gerador.",
+     "motor elétrico.",
+     "resistor.",
+     "capacitor.",
+     "fusível."
+    ],
+    "comment": "**Gabarito: A.** Usinas e dínamos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "C",
+    "text": "Um transformador ideal tem 2.000 espiras no primário e 100 no secundário. Ligado a 220 V, fornece",
+    "options": [
+     "4.400 V.",
+     "22 V.",
+     "11 V.",
+     "110 V.",
+     "2,2 V."
+    ],
+    "comment": "**Gabarito: C.** 220 · 100/2.000.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "A corrente alternada é usada na distribuição de energia elétrica principalmente porque",
+    "options": [
+     "não aquece os fios.",
+     "tem frequência nula.",
+     "dispensa geradores.",
+     "sua tensão pode ser elevada e reduzida por transformadores.",
+     "é mais segura que qualquer corrente contínua."
+    ],
+    "comment": "**Gabarito: D.** Reduz perdas na transmissão.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Física do ensino médio (eletromagnetismo).",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

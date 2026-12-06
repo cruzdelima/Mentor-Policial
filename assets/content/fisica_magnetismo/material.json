@@ -1,0 +1,256 @@
+{
+ "id": "fis-magnetismo-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "CBMPE26_TEN:magnetismo-e-eletromagnetismo"
+ ],
+ "kind": "resumo",
+ "title": "Magnetismo e eletromagnetismo",
+ "subtitle": "Física · Eletromagnetismo",
+ "minutes": 14,
+ "pdf": "fisica_magnetismo.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Conceitos de ímãs**, **Faraday/Lenz** e o **transformador**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Polos",
+       "Iguais repelem; opostos atraem; inseparáveis"
+      ],
+      [
+       "Linhas de campo",
+       "Saem do N e entram no S"
+      ],
+      [
+       "Terra",
+       "Norte geográfico ≈ sul magnético"
+      ],
+      [
+       "Fio",
+       "B = μ0·i/(2πd); linhas circulares"
+      ],
+      [
+       "Solenoide",
+       "B = μ0·n·i; campo uniforme; eletroímã"
+      ],
+      [
+       "Força na carga",
+       "F = |q|·v·B·sen θ; parada ou paralela: zero"
+      ],
+      [
+       "Força no fio",
+       "F = B·i·L·sen θ (motor)"
+      ],
+      [
+       "Fluxo",
+       "Φ = B·A·cos θ (weber)"
+      ],
+      [
+       "Faraday",
+       "Fluxo variável induz fem"
+      ],
+      [
+       "Lenz",
+       "Corrente induzida se opõe à variação"
+      ],
+      [
+       "Transformador",
+       "Up/Us = Np/Ns; só CA; potência conservada"
+      ],
+      [
+       "CA no Brasil",
+       "60 Hz"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Não existe **monopolo**.",
+      "Bússola: norte aponta o **norte geográfico**.",
+      "Corrente **cria** campo.",
+      "Ímã parado: **sem** indução.",
+      "Gerador: mecânica → **elétrica**.",
+      "Abaixou a tensão? A corrente **sobe**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ELETROMAGNETISMO",
+  "rootSub": "Magnetismo e indução",
+  "left": [
+   {
+    "label": "Ímãs",
+    "items": [
+     "Norte e sul",
+     "Inseparáveis",
+     "Iguais repelem"
+    ]
+   },
+   {
+    "label": "Terra",
+    "items": [
+     "Grande ímã",
+     "Bússola",
+     "Norte geográfico"
+    ]
+   },
+   {
+    "label": "Correntes",
+    "items": [
+     "Fio: circular",
+     "Solenoide",
+     "Eletroímã"
+    ]
+   },
+   {
+    "label": "Força",
+    "items": [
+     "Carga em movimento",
+     "Fio com corrente",
+     "Paralela: zero"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Faraday",
+    "items": [
+     "Fluxo variável",
+     "Fem induzida",
+     "Mais rápido, maior"
+    ]
+   },
+   {
+    "label": "Lenz",
+    "items": [
+     "Oposição",
+     "Conservação",
+     "Sinal de menos"
+    ]
+   },
+   {
+    "label": "Máquinas",
+    "items": [
+     "Gerador",
+     "Motor",
+     "Transformador"
+    ]
+   },
+   {
+    "label": "Correntes",
+    "items": [
+     "CC: pilhas",
+     "CA: 60 Hz",
+     "Transmissão"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Não existe polo magnético isolado.",
+    "comment": "**Certo.** Inseparabilidade."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O norte da bússola aponta para o polo norte magnético da Terra.",
+    "comment": "**Errado.** Aponta para o sul magnético (norte geográfico)."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Corrente elétrica gera campo magnético ao seu redor.",
+    "comment": "**Certo.** Oersted."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A força magnética sobre uma carga é máxima quando ela se move paralelamente ao campo.",
+    "comment": "**Errado.** É nula nesse caso."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A variação do fluxo magnético em uma espira induz força eletromotriz.",
+    "comment": "**Certo.** Faraday."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A corrente induzida reforça a variação de fluxo que a produziu.",
+    "comment": "**Errado.** Opõe-se (Lenz)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O gerador transforma energia mecânica em elétrica.",
+    "comment": "**Certo.** Indução."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Um transformador com Np = 200 e Ns = 1.000, ligado a 110 V, fornece 22 V.",
+    "comment": "**Errado.** Fornece 550 V (elevador)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O transformador não funciona com corrente contínua constante.",
+    "comment": "**Certo.** Sem fluxo variável."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A tesla é a unidade de fluxo magnético.",
+    "comment": "**Errado.** Fluxo: weber; campo: tesla."
+   }
+  ]
+ },
+ "sources": [
+  "Física do ensino médio.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

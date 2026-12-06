@@ -1,0 +1,308 @@
+{
+ "id": "fis-grandezas-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "CBMPE26_TEN:grandezas-fisicas-ordem-de-grandeza-e-vetores"
+ ],
+ "kind": "resumo",
+ "title": "Grandezas físicas, ordem de grandeza e vetores",
+ "subtitle": "Física · Fundamentos",
+ "minutes": 14,
+ "pdf": "fisica_grandezas.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Ordem de grandeza**, **conversões** e **resultante** de vetores."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Física, o AOCP cobra **problemas com contas** (MU, MUV, leis de Newton, energia, colisões), quase sempre com **g = 10 m/s²** e valores redondos, e itens **conceituais** (inércia, ação e reação, conservação). As alternativas erradas trazem o resultado de **erros comuns**: esquecer de converter km/h em m/s, usar v no lugar de v², somar velocidades no lugar de subtrair."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "SI (base)",
+       "m, kg, s, A, K, mol, cd"
+      ],
+      [
+       "Derivadas",
+       "N = kg·m/s²; J = N·m; W = J/s; Pa = N/m²"
+      ],
+      [
+       "Notação científica",
+       "a × 10ⁿ, com 1 ≤ a < 10"
+      ],
+      [
+       "Ordem de grandeza",
+       "a < 3,16 → 10ⁿ; a ≥ 3,16 → 10ⁿ⁺¹"
+      ],
+      [
+       "km/h e m/s",
+       "÷ 3,6 e × 3,6"
+      ],
+      [
+       "Volume",
+       "1 m³ = 1.000 L"
+      ],
+      [
+       "Escalares",
+       "massa, tempo, temperatura, energia, trabalho"
+      ],
+      [
+       "Vetoriais",
+       "deslocamento, velocidade, força, peso, impulso"
+      ],
+      [
+       "Resultante",
+       "R² = a² + b² + 2ab·cos θ"
+      ],
+      [
+       "Limites",
+       "|a − b| ≤ R ≤ a + b"
+      ],
+      [
+       "Perpendiculares",
+       "R = √(a² + b²)"
+      ],
+      [
+       "Decomposição",
+       "Fx = F·cos θ; Fy = F·sen θ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Kelvin **sem** “grau”.",
+      "**3,16** decide a ordem de grandeza.",
+      "72 km/h = **20 m/s**.",
+      "Trabalho e energia: **escalares**.",
+      "3 e 4 perpendiculares: **5**.",
+      "Vetor × negativo: **inverte**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "GRANDEZAS",
+  "rootSub": "Fundamentos da Física",
+  "left": [
+   {
+    "label": "SI",
+    "items": [
+     "m, kg, s",
+     "A, K, mol, cd",
+     "Prefixos"
+    ]
+   },
+   {
+    "label": "Notação",
+    "items": [
+     "a × 10 elevado n",
+     "1 ≤ a < 10",
+     "Ordem: 3,16"
+    ]
+   },
+   {
+    "label": "Conversões",
+    "items": [
+     "km/h ÷ 3,6",
+     "1 m³ = 1.000 L",
+     "1 h = 3.600 s"
+    ]
+   },
+   {
+    "label": "Dimensões",
+    "items": [
+     "Homogeneidade",
+     "Somar iguais",
+     "Conferir fórmula"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Escalares",
+    "items": [
+     "Massa",
+     "Energia",
+     "Temperatura"
+    ]
+   },
+   {
+    "label": "Vetoriais",
+    "items": [
+     "Força",
+     "Velocidade",
+     "Peso"
+    ]
+   },
+   {
+    "label": "Resultante",
+    "items": [
+     "Mesmo sentido: soma",
+     "Opostos: diferença",
+     "90 graus: Pitágoras"
+    ]
+   },
+   {
+    "label": "Componentes",
+    "items": [
+     "Fx = F cos",
+     "Fy = F sen",
+     "Paralelogramo"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O kelvin é a unidade de base de temperatura no SI.",
+    "comment": "**Certo.** K.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A ordem de grandeza de 3,5 × 10² é 10².",
+    "comment": "**Errado.** 3,5 ≥ 3,16: 10³.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "108 km/h correspondem a 30 m/s.",
+    "comment": "**Certo.** 108/3,6.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A energia é uma grandeza vetorial.",
+    "comment": "**Errado.** Escalar.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A força é uma grandeza vetorial.",
+    "comment": "**Certo.** Módulo, direção e sentido.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "É grandeza escalar",
+    "options": [
+     "a energia.",
+     "a força.",
+     "a velocidade.",
+     "o peso.",
+     "a aceleração."
+    ],
+    "comment": "**Gabarito: A.** Sem direção.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "C",
+    "text": "A velocidade de 15 m/s equivale a",
+    "options": [
+     "4,2 km/h.",
+     "15 km/h.",
+     "54 km/h.",
+     "150 km/h.",
+     "36 km/h."
+    ],
+    "comment": "**Gabarito: C.** 15 · 3,6.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "A unidade de base de massa no SI é o",
+    "options": [
+     "grama.",
+     "newton.",
+     "quilograma-força.",
+     "libra.",
+     "quilograma."
+    ],
+    "comment": "**Gabarito: E.** kg.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "A resultante de duas forças de 10 N e 4 N com sentidos opostos é",
+    "options": [
+     "14 N.",
+     "6 N.",
+     "40 N.",
+     "2,5 N.",
+     "zero."
+    ],
+    "comment": "**Gabarito: B.** |10 − 4|.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A ordem de grandeza de 0,0007 é",
+    "options": [
+     "10⁻⁵.",
+     "10⁻².",
+     "10⁻⁴.",
+     "10⁻³.",
+     "10³."
+    ],
+    "comment": "**Gabarito: D.** 7 × 10⁻⁴; 7 > 3,16 → 10⁻³.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "INMETRO, Sistema Internacional de Unidades; física do ensino médio.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

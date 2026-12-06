@@ -1,0 +1,286 @@
+{
+ "id": "fis-gravitacao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "CBMPE26_TEN:gravitacao-e-mecanica-celeste"
+ ],
+ "kind": "aprofundado",
+ "title": "Gravitação e mecânica celeste",
+ "subtitle": "Física · Mecânica do universo",
+ "minutes": 75,
+ "pdf": "fisica_gravitacao_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Duas ideias resolvem a maioria das questões: a força gravitacional é **inversamente proporcional ao quadrado da distância** (dobrar a distância divide a força por **4**) e a **terceira lei de Kepler** (T² proporcional a a³). Além disso, a banca cobra conceitos: por que há **marés**, por que existem **estações do ano** (inclinação do eixo, e **não** a distância ao Sol) e por que o astronauta “flutua” (**queda livre**, não ausência de gravidade)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Modelos do universo"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Geocêntrico** (Ptolomeu): a Terra no centro, com os astros girando em torno dela.",
+      "**Heliocêntrico** (Copérnico): o Sol no centro. **Galileu** reforçou o modelo com o telescópio (luas de Júpiter, fases de Vênus). **Kepler** descreveu as órbitas, e **Newton** explicou a causa com a gravitação universal.",
+      "**Origem do universo**: pelo modelo do **Big Bang**, o universo surgiu de um estado extremamente quente e denso há cerca de **13,8 bilhões de anos** e está em **expansão** (afastamento das galáxias observado por Hubble). A **radiação cósmica de fundo** é uma das evidências."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Leis de Kepler"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Lei",
+      "Enunciado",
+      "Consequência"
+     ],
+     "widths": [
+      0.18,
+      0.42,
+      0.4
+     ],
+     "rows": [
+      [
+       "**1ª (órbitas)**",
+       "Os planetas descrevem órbitas **elípticas**, com o Sol em um dos **focos**",
+       "Há ponto mais próximo (**periélio**) e mais distante (**afélio**)"
+      ],
+      [
+       "**2ª (áreas)**",
+       "O segmento Sol–planeta varre **áreas iguais em tempos iguais**",
+       "O planeta é **mais rápido no periélio** e mais lento no afélio"
+      ],
+      [
+       "**3ª (períodos)**",
+       "**T²/a³ = constante** para todos os planetas do mesmo sistema (a = raio médio da órbita)",
+       "Quanto mais longe, **maior o período**. Se a quadruplica, T fica **8 vezes** maior"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Lei da gravitação universal"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Dois corpos se atraem com força **F = G·M·m/d²**, proporcional ao **produto das massas** e **inversamente proporcional ao quadrado da distância** entre seus centros. G = 6,67 × 10⁻¹¹ N·m²/kg² (constante universal).",
+      "**Dobrar a distância** divide a força por **4**; **triplicar** divide por **9**; dobrar **uma** das massas dobra a força.",
+      "A força é de **atração**, age **a distância** e forma um par de **ação e reação**: a Terra atrai a Lua com a mesma intensidade com que a Lua atrai a Terra."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Aceleração da gravidade e peso"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Na superfície de um planeta de massa M e raio R: **g = G·M/R²** (na Terra, ≈ 9,8 m/s², arredondado para 10 m/s²).",
+      "A uma altitude h: g' = G·M/(R + h)². A uma altura igual ao **raio da Terra** (h = R, distância 2R do centro), **g' = g/4**.",
+      "**Peso** é força: **P = m·g** (newtons). A **massa** não muda de lugar para lugar; o **peso** muda. Na Lua (g ≈ 1,6 m/s²), um corpo de 60 kg pesa cerca de 96 N."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: imponderabilidade",
+     "text": "Na Estação Espacial (≈ 400 km de altitude), a gravidade ainda vale cerca de **90%** da superfície. Os astronautas “flutuam” porque estão em **queda livre** junto com a nave, em órbita, e **não** porque a gravidade é zero."
+    },
+    {
+     "t": "h2",
+     "text": "5. Satélites, marés e estações"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Em órbita circular, a gravidade faz o papel de **força centrípeta**: v = √(G·M/r). A velocidade orbital **não depende da massa do satélite** e **diminui** quanto maior o raio.",
+      "**Satélite geoestacionário**: período de **24 horas**, órbita **equatorial**, a cerca de **36.000 km** de altitude; parece parado em relação ao solo (telecomunicações, meteorologia).",
+      "**Marés**: causadas principalmente pela **diferença de atração da Lua** entre os lados da Terra (o Sol contribui menos). Há, em geral, **duas marés altas e duas baixas por dia**. Nas luas **nova e cheia** (Sol, Terra e Lua alinhados), ocorrem as marés de **sizígia**, mais intensas; nas luas **crescente e minguante**, as de **quadratura**, mais fracas.",
+      "**Estações do ano**: decorrem da **inclinação do eixo de rotação** da Terra (≈ 23,5°) em relação ao plano da órbita, que muda a incidência dos raios solares em cada hemisfério. **Não** se devem à variação da distância Terra–Sol (a órbita é quase circular).",
+      "**Eclipses**: solar (a Lua entre o Sol e a Terra, na lua nova) e lunar (a Terra entre o Sol e a Lua, na lua cheia)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Distância × 2 → força ÷ **4**.",
+      "Kepler 2: mais **rápido** no periélio.",
+      "Kepler 3: T² ∝ a³.",
+      "g em h = R: **g/4**.",
+      "Astronauta flutua: **queda livre**.",
+      "Estações: **inclinação do eixo**.",
+      "Sizígia (nova e cheia): marés **maiores**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Segundo a primeira lei de Kepler, os planetas descrevem órbitas elípticas, com o Sol ocupando um dos focos.",
+    "comment": "**Certo.** Lei das órbitas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Segundo a segunda lei de Kepler, a velocidade de um planeta é maior no afélio.",
+    "comment": "**Errado.** É maior no periélio.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Pela terceira lei de Kepler, planetas mais distantes do Sol têm períodos de translação maiores.",
+    "comment": "**Certo.** T² ∝ a³.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Se o raio médio da órbita de um planeta fosse quatro vezes maior, seu período seria oito vezes maior.",
+    "comment": "**Certo.** T² ∝ 64 → T × 8.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "A força gravitacional entre dois corpos é diretamente proporcional à distância entre eles.",
+    "comment": "**Errado.** Inversamente proporcional ao quadrado.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Dobrando-se a distância entre dois corpos, a força gravitacional entre eles fica dividida por quatro.",
+    "comment": "**Certo.** 1/d².",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "Dobrando-se a massa de um dos corpos, a força gravitacional fica quatro vezes maior.",
+    "comment": "**Errado.** Fica duas vezes maior.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "A força com que a Terra atrai a Lua tem a mesma intensidade da força com que a Lua atrai a Terra.",
+    "comment": "**Certo.** Ação e reação.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A uma altura igual ao raio da Terra, a aceleração da gravidade vale um quarto do valor na superfície.",
+    "comment": "**Certo.** Distância 2R.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A massa de um corpo na Lua é menor do que a sua massa na Terra.",
+    "comment": "**Errado.** A massa é a mesma; o peso é que muda.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Um corpo de massa 60 kg tem peso de cerca de 600 N na superfície da Terra.",
+    "comment": "**Certo.** P = m·g com g = 10.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Os astronautas flutuam na Estação Espacial porque a gravidade é nula naquela altitude.",
+    "comment": "**Errado.** Estão em queda livre; g ≈ 90% da superfície.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "A velocidade de um satélite em órbita circular não depende da sua massa.",
+    "comment": "**Certo.** v = √(GM/r).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Um satélite geoestacionário completa uma volta em torno da Terra a cada 12 horas.",
+    "comment": "**Errado.** A cada 24 horas.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "As marés são causadas principalmente pela atração gravitacional da Lua.",
+    "comment": "**Certo.** O Sol contribui menos.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "As marés de sizígia, mais intensas, ocorrem nas fases crescente e minguante.",
+    "comment": "**Errado.** Ocorrem nas luas nova e cheia.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "As estações do ano decorrem da inclinação do eixo de rotação da Terra em relação ao plano da órbita.",
+    "comment": "**Certo.** ≈ 23,5°.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "O verão ocorre quando a Terra está mais próxima do Sol.",
+    "comment": "**Errado.** As estações não se devem à distância.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "O modelo heliocêntrico foi proposto por Copérnico.",
+    "comment": "**Certo.** Sol no centro.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "C",
+    "text": "Pelo modelo do Big Bang, o universo está em expansão.",
+    "comment": "**Certo.** Afastamento das galáxias.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Física do ensino médio (gravitação e astronomia).",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

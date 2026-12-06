@@ -1,0 +1,256 @@
+{
+ "id": "fis-ondas-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "FIS",
+ "topicIds": [
+  "CBMPE26_TEN:ondas-optica-e-radiacao"
+ ],
+ "kind": "resumo",
+ "title": "Ondas, óptica e radiação",
+ "subtitle": "Física · Ondas e óptica",
+ "minutes": 16,
+ "pdf": "fisica_ondas_optica.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**v = λ·f**, **espelhos**, **lentes e visão** e o **espectro**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Mecânica x eletromagnética",
+       "Precisa de meio x propaga no vácuo (c = 3 × 10⁸ m/s)"
+      ],
+      [
+       "Transversal x longitudinal",
+       "Luz, corda x som no ar"
+      ],
+      [
+       "Equação",
+       "v = λ·f; f fixa na refração"
+      ],
+      [
+       "Som",
+       "340 m/s no ar; audível 20 Hz a 20 kHz"
+      ],
+      [
+       "Qualidades",
+       "Altura (f), intensidade (amplitude), timbre (forma)"
+      ],
+      [
+       "Doppler",
+       "Aproximação: mais agudo"
+      ],
+      [
+       "Espelho plano",
+       "Virtual, direita, mesmo tamanho"
+      ],
+      [
+       "Convexo",
+       "Virtual, direita, menor"
+      ],
+      [
+       "Gauss",
+       "1/f = 1/p + 1/p'; f = R/2"
+      ],
+      [
+       "Refração",
+       "n = c/v; Snell; meio mais refringente: aproxima da normal"
+      ],
+      [
+       "Visão",
+       "Miopia: divergente; hipermetropia: convergente"
+      ],
+      [
+       "Espectro",
+       "Rádio < micro < IV < visível < UV < X < gama"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Som no vácuo: **não**.",
+      "Refração: **f não muda**.",
+      "Sirene chegando: **mais aguda**.",
+      "Retrovisor: **convexo**.",
+      "Fibra óptica: **reflexão total**.",
+      "Gama: **maior energia**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ONDAS E ÓPTICA",
+  "rootSub": "Ondas, luz e radiação",
+  "left": [
+   {
+    "label": "Ondas",
+    "items": [
+     "Mecânicas",
+     "Eletromagnéticas",
+     "v = lambda · f"
+    ]
+   },
+   {
+    "label": "Som",
+    "items": [
+     "340 m/s no ar",
+     "Altura e timbre",
+     "Doppler"
+    ]
+   },
+   {
+    "label": "Espelhos",
+    "items": [
+     "Plano: virtual",
+     "Côncavo",
+     "Convexo: menor"
+    ]
+   },
+   {
+    "label": "Refração",
+    "items": [
+     "n = c/v",
+     "Snell",
+     "Reflexão total"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Lentes",
+    "items": [
+     "Bordas finas",
+     "Bordas grossas",
+     "Dioptria"
+    ]
+   },
+   {
+    "label": "Visão",
+    "items": [
+     "Miopia: diverg.",
+     "Hipermetropia",
+     "Astigmatismo"
+    ]
+   },
+   {
+    "label": "Espectro",
+    "items": [
+     "Rádio a gama",
+     "Infravermelho",
+     "Ultravioleta"
+    ]
+   },
+   {
+    "label": "Ionizante",
+    "items": [
+     "Raios X",
+     "Gama",
+     "Proteção"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Ondas eletromagnéticas propagam-se no vácuo.",
+    "comment": "**Certo.** c = 3 × 10⁸ m/s."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na refração, a frequência da onda se altera.",
+    "comment": "**Errado.** Permanece constante."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Um som de 680 Hz no ar (340 m/s) tem comprimento de onda de 0,5 m.",
+    "comment": "**Certo.** 340/680."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A intensidade de um som depende da sua frequência.",
+    "comment": "**Errado.** Depende da amplitude."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Espelhos convexos ampliam o campo visual e formam imagens menores.",
+    "comment": "**Certo.** Retrovisores."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "No espelho plano, a imagem é real e invertida.",
+    "comment": "**Errado.** Virtual e direita."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A fibra óptica funciona com base na reflexão total.",
+    "comment": "**Certo.** Ângulo limite."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A hipermetropia é corrigida com lentes divergentes.",
+    "comment": "**Errado.** Convergentes."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O infravermelho é utilizado por câmeras térmicas.",
+    "comment": "**Certo.** Calor radiante."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "As ondas de rádio têm maior frequência que os raios X.",
+    "comment": "**Errado.** Menor."
+   }
+  ]
+ },
+ "sources": [
+  "Física do ensino médio.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}
