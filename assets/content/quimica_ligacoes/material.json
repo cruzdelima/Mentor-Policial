@@ -1,0 +1,256 @@
+{
+ "id": "qui-ligacoes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "QUI-02"
+ ],
+ "kind": "resumo",
+ "title": "Ligações químicas e geometria molecular",
+ "subtitle": "Química · Estrutura da matéria",
+ "minutes": 16,
+ "pdf": "quimica_ligacoes.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Tipo de ligação**, **geometria**, **polaridade** e **ligação de hidrogênio**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Iônica",
+       "Metal + ametal; transferência; conduz fundido ou em solução"
+      ],
+      [
+       "Covalente",
+       "Ametais; compartilhamento; simples, dupla, tripla"
+      ],
+      [
+       "Metálica",
+       "Mar de elétrons; ligas (aço, bronze, latão)"
+      ],
+      [
+       "Nox",
+       "Simples 0; H +1; O −2; soma 0 ou carga do íon"
+      ],
+      [
+       "Linear",
+       "CO2 (apolar), HCl (polar)"
+      ],
+      [
+       "Angular",
+       "H2O: polar"
+      ],
+      [
+       "Piramidal",
+       "NH3: polar"
+      ],
+      [
+       "Tetraédrica",
+       "CH4: apolar"
+      ],
+      [
+       "Polaridade",
+       "Vetores não se anulam → polar"
+      ],
+      [
+       "London",
+       "Apolares; mais fraca"
+      ],
+      [
+       "Ligação de H",
+       "H–F, H–O, H–N; mais forte"
+      ],
+      [
+       "Ebulição",
+       "Forças mais intensas → maior"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "NaCl: **iônico**; HCl: **covalente**.",
+      "Sólido iônico **não** conduz.",
+      "Água **angular**; CO2 **linear**.",
+      "Ligação polar ≠ molécula polar.",
+      "Semelhante dissolve **semelhante**.",
+      "Ferver água rompe ligações **de hidrogênio**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LIGAÇÕES",
+  "rootSub": "Estrutura da matéria",
+  "left": [
+   {
+    "label": "Octeto",
+    "items": [
+     "8 na valência",
+     "Metais perdem",
+     "Ametais ganham"
+    ]
+   },
+   {
+    "label": "Iônica",
+    "items": [
+     "Metal + ametal",
+     "Cristais",
+     "Conduz em solução"
+    ]
+   },
+   {
+    "label": "Covalente",
+    "items": [
+     "Compartilha",
+     "Dupla e tripla",
+     "Dativa"
+    ]
+   },
+   {
+    "label": "Metálica",
+    "items": [
+     "Mar de elétrons",
+     "Condutora",
+     "Ligas"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Nox",
+    "items": [
+     "Simples: 0",
+     "H: +1; O: -2",
+     "Soma: 0"
+    ]
+   },
+   {
+    "label": "Geometria",
+    "items": [
+     "H2O angular",
+     "NH3 piramidal",
+     "CH4 tetraédrica"
+    ]
+   },
+   {
+    "label": "Polaridade",
+    "items": [
+     "CO2 apolar",
+     "H2O polar",
+     "Semelhante dissolve"
+    ]
+   },
+   {
+    "label": "Forças",
+    "items": [
+     "London",
+     "Dipolo-dipolo",
+     "Ligação de H"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O cloreto de sódio é um composto iônico.",
+    "comment": "**Certo.** Na + Cl."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O HCl gasoso é formado por ligação iônica.",
+    "comment": "**Errado.** Covalente polar."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O Nox do oxigênio na maioria dos compostos é −2.",
+    "comment": "**Certo.** Exceto peróxidos."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "No NH4⁺, o Nox do nitrogênio é +3.",
+    "comment": "**Errado.** É −3."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A molécula de CCl4 é apolar.",
+    "comment": "**Certo.** Tetraédrica simétrica."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A molécula de água é linear.",
+    "comment": "**Errado.** Angular."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Ligações de hidrogênio ocorrem quando o H está ligado a F, O ou N.",
+    "comment": "**Certo.** Muito eletronegativos."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Substâncias apolares dissolvem-se facilmente em água.",
+    "comment": "**Errado.** Semelhante dissolve semelhante."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O bronze é uma liga de cobre e estanho.",
+    "comment": "**Certo.** Cu + Sn."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Compostos moleculares costumam ter temperaturas de fusão mais altas que os iônicos.",
+    "comment": "**Errado.** Mais baixas, em geral."
+   }
+  ]
+ },
+ "sources": [
+  "Feltre; Usberco e Salvador.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "id": "qui-fogo-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:aspectos-quimicos-do-fogo-e-da-combustao"
+ ],
+ "kind": "resumo",
+ "title": "Aspectos químicos do fogo e da combustão",
+ "subtitle": "Química · Química do fogo",
+ "minutes": 16,
+ "pdf": "quimica_fogo.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Tetraedro**, **fulgor x combustão x ignição**, **CO** e **classe x agente**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Combustão",
+       "Oxirredução exotérmica; O2 oxidante; combustível redutor"
+      ],
+      [
+       "Tetraedro",
+       "Combustível, comburente, calor, reação em cadeia"
+      ],
+      [
+       "Fulgor",
+       "Inflama com fonte externa; chama não se mantém"
+      ],
+      [
+       "Combustão (ponto)",
+       "Chama se mantém"
+      ],
+      [
+       "Ignição",
+       "Inflama sem fonte externa"
+      ],
+      [
+       "Limites",
+       "Entre LII e LSI (metano ≈ 5% a 15%)"
+      ],
+      [
+       "Incompleta",
+       "CO e fuligem; chama amarela"
+      ],
+      [
+       "CO",
+       "Carboxiemoglobina; afinidade > 200 × O2"
+      ],
+      [
+       "Extinção",
+       "Resfriamento, abafamento, isolamento, química"
+      ],
+      [
+       "Classes",
+       "A sólidos; B líquidos e gases; C elétricos; D metais; K óleos"
+      ],
+      [
+       "Agentes",
+       "Água (A); espuma (B); CO2 e pó (B, C); pó especial (D)"
+      ],
+      [
+       "Fenômenos",
+       "Flashover, backdraft, BLEVE, explosão de poeira"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Queimam os **vapores**.",
+      "Gasolina: fulgor **abaixo de zero**.",
+      "CO: **incolor e inodoro**.",
+      "Pó químico **quebra** a reação em cadeia.",
+      "Energizado: **sem água**.",
+      "Metal e gordura: **sem água**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "QUÍMICA DO FOGO",
+  "rootSub": "Combustão e extinção",
+  "left": [
+   {
+    "label": "Tetraedro",
+    "items": [
+     "Combustível",
+     "Comburente",
+     "Calor e cadeia"
+    ]
+   },
+   {
+    "label": "Pontos",
+    "items": [
+     "Fulgor",
+     "Combustão",
+     "Ignição"
+    ]
+   },
+   {
+    "label": "Limites",
+    "items": [
+     "LII e LSI",
+     "Mistura pobre",
+     "Mistura rica"
+    ]
+   },
+   {
+    "label": "Produtos",
+    "items": [
+     "CO2 e água",
+     "CO e fuligem",
+     "HCN e HCl"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Extinção",
+    "items": [
+     "Resfriamento",
+     "Abafamento",
+     "Isolamento"
+    ]
+   },
+   {
+    "label": "Classes",
+    "items": [
+     "A, B, C",
+     "D: metais",
+     "K: gorduras"
+    ]
+   },
+   {
+    "label": "Agentes",
+    "items": [
+     "Água",
+     "Espuma e CO2",
+     "Pós químicos"
+    ]
+   },
+   {
+    "label": "Fenômenos",
+    "items": [
+     "Flashover",
+     "Backdraft",
+     "BLEVE"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O comburente mais comum é o oxigênio do ar.",
+    "comment": "**Certo.** ≈ 21%."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No ponto de fulgor, a chama se mantém após a retirada da fonte de calor.",
+    "comment": "**Errado.** Isso é o ponto de combustão."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A autoignição ocorre sem fonte externa de chama.",
+    "comment": "**Certo.** Ponto de ignição."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Acima do limite superior de inflamabilidade, a mistura queima com mais intensidade.",
+    "comment": "**Errado.** Rica demais: não queima."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A chama amarelada e a fumaça escura indicam combustão incompleta.",
+    "comment": "**Certo.** Fuligem."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O CO tem cheiro forte e característico, o que facilita sua detecção.",
+    "comment": "**Errado.** Incolor e inodoro."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Fechar a válvula de um botijão em chamas é exemplo de extinção por isolamento.",
+    "comment": "**Certo.** Retira o combustível."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Incêndios de classe K envolvem metais pirofóricos.",
+    "comment": "**Errado.** Óleos e gorduras de cozinha."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O pó químico à base de bicarbonato de sódio é indicado para as classes B e C.",
+    "comment": "**Certo.** Pó BC."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O flashover é a explosão causada pela entrada de ar em ambiente pobre em oxigênio.",
+    "comment": "**Errado.** Isso é backdraft."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Manuais de combate a incêndio; ABNT NBR 12693.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

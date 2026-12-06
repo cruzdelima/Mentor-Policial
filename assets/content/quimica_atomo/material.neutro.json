@@ -1,0 +1,257 @@
+{
+ "id": "qui-atomo-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "QUI-01"
+ ],
+ "kind": "resumo",
+ "title": "Estrutura atômica e tabela periódica",
+ "subtitle": "Química · Estrutura da matéria",
+ "minutes": 18,
+ "pdf": "quimica_atomo.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**A = Z + N**, **isótopos**, **propriedades periódicas** e **meia-vida**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Substância simples",
+       "Um elemento (O2, O3); alotropia"
+      ],
+      [
+       "Misturas",
+       "Homogênea: 1 fase; heterogênea: 2 ou mais"
+      ],
+      [
+       "Separação",
+       "Filtração, decantação, destilação simples e fracionada"
+      ],
+      [
+       "Modelos",
+       "Dalton, Thomson, Rutherford (núcleo), Bohr (níveis)"
+      ],
+      [
+       "Partículas",
+       "A = Z + N; neutro: elétrons = prótons"
+      ],
+      [
+       "Íons",
+       "Cátion perde e⁻; ânion ganha e⁻"
+      ],
+      [
+       "Semelhanças",
+       "Isótopos (Z), isóbaros (A), isótonos (N)"
+      ],
+      [
+       "Pauling",
+       "1s 2s 2p 3s 3p 4s 3d 4p ...; s2 p6 d10 f14"
+      ],
+      [
+       "Tabela",
+       "18 grupos; 7 períodos (camadas)"
+      ],
+      [
+       "Raio",
+       "Cresce para baixo e para a esquerda"
+      ],
+      [
+       "Eletronegatividade",
+       "Cresce para cima e para a direita (F máximo)"
+      ],
+      [
+       "Radiação",
+       "α: A − 4, Z − 2; β: Z + 1; γ: sem mudança; m0/2ⁿ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Z = **prótons** = identidade do elemento.",
+      "Isótopos: mesmo **Z**.",
+      "Na⁺: **10** elétrons.",
+      "Flúor: **mais eletronegativo**.",
+      "Gama: **mais penetrante**.",
+      "Proteção: **tempo, distância, blindagem**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ÁTOMO E TABELA",
+  "rootSub": "Estrutura da matéria",
+  "left": [
+   {
+    "label": "Matéria",
+    "items": [
+     "Simples e composta",
+     "Alotropia",
+     "Misturas"
+    ]
+   },
+   {
+    "label": "Separação",
+    "items": [
+     "Filtração",
+     "Decantação",
+     "Destilação"
+    ]
+   },
+   {
+    "label": "Modelos",
+    "items": [
+     "Dalton e Thomson",
+     "Rutherford",
+     "Bohr"
+    ]
+   },
+   {
+    "label": "Partículas",
+    "items": [
+     "A = Z + N",
+     "Cátion e ânion",
+     "Isótopos"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Pauling",
+    "items": [
+     "s2 p6 d10 f14",
+     "Valência",
+     "Ex.: Fe 4s2 3d6"
+    ]
+   },
+   {
+    "label": "Tabela",
+    "items": [
+     "18 grupos",
+     "7 períodos",
+     "Metais e ametais"
+    ]
+   },
+   {
+    "label": "Periódicas",
+    "items": [
+     "Raio: baixo, esq.",
+     "Eletroneg.: flúor",
+     "Ionização: cima"
+    ]
+   },
+   {
+    "label": "Radiação",
+    "items": [
+     "Alfa, beta, gama",
+     "Meia-vida",
+     "Fissão e fusão"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Um átomo com Z = 20 e A = 40 tem 20 nêutrons.",
+    "comment": "**Certo.** 40 − 20."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Isótopos têm o mesmo número de massa e números atômicos diferentes.",
+    "comment": "**Errado.** Mesmo Z, A diferente."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O cátion Ca²⁺ formou-se pela perda de dois elétrons.",
+    "comment": "**Certo.** Cátion perde."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A decantação é o método adequado para separar dois líquidos miscíveis.",
+    "comment": "**Errado.** Destilação fracionada."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Os metais alcalinos pertencem ao grupo 1.",
+    "comment": "**Certo.** Li, Na, K."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A eletronegatividade aumenta de cima para baixo em um grupo.",
+    "comment": "**Errado.** Aumenta de baixo para cima."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O período em que o elemento está indica o número de camadas eletrônicas.",
+    "comment": "**Certo.** Período = camadas."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Na emissão beta, o número de massa diminui 4 unidades.",
+    "comment": "**Errado.** A não muda; Z + 1."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Após duas meias-vidas, resta um quarto da amostra radioativa.",
+    "comment": "**Certo.** 1/2²."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A fusão nuclear é a divisão de um núcleo pesado em núcleos menores.",
+    "comment": "**Errado.** Isso é fissão."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Feltre; Usberco e Salvador.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

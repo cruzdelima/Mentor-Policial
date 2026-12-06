@@ -1,0 +1,308 @@
+{
+ "id": "qui-funcoes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "QUI-03"
+ ],
+ "kind": "resumo",
+ "title": "Funções inorgânicas",
+ "subtitle": "Química · Funções inorgânicas",
+ "minutes": 16,
+ "pdf": "quimica_funcoes_inorganicas.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Classificar**, **nomear**, **força** e **neutralização**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Arrhenius",
+       "Ácido libera H⁺; base libera OH⁻ (em água)"
+      ],
+      [
+       "Brønsted-Lowry",
+       "Ácido doa H⁺; base recebe H⁺"
+      ],
+      [
+       "Lewis",
+       "Ácido recebe par de e⁻; base doa"
+      ],
+      [
+       "Hidrácidos",
+       "-ídrico; fortes HCl, HBr, HI; HF moderado"
+      ],
+      [
+       "Oxiácidos",
+       "O − H ≥ 2 forte; = 1 moderado; = 0 fraco; H2CO3 fraco"
+      ],
+      [
+       "Bases fortes",
+       "Grupos 1 e 2 (exceto Be, Mg)"
+      ],
+      [
+       "NH4OH",
+       "Base fraca e solúvel"
+      ],
+      [
+       "Neutralização",
+       "Ácido + base → sal + água"
+      ],
+      [
+       "Nomes dos sais",
+       "-eto, -ato, -ito"
+      ],
+      [
+       "Sais úteis",
+       "NaHCO3 (extintor), NaClO (água sanitária), CaCO3"
+      ],
+      [
+       "Óxidos",
+       "Ácidos (CO2, SO2), básicos (CaO), anfóteros (Al2O3), neutros (CO)"
+      ],
+      [
+       "Indicadores",
+       "Fenolftaleína rosa em base; tornassol vermelho em ácido"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Ácido **na** água, nunca água no ácido.",
+      "H2CO3: **fraco**.",
+      "Soda cáustica: **NaOH**; cal viva: **CaO**.",
+      "-oso vira **-ito**; -ico vira **-ato**.",
+      "Chuva ácida: **SO2 e NO2**.",
+      "CO: **neutro** e tóxico."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "INORGÂNICAS",
+  "rootSub": "Ácidos, bases, sais, óxidos",
+  "left": [
+   {
+    "label": "Teorias",
+    "items": [
+     "Arrhenius",
+     "Brønsted-Lowry",
+     "Lewis"
+    ]
+   },
+   {
+    "label": "Ácidos",
+    "items": [
+     "Hidrácidos",
+     "Oxiácidos",
+     "Força"
+    ]
+   },
+   {
+    "label": "Bases",
+    "items": [
+     "NaOH forte",
+     "Ca(OH)2 cal",
+     "NH4OH fraca"
+    ]
+   },
+   {
+    "label": "Cuidados",
+    "items": [
+     "Ácido na água",
+     "Corrosivos",
+     "EPI"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Sais",
+    "items": [
+     "Neutralização",
+     "-eto, -ato, -ito",
+     "NaHCO3"
+    ]
+   },
+   {
+    "label": "Óxidos",
+    "items": [
+     "Ácidos: CO2",
+     "Básicos: CaO",
+     "Neutros: CO"
+    ]
+   },
+   {
+    "label": "Ambiente",
+    "items": [
+     "Chuva ácida",
+     "SO2 e NO2",
+     "pH < 5,6"
+    ]
+   },
+   {
+    "label": "Indicadores",
+    "items": [
+     "Fenolftaleína",
+     "Tornassol",
+     "Repolho roxo"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O HCl, em água, libera íons H⁺.",
+    "comment": "**Certo.** Arrhenius.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O HF é um ácido forte.",
+    "comment": "**Errado.** Moderado.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Hidróxidos de metais alcalinos são bases fortes.",
+    "comment": "**Certo.** NaOH, KOH.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A neutralização de um ácido por uma base produz apenas gás carbônico.",
+    "comment": "**Errado.** Sal + água.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O sal derivado do ácido sulfúrico é o sulfato.",
+    "comment": "**Certo.** -ico → -ato.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "O ácido presente nas baterias automotivas é o",
+    "options": [
+     "H2SO4.",
+     "HCl.",
+     "HNO3.",
+     "H3PO4.",
+     "H2CO3."
+    ],
+    "comment": "**Gabarito: A.** Ácido sulfúrico.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "C",
+    "text": "O óxido de cálcio (CaO), a cal viva, é um óxido",
+    "options": [
+     "ácido.",
+     "neutro.",
+     "básico.",
+     "anfótero.",
+     "peróxido."
+    ],
+    "comment": "**Gabarito: C.** Forma Ca(OH)2 com água.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "O sal derivado do ácido clorídrico recebe a terminação",
+    "options": [
+     "-ato.",
+     "-ito.",
+     "-oso.",
+     "-ico.",
+     "-eto."
+    ],
+    "comment": "**Gabarito: E.** Cloreto.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "O bicarbonato de sódio é usado em extintores de",
+    "options": [
+     "espuma.",
+     "pó químico.",
+     "água pressurizada.",
+     "CO2.",
+     "halon."
+    ],
+    "comment": "**Gabarito: B.** Pó BC.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Para diluir ácido sulfúrico concentrado com segurança, deve-se",
+    "options": [
+     "despejar a água rapidamente sobre o ácido.",
+     "aquecer o ácido antes.",
+     "misturar com base forte.",
+     "adicionar o ácido à água, lentamente.",
+     "congelar a água."
+    ],
+    "comment": "**Gabarito: D.** Reação muito exotérmica.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Feltre; Usberco e Salvador.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

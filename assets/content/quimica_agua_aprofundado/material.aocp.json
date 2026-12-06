@@ -1,0 +1,397 @@
+{
+ "id": "qui-agua-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:quimica-da-agua"
+ ],
+ "kind": "aprofundado",
+ "title": "Química da água",
+ "subtitle": "Química · Água",
+ "minutes": 60,
+ "pdf": "quimica_agua_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Dois blocos caem sempre: as **propriedades** que vêm das **ligações de hidrogênio** (alto ponto de ebulição, alto calor específico, gelo que flutua) e a **sequência do tratamento** (coagulação → floculação → decantação → filtração → desinfecção → fluoretação), com o **produto químico** de cada etapa."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."
+    },
+    {
+     "t": "h2",
+     "text": "1. Estrutura e propriedades"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Molécula **angular** (≈ 104,5°) e **polar**; entre as moléculas formam-se **ligações de hidrogênio**.",
+      "Consequências: **ponto de ebulição alto** (100 °C ao nível do mar) para uma molécula tão pequena; **alto calor específico** (1 cal/g·°C: aquece e esfria devagar, regulando o clima); **alto calor latente de vaporização** (≈ 540 cal/g); **alta tensão superficial**.",
+      "**Anomalia da água**: a densidade é **máxima a 4 °C**; ao congelar, a água **expande** (cerca de 9%) e o **gelo é menos denso**, por isso **flutua** e lagos congelam de cima para baixo, preservando a vida no fundo. A expansão também rompe canos e rochas.",
+      "**“Solvente universal”**: por ser polar, dissolve muitas substâncias iônicas e polares (mas não óleos e gorduras).",
+      "**Autoionização**: H2O ⇌ H⁺ + OH⁻; água pura a 25 °C tem **pH 7**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Água na natureza"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Ciclo hidrológico**: evaporação, transpiração, condensação (nuvens), precipitação, infiltração e escoamento; movido pela **energia solar**.",
+      "Cerca de **97%** da água do planeta é **salgada**; da água doce, a maior parte está em **geleiras** e **aquíferos**.",
+      "**Água dura**: rica em íons **Ca²⁺ e Mg²⁺**; dificulta a formação de espuma do sabão e forma **incrustações** em caldeiras e canos.",
+      "**Parâmetros de qualidade**: pH, turbidez, cor, **oxigênio dissolvido (OD)**, **coliformes** (indicam contaminação fecal), cloro residual, metais.",
+      "**Potável**: própria para consumo humano, dentro dos limites do padrão de potabilidade do Ministério da Saúde (Portaria GM/MS 888/2021)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Poluição"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Esgoto doméstico** lançado sem tratamento traz matéria orgânica, que é decomposta por bactérias que **consomem oxigênio**.",
+      "**DBO** (demanda bioquímica de oxigênio): quantidade de O2 que os microrganismos consomem para decompor a matéria orgânica. **DBO alta** = água **mais poluída** e **menos oxigênio** para os peixes.",
+      "**Eutrofização**: excesso de **nutrientes** (nitrogênio e **fósforo**, de esgoto, detergentes e fertilizantes) → **proliferação de algas** → morte e decomposição das algas → **queda do oxigênio** → mortandade de peixes e mau cheiro.",
+      "**Metais pesados** (mercúrio, chumbo, cádmio) acumulam-se ao longo da cadeia alimentar (**bioacumulação**). O mercúrio do garimpo é um exemplo.",
+      "**Poluição térmica**: água aquecida dissolve **menos oxigênio**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Tratamento para consumo humano (ETA)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Etapa",
+      "O que acontece"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**Captação e gradeamento**",
+       "Retirada da água do manancial e remoção de materiais grandes"
+      ],
+      [
+       "**Coagulação**",
+       "Adição de **sulfato de alumínio** (ou cloreto férrico) e, se preciso, **cal** para ajustar o pH; forma-se o **hidróxido de alumínio**, gelatinoso, que agrega as impurezas"
+      ],
+      [
+       "**Floculação**",
+       "Agitação lenta: as partículas se juntam em **flocos** maiores"
+      ],
+      [
+       "**Decantação** (sedimentação)",
+       "Os flocos, mais densos, **depositam-se** no fundo dos tanques"
+      ],
+      [
+       "**Filtração**",
+       "Passagem por camadas de **areia**, **cascalho** e **carvão** (antracito), que retêm partículas restantes"
+      ],
+      [
+       "**Desinfecção**",
+       "**Cloração** (cloro gasoso ou hipoclorito): Cl2 + H2O → HCl + **HClO** (ácido hipocloroso, bactericida). Mantém-se **cloro residual** na rede para proteger a água até a torneira. Alternativas: ozônio, radiação ultravioleta"
+      ],
+      [
+       "**Fluoretação**",
+       "Adição de compostos de **flúor** para prevenir **cáries**"
+      ],
+      [
+       "**Correção de pH**",
+       "Adição de **cal** para evitar corrosão das tubulações"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Dessalinização** da água do mar: **osmose reversa** (membranas sob pressão) ou destilação.",
+      "**Tratamento de esgoto (ETE)**: remove sólidos e matéria orgânica (processos biológicos com bactérias) antes de devolver a água ao rio."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: filtração não desinfeta",
+     "text": "A filtração remove **partículas**, mas **não** garante a eliminação de microrganismos: a etapa que **mata** bactérias e vírus é a **desinfecção** (cloração). E ferver a água em casa desinfeta, mas **não** remove substâncias químicas dissolvidas."
+    },
+    {
+     "t": "h2",
+     "text": "5. A água no combate ao fogo"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "É o agente mais usado por ser **abundante, barata** e muito eficiente no **resfriamento**: absorve muito calor ao aquecer (alto calor específico) e, sobretudo, ao **vaporizar** (≈ 540 cal/g).",
+      "Ao virar vapor, **expande-se** muito (cerca de 1.700 vezes), ajudando a **abafar** (deslocando o oxigênio).",
+      "Limitações: **conduz eletricidade** (com sais dissolvidos) — não usar em equipamentos energizados; **reage** com metais alcalinos e outros produtos (classe D, painéis com X); **não** se mistura com óleos e gasolina, que flutuam sobre ela e podem se **espalhar**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Nos cálculos, siga sempre o mesmo roteiro: **balancear**, ler a proporção **em mol**, converter (massa molar, 22,4 L, 6,02 × 10²³) e só então olhar as alternativas.",
+      "Monte pares que a banca troca: **oxidação/redução**, **ânodo/cátodo** (pilha x eletrólise), **fulgor/combustão/ignição**, **exotérmica/endotérmica**, **ácido/base** de Arrhenius e de Brønsted.",
+      "Nas questões de bombeiro, associe **classe de incêndio** ao **agente extintor** e **painel de segurança** ao produto.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Água: **angular, polar**, ligações de hidrogênio.",
+      "Densidade máxima a **4 °C**; gelo **flutua**.",
+      "Água dura: **Ca²⁺ e Mg²⁺**.",
+      "DBO alta = **mais poluída**; eutrofização: **N e P** → algas → falta de O2.",
+      "Coagulação com **sulfato de alumínio**; desinfecção com **cloro** (HClO).",
+      "Ordem: coagulação, floculação, decantação, filtração, desinfecção, fluoretação."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A molécula de água é polar e tem geometria angular.",
+    "comment": "**Certo.** ≈ 104,5°.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "C",
+    "text": "As ligações de hidrogênio explicam o elevado ponto de ebulição da água em relação a moléculas de tamanho semelhante.",
+    "comment": "**Certo.** Forças intensas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "E",
+    "text": "A água atinge sua densidade máxima a 0 °C.",
+    "comment": "**Errado.** A 4 °C.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "O gelo flutua na água líquida porque é menos denso que ela.",
+    "comment": "**Certo.** Expansão ao congelar.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O alto calor específico da água contribui para a regulação da temperatura do planeta.",
+    "comment": "**Certo.** 1 cal/g·°C.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A água dissolve facilmente óleos e gorduras, por ser o solvente universal.",
+    "comment": "**Errado.** Óleos são apolares.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A dureza da água está associada à presença de íons cálcio e magnésio.",
+    "comment": "**Certo.** Água dura.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Quanto maior a DBO de um rio, maior a quantidade de oxigênio disponível para os peixes.",
+    "comment": "**Errado.** DBO alta = menos oxigênio.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A eutrofização está associada ao excesso de nutrientes, como nitrogênio e fósforo.",
+    "comment": "**Certo.** Proliferação de algas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Na eutrofização, a proliferação de algas aumenta permanentemente o oxigênio dissolvido no fundo do lago.",
+    "comment": "**Errado.** A decomposição consome O2.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "D",
+    "text": "A água apresenta densidade máxima à temperatura de",
+    "options": [
+     "0 °C.",
+     "100 °C.",
+     "−4 °C.",
+     "4 °C.",
+     "25 °C."
+    ],
+    "comment": "**Gabarito: D.** Anomalia.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "O gelo flutua na água líquida porque",
+    "options": [
+     "é menos denso que a água líquida.",
+     "é mais denso.",
+     "tem mais massa.",
+     "contém ar dissolvido sempre.",
+     "é apolar."
+    ],
+    "comment": "**Gabarito: A.** Expansão ao congelar.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "C",
+    "text": "O elevado ponto de ebulição da água deve-se principalmente",
+    "options": [
+     "à ligação iônica.",
+     "às forças de London.",
+     "às ligações de hidrogênio.",
+     "à geometria linear.",
+     "à presença de sais."
+    ],
+    "comment": "**Gabarito: C.** Forças intensas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "A dureza da água é causada principalmente pelos íons",
+    "options": [
+     "Na⁺ e K⁺.",
+     "Cl⁻ e F⁻.",
+     "H⁺ e OH⁻.",
+     "Fe²⁺ e Cu²⁺.",
+     "Ca²⁺ e Mg²⁺."
+    ],
+    "comment": "**Gabarito: E.** Água dura.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "B",
+    "text": "Um rio com DBO elevada indica",
+    "options": [
+     "pouca matéria orgânica.",
+     "grande quantidade de matéria orgânica e baixo oxigênio disponível.",
+     "água potável.",
+     "excesso de cloro.",
+     "água destilada."
+    ],
+    "comment": "**Gabarito: B.** Poluição orgânica.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "A eutrofização de lagos está associada principalmente ao excesso de",
+    "options": [
+     "nitrogênio e fósforo.",
+     "oxigênio.",
+     "cálcio.",
+     "cloro.",
+     "flúor."
+    ],
+    "comment": "**Gabarito: A.** Nutrientes.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "D",
+    "text": "Na estação de tratamento de água, a substância adicionada na etapa de coagulação é, em geral, o",
+    "options": [
+     "cloro.",
+     "flúor.",
+     "carvão ativado.",
+     "sulfato de alumínio.",
+     "ozônio."
+    ],
+    "comment": "**Gabarito: D.** Forma Al(OH)3.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "C",
+    "text": "A sequência correta de etapas do tratamento convencional de água é",
+    "options": [
+     "filtração, coagulação, decantação, floculação.",
+     "desinfecção, filtração, coagulação, decantação.",
+     "coagulação, floculação, decantação, filtração, desinfecção.",
+     "decantação, coagulação, desinfecção, floculação.",
+     "floculação, filtração, coagulação, decantação."
+    ],
+    "comment": "**Gabarito: C.** Ordem.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "E",
+    "text": "A etapa do tratamento responsável pela eliminação dos microrganismos patogênicos é a",
+    "options": [
+     "floculação.",
+     "decantação.",
+     "filtração.",
+     "fluoretação.",
+     "desinfecção."
+    ],
+    "comment": "**Gabarito: E.** Cloro → HClO.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "B",
+    "text": "A adição de flúor à água de abastecimento tem como objetivo",
+    "options": [
+     "matar bactérias.",
+     "prevenir cáries.",
+     "remover a cor.",
+     "corrigir o pH.",
+     "remover metais."
+    ],
+    "comment": "**Gabarito: B.** Saúde bucal.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "BRASIL. Ministério da Saúde. Portaria GM/MS nº 888/2021 (padrão de potabilidade).",
+  "FELTRE, R. Química. Moderna.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

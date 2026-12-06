@@ -1,0 +1,524 @@
+{
+ "id": "qui-atomo-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "QUI-01"
+ ],
+ "kind": "aprofundado",
+ "title": "Estrutura atômica e tabela periódica",
+ "subtitle": "Química · Estrutura da matéria",
+ "minutes": 90,
+ "pdf": "quimica_atomo_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Os itens mais frequentes: calcular **prótons, nêutrons e elétrons** (A = Z + N), reconhecer **isótopos, isóbaros e isótonos**, fazer a **distribuição eletrônica**, localizar o elemento na **tabela** e comparar **raio** e **eletronegatividade**. Em radioatividade, as contas de **meia-vida** e o efeito de cada emissão sobre **A** e **Z**. Para o bombeiro, vale lembrar o acidente com **césio-137** em Goiânia (1987)."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."
+    },
+    {
+     "t": "h2",
+     "text": "1. Matéria: substâncias, misturas e separação"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Substância simples**: um só elemento (O2, O3, Fe). **Composta**: dois ou mais elementos (H2O, NaCl, CO2).",
+      "**Alotropia**: o mesmo elemento forma substâncias simples diferentes: oxigênio (O2) e ozônio (O3); carbono grafite, diamante e fulereno.",
+      "**Mistura homogênea** (solução): **uma fase** (água com sal dissolvido, ar filtrado, ligas metálicas). **Heterogênea**: **duas ou mais fases** (água e óleo, granito).",
+      "**Substância pura** tem temperaturas de fusão e ebulição **constantes**; nas misturas comuns, elas variam durante a mudança de estado."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Mistura",
+      "Método de separação"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "Sólido + líquido (heterogênea)",
+       "**Filtração**, **decantação**, **centrifugação**"
+      ],
+      [
+       "Líquidos imiscíveis (água e óleo)",
+       "**Funil de decantação** (de separação)"
+      ],
+      [
+       "Sólido + sólido",
+       "Catação, peneiração, **separação magnética**, dissolução fracionada"
+      ],
+      [
+       "Sólido dissolvido em líquido (homogênea)",
+       "**Evaporação** ou **destilação simples**"
+      ],
+      [
+       "Líquidos miscíveis (homogênea)",
+       "**Destilação fracionada** (petróleo, álcool)"
+      ],
+      [
+       "Gases (ar)",
+       "**Liquefação** seguida de destilação fracionada"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. O átomo"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Modelo",
+      "Ideia central"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**Dalton**",
+       "Esfera maciça e indivisível (“bola de bilhar”)"
+      ],
+      [
+       "**Thomson**",
+       "Esfera positiva com elétrons incrustados (“pudim de passas”); descoberta do elétron"
+      ],
+      [
+       "**Rutherford**",
+       "Núcleo pequeno, denso e positivo; elétrons na eletrosfera; átomo **quase todo vazio** (lâmina de ouro)"
+      ],
+      [
+       "**Bohr**",
+       "Elétrons em **níveis de energia**; ao voltar a um nível inferior, emitem **luz** (teste de chama, fogos de artifício)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Número atômico (Z)** = número de **prótons** (identifica o elemento). **Número de massa (A)** = prótons + nêutrons: **A = Z + N**.",
+      "No átomo neutro, elétrons = prótons. Ex.: sódio (Z = 11, A = 23): **11 prótons, 12 nêutrons e 11 elétrons**.",
+      "**Íons**: **cátion** perdeu elétrons (Na⁺ tem 10 elétrons); **ânion** ganhou elétrons (Cl⁻, de Z = 17, tem 18 elétrons).",
+      "**Isótopos**: mesmo **Z** (mesmo elemento), A diferente: ¹²C, ¹³C e ¹⁴C; hidrogênio, deutério e trítio. **Isóbaros**: mesmo **A**. **Isótonos**: mesmo número de **nêutrons**.",
+      "**Massa atômica** em unidades de massa atômica (u); **mol** = 6,02 × 10²³ entidades (constante de Avogadro); a **massa molar** em g/mol tem o mesmo valor numérico da massa atômica ou molecular."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Distribuição eletrônica"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Ordem de preenchimento (diagrama de **Linus Pauling**): **1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p 6s 4f 5d 6p 7s 5f 6d 7p**.",
+      "Capacidade dos subníveis: **s = 2**, **p = 6**, **d = 10**, **f = 14**. Camadas K, L, M, N... comportam até 2, 8, 18, 32 elétrons.",
+      "Ex.: ferro (Z = 26): 1s² 2s² 2p⁶ 3s² 3p⁶ **4s² 3d⁶**. Camada de valência (mais externa): 4s², com **2 elétrons**.",
+      "Ex.: cloro (Z = 17): 1s² 2s² 2p⁶ 3s² 3p⁵ → **7 elétrons** na valência (família dos halogênios)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Tabela periódica e propriedades periódicas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Elementos em ordem crescente de **número atômico**, em **18 grupos** (colunas, ou famílias) e **7 períodos** (linhas).",
+      "**Período** = número de **camadas** ocupadas. Nos elementos representativos, o **grupo** indica os **elétrons de valência**.",
+      "**Metais** (a maioria): brilho, conduzem calor e eletricidade, maleáveis, tendem a **perder** elétrons. **Ametais**: tendem a **ganhar** elétrons. **Gases nobres** (grupo 18): estáveis, octeto completo. O **hidrogênio** não pertence a nenhuma família."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Grupo",
+      "Família",
+      "Grupo",
+      "Família"
+     ],
+     "widths": [
+      0.12,
+      0.38,
+      0.12,
+      0.38
+     ],
+     "rows": [
+      [
+       "1",
+       "Metais **alcalinos** (Li, Na, K)",
+       "15",
+       "Família do nitrogênio"
+      ],
+      [
+       "2",
+       "Metais **alcalinoterrosos** (Mg, Ca)",
+       "16",
+       "**Calcogênios** (O, S)"
+      ],
+      [
+       "3 a 12",
+       "Metais de **transição** (Fe, Cu, Zn)",
+       "17",
+       "**Halogênios** (F, Cl, Br, I)"
+      ],
+      [
+       "13 e 14",
+       "Famílias do boro e do carbono",
+       "18",
+       "**Gases nobres** (He, Ne, Ar)"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Propriedade",
+      "Na tabela, aumenta"
+     ],
+     "widths": [
+      0.4,
+      0.6
+     ],
+     "rows": [
+      [
+       "**Raio atômico**",
+       "Para **baixo** no grupo e para a **esquerda** no período (o césio é dos maiores)"
+      ],
+      [
+       "**Energia de ionização**",
+       "Para **cima** e para a **direita** (maior nos gases nobres; o hélio tem a maior)"
+      ],
+      [
+       "**Eletronegatividade**",
+       "Para **cima** e para a **direita**, sem os gases nobres (**flúor** é o mais eletronegativo)"
+      ],
+      [
+       "**Caráter metálico**",
+       "Para **baixo** e para a **esquerda**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Cátion é **menor** que o átomo de origem; ânion é **maior**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Radioatividade"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Emissão",
+      "Natureza",
+      "Efeito no núcleo",
+      "Penetração"
+     ],
+     "widths": [
+      0.14,
+      0.3,
+      0.28,
+      0.28
+     ],
+     "rows": [
+      [
+       "**Alfa (α)**",
+       "2 prótons + 2 nêutrons (núcleo de hélio)",
+       "**A − 4**; **Z − 2**",
+       "**Baixa**: barrada por papel ou pela pele"
+      ],
+      [
+       "**Beta (β)**",
+       "Elétron emitido pelo núcleo (nêutron → próton)",
+       "A igual; **Z + 1**",
+       "Média: barrada por alumínio ou madeira"
+      ],
+      [
+       "**Gama (γ)**",
+       "Onda eletromagnética",
+       "Não altera A nem Z",
+       "**Alta**: exige chumbo ou concreto espesso"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Meia-vida**: tempo para **metade** dos núcleos decair. Após n meias-vidas, resta m0/2ⁿ. Ex.: 80 g com meia-vida de 5 anos → em 20 anos (4 meias-vidas) restam **5 g**.",
+      "**Fissão**: núcleo pesado (urânio-235) se divide, liberando muita energia e nêutrons (reação em cadeia): usinas nucleares e bomba atômica.",
+      "**Fusão**: núcleos leves (hidrogênio) se unem; fonte de energia do **Sol** e das estrelas.",
+      "**Proteção radiológica**: reduzir o **tempo** de exposição, aumentar a **distância** e usar **blindagem**. A radiação ionizante pode danificar o DNA (efeitos agudos e câncer). O acidente de **Goiânia (1987)** envolveu uma cápsula de **césio-137** de um aparelho de radioterapia abandonado."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Nos cálculos, siga sempre o mesmo roteiro: **balancear**, ler a proporção **em mol**, converter (massa molar, 22,4 L, 6,02 × 10²³) e só então olhar as alternativas.",
+      "Monte pares que a banca troca: **oxidação/redução**, **ânodo/cátodo** (pilha x eletrólise), **fulgor/combustão/ignição**, **exotérmica/endotérmica**, **ácido/base** de Arrhenius e de Brønsted.",
+      "Nas questões de bombeiro, associe **classe de incêndio** ao **agente extintor** e **painel de segurança** ao produto.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A = Z + N; Z define o elemento.",
+      "Isótopos: mesmo **Z**; isóbaros: mesmo **A**; isótonos: mesmo **N**.",
+      "Cátion **perdeu** elétrons; ânion **ganhou**.",
+      "Raio cresce para **baixo** e para a **esquerda**; eletronegatividade, para **cima** e para a **direita**.",
+      "Alfa: A − 4, Z − 2; beta: Z + 1; gama: não muda.",
+      "n meias-vidas: m0/2ⁿ."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O ozônio (O3) e o gás oxigênio (O2) são formas alotrópicas do elemento oxigênio.",
+    "comment": "**Certo.** Alotropia.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A água com sal totalmente dissolvido é uma mistura heterogênea.",
+    "comment": "**Errado.** Uma fase: homogênea.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A destilação fracionada é usada para separar líquidos miscíveis, como os componentes do petróleo.",
+    "comment": "**Certo.** Diferentes pontos de ebulição.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A filtração é o método adequado para separar o sal dissolvido na água.",
+    "comment": "**Errado.** Evaporação ou destilação simples.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "No modelo de Rutherford, o átomo tem núcleo pequeno, denso e positivo, com grande espaço vazio na eletrosfera.",
+    "comment": "**Certo.** Lâmina de ouro.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O modelo de Thomson explicou a emissão de luz pelos elétrons ao saltarem entre níveis de energia.",
+    "comment": "**Errado.** Isso é o modelo de Bohr.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O átomo de sódio com Z = 11 e A = 23 tem 12 nêutrons.",
+    "comment": "**Certo.** N = A − Z.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "O íon Na⁺ possui 10 elétrons.",
+    "comment": "**Certo.** Perdeu um elétron.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "E",
+    "text": "O íon cloreto (Cl⁻), do cloro com Z = 17, possui 16 elétrons.",
+    "comment": "**Errado.** Ganhou um: 18 elétrons.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "Isótopos são átomos do mesmo elemento com números de massa diferentes.",
+    "comment": "**Certo.** Mesmo Z.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "Um átomo neutro tem número atômico 17 e número de massa 35. Os números de prótons, nêutrons e elétrons são, respectivamente,",
+    "options": [
+     "17, 17 e 18.",
+     "18, 17 e 17.",
+     "17, 18 e 17.",
+     "35, 17 e 17.",
+     "17, 35 e 17."
+    ],
+    "comment": "**Gabarito: C.** N = 35 − 17.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "Átomos que apresentam o mesmo número atômico e diferentes números de massa são denominados",
+    "options": [
+     "isótopos.",
+     "isóbaros.",
+     "isótonos.",
+     "isoeletrônicos.",
+     "alótropos."
+    ],
+    "comment": "**Gabarito: A.** Mesmo elemento.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "O método mais adequado para separar os componentes de uma mistura de água e álcool é a",
+    "options": [
+     "filtração.",
+     "decantação.",
+     "catação.",
+     "separação magnética.",
+     "destilação fracionada."
+    ],
+    "comment": "**Gabarito: E.** Líquidos miscíveis.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "O modelo atômico que propôs um núcleo pequeno e denso, cercado por uma eletrosfera em grande parte vazia, foi o de",
+    "options": [
+     "Dalton.",
+     "Rutherford.",
+     "Thomson.",
+     "Demócrito.",
+     "Lavoisier."
+    ],
+    "comment": "**Gabarito: B.** Experimento da lâmina de ouro.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "A distribuição eletrônica do cálcio (Z = 20) em subníveis é",
+    "options": [
+     "1s² 2s² 2p⁶ 3s² 3p⁶ 3d².",
+     "1s² 2s² 2p⁶ 3s² 3p⁸.",
+     "1s² 2s² 2p⁶ 3s² 3p⁴ 4s⁴.",
+     "1s² 2s² 2p⁶ 3s² 3p⁶ 4s².",
+     "1s² 2s² 2p⁸ 3s² 3p⁶."
+    ],
+    "comment": "**Gabarito: D.** 4s antes de 3d.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "C",
+    "text": "O elemento mais eletronegativo da tabela periódica é o",
+    "options": [
+     "oxigênio.",
+     "cloro.",
+     "flúor.",
+     "hélio.",
+     "nitrogênio."
+    ],
+    "comment": "**Gabarito: C.** Canto superior direito (sem gases nobres).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "A",
+    "text": "Em um mesmo grupo da tabela periódica, o raio atômico",
+    "options": [
+     "aumenta de cima para baixo.",
+     "diminui de cima para baixo.",
+     "é constante.",
+     "depende apenas do número de nêutrons.",
+     "é nulo nos gases nobres."
+    ],
+    "comment": "**Gabarito: A.** Mais camadas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "O íon Mg²⁺ (Z = 12) possui",
+    "options": [
+     "12 elétrons.",
+     "14 elétrons.",
+     "2 elétrons.",
+     "24 elétrons.",
+     "10 elétrons."
+    ],
+    "comment": "**Gabarito: E.** Perdeu 2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "Na emissão de uma partícula beta por um núcleo, o número atômico",
+    "options": [
+     "diminui 2 unidades.",
+     "aumenta 1 unidade.",
+     "não se altera.",
+     "diminui 4 unidades.",
+     "aumenta 2 unidades."
+    ],
+    "comment": "**Gabarito: B.** Nêutron vira próton.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "Uma amostra de 64 g de um radioisótopo com meia-vida de 8 dias terá, após 32 dias,",
+    "options": [
+     "32 g.",
+     "16 g.",
+     "8 g.",
+     "4 g.",
+     "2 g."
+    ],
+    "comment": "**Gabarito: D.** 4 meias-vidas: 64/16.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "FELTRE, R. Química, vol. 1. Moderna.",
+  "USBERCO, J.; SALVADOR, E. Química. Saraiva.",
+  "IUPAC. Tabela periódica dos elementos.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

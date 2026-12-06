@@ -1,0 +1,308 @@
+{
+ "id": "qui-fogo-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:aspectos-quimicos-do-fogo-e-da-combustao"
+ ],
+ "kind": "resumo",
+ "title": "Aspectos químicos do fogo e da combustão",
+ "subtitle": "Química · Química do fogo",
+ "minutes": 16,
+ "pdf": "quimica_fogo.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Tetraedro**, **fulgor x combustão x ignição**, **CO** e **classe x agente**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Combustão",
+       "Oxirredução exotérmica; O2 oxidante; combustível redutor"
+      ],
+      [
+       "Tetraedro",
+       "Combustível, comburente, calor, reação em cadeia"
+      ],
+      [
+       "Fulgor",
+       "Inflama com fonte externa; chama não se mantém"
+      ],
+      [
+       "Combustão (ponto)",
+       "Chama se mantém"
+      ],
+      [
+       "Ignição",
+       "Inflama sem fonte externa"
+      ],
+      [
+       "Limites",
+       "Entre LII e LSI (metano ≈ 5% a 15%)"
+      ],
+      [
+       "Incompleta",
+       "CO e fuligem; chama amarela"
+      ],
+      [
+       "CO",
+       "Carboxiemoglobina; afinidade > 200 × O2"
+      ],
+      [
+       "Extinção",
+       "Resfriamento, abafamento, isolamento, química"
+      ],
+      [
+       "Classes",
+       "A sólidos; B líquidos e gases; C elétricos; D metais; K óleos"
+      ],
+      [
+       "Agentes",
+       "Água (A); espuma (B); CO2 e pó (B, C); pó especial (D)"
+      ],
+      [
+       "Fenômenos",
+       "Flashover, backdraft, BLEVE, explosão de poeira"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Queimam os **vapores**.",
+      "Gasolina: fulgor **abaixo de zero**.",
+      "CO: **incolor e inodoro**.",
+      "Pó químico **quebra** a reação em cadeia.",
+      "Energizado: **sem água**.",
+      "Metal e gordura: **sem água**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "QUÍMICA DO FOGO",
+  "rootSub": "Combustão e extinção",
+  "left": [
+   {
+    "label": "Tetraedro",
+    "items": [
+     "Combustível",
+     "Comburente",
+     "Calor e cadeia"
+    ]
+   },
+   {
+    "label": "Pontos",
+    "items": [
+     "Fulgor",
+     "Combustão",
+     "Ignição"
+    ]
+   },
+   {
+    "label": "Limites",
+    "items": [
+     "LII e LSI",
+     "Mistura pobre",
+     "Mistura rica"
+    ]
+   },
+   {
+    "label": "Produtos",
+    "items": [
+     "CO2 e água",
+     "CO e fuligem",
+     "HCN e HCl"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Extinção",
+    "items": [
+     "Resfriamento",
+     "Abafamento",
+     "Isolamento"
+    ]
+   },
+   {
+    "label": "Classes",
+    "items": [
+     "A, B, C",
+     "D: metais",
+     "K: gorduras"
+    ]
+   },
+   {
+    "label": "Agentes",
+    "items": [
+     "Água",
+     "Espuma e CO2",
+     "Pós químicos"
+    ]
+   },
+   {
+    "label": "Fenômenos",
+    "items": [
+     "Flashover",
+     "Backdraft",
+     "BLEVE"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O comburente mais comum é o oxigênio do ar.",
+    "comment": "**Certo.** ≈ 21%.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No ponto de fulgor, a chama se mantém após a retirada da fonte de calor.",
+    "comment": "**Errado.** Isso é o ponto de combustão.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A autoignição ocorre sem fonte externa de chama.",
+    "comment": "**Certo.** Ponto de ignição.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Acima do limite superior de inflamabilidade, a mistura queima com mais intensidade.",
+    "comment": "**Errado.** Rica demais: não queima.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A chama amarelada e a fumaça escura indicam combustão incompleta.",
+    "comment": "**Certo.** Fuligem.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "Na combustão, o comburente atua como",
+    "options": [
+     "redutor.",
+     "catalisador.",
+     "combustível.",
+     "oxidante.",
+     "inibidor."
+    ],
+    "comment": "**Gabarito: D.** Recebe elétrons.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "B",
+    "text": "A chama amarelada com fumaça escura indica combustão",
+    "options": [
+     "completa.",
+     "incompleta.",
+     "espontânea.",
+     "nuclear.",
+     "sem oxigênio algum."
+    ],
+    "comment": "**Gabarito: B.** CO e fuligem.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "Incêndios em óleos e gorduras de cozinha pertencem à classe",
+    "options": [
+     "A.",
+     "B.",
+     "C.",
+     "D.",
+     "K."
+    ],
+    "comment": "**Gabarito: E.** Agente saponificante.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "A",
+    "text": "Fechar o registro de gás de um vazamento em chamas é extinção por",
+    "options": [
+     "isolamento (retirada do combustível).",
+     "resfriamento.",
+     "abafamento.",
+     "extinção química.",
+     "diluição."
+    ],
+    "comment": "**Gabarito: A.** Sem combustível.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "A eficiência da água no resfriamento deve-se principalmente ao seu",
+    "options": [
+     "baixo calor específico.",
+     "baixo ponto de ebulição.",
+     "alto calor latente de vaporização.",
+     "caráter apolar.",
+     "poder oxidante."
+    ],
+    "comment": "**Gabarito: C.** ≈ 540 cal/g.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Manuais de combate a incêndio; ABNT NBR 12693.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

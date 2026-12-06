@@ -1,0 +1,361 @@
+{
+ "id": "qui-aplicada-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:quimica-aplicada-petroleo-polimeros-e-siderurgia"
+ ],
+ "kind": "aprofundado",
+ "title": "Química aplicada: petróleo, polímeros e siderurgia",
+ "subtitle": "Química · Química aplicada",
+ "minutes": 60,
+ "pdf": "quimica_aplicada_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "As questões são **conceituais**: a ordem das **frações** do petróleo, o que é **craqueamento** e **octanagem**, qual **monômero** forma cada polímero e a diferença entre **ferro-gusa** e **aço** (o teor de **carbono**). Ligue cada item ao serviço: GLP e gasolina são os combustíveis das ocorrências mais comuns, e a queima de plásticos como o **PVC** libera gases tóxicos e corrosivos."
+    },
+    {
+     "t": "h2",
+     "text": "1. Petróleo"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Mistura complexa de **hidrocarbonetos** (com compostos de enxofre, nitrogênio e oxigênio), de origem **fóssil** (matéria orgânica soterrada por milhões de anos). É menos denso que a água e insolúvel nela.",
+      "**Refino**: a **destilação fracionada** separa as frações pelos **pontos de ebulição**: quanto **maior** a cadeia, **maior** a temperatura de ebulição."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Fração (do topo para a base da torre)",
+      "Carbonos (aprox.)",
+      "Uso"
+     ],
+     "widths": [
+      0.4,
+      0.2,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Gás** (GLP)",
+       "C1 a C4",
+       "Gás de cozinha (propano e butano), petroquímica"
+      ],
+      [
+       "**Gasolina** e nafta",
+       "C5 a C10",
+       "Combustível automotivo; nafta para petroquímica"
+      ],
+      [
+       "**Querosene**",
+       "C10 a C16",
+       "Combustível de aviação"
+      ],
+      [
+       "**Óleo diesel**",
+       "C15 a C18",
+       "Caminhões, ônibus, geradores"
+      ],
+      [
+       "**Óleos lubrificantes** e parafina",
+       "> C18",
+       "Lubrificação, velas"
+      ],
+      [
+       "**Resíduo** (asfalto, piche)",
+       "Cadeias muito longas",
+       "Pavimentação, impermeabilização"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Craqueamento** (cracking): **quebra** de moléculas grandes em menores (com calor e catalisador), aumentando a produção de **gasolina** e de GLP.",
+      "**Octanagem**: resistência da gasolina à **detonação** (autoignição precoce no motor). Escala: **isoctano = 100** e **n-heptano = 0**. Gasolina com octanagem 87 resiste como uma mistura de 87% de isoctano e 13% de heptano. Cadeias **ramificadas** têm octanagem **maior**.",
+      "**Enxofre** no combustível gera **SO2** na queima (**chuva ácida**); por isso o diesel atual tem baixo teor de enxofre (S10)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Gases combustíveis e biocombustíveis"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**GLP** (gás liquefeito de petróleo): **propano e butano**, liquefeitos sob pressão no botijão; **mais denso que o ar** (acumula-se no chão); recebe **odorizante** (mercaptana) para detectar vazamentos.",
+      "**Gás natural** (GNV, gás encanado): principalmente **metano**; **menos denso que o ar** (sobe e se dispersa). Queima mais limpa que a dos derivados líquidos.",
+      "**Etanol**: obtido da **fermentação** da cana-de-açúcar (no Brasil); renovável; misturado à gasolina.",
+      "**Biodiesel**: obtido por **transesterificação** de óleos vegetais ou gorduras com metanol ou etanol (gera glicerina); misturado ao diesel.",
+      "**Biogás**: metano da decomposição anaeróbia de lixo e esgoto."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: GLP x gás natural",
+     "text": "O **GLP** é **mais denso** que o ar e se **acumula em partes baixas** (ralos, porões); o **gás natural** (metano) é **mais leve** e sobe. Isso muda a ventilação e a busca de bolsões numa ocorrência de vazamento."
+    },
+    {
+     "t": "h2",
+     "text": "3. Polímeros"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Polímeros** são macromoléculas formadas pela união de muitas unidades pequenas, os **monômeros** (polimerização).",
+      "**Adição**: o monômero tem **dupla ligação**, que se abre, e **não** há subproduto. **Condensação**: dois monômeros diferentes reagem com **saída** de uma molécula pequena (geralmente **água**)."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Polímero (adição)",
+      "Monômero",
+      "Usos"
+     ],
+     "widths": [
+      0.3,
+      0.3,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Polietileno (PE)**",
+       "Eteno (etileno)",
+       "Sacolas, garrafas, filmes"
+      ],
+      [
+       "**Polipropileno (PP)**",
+       "Propeno",
+       "Potes, para-choques, cordas"
+      ],
+      [
+       "**PVC** (policloreto de vinila)",
+       "Cloreto de vinila (cloroeteno)",
+       "Tubos, fios; na queima libera **HCl**"
+      ],
+      [
+       "**Poliestireno (PS)**",
+       "Estireno (vinilbenzeno)",
+       "Copos; expandido = **isopor**"
+      ],
+      [
+       "**Teflon (PTFE)**",
+       "Tetrafluoretileno",
+       "Antiaderentes; muito resistente ao calor"
+      ],
+      [
+       "**Acrílico (PMMA)**",
+       "Metacrilato de metila",
+       "Placas transparentes, lentes"
+      ],
+      [
+       "**Borrachas (dienos)**",
+       "Isopreno (natural); butadieno (sintética)",
+       "Pneus, mangueiras; **vulcanização** com enxofre aumenta a resistência"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Condensação**: **PET** (poliéster: garrafas, fibras), **náilon** (poliamida: tecidos, cordas), **baquelite** (fenol + formaldeído).",
+      "**Termoplásticos** (PE, PP, PVC, PET) amolecem com o calor e podem ser **reciclados**; **termofixos** (baquelite, borracha vulcanizada) não amolecem."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Siderurgia"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Matérias-primas** do alto-forno: **minério de ferro** (hematita, Fe2O3; magnetita, Fe3O4), **coque** (carvão, combustível e **redutor**) e **calcário** (CaCO3, **fundente**, que remove impurezas como a sílica, formando a **escória**).",
+      "**Reações**: C + O2 → CO2; CO2 + C → 2 CO; **Fe2O3 + 3 CO → 2 Fe + 3 CO2**. O **monóxido de carbono** é o agente **redutor** do minério.",
+      "**Ferro-gusa**: produto do alto-forno, com **alto teor de carbono** (cerca de 3,5% a 4,5%) e impurezas; é **duro e quebradiço**.",
+      "**Aço**: obtido do gusa no **conversor** (com injeção de **oxigênio**, que queima o excesso de carbono); contém **menos de cerca de 2%** de carbono; é **resistente e maleável**.",
+      "**Aço inoxidável**: liga de ferro com **cromo** (e níquel), que forma película protetora contra a corrosão."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Destilação fracionada: cadeias **maiores** saem **embaixo**.",
+      "Craqueamento: **quebra** de cadeias para mais gasolina.",
+      "Octanagem: resistência à **detonação** (isoctano = 100).",
+      "GLP **pesado**; gás natural **leve**.",
+      "PE: eteno; PVC: cloreto de vinila; isopor: **poliestireno**.",
+      "Gusa: **muito** carbono; aço: **pouco**; CO reduz o minério."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O petróleo é uma mistura de hidrocarbonetos, separada em frações por destilação fracionada.",
+    "comment": "**Certo.** Pontos de ebulição.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na destilação fracionada do petróleo, as frações de cadeias mais longas são recolhidas no topo da torre.",
+    "comment": "**Errado.** No topo saem as mais leves.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O GLP é constituído principalmente de propano e butano.",
+    "comment": "**Certo.** C3 e C4.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "O craqueamento consiste na quebra de moléculas grandes em moléculas menores.",
+    "comment": "**Certo.** Aumenta a gasolina.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "A octanagem indica a quantidade de octano presente na gasolina.",
+    "comment": "**Errado.** Indica a resistência à detonação.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Na escala de octanagem, atribui-se 100 ao isoctano e 0 ao n-heptano.",
+    "comment": "**Certo.** Padrões.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "O GLP é menos denso que o ar e, em caso de vazamento, acumula-se junto ao teto.",
+    "comment": "**Errado.** É mais denso e acumula-se nas partes baixas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "O gás natural é composto principalmente de metano.",
+    "comment": "**Certo.** GNV.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O biodiesel é obtido por transesterificação de óleos ou gorduras.",
+    "comment": "**Certo.** Com metanol ou etanol.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O etanol brasileiro é obtido principalmente da destilação do petróleo.",
+    "comment": "**Errado.** Fermentação da cana.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "O polietileno é obtido pela polimerização do eteno.",
+    "comment": "**Certo.** Adição.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "C",
+    "text": "A combustão do PVC pode liberar cloreto de hidrogênio, gás tóxico e corrosivo.",
+    "comment": "**Certo.** Contém cloro.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "E",
+    "text": "O isopor é formado por polietileno expandido.",
+    "comment": "**Errado.** Poliestireno expandido.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "C",
+    "text": "Nas reações de polimerização por condensação, há liberação de uma molécula pequena, como a água.",
+    "comment": "**Certo.** Ex.: PET, náilon.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "E",
+    "text": "A vulcanização da borracha consiste na adição de cloro, tornando-a mais frágil.",
+    "comment": "**Errado.** Adição de enxofre; mais resistente.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "Os termoplásticos amolecem com o aquecimento e podem ser reciclados.",
+    "comment": "**Certo.** PE, PP, PET.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "No alto-forno, o monóxido de carbono atua como agente redutor do óxido de ferro.",
+    "comment": "**Certo.** Fe2O3 + 3 CO.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "O calcário é adicionado ao alto-forno como principal agente redutor do minério.",
+    "comment": "**Errado.** É fundente; forma escória.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "O ferro-gusa tem maior teor de carbono que o aço.",
+    "comment": "**Certo.** Gusa ≈ 4%; aço < 2%.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "O aço é obtido pela adição de carbono ao ferro-gusa no conversor.",
+    "comment": "**Errado.** Retira-se carbono com oxigênio.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "FELTRE, R. Química, vol. 3. Moderna.",
+  "PETROBRAS e ANP: materiais institucionais sobre refino e combustíveis.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

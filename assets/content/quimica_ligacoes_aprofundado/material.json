@@ -1,0 +1,382 @@
+{
+ "id": "qui-ligacoes-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "QUI-02"
+ ],
+ "kind": "aprofundado",
+ "title": "Ligações químicas e geometria molecular",
+ "subtitle": "Química · Estrutura da matéria",
+ "minutes": 85,
+ "pdf": "quimica_ligacoes_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Saiba identificar o **tipo de ligação** pelos elementos (metal + ametal = iônica; ametal + ametal = covalente; metal + metal = metálica), prever a **geometria** (a água é **angular**; o CO2 é **linear**) e decidir se a molécula é **polar**. Depois, ligue a polaridade às **forças intermoleculares** e às temperaturas de ebulição: as **ligações de hidrogênio** explicam por que a água ferve a 100 °C."
+    },
+    {
+     "t": "h2",
+     "text": "1. Regra do octeto"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Os átomos tendem a ficar com **8 elétrons na camada de valência** (2, no caso do hidrogênio e do hélio), como os **gases nobres**.",
+      "Metais (1, 2 ou 3 elétrons de valência) tendem a **perder** elétrons e formar **cátions**; ametais (5, 6 ou 7) tendem a **ganhar** e formar **ânions** ou a **compartilhar** elétrons.",
+      "Há exceções ao octeto (BF3 com 6 elétrons no boro; PCl5 e SF6 com mais de 8)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Ligação iônica"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Ocorre entre **metal** e **ametal** (ou hidrogênio), por **transferência** de elétrons: o metal perde, o ametal ganha, e os íons se atraem.",
+      "Fórmula: as cargas se compensam. Na⁺ e Cl⁻ → **NaCl**; Ca²⁺ e Cl⁻ → **CaCl2**; Al³⁺ e O²⁻ → **Al2O3**.",
+      "**Compostos iônicos**: sólidos **cristalinos** à temperatura ambiente, **altas** temperaturas de fusão e ebulição, duros e quebradiços. **Conduzem corrente** quando **fundidos** ou **dissolvidos em água** (íons livres), mas **não** no estado sólido."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Ligação covalente e ligação metálica"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Covalente**: entre **ametais** (e hidrogênio), por **compartilhamento** de pares de elétrons. Pode ser **simples** (H–H), **dupla** (O=O) ou **tripla** (N≡N). Na ligação **dativa** (coordenada), o par compartilhado vem de um só átomo.",
+      "**Estrutura de Lewis**: mostra os elétrons de valência como pontos. Ex.: na água, o oxigênio tem **dois pares não ligantes** e faz duas ligações com H.",
+      "**Compostos moleculares**: em geral temperaturas de fusão e ebulição **mais baixas**; não conduzem corrente (exceto ácidos que se ionizam em água).",
+      "**Sólidos covalentes** (diamante, grafite, sílica) formam redes enormes e têm temperaturas de fusão muito **altas**.",
+      "**Metálica**: entre **metais**; cátions mergulhados num **“mar de elétrons”** livres, o que explica **condutividade**, **brilho**, **maleabilidade** e **ductilidade**. **Ligas**: aço (Fe + C), bronze (Cu + Sn), latão (Cu + Zn), ouro 18 quilates (Au + Cu/Ag)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Número de oxidação (Nox)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Regra",
+      "Nox"
+     ],
+     "widths": [
+      0.6,
+      0.4
+     ],
+     "rows": [
+      [
+       "Substância simples (O2, Fe, Cl2)",
+       "**0**"
+      ],
+      [
+       "Hidrogênio em compostos (exceto hidretos metálicos, −1)",
+       "**+1**"
+      ],
+      [
+       "Oxigênio em compostos (exceto peróxidos, −1)",
+       "**−2**"
+      ],
+      [
+       "Metais alcalinos / alcalinoterrosos",
+       "**+1** / **+2**"
+      ],
+      [
+       "Soma dos Nox",
+       "**0** na molécula; igual à **carga** no íon"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Ex.: H2SO4 → 2(+1) + S + 4(−2) = 0 → **S = +6**. KMnO4 → +1 + Mn − 8 = 0 → **Mn = +7**. Íon NH4⁺ → N + 4 = +1 → **N = −3**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Geometria e polaridade"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Geometria",
+      "Exemplos",
+      "Ângulo",
+      "Polaridade"
+     ],
+     "widths": [
+      0.2,
+      0.3,
+      0.2,
+      0.3
+     ],
+     "rows": [
+      [
+       "**Linear**",
+       "CO2, BeH2, HCl",
+       "180°",
+       "CO2 **apolar** (simétrica); HCl **polar**"
+      ],
+      [
+       "**Angular**",
+       "**H2O**, SO2",
+       "≈ 104,5° (água)",
+       "**Polar**"
+      ],
+      [
+       "**Trigonal plana**",
+       "BF3, SO3",
+       "120°",
+       "Apolar (ligantes iguais)"
+      ],
+      [
+       "**Piramidal**",
+       "**NH3**, PH3",
+       "≈ 107°",
+       "**Polar**"
+      ],
+      [
+       "**Tetraédrica**",
+       "**CH4**, CCl4",
+       "109,5°",
+       "Apolar (ligantes iguais)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A geometria depende dos **pares de elétrons** ao redor do átomo central (teoria da repulsão dos pares, VSEPR): os pares **não ligantes** da água e da amônia “dobram” a molécula.",
+      "**Ligação polar**: entre átomos de **eletronegatividades diferentes**. **Molécula polar**: os vetores das ligações **não se anulam** (geometria assimétrica). Uma molécula pode ter ligações polares e ser **apolar** (CO2, CH4).",
+      "**Semelhante dissolve semelhante**: substâncias polares se dissolvem em solventes polares (sal e açúcar em água); apolares em apolares (gordura em gasolina)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Forças intermoleculares"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Força",
+      "Onde ocorre",
+      "Intensidade"
+     ],
+     "widths": [
+      0.28,
+      0.42,
+      0.3
+     ],
+     "rows": [
+      [
+       "**Dipolo induzido** (London)",
+       "Moléculas **apolares** (O2, CO2, CH4, hidrocarbonetos)",
+       "Mais **fraca**"
+      ],
+      [
+       "**Dipolo-dipolo** (permanente)",
+       "Moléculas **polares** (HCl, H2S)",
+       "Intermediária"
+      ],
+      [
+       "**Ligação de hidrogênio**",
+       "H ligado a **F, O ou N** (H2O, NH3, HF, álcoois)",
+       "Mais **forte**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Quanto **mais intensas** as forças intermoleculares, **maior** a temperatura de ebulição. Por isso a água (ligações de hidrogênio) ferve a 100 °C, enquanto o H2S, de massa maior, é gás à temperatura ambiente.",
+      "Entre moléculas do mesmo tipo de força, o **tamanho** (massa) maior aumenta a temperatura de ebulição: na série dos alcanos, metano < etano < propano."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: ligação de hidrogênio não é ligação covalente",
+     "text": "A **ligação de hidrogênio** é uma força **entre moléculas** (intermolecular). A ligação O–H **dentro** da molécula de água é **covalente** (intramolecular). Ferver a água rompe as ligações de hidrogênio, **não** as covalentes."
+    },
+    {
+     "t": "h2",
+     "text": "7. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Metal + ametal: **iônica**; ametal + ametal: **covalente**.",
+      "Iônico conduz **fundido ou em solução**, não sólido.",
+      "Água: **angular** e **polar**; CO2: **linear** e **apolar**.",
+      "CH4: **tetraédrica**; NH3: **piramidal**.",
+      "Ligação de hidrogênio: H com **F, O ou N**.",
+      "Forças mais intensas → ebulição **mais alta**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Segundo a regra do octeto, os átomos tendem a adquirir oito elétrons na camada de valência.",
+    "comment": "**Certo.** Configuração de gás nobre.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "C",
+    "text": "A ligação entre sódio e cloro no NaCl é iônica.",
+    "comment": "**Certo.** Metal + ametal.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "E",
+    "text": "A fórmula do composto formado por Ca²⁺ e Cl⁻ é CaCl.",
+    "comment": "**Errado.** CaCl2.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "A fórmula do óxido de alumínio, formado por Al³⁺ e O²⁻, é Al2O3.",
+    "comment": "**Certo.** Cargas compensadas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "Os compostos iônicos conduzem corrente elétrica no estado sólido.",
+    "comment": "**Errado.** Só fundidos ou em solução.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Na molécula de N2, há uma ligação covalente tripla.",
+    "comment": "**Certo.** N≡N.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "A ligação covalente ocorre pela transferência definitiva de elétrons de um átomo para outro.",
+    "comment": "**Errado.** Por compartilhamento.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "A condutividade elétrica dos metais é explicada pelos elétrons livres da ligação metálica.",
+    "comment": "**Certo.** Mar de elétrons.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O aço é uma liga metálica constituída principalmente de ferro e carbono.",
+    "comment": "**Certo.** Fe + C.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "No H2SO4, o número de oxidação do enxofre é +6.",
+    "comment": "**Certo.** 2 + S − 8 = 0.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "E",
+    "text": "No KMnO4, o número de oxidação do manganês é +4.",
+    "comment": "**Errado.** É +7.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Em peróxidos, como o H2O2, o oxigênio tem número de oxidação −2.",
+    "comment": "**Errado.** Nos peróxidos, −1.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "A molécula de água tem geometria angular e é polar.",
+    "comment": "**Certo.** Pares não ligantes.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "A molécula de CO2 é polar, pois suas ligações C=O são polares.",
+    "comment": "**Errado.** Linear e simétrica: apolar.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "A molécula de metano (CH4) tem geometria tetraédrica.",
+    "comment": "**Certo.** 109,5°.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "A amônia (NH3) tem geometria trigonal plana.",
+    "comment": "**Errado.** É piramidal.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Entre moléculas de água, ocorrem ligações de hidrogênio.",
+    "comment": "**Certo.** H ligado a O.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "As forças de dipolo induzido (London) são as interações intermoleculares mais intensas.",
+    "comment": "**Errado.** São as mais fracas.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A temperatura de ebulição relativamente alta da água deve-se às ligações de hidrogênio entre suas moléculas.",
+    "comment": "**Certo.** Forças intensas.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Durante a ebulição da água, rompem-se as ligações covalentes entre hidrogênio e oxigênio.",
+    "comment": "**Errado.** Rompem-se as ligações de hidrogênio.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "FELTRE, R. Química, vol. 1. Moderna.",
+  "USBERCO, J.; SALVADOR, E. Química. Saraiva.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

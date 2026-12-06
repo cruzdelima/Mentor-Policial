@@ -1,0 +1,308 @@
+{
+ "id": "qui-organica-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "QUI-06"
+ ],
+ "kind": "resumo",
+ "title": "Química orgânica: cadeias e funções",
+ "subtitle": "Química · Química orgânica",
+ "minutes": 18,
+ "pdf": "quimica_organica.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Reconhecer funções**, **nomear** e **isomeria**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Carbono",
+       "Tetravalente; primário a quaternário"
+      ],
+      [
+       "Cadeias",
+       "Aberta/fechada; normal/ramificada; saturada/insaturada; homo/heterogênea"
+      ],
+      [
+       "Prefixos",
+       "met, et, prop, but, pent, hex..."
+      ],
+      [
+       "Infixos",
+       "an (simples), en (dupla), in (tripla)"
+      ],
+      [
+       "Hidrocarbonetos",
+       "GLP (propano, butano); acetileno (etino)"
+      ],
+      [
+       "Álcool / fenol",
+       "–OH em C saturado / no anel"
+      ],
+      [
+       "Aldeído / cetona",
+       "C=O na ponta (metanal) / no meio (propanona)"
+      ],
+      [
+       "Ácido / éster",
+       "–COOH (acético) / –COO– (aromas)"
+      ],
+      [
+       "Amina / amida",
+       "–NH2 (básica) / –CONH2"
+      ],
+      [
+       "Isomeria plana",
+       "Cadeia, posição, função, metameria, tautomeria"
+      ],
+      [
+       "Espacial",
+       "Cis-trans (dupla); óptica (C quiral)"
+      ],
+      [
+       "Reações",
+       "Substituição, adição, eliminação; combustão incompleta: CO"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Sufixo **-ol** = álcool; **-al** = aldeído; **-ona** = cetona.",
+      "Acetona = **propanona**; formol = **metanal**.",
+      "Isômero: **mesma** fórmula molecular.",
+      "Quiral: **4 ligantes diferentes**.",
+      "Terciário **não** oxida.",
+      "Chama amarela e fumaça preta: **incompleta**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ORGÂNICA",
+  "rootSub": "Cadeias e funções",
+  "left": [
+   {
+    "label": "Carbono",
+    "items": [
+     "Tetravalente",
+     "Cadeias",
+     "Primário a quatern."
+    ]
+   },
+   {
+    "label": "Hidrocarbonetos",
+    "items": [
+     "Alcanos: GLP",
+     "Alcenos: eteno",
+     "Alcinos: acetileno"
+    ]
+   },
+   {
+    "label": "Nomenclatura",
+    "items": [
+     "Prefixo",
+     "Infixo",
+     "Sufixo"
+    ]
+   },
+   {
+    "label": "Oxigenadas",
+    "items": [
+     "Álcool e fenol",
+     "Aldeído e cetona",
+     "Ácido e éster"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Nitrogenadas",
+    "items": [
+     "Amina: básica",
+     "Amida",
+     "Nitro: TNT"
+    ]
+   },
+   {
+    "label": "Isomeria plana",
+    "items": [
+     "Cadeia",
+     "Posição",
+     "Função"
+    ]
+   },
+   {
+    "label": "Espacial",
+    "items": [
+     "Cis-trans",
+     "Carbono quiral",
+     "Racêmica"
+    ]
+   },
+   {
+    "label": "Reações",
+    "items": [
+     "Substituição",
+     "Adição",
+     "Combustão"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O but-1-eno possui quatro carbonos e uma ligação dupla.",
+    "comment": "**Certo.** but + en.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O etanol é um aldeído.",
+    "comment": "**Errado.** Álcool.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O ácido acético é o ácido etanoico.",
+    "comment": "**Certo.** Vinagre.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A cetona apresenta a carbonila na extremidade da cadeia.",
+    "comment": "**Errado.** Entre carbonos; na ponta é aldeído.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Butano e metilpropano são isômeros de cadeia.",
+    "comment": "**Certo.** C4H10.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "O prefixo que indica três átomos de carbono é",
+    "options": [
+     "met.",
+     "et.",
+     "prop.",
+     "but.",
+     "pent."
+    ],
+    "comment": "**Gabarito: C.** Prop.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "O GLP é formado principalmente por",
+    "options": [
+     "propano e butano.",
+     "metano e etano.",
+     "eteno e etino.",
+     "benzeno e tolueno.",
+     "octano e heptano."
+    ],
+    "comment": "**Gabarito: A.** Gás de cozinha.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "O metanal (formol) pertence à função",
+    "options": [
+     "cetona.",
+     "álcool.",
+     "éster.",
+     "ácido carboxílico.",
+     "aldeído."
+    ],
+    "comment": "**Gabarito: E.** –CHO.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "A hidrogenação de um alceno é uma reação de",
+    "options": [
+     "substituição.",
+     "adição.",
+     "eliminação.",
+     "esterificação.",
+     "saponificação."
+    ],
+    "comment": "**Gabarito: B.** Quebra da dupla.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "As aminas são compostos orgânicos de caráter",
+    "options": [
+     "ácido.",
+     "neutro sempre.",
+     "explosivo.",
+     "básico.",
+     "oxidante."
+    ],
+    "comment": "**Gabarito: D.** Derivadas da amônia.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Feltre, vol. 3.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

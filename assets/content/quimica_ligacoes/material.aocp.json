@@ -1,0 +1,308 @@
+{
+ "id": "qui-ligacoes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "QUI-02"
+ ],
+ "kind": "resumo",
+ "title": "Ligações químicas e geometria molecular",
+ "subtitle": "Química · Estrutura da matéria",
+ "minutes": 16,
+ "pdf": "quimica_ligacoes.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Tipo de ligação**, **geometria**, **polaridade** e **ligação de hidrogênio**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Iônica",
+       "Metal + ametal; transferência; conduz fundido ou em solução"
+      ],
+      [
+       "Covalente",
+       "Ametais; compartilhamento; simples, dupla, tripla"
+      ],
+      [
+       "Metálica",
+       "Mar de elétrons; ligas (aço, bronze, latão)"
+      ],
+      [
+       "Nox",
+       "Simples 0; H +1; O −2; soma 0 ou carga do íon"
+      ],
+      [
+       "Linear",
+       "CO2 (apolar), HCl (polar)"
+      ],
+      [
+       "Angular",
+       "H2O: polar"
+      ],
+      [
+       "Piramidal",
+       "NH3: polar"
+      ],
+      [
+       "Tetraédrica",
+       "CH4: apolar"
+      ],
+      [
+       "Polaridade",
+       "Vetores não se anulam → polar"
+      ],
+      [
+       "London",
+       "Apolares; mais fraca"
+      ],
+      [
+       "Ligação de H",
+       "H–F, H–O, H–N; mais forte"
+      ],
+      [
+       "Ebulição",
+       "Forças mais intensas → maior"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "NaCl: **iônico**; HCl: **covalente**.",
+      "Sólido iônico **não** conduz.",
+      "Água **angular**; CO2 **linear**.",
+      "Ligação polar ≠ molécula polar.",
+      "Semelhante dissolve **semelhante**.",
+      "Ferver água rompe ligações **de hidrogênio**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "LIGAÇÕES",
+  "rootSub": "Estrutura da matéria",
+  "left": [
+   {
+    "label": "Octeto",
+    "items": [
+     "8 na valência",
+     "Metais perdem",
+     "Ametais ganham"
+    ]
+   },
+   {
+    "label": "Iônica",
+    "items": [
+     "Metal + ametal",
+     "Cristais",
+     "Conduz em solução"
+    ]
+   },
+   {
+    "label": "Covalente",
+    "items": [
+     "Compartilha",
+     "Dupla e tripla",
+     "Dativa"
+    ]
+   },
+   {
+    "label": "Metálica",
+    "items": [
+     "Mar de elétrons",
+     "Condutora",
+     "Ligas"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Nox",
+    "items": [
+     "Simples: 0",
+     "H: +1; O: -2",
+     "Soma: 0"
+    ]
+   },
+   {
+    "label": "Geometria",
+    "items": [
+     "H2O angular",
+     "NH3 piramidal",
+     "CH4 tetraédrica"
+    ]
+   },
+   {
+    "label": "Polaridade",
+    "items": [
+     "CO2 apolar",
+     "H2O polar",
+     "Semelhante dissolve"
+    ]
+   },
+   {
+    "label": "Forças",
+    "items": [
+     "London",
+     "Dipolo-dipolo",
+     "Ligação de H"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O cloreto de sódio é um composto iônico.",
+    "comment": "**Certo.** Na + Cl.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O HCl gasoso é formado por ligação iônica.",
+    "comment": "**Errado.** Covalente polar.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O Nox do oxigênio na maioria dos compostos é −2.",
+    "comment": "**Certo.** Exceto peróxidos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "No NH4⁺, o Nox do nitrogênio é +3.",
+    "comment": "**Errado.** É −3.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A molécula de CCl4 é apolar.",
+    "comment": "**Certo.** Tetraédrica simétrica.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "C",
+    "text": "A molécula de metano (CH4) tem geometria",
+    "options": [
+     "linear.",
+     "angular.",
+     "tetraédrica.",
+     "piramidal.",
+     "trigonal plana."
+    ],
+    "comment": "**Gabarito: C.** 109,5°.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "O número de oxidação do oxigênio no peróxido de hidrogênio (H2O2) é",
+    "options": [
+     "−2.",
+     "+2.",
+     "0.",
+     "+1.",
+     "−1."
+    ],
+    "comment": "**Gabarito: E.** Peróxido.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "A ligação na molécula de Cl2 é",
+    "options": [
+     "covalente apolar.",
+     "iônica.",
+     "metálica.",
+     "covalente polar.",
+     "de hidrogênio."
+    ],
+    "comment": "**Gabarito: A.** Átomos iguais.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "D",
+    "text": "A molécula de água é",
+    "options": [
+     "linear e apolar.",
+     "linear e polar.",
+     "angular e apolar.",
+     "angular e polar.",
+     "tetraédrica e apolar."
+    ],
+    "comment": "**Gabarito: D.** Pares não ligantes.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "Substâncias apolares tendem a se dissolver em solventes",
+    "options": [
+     "polares.",
+     "apolares.",
+     "iônicos.",
+     "aquosos.",
+     "ácidos."
+    ],
+    "comment": "**Gabarito: B.** Semelhante dissolve semelhante.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Feltre; Usberco e Salvador.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -1,0 +1,489 @@
+{
+ "id": "qui-organica-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "QUI-06"
+ ],
+ "kind": "aprofundado",
+ "title": "Química orgânica: cadeias e funções",
+ "subtitle": "Química · Química orgânica",
+ "minutes": 95,
+ "pdf": "quimica_organica_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca pede para **reconhecer a função** pelo grupo funcional, **dar o nome** IUPAC de compostos simples, **classificar a cadeia** e identificar o tipo de **isomeria**. Para o bombeiro, as **combustões** (completa e incompleta) e os **solventes** e **gases combustíveis** (metano, propano, butano, acetileno) são os pontos de ligação com o serviço."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."
+    },
+    {
+     "t": "h2",
+     "text": "1. Carbono e cadeias"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "O carbono é **tetravalente** (faz 4 ligações), forma **cadeias** longas e pode fazer ligações **simples, duplas e triplas**.",
+      "**Carbono primário** (ligado a 1 carbono), **secundário** (2), **terciário** (3), **quaternário** (4).",
+      "**Cadeias**: **aberta** (acíclica) ou **fechada** (cíclica); **normal** ou **ramificada**; **saturada** (só simples entre carbonos) ou **insaturada** (dupla ou tripla); **homogênea** ou **heterogênea** (heteroátomo, como O ou N, **entre** carbonos); **aromática** (anel benzênico) ou alicíclica."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Hidrocarbonetos e nomenclatura"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Classe",
+      "Fórmula geral",
+      "Exemplos"
+     ],
+     "widths": [
+      0.2,
+      0.25,
+      0.55
+     ],
+     "rows": [
+      [
+       "**Alcanos**",
+       "CnH2n+2 (só simples)",
+       "Metano CH4 (gás natural, biogás), propano e butano (**GLP**), octano (gasolina)"
+      ],
+      [
+       "**Alcenos**",
+       "CnH2n (uma dupla)",
+       "Eteno (etileno): amadurecimento de frutas, matéria-prima do polietileno"
+      ],
+      [
+       "**Alcinos**",
+       "CnH2n−2 (uma tripla)",
+       "Etino (**acetileno**): maçarico oxiacetilênico (solda e corte)"
+      ],
+      [
+       "**Ciclanos**",
+       "CnH2n (anel saturado)",
+       "Ciclo-hexano"
+      ],
+      [
+       "**Aromáticos**",
+       "Anel benzênico",
+       "Benzeno (cancerígeno), tolueno, naftaleno (naftalina)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Nomenclatura IUPAC** = **prefixo** (nº de carbonos) + **infixo** (tipo de ligação) + **sufixo** (função).",
+      "Prefixos: **met** (1), **et** (2), **prop** (3), **but** (4), **pent** (5), **hex** (6), **hept** (7), **oct** (8), **non** (9), **dec** (10).",
+      "Infixos: **an** (só simples), **en** (dupla), **in** (tripla). Sufixos: **o** (hidrocarboneto), **ol** (álcool), **al** (aldeído), **ona** (cetona), **oico** (ácido carboxílico).",
+      "Ex.: CH3–CH2–CH3 = **propano**; CH2=CH2 = **eteno**; CH3–CH2–OH = **etanol**; CH3–CO–CH3 = **propanona** (acetona)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Funções orgânicas"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Função",
+      "Grupo",
+      "Exemplo e uso"
+     ],
+     "widths": [
+      0.2,
+      0.3,
+      0.5
+     ],
+     "rows": [
+      [
+       "**Álcool**",
+       "–OH em carbono **saturado**",
+       "**Etanol** (combustível, bebidas); metanol (tóxico)"
+      ],
+      [
+       "**Fenol**",
+       "–OH ligado ao **anel aromático**",
+       "Fenol comum (desinfetante, corrosivo)"
+      ],
+      [
+       "**Aldeído**",
+       "–CHO (carbonila na ponta)",
+       "**Metanal** (formol, formaldeído); etanal"
+      ],
+      [
+       "**Cetona**",
+       "C=O **entre** carbonos",
+       "**Propanona** (acetona, solvente inflamável)"
+      ],
+      [
+       "**Ácido carboxílico**",
+       "–COOH",
+       "**Ácido etanoico** (acético, vinagre); ácido metanoico (fórmico)"
+      ],
+      [
+       "**Éster**",
+       "–COO–C",
+       "Aromas de frutas; gorduras e óleos; biodiesel"
+      ],
+      [
+       "**Éter**",
+       "C–O–C",
+       "Etoxietano (éter comum; muito volátil e inflamável)"
+      ],
+      [
+       "**Amina**",
+       "–NH2, –NH–, –N– (derivada da amônia)",
+       "Metilamina; caráter **básico**"
+      ],
+      [
+       "**Amida**",
+       "–CONH2",
+       "Ureia; náilon (poliamida)"
+      ],
+      [
+       "**Haletos** e **nitrocompostos**",
+       "–X (F, Cl, Br, I); –NO2",
+       "Clorofórmio; **TNT** (trinitrotolueno, explosivo)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Acidez**: ácidos carboxílicos > fenóis > água > álcoois. **Basicidade**: as **aminas** são bases orgânicas (o par de elétrons do nitrogênio recebe H⁺)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Isomeria"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Isômeros** têm a **mesma fórmula molecular** e estruturas diferentes.",
+      "**Plana**: de **cadeia** (butano e metilpropano), de **posição** (propan-1-ol e propan-2-ol), de **função** (etanol e metoximetano, álcool × éter; aldeído × cetona; ácido × éster), **metameria** (posição do heteroátomo) e **tautomeria** (equilíbrio aldo-enólico ou ceto-enólico).",
+      "**Geométrica (cis-trans)**: em duplas ligações (ou ciclos) em que **cada carbono** da dupla tem **ligantes diferentes** entre si. **Cis**: ligantes iguais do mesmo lado; **trans**: em lados opostos.",
+      "**Óptica**: moléculas com **carbono quiral** (assimétrico), ligado a **4 grupos diferentes**, formam **enantiômeros** (imagens especulares não sobreponíveis) que desviam a **luz polarizada** em sentidos opostos (dextrógiro e levógiro). A mistura 50%/50% é a **racêmica** (opticamente inativa)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Reações orgânicas"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Reação",
+      "O que acontece",
+      "Exemplo"
+     ],
+     "widths": [
+      0.2,
+      0.4,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Substituição**",
+       "Troca de um átomo (em geral H) por outro grupo",
+       "Halogenação de alcanos; nitração do benzeno"
+      ],
+      [
+       "**Adição**",
+       "Quebra da dupla ou tripla, adicionando átomos",
+       "Hidrogenação de óleos (margarina); propeno + HBr (regra de Markovnikov)"
+      ],
+      [
+       "**Eliminação**",
+       "Saída de átomos formando dupla",
+       "Desidratação de álcoois (formam alcenos)"
+      ],
+      [
+       "**Combustão**",
+       "Completa: **CO2 + H2O**; incompleta: **CO** e/ou **fuligem (C)**",
+       "Chama azul (completa) x chama amarela e fumaça preta (incompleta)"
+      ],
+      [
+       "**Oxidação de álcoois**",
+       "Primário → aldeído → ácido; secundário → cetona; **terciário não oxida**",
+       "Etanol → etanal → ácido acético (vinho que vira vinagre)"
+      ],
+      [
+       "**Esterificação** / **saponificação**",
+       "Ácido + álcool → éster + água / éster (gordura) + base → **sabão** + glicerol",
+       "Fabricação de sabão"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Solventes orgânicos",
+     "text": "Hexano, acetona, éter, tolueno, xileno e thinner são **apolares ou pouco polares**, **voláteis** e **inflamáveis**; seus vapores costumam ser **mais densos que o ar**, acumulando-se em locais baixos. Vários são **tóxicos** (o benzeno é cancerígeno)."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Nos cálculos, siga sempre o mesmo roteiro: **balancear**, ler a proporção **em mol**, converter (massa molar, 22,4 L, 6,02 × 10²³) e só então olhar as alternativas.",
+      "Monte pares que a banca troca: **oxidação/redução**, **ânodo/cátodo** (pilha x eletrólise), **fulgor/combustão/ignição**, **exotérmica/endotérmica**, **ácido/base** de Arrhenius e de Brønsted.",
+      "Nas questões de bombeiro, associe **classe de incêndio** ao **agente extintor** e **painel de segurança** ao produto.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Carbono **tetravalente**; heteroátomo **entre** carbonos: cadeia **heterogênea**.",
+      "an / en / in; met, et, prop, but.",
+      "–OH em C saturado: **álcool**; no anel: **fenol**.",
+      "C=O na ponta: **aldeído**; no meio: **cetona**.",
+      "Isômeros: **mesma fórmula molecular**; carbono com 4 ligantes diferentes: **quiral**.",
+      "Combustão incompleta: **CO** e **fuligem**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O carbono é tetravalente, isto é, realiza quatro ligações covalentes.",
+    "comment": "**Certo.** Tetravalência.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "C",
+    "text": "Uma cadeia carbônica com um átomo de oxigênio entre dois carbonos é classificada como heterogênea.",
+    "comment": "**Certo.** Heteroátomo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "E",
+    "text": "Uma cadeia que apresenta ligação dupla entre carbonos é classificada como saturada.",
+    "comment": "**Errado.** Insaturada.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "O GLP é constituído principalmente de propano e butano.",
+    "comment": "**Certo.** Alcanos.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "O acetileno (etino) é um alceno.",
+    "comment": "**Errado.** Tem ligação tripla: alcino.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "A fórmula geral dos alcanos é CnH2n+2.",
+    "comment": "**Certo.** Só ligações simples.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O composto CH3–CH2–OH chama-se etanol.",
+    "comment": "**Certo.** et + an + ol.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A propanona pertence à função aldeído.",
+    "comment": "**Errado.** É cetona (C=O entre carbonos).",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O metanal é conhecido como formol ou formaldeído.",
+    "comment": "**Certo.** Aldeído.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "No fenol, o grupo –OH está ligado a um carbono saturado de cadeia aberta.",
+    "comment": "**Errado.** Ligado ao anel aromático.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "D",
+    "text": "A fórmula geral dos alcinos é",
+    "options": [
+     "CnH2n+2.",
+     "CnH2n.",
+     "CnHn.",
+     "CnH2n−2.",
+     "CnH2n+1OH."
+    ],
+    "comment": "**Gabarito: D.** Uma tripla.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "O nome IUPAC do composto CH3–CH2–CH2–OH é",
+    "options": [
+     "propan-1-ol.",
+     "propanal.",
+     "propanona.",
+     "ácido propanoico.",
+     "propeno."
+    ],
+    "comment": "**Gabarito: A.** Álcool de 3 carbonos.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "C",
+    "text": "A acetona, solvente comum, pertence à função",
+    "options": [
+     "álcool.",
+     "aldeído.",
+     "cetona.",
+     "éter.",
+     "éster."
+    ],
+    "comment": "**Gabarito: C.** Propanona.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "E",
+    "text": "O grupo funcional –COOH caracteriza os",
+    "options": [
+     "álcoois.",
+     "fenóis.",
+     "ésteres.",
+     "aldeídos.",
+     "ácidos carboxílicos."
+    ],
+    "comment": "**Gabarito: E.** Carboxila.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "B",
+    "text": "O gás usado em maçaricos de solda e corte, de fórmula C2H2, é o",
+    "options": [
+     "metano.",
+     "etino (acetileno).",
+     "eteno.",
+     "propano.",
+     "butano."
+    ],
+    "comment": "**Gabarito: B.** Alcino.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "Etanol e metoximetano (C2H6O) são isômeros de",
+    "options": [
+     "função.",
+     "cadeia.",
+     "posição.",
+     "tautomeria.",
+     "isomeria óptica."
+    ],
+    "comment": "**Gabarito: A.** Álcool × éter.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "D",
+    "text": "Um carbono quiral (assimétrico) está ligado a",
+    "options": [
+     "dois átomos de hidrogênio.",
+     "uma dupla ligação.",
+     "três grupos iguais.",
+     "quatro grupos diferentes.",
+     "um anel aromático obrigatoriamente."
+    ],
+    "comment": "**Gabarito: D.** Isomeria óptica.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "C",
+    "text": "A reação entre um ácido carboxílico e um álcool, formando éster e água, é a",
+    "options": [
+     "saponificação.",
+     "hidrogenação.",
+     "esterificação.",
+     "combustão.",
+     "halogenação."
+    ],
+    "comment": "**Gabarito: C.** Esterificação.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "E",
+    "text": "A combustão incompleta de hidrocarbonetos caracteriza-se pela formação de",
+    "options": [
+     "apenas CO2 e água.",
+     "oxigênio.",
+     "hidrogênio puro.",
+     "ozônio.",
+     "monóxido de carbono e fuligem."
+    ],
+    "comment": "**Gabarito: E.** Pouco O2.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "B",
+    "text": "Os álcoois terciários, em condições usuais de oxidação,",
+    "options": [
+     "formam aldeídos.",
+     "não se oxidam.",
+     "formam ácidos carboxílicos.",
+     "formam cetonas.",
+     "formam ésteres."
+    ],
+    "comment": "**Gabarito: B.** Sem H no carbono do OH.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "FELTRE, R. Química, vol. 3: Química Orgânica. Moderna.",
+  "IUPAC. Nomenclature of Organic Chemistry.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

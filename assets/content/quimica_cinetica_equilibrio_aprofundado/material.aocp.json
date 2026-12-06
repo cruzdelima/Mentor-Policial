@@ -1,0 +1,414 @@
+{
+ "id": "qui-cinetica-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:cinetica-e-equilibrio-quimico"
+ ],
+ "kind": "aprofundado",
+ "title": "Cinética e equilíbrio químico",
+ "subtitle": "Química · Transformações da matéria",
+ "minutes": 95,
+ "pdf": "quimica_cinetica_equilibrio_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Em cinética, a banca cobra os **fatores que aceleram** a reação (para o bombeiro: a **superfície de contato** explica por que serragem e pó queimam ou explodem mais facilmente) e o papel do **catalisador** (diminui a energia de ativação, **não** altera ΔH nem o equilíbrio). Em equilíbrio, **Le Chatelier** e o **pH**: pH 3 tem **100 vezes** mais H⁺ que pH 5."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."
+    },
+    {
+     "t": "h2",
+     "text": "1. Cinética química"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Velocidade média**: variação da quantidade (concentração, massa, volume) de um participante por unidade de tempo: v = |Δ[ ]|/Δt.",
+      "**Teoria das colisões**: para reagir, as partículas precisam **colidir** com **orientação adequada** e **energia suficiente** (colisões **efetivas**).",
+      "**Energia de ativação (Ea)**: energia mínima para formar o **complexo ativado** (estado de transição). Quanto **menor** a Ea, **mais rápida** a reação.",
+      "**Lei da velocidade**: v = k·[A]^a·[B]^b. Em reações **elementares** (uma só etapa), os expoentes são os **coeficientes**. Ex.: se v = k·[A]², dobrar [A] **quadruplica** a velocidade. Em reações com várias etapas, a **etapa lenta** determina a velocidade."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Fatores que alteram a velocidade"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Fator",
+      "Efeito",
+      "Exemplo"
+     ],
+     "widths": [
+      0.22,
+      0.38,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Temperatura**",
+       "**Aumenta** a velocidade (mais colisões e mais energéticas)",
+       "Alimentos na geladeira duram mais"
+      ],
+      [
+       "**Concentração** (ou pressão, em gases)",
+       "Mais partículas, **mais colisões**",
+       "Fogo se intensifica em atmosfera rica em O2"
+      ],
+      [
+       "**Superfície de contato**",
+       "Quanto mais **fragmentado**, **mais rápido**",
+       "Graveto acende antes da tora; **explosão de poeira** (farinha, carvão, serragem)"
+      ],
+      [
+       "**Catalisador**",
+       "Cria caminho com **menor Ea**; não é consumido",
+       "Catalisador automotivo; enzimas"
+      ],
+      [
+       "**Inibidor**",
+       "Retarda a reação",
+       "Conservantes; agentes extintores que capturam radicais"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: o que o catalisador não faz",
+     "text": "O catalisador **não** altera o **ΔH**, **não** desloca o **equilíbrio** e **não** muda o rendimento: ele só faz o sistema chegar **mais depressa** ao mesmo equilíbrio, acelerando igualmente as reações direta e inversa."
+    },
+    {
+     "t": "h2",
+     "text": "3. Equilíbrio químico"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Em sistema **fechado**, uma reação reversível atinge o equilíbrio quando a **velocidade direta = velocidade inversa**. O equilíbrio é **dinâmico** (as reações continuam) e as concentrações ficam **constantes** (não necessariamente iguais).",
+      "**Constante de equilíbrio**: para aA + bB ⇌ cC + dD, **Kc = [C]^c·[D]^d / [A]^a·[B]^b**. **Sólidos** e **líquidos puros** **não entram** na expressão. Para gases, usa-se também **Kp** (pressões parciais).",
+      "**K grande** (≫ 1): equilíbrio favorece os **produtos**. **K pequeno** (≪ 1): favorece os **reagentes**. K só muda com a **temperatura**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Princípio de Le Chatelier"
+    },
+    {
+     "t": "p",
+     "text": "Perturbado, o equilíbrio se **desloca** no sentido de **diminuir** a perturbação. Exemplo: **N2 + 3 H2 ⇌ 2 NH3**, ΔH < 0 (exotérmica no sentido direto)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Perturbação",
+      "Deslocamento",
+      "No exemplo"
+     ],
+     "widths": [
+      0.32,
+      0.38,
+      0.3
+     ],
+     "rows": [
+      [
+       "**Adicionar** reagente (ou retirar produto)",
+       "Para os **produtos**",
+       "Mais N2 → mais NH3"
+      ],
+      [
+       "**Aumentar a pressão**",
+       "Para o lado com **menos mols de gás**",
+       "4 mol → 2 mol: **direita**"
+      ],
+      [
+       "**Aumentar a temperatura**",
+       "No sentido **endotérmico**",
+       "Sentido inverso: **esquerda**"
+      ],
+      [
+       "**Catalisador**",
+       "**Nenhum** deslocamento",
+       "Só chega mais rápido"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Equilíbrio iônico: pH, hidrólise, tampão e Kps"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Autoionização da água**: Kw = [H⁺]·[OH⁻] = **1 × 10⁻¹⁴** a 25 °C.",
+      "**pH = −log[H⁺]**; **pOH = −log[OH⁻]**; **pH + pOH = 14** (25 °C). **Neutro**: pH 7; **ácido**: pH < 7; **básico**: pH > 7.",
+      "Ex.: [H⁺] = 10⁻³ mol/L → **pH 3**. Cada unidade de pH equivale a um fator **10**: uma solução de pH 3 é **100 vezes** mais ácida que uma de pH 5.",
+      "**Hidrólise de sais**: sal de ácido **forte** + base **fraca** → solução **ácida** (NH4Cl); ácido **fraco** + base **forte** → **básica** (NaHCO3, CH3COONa); forte + forte → **neutra** (NaCl).",
+      "**Solução-tampão**: ácido fraco + seu sal (ou base fraca + seu sal); **resiste** a variações de pH quando se adiciona pouco ácido ou base. O **sangue** é tamponado (H2CO3/HCO3⁻) em pH ≈ **7,4**.",
+      "**Produto de solubilidade (Kps)**: para AgCl(s) ⇌ Ag⁺ + Cl⁻, **Kps = [Ag⁺]·[Cl⁻]**. Se o produto das concentrações **superar** o Kps, **precipita**. O **efeito do íon comum** (adicionar Cl⁻) **diminui** a solubilidade do AgCl."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Nos cálculos, siga sempre o mesmo roteiro: **balancear**, ler a proporção **em mol**, converter (massa molar, 22,4 L, 6,02 × 10²³) e só então olhar as alternativas.",
+      "Monte pares que a banca troca: **oxidação/redução**, **ânodo/cátodo** (pilha x eletrólise), **fulgor/combustão/ignição**, **exotérmica/endotérmica**, **ácido/base** de Arrhenius e de Brønsted.",
+      "Nas questões de bombeiro, associe **classe de incêndio** ao **agente extintor** e **painel de segurança** ao produto.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Mais **temperatura**, **concentração** e **superfície**: reação mais rápida.",
+      "Catalisador: **menor Ea**; sem efeito em ΔH e no equilíbrio.",
+      "Sólidos e líquidos puros **fora** do Kc.",
+      "Pressão ↑ → lado com **menos mols de gás**; T ↑ → sentido **endotérmico**.",
+      "pH + pOH = **14**; cada unidade = fator **10**.",
+      "Tampão **resiste** à variação de pH."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Segundo a teoria das colisões, para que haja reação, as partículas devem colidir com orientação adequada e energia suficiente.",
+    "comment": "**Certo.** Colisões efetivas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "C",
+    "text": "Quanto menor a energia de ativação, maior a velocidade da reação.",
+    "comment": "**Certo.** Mais colisões efetivas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "E",
+    "text": "O aumento da temperatura diminui a velocidade das reações químicas.",
+    "comment": "**Errado.** Aumenta.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "A serragem queima mais rapidamente que um tronco de mesma massa por apresentar maior superfície de contato.",
+    "comment": "**Certo.** Fragmentação.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Explosões de poeira em silos estão relacionadas à grande superfície de contato das partículas.",
+    "comment": "**Certo.** Pó combustível em suspensão.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O catalisador é consumido durante a reação.",
+    "comment": "**Errado.** É regenerado.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "O catalisador desloca o equilíbrio no sentido dos produtos.",
+    "comment": "**Errado.** Não desloca o equilíbrio.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "Se v = k·[A]², dobrando-se [A], a velocidade quadruplica.",
+    "comment": "**Certo.** 2² = 4.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "No equilíbrio químico, as velocidades das reações direta e inversa são iguais.",
+    "comment": "**Certo.** Equilíbrio dinâmico.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "No equilíbrio, as concentrações de reagentes e produtos são necessariamente iguais.",
+    "comment": "**Errado.** São constantes, não iguais.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "B",
+    "text": "Um tronco de madeira demora a queimar, mas a mesma massa em serragem queima rapidamente. O fator responsável é a",
+    "options": [
+     "concentração do O2.",
+     "superfície de contato.",
+     "pressão.",
+     "presença de catalisador.",
+     "natureza do comburente."
+    ],
+    "comment": "**Gabarito: B.** Fragmentação.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "E",
+    "text": "Sobre o catalisador, é correto afirmar que",
+    "options": [
+     "aumenta o ΔH da reação.",
+     "é consumido.",
+     "desloca o equilíbrio.",
+     "aumenta a energia de ativação.",
+     "diminui a energia de ativação."
+    ],
+    "comment": "**Gabarito: E.** Caminho alternativo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "A",
+    "text": "Em uma reação elementar 2 A → produtos, se a concentração de A triplicar, a velocidade será multiplicada por",
+    "options": [
+     "9.",
+     "3.",
+     "6.",
+     "27.",
+     "1,5."
+    ],
+    "comment": "**Gabarito: A.** v = k[A]².",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "C",
+    "text": "Na expressão da constante de equilíbrio, NÃO entram as concentrações de",
+    "options": [
+     "gases.",
+     "solutos em solução aquosa.",
+     "sólidos e líquidos puros.",
+     "produtos.",
+     "reagentes."
+    ],
+    "comment": "**Gabarito: C.** Atividade constante.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "No equilíbrio 2 SO2(g) + O2(g) ⇌ 2 SO3(g), o aumento da pressão total desloca o equilíbrio",
+    "options": [
+     "para a esquerda.",
+     "para nenhum lado.",
+     "para o lado com mais mols de gás.",
+     "para a direita.",
+     "para o lado dos sólidos."
+    ],
+    "comment": "**Gabarito: D.** 3 mol → 2 mol.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "B",
+    "text": "Em uma reação exotérmica em equilíbrio, o aumento da temperatura",
+    "options": [
+     "favorece os produtos.",
+     "favorece os reagentes.",
+     "não altera o equilíbrio.",
+     "aumenta o K.",
+     "elimina a reação inversa."
+    ],
+    "comment": "**Gabarito: B.** Sentido endotérmico.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "E",
+    "text": "Uma solução com [H⁺] = 1 × 10⁻⁵ mol/L tem pH",
+    "options": [
+     "9.",
+     "10.",
+     "1.",
+     "−5.",
+     "5."
+    ],
+    "comment": "**Gabarito: E.** −log.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "A",
+    "text": "Uma solução de pH 2 tem concentração de H⁺, em relação a uma de pH 4,",
+    "options": [
+     "100 vezes maior.",
+     "2 vezes maior.",
+     "10 vezes menor.",
+     "100 vezes menor.",
+     "igual."
+    ],
+    "comment": "**Gabarito: A.** 10².",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "C",
+    "text": "A solução aquosa de bicarbonato de sódio é",
+    "options": [
+     "ácida.",
+     "neutra.",
+     "básica.",
+     "anfótera.",
+     "explosiva."
+    ],
+    "comment": "**Gabarito: C.** Ácido fraco + base forte.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "O sistema que resiste a variações de pH pela adição de pequenas quantidades de ácido ou base é a",
+    "options": [
+     "solução saturada.",
+     "solução supersaturada.",
+     "mistura racêmica.",
+     "solução-tampão.",
+     "suspensão."
+    ],
+    "comment": "**Gabarito: D.** Ácido fraco + sal.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "FELTRE, R. Química, vol. 2: Físico-Química. Moderna.",
+  "USBERCO, J.; SALVADOR, E. Química. Saraiva.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

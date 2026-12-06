@@ -1,0 +1,312 @@
+{
+ "id": "qui-agua-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:quimica-da-agua"
+ ],
+ "kind": "aprofundado",
+ "title": "Química da água",
+ "subtitle": "Química · Água",
+ "minutes": 60,
+ "pdf": "quimica_agua_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Dois blocos caem sempre: as **propriedades** que vêm das **ligações de hidrogênio** (alto ponto de ebulição, alto calor específico, gelo que flutua) e a **sequência do tratamento** (coagulação → floculação → decantação → filtração → desinfecção → fluoretação), com o **produto químico** de cada etapa."
+    },
+    {
+     "t": "h2",
+     "text": "1. Estrutura e propriedades"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Molécula **angular** (≈ 104,5°) e **polar**; entre as moléculas formam-se **ligações de hidrogênio**.",
+      "Consequências: **ponto de ebulição alto** (100 °C ao nível do mar) para uma molécula tão pequena; **alto calor específico** (1 cal/g·°C: aquece e esfria devagar, regulando o clima); **alto calor latente de vaporização** (≈ 540 cal/g); **alta tensão superficial**.",
+      "**Anomalia da água**: a densidade é **máxima a 4 °C**; ao congelar, a água **expande** (cerca de 9%) e o **gelo é menos denso**, por isso **flutua** e lagos congelam de cima para baixo, preservando a vida no fundo. A expansão também rompe canos e rochas.",
+      "**“Solvente universal”**: por ser polar, dissolve muitas substâncias iônicas e polares (mas não óleos e gorduras).",
+      "**Autoionização**: H2O ⇌ H⁺ + OH⁻; água pura a 25 °C tem **pH 7**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Água na natureza"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Ciclo hidrológico**: evaporação, transpiração, condensação (nuvens), precipitação, infiltração e escoamento; movido pela **energia solar**.",
+      "Cerca de **97%** da água do planeta é **salgada**; da água doce, a maior parte está em **geleiras** e **aquíferos**.",
+      "**Água dura**: rica em íons **Ca²⁺ e Mg²⁺**; dificulta a formação de espuma do sabão e forma **incrustações** em caldeiras e canos.",
+      "**Parâmetros de qualidade**: pH, turbidez, cor, **oxigênio dissolvido (OD)**, **coliformes** (indicam contaminação fecal), cloro residual, metais.",
+      "**Potável**: própria para consumo humano, dentro dos limites do padrão de potabilidade do Ministério da Saúde (Portaria GM/MS 888/2021)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Poluição"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Esgoto doméstico** lançado sem tratamento traz matéria orgânica, que é decomposta por bactérias que **consomem oxigênio**.",
+      "**DBO** (demanda bioquímica de oxigênio): quantidade de O2 que os microrganismos consomem para decompor a matéria orgânica. **DBO alta** = água **mais poluída** e **menos oxigênio** para os peixes.",
+      "**Eutrofização**: excesso de **nutrientes** (nitrogênio e **fósforo**, de esgoto, detergentes e fertilizantes) → **proliferação de algas** → morte e decomposição das algas → **queda do oxigênio** → mortandade de peixes e mau cheiro.",
+      "**Metais pesados** (mercúrio, chumbo, cádmio) acumulam-se ao longo da cadeia alimentar (**bioacumulação**). O mercúrio do garimpo é um exemplo.",
+      "**Poluição térmica**: água aquecida dissolve **menos oxigênio**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Tratamento para consumo humano (ETA)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Etapa",
+      "O que acontece"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**Captação e gradeamento**",
+       "Retirada da água do manancial e remoção de materiais grandes"
+      ],
+      [
+       "**Coagulação**",
+       "Adição de **sulfato de alumínio** (ou cloreto férrico) e, se preciso, **cal** para ajustar o pH; forma-se o **hidróxido de alumínio**, gelatinoso, que agrega as impurezas"
+      ],
+      [
+       "**Floculação**",
+       "Agitação lenta: as partículas se juntam em **flocos** maiores"
+      ],
+      [
+       "**Decantação** (sedimentação)",
+       "Os flocos, mais densos, **depositam-se** no fundo dos tanques"
+      ],
+      [
+       "**Filtração**",
+       "Passagem por camadas de **areia**, **cascalho** e **carvão** (antracito), que retêm partículas restantes"
+      ],
+      [
+       "**Desinfecção**",
+       "**Cloração** (cloro gasoso ou hipoclorito): Cl2 + H2O → HCl + **HClO** (ácido hipocloroso, bactericida). Mantém-se **cloro residual** na rede para proteger a água até a torneira. Alternativas: ozônio, radiação ultravioleta"
+      ],
+      [
+       "**Fluoretação**",
+       "Adição de compostos de **flúor** para prevenir **cáries**"
+      ],
+      [
+       "**Correção de pH**",
+       "Adição de **cal** para evitar corrosão das tubulações"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Dessalinização** da água do mar: **osmose reversa** (membranas sob pressão) ou destilação.",
+      "**Tratamento de esgoto (ETE)**: remove sólidos e matéria orgânica (processos biológicos com bactérias) antes de devolver a água ao rio."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: filtração não desinfeta",
+     "text": "A filtração remove **partículas**, mas **não** garante a eliminação de microrganismos: a etapa que **mata** bactérias e vírus é a **desinfecção** (cloração). E ferver a água em casa desinfeta, mas **não** remove substâncias químicas dissolvidas."
+    },
+    {
+     "t": "h2",
+     "text": "5. A água no combate ao fogo"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "É o agente mais usado por ser **abundante, barata** e muito eficiente no **resfriamento**: absorve muito calor ao aquecer (alto calor específico) e, sobretudo, ao **vaporizar** (≈ 540 cal/g).",
+      "Ao virar vapor, **expande-se** muito (cerca de 1.700 vezes), ajudando a **abafar** (deslocando o oxigênio).",
+      "Limitações: **conduz eletricidade** (com sais dissolvidos) — não usar em equipamentos energizados; **reage** com metais alcalinos e outros produtos (classe D, painéis com X); **não** se mistura com óleos e gasolina, que flutuam sobre ela e podem se **espalhar**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Água: **angular, polar**, ligações de hidrogênio.",
+      "Densidade máxima a **4 °C**; gelo **flutua**.",
+      "Água dura: **Ca²⁺ e Mg²⁺**.",
+      "DBO alta = **mais poluída**; eutrofização: **N e P** → algas → falta de O2.",
+      "Coagulação com **sulfato de alumínio**; desinfecção com **cloro** (HClO).",
+      "Ordem: coagulação, floculação, decantação, filtração, desinfecção, fluoretação."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A molécula de água é polar e tem geometria angular.",
+    "comment": "**Certo.** ≈ 104,5°.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "C",
+    "text": "As ligações de hidrogênio explicam o elevado ponto de ebulição da água em relação a moléculas de tamanho semelhante.",
+    "comment": "**Certo.** Forças intensas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "E",
+    "text": "A água atinge sua densidade máxima a 0 °C.",
+    "comment": "**Errado.** A 4 °C.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "O gelo flutua na água líquida porque é menos denso que ela.",
+    "comment": "**Certo.** Expansão ao congelar.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O alto calor específico da água contribui para a regulação da temperatura do planeta.",
+    "comment": "**Certo.** 1 cal/g·°C.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A água dissolve facilmente óleos e gorduras, por ser o solvente universal.",
+    "comment": "**Errado.** Óleos são apolares.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A dureza da água está associada à presença de íons cálcio e magnésio.",
+    "comment": "**Certo.** Água dura.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Quanto maior a DBO de um rio, maior a quantidade de oxigênio disponível para os peixes.",
+    "comment": "**Errado.** DBO alta = menos oxigênio.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A eutrofização está associada ao excesso de nutrientes, como nitrogênio e fósforo.",
+    "comment": "**Certo.** Proliferação de algas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Na eutrofização, a proliferação de algas aumenta permanentemente o oxigênio dissolvido no fundo do lago.",
+    "comment": "**Errado.** A decomposição consome O2.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "O mercúrio é um metal pesado que se acumula ao longo da cadeia alimentar.",
+    "comment": "**Certo.** Bioacumulação.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "C",
+    "text": "Na coagulação, adiciona-se sulfato de alumínio, que forma hidróxido de alumínio gelatinoso.",
+    "comment": "**Certo.** Agrega impurezas.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "E",
+    "text": "Na floculação, a água é agitada vigorosamente para separar os flocos.",
+    "comment": "**Errado.** Agitação lenta para juntá-los.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "C",
+    "text": "Na decantação, os flocos formados depositam-se no fundo do tanque.",
+    "comment": "**Certo.** Sedimentação.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "E",
+    "text": "A filtração é a etapa responsável pela eliminação dos microrganismos patogênicos.",
+    "comment": "**Errado.** É a desinfecção.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "Na cloração, forma-se ácido hipocloroso, de ação bactericida.",
+    "comment": "**Certo.** HClO.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "A fluoretação da água tem por objetivo prevenir cáries.",
+    "comment": "**Certo.** Saúde bucal.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "A ordem correta das etapas da ETA é filtração, coagulação, decantação e floculação.",
+    "comment": "**Errado.** Coagulação, floculação, decantação, filtração.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A osmose reversa pode ser usada para dessalinizar a água do mar.",
+    "comment": "**Certo.** Membranas.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "C",
+    "text": "Na vaporização, a água absorve grande quantidade de calor, o que a torna eficiente no resfriamento do fogo.",
+    "comment": "**Certo.** ≈ 540 cal/g.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "BRASIL. Ministério da Saúde. Portaria GM/MS nº 888/2021 (padrão de potabilidade).",
+  "FELTRE, R. Química. Moderna.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

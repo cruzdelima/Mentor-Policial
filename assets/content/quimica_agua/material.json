@@ -1,0 +1,256 @@
+{
+ "id": "qui-agua-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:quimica-da-agua"
+ ],
+ "kind": "resumo",
+ "title": "Química da água",
+ "subtitle": "Química · Água",
+ "minutes": 13,
+ "pdf": "quimica_agua.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Propriedades** e **ordem do tratamento**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Molécula",
+       "Angular, polar, ligações de hidrogênio"
+      ],
+      [
+       "Propriedades",
+       "PE alto; calor específico e latente altos"
+      ],
+      [
+       "Anomalia",
+       "Densidade máxima a 4 °C; gelo flutua"
+      ],
+      [
+       "Dureza",
+       "Ca²⁺ e Mg²⁺"
+      ],
+      [
+       "DBO",
+       "Alta = mais poluição, menos O2"
+      ],
+      [
+       "Eutrofização",
+       "N e P → algas → falta de O2"
+      ],
+      [
+       "Coagulação",
+       "Sulfato de alumínio (+ cal)"
+      ],
+      [
+       "Floculação",
+       "Agitação lenta; flocos"
+      ],
+      [
+       "Decantação / filtração",
+       "Flocos no fundo / areia, cascalho, carvão"
+      ],
+      [
+       "Desinfecção",
+       "Cloro → HClO; cloro residual"
+      ],
+      [
+       "Fluoretação / pH",
+       "Contra cáries / cal contra corrosão"
+      ],
+      [
+       "No fogo",
+       "Resfria (540 cal/g) e abafa (vapor)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Gelo **flutua**: menos denso.",
+      "Água dura: **cálcio e magnésio**.",
+      "DBO alta: rio **doente**.",
+      "Fósforo e nitrogênio: **eutrofização**.",
+      "Quem mata germes: **cloro**, não o filtro.",
+      "Coagula → flocula → decanta → filtra → desinfeta."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ÁGUA",
+  "rootSub": "Propriedades e tratamento",
+  "left": [
+   {
+    "label": "Molécula",
+    "items": [
+     "Angular",
+     "Polar",
+     "Ligações de H"
+    ]
+   },
+   {
+    "label": "Propriedades",
+    "items": [
+     "PE alto",
+     "Calor específico",
+     "Gelo flutua"
+    ]
+   },
+   {
+    "label": "Natureza",
+    "items": [
+     "Ciclo",
+     "Água dura",
+     "97% salgada"
+    ]
+   },
+   {
+    "label": "Poluição",
+    "items": [
+     "DBO",
+     "Eutrofização",
+     "Metais pesados"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "ETA 1",
+    "items": [
+     "Coagulação",
+     "Floculação",
+     "Decantação"
+    ]
+   },
+   {
+    "label": "ETA 2",
+    "items": [
+     "Filtração",
+     "Desinfecção",
+     "Fluoretação"
+    ]
+   },
+   {
+    "label": "Produtos",
+    "items": [
+     "Sulfato de Al",
+     "Cloro: HClO",
+     "Cal"
+    ]
+   },
+   {
+    "label": "No fogo",
+    "items": [
+     "Resfria",
+     "Vapor abafa",
+     "Cuidados"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A água tem densidade máxima a 4 °C.",
+    "comment": "**Certo.** Anomalia."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A dureza da água deve-se à presença de íons sódio e potássio.",
+    "comment": "**Errado.** Cálcio e magnésio."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na ETA, a coagulação precede a floculação.",
+    "comment": "**Certo.** Ordem."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A desinfecção da água é feita com sulfato de alumínio.",
+    "comment": "**Errado.** Com cloro; o sulfato é coagulante."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A filtração utiliza camadas de areia, cascalho e carvão.",
+    "comment": "**Certo.** Retém partículas."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A DBO baixa indica água muito poluída.",
+    "comment": "**Errado.** DBO alta indica poluição."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "O excesso de fósforo em lagos pode provocar eutrofização.",
+    "comment": "**Certo.** Nutriente."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A água ferve a 100 °C em qualquer altitude.",
+    "comment": "**Errado.** Em altitude, ferve abaixo de 100 °C."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O cloro residual protege a água ao longo da rede de distribuição.",
+    "comment": "**Certo.** Desinfecção contínua."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A água é indicada para extinguir incêndios em sódio metálico.",
+    "comment": "**Errado.** Reage violentamente; classe D."
+   }
+  ]
+ },
+ "sources": [
+  "Ministério da Saúde; Feltre.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "id": "qui-atomo-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "QUI-01"
+ ],
+ "kind": "resumo",
+ "title": "Estrutura atômica e tabela periódica",
+ "subtitle": "Química · Estrutura da matéria",
+ "minutes": 18,
+ "pdf": "quimica_atomo.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**A = Z + N**, **isótopos**, **propriedades periódicas** e **meia-vida**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Substância simples",
+       "Um elemento (O2, O3); alotropia"
+      ],
+      [
+       "Misturas",
+       "Homogênea: 1 fase; heterogênea: 2 ou mais"
+      ],
+      [
+       "Separação",
+       "Filtração, decantação, destilação simples e fracionada"
+      ],
+      [
+       "Modelos",
+       "Dalton, Thomson, Rutherford (núcleo), Bohr (níveis)"
+      ],
+      [
+       "Partículas",
+       "A = Z + N; neutro: elétrons = prótons"
+      ],
+      [
+       "Íons",
+       "Cátion perde e⁻; ânion ganha e⁻"
+      ],
+      [
+       "Semelhanças",
+       "Isótopos (Z), isóbaros (A), isótonos (N)"
+      ],
+      [
+       "Pauling",
+       "1s 2s 2p 3s 3p 4s 3d 4p ...; s2 p6 d10 f14"
+      ],
+      [
+       "Tabela",
+       "18 grupos; 7 períodos (camadas)"
+      ],
+      [
+       "Raio",
+       "Cresce para baixo e para a esquerda"
+      ],
+      [
+       "Eletronegatividade",
+       "Cresce para cima e para a direita (F máximo)"
+      ],
+      [
+       "Radiação",
+       "α: A − 4, Z − 2; β: Z + 1; γ: sem mudança; m0/2ⁿ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Z = **prótons** = identidade do elemento.",
+      "Isótopos: mesmo **Z**.",
+      "Na⁺: **10** elétrons.",
+      "Flúor: **mais eletronegativo**.",
+      "Gama: **mais penetrante**.",
+      "Proteção: **tempo, distância, blindagem**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ÁTOMO E TABELA",
+  "rootSub": "Estrutura da matéria",
+  "left": [
+   {
+    "label": "Matéria",
+    "items": [
+     "Simples e composta",
+     "Alotropia",
+     "Misturas"
+    ]
+   },
+   {
+    "label": "Separação",
+    "items": [
+     "Filtração",
+     "Decantação",
+     "Destilação"
+    ]
+   },
+   {
+    "label": "Modelos",
+    "items": [
+     "Dalton e Thomson",
+     "Rutherford",
+     "Bohr"
+    ]
+   },
+   {
+    "label": "Partículas",
+    "items": [
+     "A = Z + N",
+     "Cátion e ânion",
+     "Isótopos"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Pauling",
+    "items": [
+     "s2 p6 d10 f14",
+     "Valência",
+     "Ex.: Fe 4s2 3d6"
+    ]
+   },
+   {
+    "label": "Tabela",
+    "items": [
+     "18 grupos",
+     "7 períodos",
+     "Metais e ametais"
+    ]
+   },
+   {
+    "label": "Periódicas",
+    "items": [
+     "Raio: baixo, esq.",
+     "Eletroneg.: flúor",
+     "Ionização: cima"
+    ]
+   },
+   {
+    "label": "Radiação",
+    "items": [
+     "Alfa, beta, gama",
+     "Meia-vida",
+     "Fissão e fusão"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Um átomo com Z = 20 e A = 40 tem 20 nêutrons.",
+    "comment": "**Certo.** 40 − 20.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Isótopos têm o mesmo número de massa e números atômicos diferentes.",
+    "comment": "**Errado.** Mesmo Z, A diferente.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O cátion Ca²⁺ formou-se pela perda de dois elétrons.",
+    "comment": "**Certo.** Cátion perde.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A decantação é o método adequado para separar dois líquidos miscíveis.",
+    "comment": "**Errado.** Destilação fracionada.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Os metais alcalinos pertencem ao grupo 1.",
+    "comment": "**Certo.** Li, Na, K.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "A soma de prótons e nêutrons de um átomo é o seu",
+    "options": [
+     "número atômico.",
+     "número de massa.",
+     "número de oxidação.",
+     "período.",
+     "grupo."
+    ],
+    "comment": "**Gabarito: B.** A = Z + N.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "D",
+    "text": "Os halogênios pertencem ao grupo",
+    "options": [
+     "1.",
+     "2.",
+     "16.",
+     "17.",
+     "18."
+    ],
+    "comment": "**Gabarito: D.** F, Cl, Br, I.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "A radiação de maior poder de penetração é a",
+    "options": [
+     "gama.",
+     "alfa.",
+     "beta.",
+     "infravermelha.",
+     "visível."
+    ],
+    "comment": "**Gabarito: A.** Exige chumbo ou concreto.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "E",
+    "text": "O oxigênio (O2) e o ozônio (O3) são exemplos de",
+    "options": [
+     "isótopos.",
+     "isóbaros.",
+     "misturas.",
+     "substâncias compostas.",
+     "alótropos."
+    ],
+    "comment": "**Gabarito: E.** Alotropia.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "C",
+    "text": "Uma mistura de água e areia pode ser separada por",
+    "options": [
+     "destilação fracionada.",
+     "liquefação.",
+     "filtração.",
+     "evaporação do ar.",
+     "dissolução fracionada do sal."
+    ],
+    "comment": "**Gabarito: C.** Sólido + líquido heterogênea.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Feltre; Usberco e Salvador.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -1,0 +1,383 @@
+{
+ "id": "qui-perigosos-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:produtos-quimicos-perigosos"
+ ],
+ "kind": "aprofundado",
+ "title": "Produtos químicos perigosos",
+ "subtitle": "Química · Produtos perigosos",
+ "minutes": 65,
+ "pdf": "quimica_produtos_perigosos_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "A banca cobra a **leitura do painel de segurança** (número de risco em cima, número ONU embaixo; **X** = reage perigosamente com **água**), as **classes de risco**, as **incompatibilidades** clássicas (água sanitária com amônia ou com ácido; oxidante com combustível) e o conteúdo da **FDS**. São informações usadas na primeira resposta a acidentes com produtos perigosos."
+    },
+    {
+     "t": "h2",
+     "text": "1. Tipos de perigo"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Perigo",
+      "Característica",
+      "Exemplos"
+     ],
+     "widths": [
+      0.18,
+      0.44,
+      0.38
+     ],
+     "rows": [
+      [
+       "**Inflamáveis**",
+       "Queimam com facilidade; baixo ponto de fulgor",
+       "Gasolina, etanol, acetona, GLP, hidrogênio"
+      ],
+      [
+       "**Oxidantes**",
+       "Fornecem oxigênio e **intensificam** a combustão de outros materiais",
+       "Nitrato de amônio, peróxido de hidrogênio concentrado, permanganato, hipoclorito"
+      ],
+      [
+       "**Corrosivos**",
+       "Destroem tecidos vivos e materiais (metais)",
+       "Ácido sulfúrico, ácido clorídrico, soda cáustica"
+      ],
+      [
+       "**Tóxicos**",
+       "Causam dano à saúde por inalação, ingestão ou contato com a pele",
+       "Cloro, amônia, cianetos, monóxido de carbono, agrotóxicos"
+      ],
+      [
+       "**Reativos**",
+       "Reagem violentamente (com água, ar ou entre si), podendo explodir",
+       "Sódio e potássio metálicos, carbureto de cálcio, peróxidos orgânicos"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Classes de risco (ONU)"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Classe",
+      "Produtos"
+     ],
+     "widths": [
+      0.12,
+      0.88
+     ],
+     "rows": [
+      [
+       "**1**",
+       "**Explosivos**"
+      ],
+      [
+       "**2**",
+       "**Gases**: 2.1 inflamáveis (GLP); 2.2 não inflamáveis e não tóxicos (nitrogênio, CO2); 2.3 tóxicos (cloro)"
+      ],
+      [
+       "**3**",
+       "**Líquidos inflamáveis** (gasolina, etanol, diesel)"
+      ],
+      [
+       "**4**",
+       "**Sólidos inflamáveis** (4.1); sujeitos à **combustão espontânea** (4.2); que, em contato com **água**, emitem gases inflamáveis (4.3)"
+      ],
+      [
+       "**5**",
+       "**Oxidantes** (5.1) e **peróxidos orgânicos** (5.2)"
+      ],
+      [
+       "**6**",
+       "**Tóxicos** (6.1) e **infectantes** (6.2)"
+      ],
+      [
+       "**7**",
+       "**Radioativos**"
+      ],
+      [
+       "**8**",
+       "**Corrosivos**"
+      ],
+      [
+       "**9**",
+       "**Substâncias e artigos perigosos diversos** (inclusive perigosos ao meio ambiente)"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Identificação no transporte"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Painel de segurança**: placa **laranja** retangular nos veículos. Em **cima**, o **número de risco**; **embaixo**, o **número ONU** (identifica o produto).",
+      "**Número de risco**: o 1º algarismo indica o **risco principal** e os seguintes, os **subsidiários**: **2** gás; **3** líquido inflamável; **4** sólido inflamável; **5** oxidante; **6** tóxico; **7** radioativo; **8** corrosivo; **9** risco de reação violenta. **Algarismo repetido** indica **intensificação** do risco; **0** indica que não há risco subsidiário; a letra **X** antes do número indica que o produto **reage perigosamente com água**.",
+      "Exemplos: **33 / 1203** = gasolina (líquido **muito** inflamável); **30 / 1202** = óleo diesel; **23 / 1075** = GLP (gás inflamável); **268 / 1005** = amônia anidra (gás tóxico e corrosivo).",
+      "**Rótulo de risco**: losango com **símbolo**, cor e **número da classe** (chama para inflamáveis; caveira para tóxicos; trevo para radioativos).",
+      "Fontes de consulta na emergência: o **Manual para Atendimento a Emergências com Produtos Perigosos** (ABIQUIM), que orienta pelo número ONU, e a **FDS** do produto."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: o X do painel",
+     "text": "Um painel **X423** indica produto que **reage perigosamente com a água** (no caso, emitindo gás inflamável). **Não** se aplica água nesses produtos. O X não significa “explosivo”."
+    },
+    {
+     "t": "h2",
+     "text": "4. Incompatibilidades químicas"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Mistura",
+      "Consequência"
+     ],
+     "widths": [
+      0.45,
+      0.55
+     ],
+     "rows": [
+      [
+       "**Oxidante + combustível** (ou redutor)",
+       "Incêndio ou **explosão** (nitrato de amônio com óleo, permanganato com glicerina)"
+      ],
+      [
+       "**Água sanitária (hipoclorito) + ácido**",
+       "Libera **cloro gasoso** (Cl2), tóxico"
+      ],
+      [
+       "**Água sanitária + amônia**",
+       "Forma **cloraminas**, gases tóxicos"
+      ],
+      [
+       "**Ácido + cianeto ou sulfeto**",
+       "Libera **HCN** ou **H2S**, extremamente tóxicos"
+      ],
+      [
+       "**Ácido forte + base forte** (concentrados)",
+       "Reação muito **exotérmica**, com respingos"
+      ],
+      [
+       "**Metais alcalinos ou carbureto + água**",
+       "Liberam **H2** ou **acetileno** (inflamáveis) com calor"
+      ],
+      [
+       "**Água adicionada ao ácido sulfúrico concentrado**",
+       "Fervura violenta e projeção: sempre **ácido na água**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "No armazenamento, separam-se os produtos **incompatíveis** (oxidantes longe de inflamáveis; ácidos longe de bases e de cianetos)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. FDS e GHS"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A **Ficha com Dados de Segurança (FDS)**, antes chamada **FISPQ**, segue a **ABNT NBR 14725** e o **GHS** (Sistema Globalmente Harmonizado). Deve acompanhar o produto e ter **16 seções**.",
+      "Seções: 1 identificação; **2 identificação de perigos**; 3 composição; **4 primeiros socorros**; **5 medidas de combate a incêndio**; **6 medidas de controle para derramamento ou vazamento**; 7 manuseio e armazenamento; **8 controle de exposição e EPI**; 9 propriedades físico-químicas (inclui ponto de fulgor e limites de inflamabilidade); **10 estabilidade e reatividade** (inclui incompatibilidades); 11 toxicologia; 12 ecologia; 13 descarte; 14 transporte; 15 regulamentação; 16 outras informações.",
+      "**Pictogramas GHS** (losango de borda vermelha): **chama** (inflamável), **chama sobre círculo** (oxidante), **bomba explodindo** (explosivo), **cilindro de gás** (gás sob pressão), **corrosão**, **caveira** (toxicidade aguda), **ponto de exclamação** (irritante, nocivo), **perigo à saúde** (silhueta humana: cancerígeno, mutagênico) e **meio ambiente** (árvore e peixe)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Na primeira resposta",
+     "text": "Identifique o produto à **distância** (painel, rótulo, documentos), aproxime-se **com o vento pelas costas** e de local **mais alto**, isole a área e consulte o manual de emergência e a FDS antes de agir."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Painel: **risco em cima**, **ONU embaixo**.",
+      "Algarismo dobrado: risco **intensificado**; **X**: reage com **água**.",
+      "Classe 3: **líquidos inflamáveis**; 8: **corrosivos**; 5: **oxidantes**.",
+      "Hipoclorito + ácido: **cloro**; + amônia: **cloraminas**.",
+      "FDS: **16 seções** (antiga FISPQ).",
+      "Chama sobre círculo: **oxidante**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Substâncias oxidantes podem intensificar a combustão de outros materiais.",
+    "comment": "**Certo.** Fornecem oxigênio.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Os corrosivos atacam apenas metais, sem efeito sobre tecidos vivos.",
+    "comment": "**Errado.** Destroem tecidos e materiais.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na classificação da ONU, a classe 3 corresponde aos líquidos inflamáveis.",
+    "comment": "**Certo.** Gasolina, etanol.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A classe 8 corresponde aos materiais radioativos.",
+    "comment": "**Errado.** Classe 7; a 8 é dos corrosivos.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A subclasse 2.1 corresponde aos gases inflamáveis, como o GLP.",
+    "comment": "**Certo.** Gases.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "No painel de segurança, o número de risco fica na parte superior e o número ONU, na inferior.",
+    "comment": "**Certo.** Disposição.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "O número ONU indica o grau de risco do produto.",
+    "comment": "**Errado.** Identifica o produto; o risco está em cima.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "No número de risco, a repetição de um algarismo indica a intensificação do risco.",
+    "comment": "**Certo.** Ex.: 33.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A letra X antes do número de risco indica que o produto reage perigosamente com a água.",
+    "comment": "**Certo.** Não usar água.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O painel 33/1203 identifica um gás tóxico.",
+    "comment": "**Errado.** Gasolina: líquido muito inflamável.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "Misturar água sanitária com ácido pode liberar cloro gasoso.",
+    "comment": "**Certo.** Cl2 tóxico.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "C",
+    "text": "A mistura de água sanitária com amônia pode formar cloraminas tóxicas.",
+    "comment": "**Certo.** Incompatibilidade.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "E",
+    "text": "A mistura de ácidos com cianetos é segura, pois não gera gases.",
+    "comment": "**Errado.** Libera HCN.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "C",
+    "text": "Oxidantes devem ser armazenados separados de combustíveis e inflamáveis.",
+    "comment": "**Certo.** Risco de incêndio e explosão.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "E",
+    "text": "Para diluir ácido sulfúrico concentrado, deve-se despejar a água sobre o ácido.",
+    "comment": "**Errado.** O ácido é que vai na água.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "A FDS, antiga FISPQ, é organizada em 16 seções.",
+    "comment": "**Certo.** NBR 14725.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "As medidas de combate a incêndio constam de seção própria da FDS.",
+    "comment": "**Certo.** Seção 5.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "A FDS não informa os equipamentos de proteção individual recomendados.",
+    "comment": "**Errado.** Seção 8.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "O pictograma GHS de chama sobre um círculo identifica substâncias oxidantes.",
+    "comment": "**Certo.** Comburentes.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "Na aproximação a um vazamento de produto perigoso, recomenda-se chegar com o vento soprando em direção ao rosto.",
+    "comment": "**Errado.** Com o vento pelas costas.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "ANTT. Resolução nº 5.998/2022 (Regulamento para o Transporte Rodoviário de Produtos Perigosos).",
+  "ABNT NBR 14725 (Ficha com Dados de Segurança).",
+  "ABIQUIM. Manual para Atendimento a Emergências com Produtos Perigosos.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

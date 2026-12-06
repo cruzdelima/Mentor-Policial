@@ -1,0 +1,335 @@
+{
+ "id": "qui-funcoes-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "QUI-03"
+ ],
+ "kind": "aprofundado",
+ "title": "Funções inorgânicas",
+ "subtitle": "Química · Funções inorgânicas",
+ "minutes": 80,
+ "pdf": "quimica_funcoes_inorganicas_aprofundado.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "As questões pedem para **classificar** a substância (ácido, base, sal ou óxido), dar o **nome** ou a **fórmula**, comparar a **força** de ácidos e bases, completar uma **neutralização** e reconhecer **óxidos ácidos** (os da chuva ácida). Saiba também os compostos do cotidiano: soda cáustica, cal, bicarbonato, água sanitária, ácido muriático."
+    },
+    {
+     "t": "h2",
+     "text": "1. Teorias ácido-base"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Teoria",
+      "Ácido",
+      "Base"
+     ],
+     "widths": [
+      0.24,
+      0.38,
+      0.38
+     ],
+     "rows": [
+      [
+       "**Arrhenius** (em água)",
+       "Libera **H⁺** (forma H3O⁺): HCl → H⁺ + Cl⁻",
+       "Libera **OH⁻**: NaOH → Na⁺ + OH⁻"
+      ],
+      [
+       "**Brønsted-Lowry**",
+       "**Doa** próton (H⁺)",
+       "**Recebe** próton. Ex.: NH3 + H2O ⇌ NH4⁺ + OH⁻"
+      ],
+      [
+       "**Lewis**",
+       "**Recebe** par de elétrons",
+       "**Doa** par de elétrons (NH3, H2O)"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Em Brønsted-Lowry, cada ácido tem uma **base conjugada** (HCl/Cl⁻) e cada base um **ácido conjugado** (NH3/NH4⁺).",
+      "A água é **anfótera**: age como ácido ou como base."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Ácidos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Hidrácidos** (sem oxigênio): **ácido + nome do elemento + ídrico**: HCl (clorídrico), HF (fluorídrico), H2S (sulfídrico), HCN (cianídrico).",
+      "**Oxiácidos** (com oxigênio): **-ico** para o de maior Nox e **-oso** para o de menor: H2SO4 (sulfúrico) e H2SO3 (sulfuroso); HNO3 (nítrico) e HNO2 (nitroso). Prefixos **per-** e **hipo-**: HClO4 (perclórico), HClO (hipocloroso).",
+      "**Força dos hidrácidos**: **fortes** HCl, HBr, HI; **moderado** HF; **fracos** os demais (H2S, HCN).",
+      "**Força dos oxiácidos**: calcule (n.º de O) − (n.º de H ionizáveis): **≥ 2 forte** (H2SO4, HNO3, HClO4); **= 1 moderado** (H3PO4); **= 0 fraco** (HClO). Exceção: **H2CO3 é fraco** (instável, decompõe-se em CO2 e água).",
+      "**Cotidiano**: H2SO4 em baterias automotivas (muito corrosivo e desidratante); HCl comercial (**ácido muriático**, limpeza) e no suco gástrico; H3PO4 em refrigerantes de cola; ácido acético (orgânico) no vinagre.",
+      "Ao **diluir** ácido sulfúrico concentrado, **adicione o ácido à água**, devagar, e nunca o contrário: a reação libera muito calor e pode projetar o líquido."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Bases (hidróxidos)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Nome: **hidróxido de** + cátion: NaOH (hidróxido de sódio, **soda cáustica**), Ca(OH)2 (**cal hidratada**, cal extinta), Mg(OH)2 (**leite de magnésia**, antiácido), NH4OH (hidróxido de amônio, solução aquosa de amônia), Al(OH)3 (antiácido; formado no tratamento de água).",
+      "**Fortes**: hidróxidos dos **metais alcalinos** (grupo 1) e **alcalinoterrosos** (grupo 2), exceto Be e Mg. **Fracas**: as demais, incluindo **NH4OH**.",
+      "**Solubilidade**: os hidróxidos alcalinos e o NH4OH são **solúveis**; os alcalinoterrosos, **pouco solúveis**; os demais, praticamente insolúveis.",
+      "Bases fortes são **cáusticas**: destroem tecidos e exigem os mesmos cuidados dos ácidos fortes."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Sais e neutralização"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Neutralização**: ácido + base → **sal + água**. HCl + NaOH → **NaCl + H2O**; H2SO4 + 2 NaOH → Na2SO4 + 2 H2O.",
+      "Nome do sal: troca-se a terminação do ácido: **-ídrico → -eto**, **-ico → -ato**, **-oso → -ito** (memorize: “o mosquito tem bico de pato”: -oso → -ito; -ico → -ato). Ex.: ácido sulfúrico → **sulfato**; ácido nitroso → **nitrito**; ácido clorídrico → **cloreto**.",
+      "**Sais do cotidiano**: NaCl (sal de cozinha); **NaHCO3** (bicarbonato de sódio: fermento, antiácido e base de **pó químico** para extintores); **CaCO3** (calcário, mármore); **NaClO** (hipoclorito de sódio, **água sanitária**); CaSO4 (gesso); NaF (flúor em pasta de dente); KNO3 (salitre, pólvora).",
+      "Sal **hidrogenado** (ácido): NaHCO3. **Hidroxilado** (básico): Mg(OH)Cl. **Hidratado**: CuSO4·5H2O."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Indicadores ácido-base",
+     "text": "**Fenolftaleína**: **incolor** em meio ácido ou neutro e **rosa** em meio básico. **Papel de tornassol**: azul fica **vermelho** no ácido; vermelho fica **azul** na base. O extrato de repolho roxo também muda de cor com o pH."
+    },
+    {
+     "t": "h2",
+     "text": "5. Óxidos"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Comportamento",
+      "Exemplos"
+     ],
+     "widths": [
+      0.18,
+      0.44,
+      0.38
+     ],
+     "rows": [
+      [
+       "**Ácidos**",
+       "Reagem com **água** formando **ácido** e com bases formando sal + água",
+       "**CO2, SO2, SO3, NO2** (em geral, de ametais)"
+      ],
+      [
+       "**Básicos**",
+       "Reagem com água formando **base** e com ácidos formando sal + água",
+       "**CaO** (cal viva), Na2O, MgO (metais alcalinos e alcalinoterrosos)"
+      ],
+      [
+       "**Anfóteros**",
+       "Reagem com ácidos **e** com bases",
+       "Al2O3, ZnO"
+      ],
+      [
+       "**Neutros**",
+       "Não reagem com água, ácidos ou bases",
+       "**CO**, NO, N2O"
+      ],
+      [
+       "**Peróxidos**",
+       "Oxigênio com Nox −1",
+       "H2O2 (água oxigenada), Na2O2"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Chuva ácida**: SO2 e SO3 (queima de combustíveis com enxofre) e NO2 (motores) reagem com a água da atmosfera formando H2SO4 e HNO3. Corrói monumentos de mármore (CaCO3), metais e acidifica solos e lagos. A chuva **normal** já é levemente ácida (pH ≈ 5,6) pelo CO2 dissolvido.",
+      "**CaO + H2O → Ca(OH)2**: a cal viva reage com água liberando **muito calor** (risco de queimaduras e de incêndio em contato com materiais combustíveis).",
+      "**Monóxido de carbono (CO)**: óxido **neutro**, incolor e inodoro, produzido na **combustão incompleta**; liga-se à hemoglobina e é a principal causa de morte por intoxicação em incêndios."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como o Cebraspe cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Arrhenius: ácido libera **H⁺**; base, **OH⁻**. Brønsted: ácido **doa** H⁺.",
+      "HCl, HBr, HI: **fortes**; HF moderado; H2CO3 fraco.",
+      "Ácido + base → **sal + água**.",
+      "-ídrico → **-eto**; -ico → **-ato**; -oso → **-ito**.",
+      "CO2, SO2, NO2: **óxidos ácidos**; CaO: **básico**; CO: **neutro**.",
+      "Fenolftaleína: **rosa** em base."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o padrão de cobrança da banca. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Segundo Arrhenius, ácido é toda substância que, em água, libera íons H⁺ como único cátion.",
+    "comment": "**Certo.** Forma H3O⁺.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "C",
+    "text": "Segundo Brønsted-Lowry, base é a espécie que recebe prótons.",
+    "comment": "**Certo.** Receptor de H⁺.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "E",
+    "text": "Segundo Lewis, ácido é a espécie que doa um par de elétrons.",
+    "comment": "**Errado.** Ácido de Lewis recebe par de elétrons.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "O HCl é um ácido forte, e o HF é um ácido moderado.",
+    "comment": "**Certo.** Hidrácidos.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "O ácido carbônico (H2CO3) é um ácido forte.",
+    "comment": "**Errado.** É fraco e instável.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "O ácido sulfúrico (H2SO4) é um oxiácido forte.",
+    "comment": "**Certo.** 4 − 2 = 2.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "O ácido sulfídrico é um oxiácido.",
+    "comment": "**Errado.** H2S não tem oxigênio: hidrácido.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "Na diluição do ácido sulfúrico concentrado, deve-se adicionar o ácido à água, lentamente.",
+    "comment": "**Certo.** Reação muito exotérmica.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O hidróxido de sódio, conhecido como soda cáustica, é uma base forte.",
+    "comment": "**Certo.** Metal alcalino.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O hidróxido de amônio é uma base forte e insolúvel.",
+    "comment": "**Errado.** Fraca e solúvel.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A reação HCl + NaOH → NaCl + H2O é uma neutralização.",
+    "comment": "**Certo.** Ácido + base.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "O sal derivado do ácido nítrico (HNO3) é chamado de nitrito.",
+    "comment": "**Errado.** Nitrato (-ico → -ato).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "O bicarbonato de sódio (NaHCO3) é utilizado na composição de pós químicos para extintores.",
+    "comment": "**Certo.** Pó químico seco.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q14",
+    "answer": "C",
+    "text": "O hipoclorito de sódio é o princípio ativo da água sanitária.",
+    "comment": "**Certo.** NaClO.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q15",
+    "answer": "E",
+    "text": "A fenolftaleína fica rosa em meio ácido.",
+    "comment": "**Errado.** Rosa em meio básico.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "O CO2 e o SO2 são óxidos ácidos.",
+    "comment": "**Certo.** Formam ácidos com água.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q17",
+    "answer": "E",
+    "text": "O óxido de cálcio (CaO) é um óxido ácido.",
+    "comment": "**Errado.** É básico (cal viva).",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q18",
+    "answer": "C",
+    "text": "O monóxido de carbono é um óxido neutro.",
+    "comment": "**Certo.** Não reage com água, ácidos ou bases.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A chuva ácida está associada à emissão de óxidos de enxofre e de nitrogênio.",
+    "comment": "**Certo.** Formam H2SO4 e HNO3.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "A reação da cal viva com a água é endotérmica.",
+    "comment": "**Errado.** É fortemente exotérmica.",
+    "group": "Bloco B · padrão de cobrança da banca"
+   }
+  ]
+ },
+ "sources": [
+  "FELTRE, R. Química, vol. 1. Moderna.",
+  "USBERCO, J.; SALVADOR, E. Química. Saraiva.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

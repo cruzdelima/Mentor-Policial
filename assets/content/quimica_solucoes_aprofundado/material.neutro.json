@@ -1,0 +1,310 @@
+{
+ "id": "qui-solucoes-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "QUI-05"
+ ],
+ "kind": "aprofundado",
+ "title": "Soluções e concentrações",
+ "subtitle": "Química · Soluções",
+ "minutes": 80,
+ "pdf": "quimica_solucoes_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Os cálculos são curtos e repetitivos: **C = m/V** (g/L), **M = n/V** (mol/L), **diluição C1·V1 = C2·V2** e **mistura** (média ponderada pelos volumes). Cuidado com as **unidades** (mL → L) e com a confusão entre **concentração** (massa de soluto por volume de **solução**) e **densidade** (massa de **solução** por volume de solução)."
+    },
+    {
+     "t": "h2",
+     "text": "1. Conceitos"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Solução** é uma mistura **homogênea**. **Soluto**: o que é dissolvido (em geral, menor quantidade). **Solvente**: o que dissolve (a água é o “solvente universal”).",
+      "Pode ser **sólida** (ligas), **líquida** (soro fisiológico) ou **gasosa** (ar).",
+      "**Dispersões**: soluções (partículas < 1 nm, não sedimentam), **coloides** (1 a 1.000 nm: leite, fumaça, neblina, gelatina; espalham a luz — **efeito Tyndall**) e **suspensões** (> 1.000 nm: sedimentam; água barrenta)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Solubilidade"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Coeficiente de solubilidade**: quantidade **máxima** de soluto que se dissolve em certa quantidade de solvente, a dada temperatura (ex.: g/100 g de água).",
+      "**Insaturada**: abaixo do limite. **Saturada**: no limite (pode haver **corpo de fundo**, o excesso não dissolvido). **Supersaturada**: acima do limite; **instável** (qualquer perturbação precipita o excesso).",
+      "Para a **maioria dos sólidos**, a solubilidade **aumenta** com a temperatura (curvas ascendentes). Dissolução endotérmica: a solubilidade cresce com T.",
+      "Para os **gases**, a solubilidade **diminui** com o aumento da temperatura (refrigerante quente perde gás; peixes sofrem com águas aquecidas) e **aumenta** com a **pressão** (lei de Henry: refrigerante fechado; descompressão rápida do mergulhador)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Polaridade e dissolução"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Semelhante dissolve semelhante**: solventes **polares** (água) dissolvem substâncias polares e iônicas (sal, açúcar, álcool); solventes **apolares** (gasolina, hexano, aguarrás) dissolvem apolares (óleos, graxas, tintas a óleo).",
+      "O **etanol** tem parte polar (–OH) e parte apolar: mistura-se com água **e** com gasolina.",
+      "Óleo e água **não se misturam**: o óleo, menos denso, fica **por cima**. Por isso **água não deve ser jogada em gordura quente** em chamas: ela afunda, vaporiza instantaneamente e projeta o óleo inflamado."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Concentrações"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Medida",
+      "Fórmula",
+      "Unidade",
+      "Exemplo"
+     ],
+     "widths": [
+      0.2,
+      0.22,
+      0.16,
+      0.42
+     ],
+     "rows": [
+      [
+       "**Concentração comum**",
+       "C = m(soluto)/V(solução)",
+       "g/L",
+       "20 g de NaOH em 500 mL → **40 g/L**"
+      ],
+      [
+       "**Concentração em mol/L** (molaridade)",
+       "M = n(soluto)/V(solução)",
+       "mol/L",
+       "20 g de NaOH = 0,5 mol em 0,5 L → **1 mol/L**"
+      ],
+      [
+       "**Título** (porcentagem em massa)",
+       "τ = m(soluto)/m(solução)",
+       "sem unidade (ou %)",
+       "10 g de sal em 90 g de água → 10/100 = **10%**"
+      ],
+      [
+       "**ppm**",
+       "partes do soluto por milhão de partes da solução",
+       "mg/kg ≈ mg/L em água",
+       "Usada para traços (flúor e cloro na água)"
+      ],
+      [
+       "**Densidade**",
+       "d = m(solução)/V(solução)",
+       "g/mL ou g/L",
+       "Não é concentração"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Relação útil: **C = M × massa molar**. Ex.: NaCl 0,1 mol/L → C = 0,1 × 58,5 = **5,85 g/L**.",
+      "**Soro fisiológico**: NaCl a 0,9% (9 g/L). Vinagre: cerca de 4% de ácido acético."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: volume da solução, não do solvente",
+     "text": "Na concentração, divide-se pelo volume da **solução** (soluto + solvente). E transforme **mL em L** antes: 500 mL = **0,5 L**."
+    },
+    {
+     "t": "h2",
+     "text": "5. Diluição e mistura"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Diluição**: acrescentar solvente; a **quantidade de soluto não muda**: **C1·V1 = C2·V2** (ou M1·V1 = M2·V2). Ex.: 100 mL de solução 2 mol/L diluídos até 500 mL → M2 = 2 · 100/500 = **0,4 mol/L**.",
+      "**Mistura de soluções do mesmo soluto**: Cf = (C1·V1 + C2·V2)/(V1 + V2). Ex.: 200 mL a 1 mol/L + 300 mL a 2 mol/L → (200 + 600)/500 = **1,6 mol/L**.",
+      "**Evaporação** do solvente **concentra** a solução (o inverso da diluição).",
+      "**Mistura com reação** (ácido + base): calcule os mols de cada um e veja qual está em excesso (titulação: no ponto de equivalência, mol de H⁺ = mol de OH⁻)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "C = m/V; M = n/V; **V em litros**.",
+      "Diluiu? **C1V1 = C2V2**; soluto constante.",
+      "Mistura: média **ponderada** pelos volumes.",
+      "Gás dissolve **mais** no frio e sob **pressão**.",
+      "Supersaturada: **instável**.",
+      "Concentração ≠ densidade."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Uma solução é uma mistura homogênea.",
+    "comment": "**Certo.** Uma fase.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "As partículas de um coloide são menores que as de uma solução verdadeira.",
+    "comment": "**Errado.** São maiores (1 a 1.000 nm).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "O espalhamento da luz por um coloide, como a neblina, é chamado de efeito Tyndall.",
+    "comment": "**Certo.** Dispersão da luz.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "Uma solução saturada pode apresentar corpo de fundo.",
+    "comment": "**Certo.** Excesso não dissolvido.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "A solução supersaturada é estável e não precipita com agitação.",
+    "comment": "**Errado.** É instável.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "A solubilidade dos gases em líquidos diminui com o aumento da temperatura.",
+    "comment": "**Certo.** Refrigerante quente.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "A solubilidade de um gás em um líquido diminui com o aumento da pressão.",
+    "comment": "**Errado.** Aumenta (lei de Henry).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "A gasolina, apolar, dissolve graxas e óleos.",
+    "comment": "**Certo.** Semelhante dissolve semelhante.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "E",
+    "text": "Jogar água sobre óleo de cozinha em chamas é o procedimento adequado para extinguir o fogo.",
+    "comment": "**Errado.** A água afunda, vaporiza e projeta o óleo.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "Dissolvendo 20 g de NaOH em água até 500 mL de solução, obtém-se concentração de 40 g/L.",
+    "comment": "**Certo.** 20/0,5.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "C",
+    "text": "A solução do item anterior tem concentração de 1 mol/L.",
+    "comment": "**Certo.** 0,5 mol/0,5 L.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "E",
+    "text": "Uma solução com 10 g de sal em 90 g de água tem título de 1/9.",
+    "comment": "**Errado.** 10/100 = 0,1 (10%).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "Uma solução de NaCl 0,1 mol/L tem concentração de 5,85 g/L.",
+    "comment": "**Certo.** 0,1 · 58,5.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "Na concentração comum, a massa do soluto é dividida pelo volume do solvente.",
+    "comment": "**Errado.** Pelo volume da solução.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "E",
+    "text": "Densidade e concentração comum de uma solução são a mesma grandeza.",
+    "comment": "**Errado.** A densidade usa a massa da solução.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "Na diluição, a quantidade de soluto permanece constante.",
+    "comment": "**Certo.** C1V1 = C2V2.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Diluindo-se 100 mL de solução 2 mol/L até 500 mL, a concentração final é 0,4 mol/L.",
+    "comment": "**Certo.** 200/500.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "Misturando 200 mL de solução 1 mol/L com 300 mL de solução 2 mol/L do mesmo soluto, obtém-se 1,5 mol/L.",
+    "comment": "**Errado.** (200 + 600)/500 = 1,6.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "A evaporação de parte do solvente aumenta a concentração da solução.",
+    "comment": "**Certo.** Menos volume.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "C",
+    "text": "O soro fisiológico contém NaCl a 0,9%, o que corresponde a cerca de 9 g/L.",
+    "comment": "**Certo.** 0,9 g por 100 mL.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "FELTRE, R. Química, vol. 2. Moderna.",
+  "USBERCO, J.; SALVADOR, E. Química. Saraiva.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "id": "qui-cinetica-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:cinetica-e-equilibrio-quimico"
+ ],
+ "kind": "resumo",
+ "title": "Cinética e equilíbrio químico",
+ "subtitle": "Química · Transformações da matéria",
+ "minutes": 18,
+ "pdf": "quimica_cinetica_equilibrio.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Fatores da velocidade**, **catalisador**, **Le Chatelier** e **pH**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Colisões",
+       "Orientação + energia ≥ Ea"
+      ],
+      [
+       "Aceleram",
+       "Temperatura, concentração, superfície, catalisador"
+      ],
+      [
+       "Catalisador",
+       "Menor Ea; não altera ΔH nem equilíbrio"
+      ],
+      [
+       "Lei da velocidade",
+       "v = k[A]^a[B]^b; etapa lenta manda"
+      ],
+      [
+       "Equilíbrio",
+       "v direta = v inversa; concentrações constantes"
+      ],
+      [
+       "Kc",
+       "Produtos/reagentes; sem sólidos e líquidos puros"
+      ],
+      [
+       "Le Chatelier",
+       "Desloca para reduzir a perturbação"
+      ],
+      [
+       "Pressão ↑",
+       "Lado com menos mols de gás"
+      ],
+      [
+       "Temperatura ↑",
+       "Sentido endotérmico"
+      ],
+      [
+       "pH",
+       "−log[H⁺]; pH + pOH = 14; 7 neutro"
+      ],
+      [
+       "Hidrólise",
+       "NH4Cl ácido; NaHCO3 básico; NaCl neutro"
+      ],
+      [
+       "Tampão e Kps",
+       "Resiste ao pH; precipita se produto > Kps"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Pó queima **mais rápido** que bloco.",
+      "Catalisador: **só acelera**.",
+      "K muda só com a **temperatura**.",
+      "Exotérmica aquecida: equilíbrio vai para a **esquerda**.",
+      "pH 2 é **10 vezes** mais ácido que pH 3.",
+      "Sangue: pH ≈ **7,4** (tampão)."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CINÉTICA E EQUILÍBRIO",
+  "rootSub": "Velocidade e equilíbrio",
+  "left": [
+   {
+    "label": "Colisões",
+    "items": [
+     "Orientação",
+     "Energia",
+     "Ativação"
+    ]
+   },
+   {
+    "label": "Fatores",
+    "items": [
+     "Temperatura",
+     "Concentração",
+     "Superfície"
+    ]
+   },
+   {
+    "label": "Catalisador",
+    "items": [
+     "Menor Ea",
+     "Não consumido",
+     "Sem efeito no K"
+    ]
+   },
+   {
+    "label": "Velocidade",
+    "items": [
+     "v = k[A]^a",
+     "Etapa lenta",
+     "Elementar"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Equilíbrio",
+    "items": [
+     "Dinâmico",
+     "Kc e Kp",
+     "Sem sólidos"
+    ]
+   },
+   {
+    "label": "Le Chatelier",
+    "items": [
+     "Concentração",
+     "Pressão",
+     "Temperatura"
+    ]
+   },
+   {
+    "label": "pH",
+    "items": [
+     "−log[H+]",
+     "pH + pOH = 14",
+     "Fator 10"
+    ]
+   },
+   {
+    "label": "Iônico",
+    "items": [
+     "Hidrólise",
+     "Tampão",
+     "Kps"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Aumentar a superfície de contato de um sólido aumenta a velocidade da reação.",
+    "comment": "**Certo.** Mais colisões.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O catalisador aumenta a energia de ativação da reação.",
+    "comment": "**Errado.** Diminui.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "No equilíbrio, as reações direta e inversa continuam ocorrendo.",
+    "comment": "**Certo.** Dinâmico.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A constante de equilíbrio muda quando se adiciona um reagente.",
+    "comment": "**Errado.** K só muda com a temperatura.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Para uma reação exotérmica, o aumento da temperatura desloca o equilíbrio para os reagentes.",
+    "comment": "**Certo.** Sentido endotérmico.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "D",
+    "text": "Aumentar a temperatura de uma reação, em geral,",
+    "options": [
+     "diminui a velocidade.",
+     "não altera a velocidade.",
+     "aumenta a energia de ativação.",
+     "aumenta a velocidade.",
+     "zera a velocidade."
+    ],
+    "comment": "**Gabarito: D.** Mais colisões efetivas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "No equilíbrio químico,",
+    "options": [
+     "as velocidades direta e inversa são iguais.",
+     "a reação para.",
+     "as concentrações são sempre iguais.",
+     "só há produtos.",
+     "só há reagentes."
+    ],
+    "comment": "**Gabarito: A.** Dinâmico.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "A 25 °C, uma solução de pH 3 tem pOH",
+    "options": [
+     "3.",
+     "7.",
+     "14.",
+     "−3.",
+     "11."
+    ],
+    "comment": "**Gabarito: E.** 14 − 3.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "C",
+    "text": "A constante de equilíbrio K se altera com a variação de",
+    "options": [
+     "concentração.",
+     "pressão.",
+     "temperatura.",
+     "catalisador.",
+     "volume do recipiente."
+    ],
+    "comment": "**Gabarito: C.** Só T.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "O sangue humano tem pH aproximadamente",
+    "options": [
+     "3,5.",
+     "7,4.",
+     "9,8.",
+     "1,2.",
+     "12."
+    ],
+    "comment": "**Gabarito: B.** Tampão bicarbonato.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Feltre, vol. 2.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

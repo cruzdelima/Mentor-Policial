@@ -8190,6 +8190,462 @@
    ]
   },
   {
+   "id": "qui-atomo-02",
+   "folder": "quimica_atomo_aprofundado",
+   "title": "Estrutura atômica e tabela periódica",
+   "subtitle": "Química · Estrutura da matéria",
+   "subjectId": "QUI",
+   "topicIds": [
+    "QUI-01"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-atomo-01",
+   "folder": "quimica_atomo",
+   "title": "Estrutura atômica e tabela periódica",
+   "subtitle": "Química · Estrutura da matéria",
+   "subjectId": "QUI",
+   "topicIds": [
+    "QUI-01"
+   ],
+   "kind": "resumo",
+   "minutes": 18,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-ligacoes-02",
+   "folder": "quimica_ligacoes_aprofundado",
+   "title": "Ligações químicas e geometria molecular",
+   "subtitle": "Química · Estrutura da matéria",
+   "subjectId": "QUI",
+   "topicIds": [
+    "QUI-02"
+   ],
+   "kind": "aprofundado",
+   "minutes": 85,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-ligacoes-01",
+   "folder": "quimica_ligacoes",
+   "title": "Ligações químicas e geometria molecular",
+   "subtitle": "Química · Estrutura da matéria",
+   "subjectId": "QUI",
+   "topicIds": [
+    "QUI-02"
+   ],
+   "kind": "resumo",
+   "minutes": 16,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-funcoes-02",
+   "folder": "quimica_funcoes_inorganicas_aprofundado",
+   "title": "Funções inorgânicas",
+   "subtitle": "Química · Funções inorgânicas",
+   "subjectId": "QUI",
+   "topicIds": [
+    "QUI-03"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-funcoes-01",
+   "folder": "quimica_funcoes_inorganicas",
+   "title": "Funções inorgânicas",
+   "subtitle": "Química · Funções inorgânicas",
+   "subjectId": "QUI",
+   "topicIds": [
+    "QUI-03"
+   ],
+   "kind": "resumo",
+   "minutes": 16,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-reacoes-02",
+   "folder": "quimica_reacoes_aprofundado",
+   "title": "Reações químicas e estequiometria",
+   "subtitle": "Química · Transformações da matéria",
+   "subjectId": "QUI",
+   "topicIds": [
+    "QUI-04"
+   ],
+   "kind": "aprofundado",
+   "minutes": 110,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-reacoes-01",
+   "folder": "quimica_reacoes",
+   "title": "Reações químicas e estequiometria",
+   "subtitle": "Química · Transformações da matéria",
+   "subjectId": "QUI",
+   "topicIds": [
+    "QUI-04"
+   ],
+   "kind": "resumo",
+   "minutes": 20,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-solucoes-02",
+   "folder": "quimica_solucoes_aprofundado",
+   "title": "Soluções e concentrações",
+   "subtitle": "Química · Soluções",
+   "subjectId": "QUI",
+   "topicIds": [
+    "QUI-05"
+   ],
+   "kind": "aprofundado",
+   "minutes": 80,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-solucoes-01",
+   "folder": "quimica_solucoes",
+   "title": "Soluções e concentrações",
+   "subtitle": "Química · Soluções",
+   "subjectId": "QUI",
+   "topicIds": [
+    "QUI-05"
+   ],
+   "kind": "resumo",
+   "minutes": 15,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-cinetica-02",
+   "folder": "quimica_cinetica_equilibrio_aprofundado",
+   "title": "Cinética e equilíbrio químico",
+   "subtitle": "Química · Transformações da matéria",
+   "subjectId": "QUI",
+   "topicIds": [
+    "CBMPE26_TEN:cinetica-e-equilibrio-quimico"
+   ],
+   "kind": "aprofundado",
+   "minutes": 95,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-cinetica-01",
+   "folder": "quimica_cinetica_equilibrio",
+   "title": "Cinética e equilíbrio químico",
+   "subtitle": "Química · Transformações da matéria",
+   "subjectId": "QUI",
+   "topicIds": [
+    "CBMPE26_TEN:cinetica-e-equilibrio-quimico"
+   ],
+   "kind": "resumo",
+   "minutes": 18,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-oxirreducao-02",
+   "folder": "quimica_oxirreducao_aprofundado",
+   "title": "Oxirredução e eletroquímica",
+   "subtitle": "Química · Eletroquímica",
+   "subjectId": "QUI",
+   "topicIds": [
+    "CBMPE26_TEN:oxirreducao-e-eletroquimica"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-oxirreducao-01",
+   "folder": "quimica_oxirreducao",
+   "title": "Oxirredução e eletroquímica",
+   "subtitle": "Química · Eletroquímica",
+   "subjectId": "QUI",
+   "topicIds": [
+    "CBMPE26_TEN:oxirreducao-e-eletroquimica"
+   ],
+   "kind": "resumo",
+   "minutes": 16,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-organica-02",
+   "folder": "quimica_organica_aprofundado",
+   "title": "Química orgânica: cadeias e funções",
+   "subtitle": "Química · Química orgânica",
+   "subjectId": "QUI",
+   "topicIds": [
+    "QUI-06"
+   ],
+   "kind": "aprofundado",
+   "minutes": 95,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-organica-01",
+   "folder": "quimica_organica",
+   "title": "Química orgânica: cadeias e funções",
+   "subtitle": "Química · Química orgânica",
+   "subjectId": "QUI",
+   "topicIds": [
+    "QUI-06"
+   ],
+   "kind": "resumo",
+   "minutes": 18,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-aplicada-02",
+   "folder": "quimica_aplicada_aprofundado",
+   "title": "Química aplicada: petróleo, polímeros e siderurgia",
+   "subtitle": "Química · Química aplicada",
+   "subjectId": "QUI",
+   "topicIds": [
+    "CBMPE26_TEN:quimica-aplicada-petroleo-polimeros-e-siderurgia"
+   ],
+   "kind": "aprofundado",
+   "minutes": 60,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-aplicada-01",
+   "folder": "quimica_aplicada",
+   "title": "Química aplicada: petróleo, polímeros e siderurgia",
+   "subtitle": "Química · Química aplicada",
+   "subjectId": "QUI",
+   "topicIds": [
+    "CBMPE26_TEN:quimica-aplicada-petroleo-polimeros-e-siderurgia"
+   ],
+   "kind": "resumo",
+   "minutes": 14,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-fogo-02",
+   "folder": "quimica_fogo_aprofundado",
+   "title": "Aspectos químicos do fogo e da combustão",
+   "subtitle": "Química · Química do fogo",
+   "subjectId": "QUI",
+   "topicIds": [
+    "CBMPE26_TEN:aspectos-quimicos-do-fogo-e-da-combustao"
+   ],
+   "kind": "aprofundado",
+   "minutes": 90,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-fogo-01",
+   "folder": "quimica_fogo",
+   "title": "Aspectos químicos do fogo e da combustão",
+   "subtitle": "Química · Química do fogo",
+   "subjectId": "QUI",
+   "topicIds": [
+    "CBMPE26_TEN:aspectos-quimicos-do-fogo-e-da-combustao"
+   ],
+   "kind": "resumo",
+   "minutes": 16,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-perigosos-02",
+   "folder": "quimica_produtos_perigosos_aprofundado",
+   "title": "Produtos químicos perigosos",
+   "subtitle": "Química · Produtos perigosos",
+   "subjectId": "QUI",
+   "topicIds": [
+    "CBMPE26_TEN:produtos-quimicos-perigosos"
+   ],
+   "kind": "aprofundado",
+   "minutes": 65,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-perigosos-01",
+   "folder": "quimica_produtos_perigosos",
+   "title": "Produtos químicos perigosos",
+   "subtitle": "Química · Produtos perigosos",
+   "subjectId": "QUI",
+   "topicIds": [
+    "CBMPE26_TEN:produtos-quimicos-perigosos"
+   ],
+   "kind": "resumo",
+   "minutes": 14,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-agua-02",
+   "folder": "quimica_agua_aprofundado",
+   "title": "Química da água",
+   "subtitle": "Química · Água",
+   "subjectId": "QUI",
+   "topicIds": [
+    "CBMPE26_TEN:quimica-da-agua"
+   ],
+   "kind": "aprofundado",
+   "minutes": 60,
+   "questions": 20,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
+   "id": "qui-agua-01",
+   "folder": "quimica_agua",
+   "title": "Química da água",
+   "subtitle": "Química · Água",
+   "subjectId": "QUI",
+   "topicIds": [
+    "CBMPE26_TEN:quimica-da-agua"
+   ],
+   "kind": "resumo",
+   "minutes": 13,
+   "questions": 10,
+   "version": "0.1.0",
+   "status": "Em revisão pelo autor",
+   "variants": [
+    "neutro",
+    "aocp"
+   ]
+  },
+  {
    "id": "ger-etica-02",
    "folder": "etica_servico_publico_aprofundado",
    "title": "Ética e moral; ética no serviço público",

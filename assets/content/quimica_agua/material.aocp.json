@@ -1,0 +1,308 @@
+{
+ "id": "qui-agua-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:quimica-da-agua"
+ ],
+ "kind": "resumo",
+ "title": "Química da água",
+ "subtitle": "Química · Água",
+ "minutes": 13,
+ "pdf": "quimica_agua.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Propriedades** e **ordem do tratamento**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Molécula",
+       "Angular, polar, ligações de hidrogênio"
+      ],
+      [
+       "Propriedades",
+       "PE alto; calor específico e latente altos"
+      ],
+      [
+       "Anomalia",
+       "Densidade máxima a 4 °C; gelo flutua"
+      ],
+      [
+       "Dureza",
+       "Ca²⁺ e Mg²⁺"
+      ],
+      [
+       "DBO",
+       "Alta = mais poluição, menos O2"
+      ],
+      [
+       "Eutrofização",
+       "N e P → algas → falta de O2"
+      ],
+      [
+       "Coagulação",
+       "Sulfato de alumínio (+ cal)"
+      ],
+      [
+       "Floculação",
+       "Agitação lenta; flocos"
+      ],
+      [
+       "Decantação / filtração",
+       "Flocos no fundo / areia, cascalho, carvão"
+      ],
+      [
+       "Desinfecção",
+       "Cloro → HClO; cloro residual"
+      ],
+      [
+       "Fluoretação / pH",
+       "Contra cáries / cal contra corrosão"
+      ],
+      [
+       "No fogo",
+       "Resfria (540 cal/g) e abafa (vapor)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Gelo **flutua**: menos denso.",
+      "Água dura: **cálcio e magnésio**.",
+      "DBO alta: rio **doente**.",
+      "Fósforo e nitrogênio: **eutrofização**.",
+      "Quem mata germes: **cloro**, não o filtro.",
+      "Coagula → flocula → decanta → filtra → desinfeta."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ÁGUA",
+  "rootSub": "Propriedades e tratamento",
+  "left": [
+   {
+    "label": "Molécula",
+    "items": [
+     "Angular",
+     "Polar",
+     "Ligações de H"
+    ]
+   },
+   {
+    "label": "Propriedades",
+    "items": [
+     "PE alto",
+     "Calor específico",
+     "Gelo flutua"
+    ]
+   },
+   {
+    "label": "Natureza",
+    "items": [
+     "Ciclo",
+     "Água dura",
+     "97% salgada"
+    ]
+   },
+   {
+    "label": "Poluição",
+    "items": [
+     "DBO",
+     "Eutrofização",
+     "Metais pesados"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "ETA 1",
+    "items": [
+     "Coagulação",
+     "Floculação",
+     "Decantação"
+    ]
+   },
+   {
+    "label": "ETA 2",
+    "items": [
+     "Filtração",
+     "Desinfecção",
+     "Fluoretação"
+    ]
+   },
+   {
+    "label": "Produtos",
+    "items": [
+     "Sulfato de Al",
+     "Cloro: HClO",
+     "Cal"
+    ]
+   },
+   {
+    "label": "No fogo",
+    "items": [
+     "Resfria",
+     "Vapor abafa",
+     "Cuidados"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A água tem densidade máxima a 4 °C.",
+    "comment": "**Certo.** Anomalia.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A dureza da água deve-se à presença de íons sódio e potássio.",
+    "comment": "**Errado.** Cálcio e magnésio.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na ETA, a coagulação precede a floculação.",
+    "comment": "**Certo.** Ordem.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A desinfecção da água é feita com sulfato de alumínio.",
+    "comment": "**Errado.** Com cloro; o sulfato é coagulante.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "A filtração utiliza camadas de areia, cascalho e carvão.",
+    "comment": "**Certo.** Retém partículas.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "E",
+    "text": "A molécula de água é",
+    "options": [
+     "linear e apolar.",
+     "tetraédrica.",
+     "iônica.",
+     "trigonal plana.",
+     "angular e polar."
+    ],
+    "comment": "**Gabarito: E.** 104,5°.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "A",
+    "text": "Na floculação, a água é",
+    "options": [
+     "agitada lentamente para formar flocos.",
+     "fervida.",
+     "clorada.",
+     "filtrada em areia.",
+     "evaporada."
+    ],
+    "comment": "**Gabarito: A.** Flocos maiores.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "C",
+    "text": "O cloro, na água, forma o ácido",
+    "options": [
+     "sulfúrico.",
+     "nítrico.",
+     "hipocloroso (HClO).",
+     "carbônico.",
+     "fosfórico."
+    ],
+    "comment": "**Gabarito: C.** Bactericida.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "D",
+    "text": "A dessalinização da água do mar pode ser feita por",
+    "options": [
+     "floculação.",
+     "fluoretação.",
+     "cloração.",
+     "osmose reversa.",
+     "decantação."
+    ],
+    "comment": "**Gabarito: D.** Membranas.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "B",
+    "text": "A água aquecida (poluição térmica) prejudica os peixes porque",
+    "options": [
+     "dissolve mais oxigênio.",
+     "dissolve menos oxigênio.",
+     "torna-se ácida.",
+     "congela.",
+     "fica mais densa."
+    ],
+    "comment": "**Gabarito: B.** Gases dissolvem menos a quente.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Ministério da Saúde; Feltre.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

@@ -1,0 +1,368 @@
+{
+ "id": "qui-oxirreducao-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:oxirreducao-e-eletroquimica"
+ ],
+ "kind": "aprofundado",
+ "title": "Oxirredução e eletroquímica",
+ "subtitle": "Química · Eletroquímica",
+ "minutes": 90,
+ "pdf": "quimica_oxirreducao_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Decore os pares que mais caem: **oxidação = perda** de elétrons (Nox **sobe**); **redução = ganho** (Nox **desce**); o **oxidante** sofre redução e o **redutor** sofre oxidação. Na **pilha**, o **ânodo** é o polo **negativo**; na **eletrólise**, o **ânodo** é o polo **positivo** (mas em ambos o ânodo é onde ocorre a **oxidação**). Em corrosão, o **zinco** protege o ferro porque se oxida **primeiro**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."
+    },
+    {
+     "t": "h2",
+     "text": "1. Oxidação, redução e agentes"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Oxidação**: **perda** de elétrons; o Nox **aumenta**. **Redução**: **ganho** de elétrons; o Nox **diminui**. As duas ocorrem **juntas**.",
+      "**Agente oxidante**: a espécie que **sofre redução** (provoca a oxidação da outra). **Agente redutor**: a espécie que **sofre oxidação**.",
+      "Ex.: **Zn + Cu²⁺ → Zn²⁺ + Cu**. O zinco vai de 0 a +2: **oxida** e é o **redutor**. O Cu²⁺ vai de +2 a 0: **reduz** e é o **oxidante**.",
+      "Combustões são reações de **oxirredução**: o O2 é o **oxidante** (comburente) e o combustível, o **redutor**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Balanceamento por oxirredução"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "(1) Calcule os Nox e identifique quem oxida e quem reduz. (2) Calcule a **variação** (Δ) de cada um multiplicada pela atomicidade. (3) Use o Δ de um como coeficiente do outro (troca cruzada). (4) Complete por tentativas.",
+      "O total de elétrons **perdidos** é **igual** ao total de elétrons **ganhos**.",
+      "Ex.: em 2 Al + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu, o alumínio perde 2 × 3 = 6 elétrons e o cobre ganha 3 × 2 = 6 elétrons."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Pilhas (células galvânicas)"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A pilha transforma energia **química em elétrica** por uma reação **espontânea**.",
+      "**Ânodo**: onde ocorre a **oxidação**; é o polo **negativo**; a placa **se desgasta** (perde massa).",
+      "**Cátodo**: onde ocorre a **redução**; polo **positivo**; a placa pode **ganhar massa** (metal depositado).",
+      "Os **elétrons** fluem pelo fio do **ânodo para o cátodo**. A **ponte salina** mantém a neutralidade elétrica das soluções, permitindo o fluxo de íons.",
+      "**Potencial-padrão de redução (E°)**: quanto **maior**, maior a tendência de **reduzir**. **ddp = E°(cátodo) − E°(ânodo)** (sempre positiva na pilha).",
+      "**Pilha de Daniell**: Zn/Zn²⁺ (E° = −0,76 V) e Cu²⁺/Cu (E° = +0,34 V). O cobre reduz (cátodo) e o zinco oxida (ânodo): ddp = 0,34 − (−0,76) = **1,10 V**.",
+      "Exemplos: pilhas alcalinas, **baterias de chumbo** (automotivas, com H2SO4) e de **íons de lítio** (celulares, veículos elétricos; risco de incêndio por **fuga térmica** quando danificadas)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Eletrólise"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Transforma energia **elétrica em química**: força uma reação **não espontânea** com um gerador.",
+      "**Ânodo** = **polo positivo** = **oxidação** (ânions vão para ele). **Cátodo** = **polo negativo** = **redução** (cátions vão para ele).",
+      "**Ígnea**: com o composto **fundido**, sem água. Ex.: NaCl fundido → **sódio metálico** no cátodo e **Cl2** no ânodo. A produção de **alumínio** a partir da alumina também é eletrolítica.",
+      "**Aquosa**: compete com a água. **Cátodo**: metais alcalinos, alcalinoterrosos e Al³⁺ **não** se reduzem; reduz a água e forma **H2**. **Ânodo**: ânions oxigenados (SO4²⁻, NO3⁻) e F⁻ **não** se oxidam; oxida a água e forma **O2**; já os **haletos** (Cl⁻, Br⁻, I⁻) se oxidam antes da água.",
+      "Ex.: **NaCl em solução** → **H2** no cátodo, **Cl2** no ânodo e **NaOH** na solução (indústria cloro-soda).",
+      "Aplicações: **galvanoplastia** (cromagem, niquelação, douração), **refino** do cobre."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: sinais dos polos",
+     "text": "Na **pilha**, o ânodo é **negativo**; na **eletrólise**, o ânodo é **positivo**. O que **não muda**: **ânodo = oxidação** e **cátodo = redução** nos dois casos."
+    },
+    {
+     "t": "h2",
+     "text": "5. Leis de Faraday"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Carga elétrica: **Q = i·t** (coulombs = ampères × segundos).",
+      "**1 faraday = 96.500 C** = carga de **1 mol de elétrons**.",
+      "A massa depositada é **proporcional à carga**. Ex.: Cu²⁺ + 2 e⁻ → Cu. Com i = 9,65 A durante 1.000 s, Q = 9.650 C = **0,1 mol de elétrons** → **0,05 mol de Cu** = 0,05 × 63,5 ≈ **3,2 g** de cobre."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Corrosão e proteção"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "A **ferrugem** é a oxidação do ferro na presença de **oxigênio e água** (forma óxido de ferro III hidratado). **Sal** (maresia) e ácidos **aceleram** a corrosão, porque aumentam a condutividade do meio.",
+      "**Proteção**: pintura, graxas, plásticos (barreira); **galvanização** (revestir o ferro com **zinco**); **estanhagem** (folha de flandres das latas).",
+      "**Metal de sacrifício** (proteção catódica): liga-se ao ferro um metal **mais reativo** (menor E° de redução), como **zinco** ou **magnésio**, que se oxida **no lugar** do ferro: cascos de navios, tubulações enterradas, tanques.",
+      "O **alumínio** forma uma película de óxido (Al2O3) aderente que o protege (**passivação**)."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "7. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Nos cálculos, siga sempre o mesmo roteiro: **balancear**, ler a proporção **em mol**, converter (massa molar, 22,4 L, 6,02 × 10²³) e só então olhar as alternativas.",
+      "Monte pares que a banca troca: **oxidação/redução**, **ânodo/cátodo** (pilha x eletrólise), **fulgor/combustão/ignição**, **exotérmica/endotérmica**, **ácido/base** de Arrhenius e de Brønsted.",
+      "Nas questões de bombeiro, associe **classe de incêndio** ao **agente extintor** e **painel de segurança** ao produto.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Oxida: **perde** e⁻ e Nox **sobe**; reduz: **ganha** e⁻ e Nox **desce**.",
+      "Oxidante **sofre redução**; redutor **sofre oxidação**.",
+      "Pilha: ânodo **negativo** e se **desgasta**; elétrons do ânodo para o cátodo.",
+      "ddp = E°(maior) − E°(menor); Daniell = **1,10 V**.",
+      "Eletrólise: ânodo **positivo**; NaCl aquoso dá **H2, Cl2 e NaOH**.",
+      "Metal de sacrifício: **mais reativo** que o ferro (Zn, Mg)."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Na oxidação, a espécie química perde elétrons e seu número de oxidação aumenta.",
+    "comment": "**Certo.** Definição.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O agente oxidante é a espécie que sofre oxidação.",
+    "comment": "**Errado.** Sofre redução.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na reação Zn + Cu²⁺ → Zn²⁺ + Cu, o zinco é o agente redutor.",
+    "comment": "**Certo.** Oxida-se.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Na reação Zn + Cu²⁺ → Zn²⁺ + Cu, o íon Cu²⁺ sofre oxidação.",
+    "comment": "**Errado.** Sofre redução.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Em uma reação de oxirredução, o número de elétrons perdidos é igual ao número de elétrons ganhos.",
+    "comment": "**Certo.** Conservação de carga.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Na combustão, o oxigênio atua como agente oxidante.",
+    "comment": "**Certo.** Comburente.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A pilha converte energia química em energia elétrica por meio de reação espontânea.",
+    "comment": "**Certo.** Célula galvânica.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Na pilha, o ânodo é o polo positivo.",
+    "comment": "**Errado.** É o negativo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Na pilha, os elétrons fluem pelo circuito externo do ânodo para o cátodo.",
+    "comment": "**Certo.** Sentido.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Na pilha de Daniell, a placa de cobre sofre corrosão.",
+    "comment": "**Errado.** A de zinco (ânodo) se desgasta.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "Na reação Fe + Cu²⁺ → Fe²⁺ + Cu, o agente redutor é o",
+    "options": [
+     "Cu²⁺.",
+     "Cu.",
+     "Fe.",
+     "Fe²⁺.",
+     "elétron livre."
+    ],
+    "comment": "**Gabarito: C.** Fe se oxida.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "Na oxidação, a espécie química",
+    "options": [
+     "perde elétrons e tem o Nox aumentado.",
+     "ganha elétrons e tem o Nox aumentado.",
+     "perde elétrons e tem o Nox reduzido.",
+     "ganha prótons.",
+     "não altera o Nox."
+    ],
+    "comment": "**Gabarito: A.** Definição.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "Em uma pilha, o ânodo é o eletrodo em que ocorre",
+    "options": [
+     "redução e é o polo positivo.",
+     "redução e é o polo negativo.",
+     "oxidação e é o polo positivo.",
+     "deposição de metal.",
+     "oxidação e é o polo negativo."
+    ],
+    "comment": "**Gabarito: E.** Pilha: ânodo −.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "Na pilha de Daniell (E° Cu²⁺/Cu = +0,34 V; E° Zn²⁺/Zn = −0,76 V), a ddp é",
+    "options": [
+     "0,42 V.",
+     "1,10 V.",
+     "−1,10 V.",
+     "0,34 V.",
+     "0,76 V."
+    ],
+    "comment": "**Gabarito: B.** 0,34 − (−0,76).",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "Na pilha de Daniell, a placa de zinco",
+    "options": [
+     "ganha massa.",
+     "é o cátodo.",
+     "recebe elétrons do circuito.",
+     "sofre corrosão.",
+     "não participa."
+    ],
+    "comment": "**Gabarito: D.** Ânodo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "A função da ponte salina em uma pilha é",
+    "options": [
+     "manter a neutralidade elétrica das soluções.",
+     "conduzir elétrons.",
+     "aumentar a ddp indefinidamente.",
+     "impedir a oxidação.",
+     "catalisar a reação."
+    ],
+    "comment": "**Gabarito: A.** Fluxo de íons.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "Na eletrólise, o cátodo é o polo",
+    "options": [
+     "positivo, onde ocorre oxidação.",
+     "positivo, onde ocorre redução.",
+     "negativo, onde ocorre redução.",
+     "negativo, onde ocorre oxidação.",
+     "neutro."
+    ],
+    "comment": "**Gabarito: C.** Eletrólise.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "Na eletrólise de uma solução aquosa de NaCl, forma-se no cátodo",
+    "options": [
+     "sódio metálico.",
+     "cloro.",
+     "oxigênio.",
+     "ácido clorídrico.",
+     "hidrogênio."
+    ],
+    "comment": "**Gabarito: E.** Reduz a água.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "A carga elétrica que circula com corrente de 5 A durante 193 s é",
+    "options": [
+     "38,6 C.",
+     "965 C.",
+     "96.500 C.",
+     "198 C.",
+     "1.930 C."
+    ],
+    "comment": "**Gabarito: B.** Q = i·t.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "Para proteger tubulações de aço enterradas, utiliza-se como metal de sacrifício o",
+    "options": [
+     "cobre.",
+     "ouro.",
+     "chumbo.",
+     "magnésio.",
+     "prata."
+    ],
+    "comment": "**Gabarito: D.** Mais reativo que o ferro.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "FELTRE, R. Química, vol. 2: Físico-Química. Moderna.",
+  "USBERCO, J.; SALVADOR, E. Química. Saraiva.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

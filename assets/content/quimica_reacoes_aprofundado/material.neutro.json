@@ -1,0 +1,310 @@
+{
+ "id": "qui-reacoes-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "QUI-04"
+ ],
+ "kind": "aprofundado",
+ "title": "Reações químicas e estequiometria",
+ "subtitle": "Química · Transformações da matéria",
+ "minutes": 110,
+ "pdf": "quimica_reacoes_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "O roteiro de qualquer cálculo estequiométrico é sempre o mesmo: (1) **balancear** a equação; (2) ler a **proporção em mol** dos coeficientes; (3) converter para **massa** (massa molar), **volume** (22,4 L nas CNTP) ou **número de partículas** (6,02 × 10²³); (4) corrigir por **pureza** e **rendimento**, se houver. Em termoquímica, lembre que **combustão é exotérmica (ΔH < 0)**."
+    },
+    {
+     "t": "h2",
+     "text": "1. Reações químicas"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Evidências**: formação de **gás** (efervescência), de **precipitado** (sólido), mudança de **cor**, liberação ou absorção de **calor** e **luz**.",
+      "Uma equação traz **reagentes → produtos**, com estados físicos (s, l, g, aq) e **coeficientes** que indicam a proporção em mol."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tipo",
+      "Esquema",
+      "Exemplo"
+     ],
+     "widths": [
+      0.2,
+      0.25,
+      0.55
+     ],
+     "rows": [
+      [
+       "**Síntese** (adição)",
+       "A + B → AB",
+       "CaO + H2O → Ca(OH)2"
+      ],
+      [
+       "**Análise** (decomposição)",
+       "AB → A + B",
+       "CaCO3 → CaO + CO2 (**pirólise**); 2 H2O2 → 2 H2O + O2; eletrólise; fotólise"
+      ],
+      [
+       "**Simples troca** (deslocamento)",
+       "A + BC → AC + B",
+       "Zn + 2 HCl → ZnCl2 + H2 (o metal **mais reativo** desloca o menos reativo)"
+      ],
+      [
+       "**Dupla troca**",
+       "AB + CD → AD + CB",
+       "NaCl + AgNO3 → AgCl (precipitado) + NaNO3. Ocorre se formar **precipitado, gás ou água**"
+      ],
+      [
+       "**Combustão**",
+       "Combustível + O2",
+       "CH4 + 2 O2 → CO2 + 2 H2O"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Balanceamento e leis ponderais"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Lei de Lavoisier** (conservação das massas): em sistema fechado, a massa total dos reagentes é **igual** à dos produtos. Por isso se **balanceia** a equação: o número de átomos de cada elemento é o mesmo nos dois lados.",
+      "**Método das tentativas**: comece pelo elemento que aparece em menos substâncias (em geral, metais), depois ametais, por fim **H** e **O**. Ex.: C3H8 + **5** O2 → **3** CO2 + **4** H2O.",
+      "**Lei de Proust** (proporções definidas): uma substância tem composição **fixa**; a água sempre tem 1 g de H para 8 g de O."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Mol, massa molar e gases"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**1 mol** = **6,02 × 10²³** entidades (constante de Avogadro).",
+      "**Massa molar** (g/mol) = soma das massas atômicas. H2O = 2(1) + 16 = **18 g/mol**; CO2 = 12 + 32 = **44 g/mol**; CH4 = **16 g/mol**; CaCO3 = **100 g/mol**.",
+      "**Número de mols**: n = m/M. Ex.: 88 g de CO2 = 88/44 = **2 mol**.",
+      "**Volume molar**: nas **CNTP** (0 °C e 1 atm), 1 mol de qualquer gás ideal ocupa **22,4 L** (Avogadro: volumes iguais de gases, nas mesmas condições, têm o mesmo número de moléculas). Fora das CNTP, use PV = nRT."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Cálculo estequiométrico"
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Exemplo-base: combustão do metano",
+     "text": "CH4 + 2 O2 → CO2 + 2 H2O. Proporção: **1 mol** CH4 : **2 mol** O2 : **1 mol** CO2 : **2 mol** H2O. Em massa: **16 g** de CH4 produzem **44 g** de CO2 e **36 g** de água. Logo, 32 g de CH4 produzem **88 g** de CO2; e 16 g de CH4 liberam **22,4 L** de CO2 nas CNTP."
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Reagente limitante**: o que **acaba primeiro** e determina a quantidade de produto; o outro está em **excesso**. Ex.: 2 H2 + O2 → 2 H2O com 4 g de H2 (2 mol) e 16 g de O2 (0,5 mol): o O2 é o **limitante** (seriam necessários 1 mol). Formam-se **1 mol (18 g)** de água e sobram **2 g de H2**.",
+      "**Pureza**: só a parte pura reage. Ex.: 200 g de calcário com **80%** de CaCO3 → 160 g (1,6 mol) de CaCO3 → CaCO3 → CaO + CO2 → **1,6 mol (70,4 g)** de CO2.",
+      "**Rendimento**: produto real ÷ produto teórico. Ex.: 100 g de CaCO3 dariam 56 g de CaO; com rendimento de **75%**, obtêm-se **42 g**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Termoquímica"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Exotérmica**: **libera** calor; **ΔH < 0** (combustões, neutralização, respiração, CaO + água). **Endotérmica**: **absorve** calor; **ΔH > 0** (fotossíntese, decomposição do CaCO3, fusão e vaporização).",
+      "**Entalpia-padrão de formação**: a de **substâncias simples** no estado mais estável (O2 gasoso, C grafite) vale **zero**. ΔH da reação = ΣHf(produtos) − ΣHf(reagentes).",
+      "**Entalpia de combustão**: calor liberado na queima de 1 mol do combustível. Ex.: metano ≈ −890 kJ/mol.",
+      "**Lei de Hess**: o ΔH depende só dos estados **inicial e final**, não do caminho; somam-se equações (invertendo a equação, inverte-se o sinal de ΔH; multiplicando, multiplica-se ΔH). Ex.: C + O2 → CO2 (−394 kJ) e CO + ½ O2 → CO2 (−283 kJ) → C + ½ O2 → CO: ΔH = −394 + 283 = **−111 kJ**.",
+      "**Energia de ligação**: **quebrar** ligações **absorve** energia; **formar** ligações **libera**. ΔH = Σ(ligações rompidas) − Σ(ligações formadas). Ex.: H2 + Cl2 → 2 HCl, com H–H = 436, Cl–Cl = 243 e H–Cl = 432 kJ/mol → ΔH = 679 − 864 = **−185 kJ**."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: sinal do ΔH",
+     "text": "Reação que **libera** calor tem ΔH **negativo** (o sistema perde energia). Não confunda com “energia positiva liberada”. E o **catalisador** **não** altera o ΔH, só a velocidade."
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Balanceie **antes** de qualquer cálculo.",
+      "n = m/M; 1 mol de gás = **22,4 L** nas CNTP.",
+      "16 g de CH4 → **44 g** de CO2.",
+      "Limitante: o que **acaba primeiro**.",
+      "Pureza e rendimento: **multiplique** pela porcentagem.",
+      "Exotérmica: ΔH **< 0**; Hess: soma de etapas."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A formação de precipitado, a liberação de gás e a mudança de cor são evidências de reação química.",
+    "comment": "**Certo.** Evidências.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "C",
+    "text": "A reação CaCO3 → CaO + CO2 é uma reação de decomposição.",
+    "comment": "**Certo.** Análise (pirólise).",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "E",
+    "text": "A reação Zn + 2 HCl → ZnCl2 + H2 é uma reação de dupla troca.",
+    "comment": "**Errado.** Simples troca.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "A reação NaCl + AgNO3 → AgCl + NaNO3 ocorre porque forma um precipitado.",
+    "comment": "**Certo.** AgCl insolúvel.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Balanceada, a combustão do propano é C3H8 + 5 O2 → 3 CO2 + 4 H2O.",
+    "comment": "**Certo.** Átomos conservados.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Pela lei de Lavoisier, a massa dos produtos de uma reação em sistema fechado é sempre menor que a dos reagentes.",
+    "comment": "**Errado.** É igual.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A massa molar da água é 18 g/mol.",
+    "comment": "**Certo.** 2 + 16.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "88 g de CO2 correspondem a 2 mol.",
+    "comment": "**Certo.** 88/44.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "E",
+    "text": "Nas CNTP, 2 mol de um gás ideal ocupam 22,4 L.",
+    "comment": "**Errado.** Ocupam 44,8 L.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "Na combustão completa do metano, 16 g de CH4 produzem 44 g de CO2.",
+    "comment": "**Certo.** 1 : 1 em mol.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "E",
+    "text": "Na combustão completa de 32 g de metano, formam-se 44 g de CO2.",
+    "comment": "**Errado.** Formam-se 88 g.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "C",
+    "text": "Reagindo 4 g de H2 com 16 g de O2 para formar água, o O2 é o reagente limitante.",
+    "comment": "**Certo.** 0,5 mol de O2 para 2 mol de H2.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "E",
+    "text": "Reagindo 4 g de H2 com 16 g de O2, formam-se 36 g de água.",
+    "comment": "**Errado.** Formam-se 18 g.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "C",
+    "text": "A decomposição de 200 g de calcário com 80% de pureza em CaCO3 produz 1,6 mol de CO2.",
+    "comment": "**Certo.** 160 g = 1,6 mol.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Se 100 g de CaCO3 produzem teoricamente 56 g de CaO, com rendimento de 75% obtêm-se 42 g.",
+    "comment": "**Certo.** 56 · 0,75.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "C",
+    "text": "As reações de combustão são exotérmicas e têm ΔH negativo.",
+    "comment": "**Certo.** Liberam calor.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "E",
+    "text": "A fotossíntese é um processo exotérmico.",
+    "comment": "**Errado.** Endotérmico.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "E",
+    "text": "A entalpia-padrão de formação do gás oxigênio (O2) é diferente de zero.",
+    "comment": "**Errado.** Substância simples estável: zero.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "C",
+    "text": "Pela lei de Hess, ao inverter uma equação termoquímica, inverte-se o sinal do ΔH.",
+    "comment": "**Certo.** Propriedade.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "E",
+    "text": "A quebra de ligações químicas libera energia.",
+    "comment": "**Errado.** Absorve; a formação libera.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "FELTRE, R. Química, vols. 1 e 2. Moderna.",
+  "USBERCO, J.; SALVADOR, E. Química. Saraiva.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

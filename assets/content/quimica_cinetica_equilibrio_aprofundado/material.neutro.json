@@ -1,0 +1,329 @@
+{
+ "id": "qui-cinetica-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:cinetica-e-equilibrio-quimico"
+ ],
+ "kind": "aprofundado",
+ "title": "Cinética e equilíbrio químico",
+ "subtitle": "Química · Transformações da matéria",
+ "minutes": 95,
+ "pdf": "quimica_cinetica_equilibrio_aprofundado.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Em cinética, a banca cobra os **fatores que aceleram** a reação (para o bombeiro: a **superfície de contato** explica por que serragem e pó queimam ou explodem mais facilmente) e o papel do **catalisador** (diminui a energia de ativação, **não** altera ΔH nem o equilíbrio). Em equilíbrio, **Le Chatelier** e o **pH**: pH 3 tem **100 vezes** mais H⁺ que pH 5."
+    },
+    {
+     "t": "h2",
+     "text": "1. Cinética química"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Velocidade média**: variação da quantidade (concentração, massa, volume) de um participante por unidade de tempo: v = |Δ[ ]|/Δt.",
+      "**Teoria das colisões**: para reagir, as partículas precisam **colidir** com **orientação adequada** e **energia suficiente** (colisões **efetivas**).",
+      "**Energia de ativação (Ea)**: energia mínima para formar o **complexo ativado** (estado de transição). Quanto **menor** a Ea, **mais rápida** a reação.",
+      "**Lei da velocidade**: v = k·[A]^a·[B]^b. Em reações **elementares** (uma só etapa), os expoentes são os **coeficientes**. Ex.: se v = k·[A]², dobrar [A] **quadruplica** a velocidade. Em reações com várias etapas, a **etapa lenta** determina a velocidade."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Fatores que alteram a velocidade"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Fator",
+      "Efeito",
+      "Exemplo"
+     ],
+     "widths": [
+      0.22,
+      0.38,
+      0.4
+     ],
+     "rows": [
+      [
+       "**Temperatura**",
+       "**Aumenta** a velocidade (mais colisões e mais energéticas)",
+       "Alimentos na geladeira duram mais"
+      ],
+      [
+       "**Concentração** (ou pressão, em gases)",
+       "Mais partículas, **mais colisões**",
+       "Fogo se intensifica em atmosfera rica em O2"
+      ],
+      [
+       "**Superfície de contato**",
+       "Quanto mais **fragmentado**, **mais rápido**",
+       "Graveto acende antes da tora; **explosão de poeira** (farinha, carvão, serragem)"
+      ],
+      [
+       "**Catalisador**",
+       "Cria caminho com **menor Ea**; não é consumido",
+       "Catalisador automotivo; enzimas"
+      ],
+      [
+       "**Inibidor**",
+       "Retarda a reação",
+       "Conservantes; agentes extintores que capturam radicais"
+      ]
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: o que o catalisador não faz",
+     "text": "O catalisador **não** altera o **ΔH**, **não** desloca o **equilíbrio** e **não** muda o rendimento: ele só faz o sistema chegar **mais depressa** ao mesmo equilíbrio, acelerando igualmente as reações direta e inversa."
+    },
+    {
+     "t": "h2",
+     "text": "3. Equilíbrio químico"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Em sistema **fechado**, uma reação reversível atinge o equilíbrio quando a **velocidade direta = velocidade inversa**. O equilíbrio é **dinâmico** (as reações continuam) e as concentrações ficam **constantes** (não necessariamente iguais).",
+      "**Constante de equilíbrio**: para aA + bB ⇌ cC + dD, **Kc = [C]^c·[D]^d / [A]^a·[B]^b**. **Sólidos** e **líquidos puros** **não entram** na expressão. Para gases, usa-se também **Kp** (pressões parciais).",
+      "**K grande** (≫ 1): equilíbrio favorece os **produtos**. **K pequeno** (≪ 1): favorece os **reagentes**. K só muda com a **temperatura**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Princípio de Le Chatelier"
+    },
+    {
+     "t": "p",
+     "text": "Perturbado, o equilíbrio se **desloca** no sentido de **diminuir** a perturbação. Exemplo: **N2 + 3 H2 ⇌ 2 NH3**, ΔH < 0 (exotérmica no sentido direto)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Perturbação",
+      "Deslocamento",
+      "No exemplo"
+     ],
+     "widths": [
+      0.32,
+      0.38,
+      0.3
+     ],
+     "rows": [
+      [
+       "**Adicionar** reagente (ou retirar produto)",
+       "Para os **produtos**",
+       "Mais N2 → mais NH3"
+      ],
+      [
+       "**Aumentar a pressão**",
+       "Para o lado com **menos mols de gás**",
+       "4 mol → 2 mol: **direita**"
+      ],
+      [
+       "**Aumentar a temperatura**",
+       "No sentido **endotérmico**",
+       "Sentido inverso: **esquerda**"
+      ],
+      [
+       "**Catalisador**",
+       "**Nenhum** deslocamento",
+       "Só chega mais rápido"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Equilíbrio iônico: pH, hidrólise, tampão e Kps"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Autoionização da água**: Kw = [H⁺]·[OH⁻] = **1 × 10⁻¹⁴** a 25 °C.",
+      "**pH = −log[H⁺]**; **pOH = −log[OH⁻]**; **pH + pOH = 14** (25 °C). **Neutro**: pH 7; **ácido**: pH < 7; **básico**: pH > 7.",
+      "Ex.: [H⁺] = 10⁻³ mol/L → **pH 3**. Cada unidade de pH equivale a um fator **10**: uma solução de pH 3 é **100 vezes** mais ácida que uma de pH 5.",
+      "**Hidrólise de sais**: sal de ácido **forte** + base **fraca** → solução **ácida** (NH4Cl); ácido **fraco** + base **forte** → **básica** (NaHCO3, CH3COONa); forte + forte → **neutra** (NaCl).",
+      "**Solução-tampão**: ácido fraco + seu sal (ou base fraca + seu sal); **resiste** a variações de pH quando se adiciona pouco ácido ou base. O **sangue** é tamponado (H2CO3/HCO3⁻) em pH ≈ **7,4**.",
+      "**Produto de solubilidade (Kps)**: para AgCl(s) ⇌ Ag⁺ + Cl⁻, **Kps = [Ag⁺]·[Cl⁻]**. Se o produto das concentrações **superar** o Kps, **precipita**. O **efeito do íon comum** (adicionar Cl⁻) **diminui** a solubilidade do AgCl."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "6. Como as bancas cobram"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Mais **temperatura**, **concentração** e **superfície**: reação mais rápida.",
+      "Catalisador: **menor Ea**; sem efeito em ΔH e no equilíbrio.",
+      "Sólidos e líquidos puros **fora** do Kc.",
+      "Pressão ↑ → lado com **menos mols de gás**; T ↑ → sentido **endotérmico**.",
+      "pH + pOH = **14**; cada unidade = fator **10**.",
+      "Tampão **resiste** à variação de pH."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. São 20 itens: o Bloco A treina o conteúdo; o Bloco B segue o estilo de prova. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Segundo a teoria das colisões, para que haja reação, as partículas devem colidir com orientação adequada e energia suficiente.",
+    "comment": "**Certo.** Colisões efetivas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q2",
+    "answer": "C",
+    "text": "Quanto menor a energia de ativação, maior a velocidade da reação.",
+    "comment": "**Certo.** Mais colisões efetivas.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q3",
+    "answer": "E",
+    "text": "O aumento da temperatura diminui a velocidade das reações químicas.",
+    "comment": "**Errado.** Aumenta.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "A serragem queima mais rapidamente que um tronco de mesma massa por apresentar maior superfície de contato.",
+    "comment": "**Certo.** Fragmentação.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Explosões de poeira em silos estão relacionadas à grande superfície de contato das partículas.",
+    "comment": "**Certo.** Pó combustível em suspensão.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O catalisador é consumido durante a reação.",
+    "comment": "**Errado.** É regenerado.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q7",
+    "answer": "E",
+    "text": "O catalisador desloca o equilíbrio no sentido dos produtos.",
+    "comment": "**Errado.** Não desloca o equilíbrio.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q8",
+    "answer": "C",
+    "text": "Se v = k·[A]², dobrando-se [A], a velocidade quadruplica.",
+    "comment": "**Certo.** 2² = 4.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "No equilíbrio químico, as velocidades das reações direta e inversa são iguais.",
+    "comment": "**Certo.** Equilíbrio dinâmico.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "No equilíbrio, as concentrações de reagentes e produtos são necessariamente iguais.",
+    "comment": "**Errado.** São constantes, não iguais.",
+    "group": "Bloco A · inéditas"
+   },
+   {
+    "id": "q11",
+    "answer": "E",
+    "text": "Na expressão de Kc, incluem-se as concentrações dos sólidos puros.",
+    "comment": "**Errado.** Sólidos e líquidos puros não entram.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q12",
+    "answer": "C",
+    "text": "Um valor de K muito maior que 1 indica que o equilíbrio favorece os produtos.",
+    "comment": "**Certo.** K ≫ 1.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q13",
+    "answer": "C",
+    "text": "No equilíbrio N2 + 3 H2 ⇌ 2 NH3, o aumento da pressão desloca o equilíbrio para a direita.",
+    "comment": "**Certo.** Menos mols de gás.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q14",
+    "answer": "E",
+    "text": "No equilíbrio N2 + 3 H2 ⇌ 2 NH3 (ΔH < 0), o aumento da temperatura favorece a formação de NH3.",
+    "comment": "**Errado.** Favorece o sentido endotérmico (inverso).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q15",
+    "answer": "C",
+    "text": "Uma solução com [H⁺] = 10⁻³ mol/L tem pH 3.",
+    "comment": "**Certo.** −log.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q16",
+    "answer": "E",
+    "text": "Uma solução de pH 9 é ácida.",
+    "comment": "**Errado.** Básica.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q17",
+    "answer": "C",
+    "text": "Uma solução de pH 3 tem concentração de H⁺ cem vezes maior que uma de pH 5.",
+    "comment": "**Certo.** 10².",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q18",
+    "answer": "C",
+    "text": "A 25 °C, se o pH de uma solução é 4, seu pOH é 10.",
+    "comment": "**Certo.** 14 − 4.",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q19",
+    "answer": "E",
+    "text": "A solução aquosa de cloreto de amônio (NH4Cl) é básica.",
+    "comment": "**Errado.** Ácida (ácido forte + base fraca).",
+    "group": "Bloco B · estilo de prova"
+   },
+   {
+    "id": "q20",
+    "answer": "C",
+    "text": "Uma solução-tampão resiste a variações de pH quando se adicionam pequenas quantidades de ácido ou base.",
+    "comment": "**Certo.** Ácido fraco + sal.",
+    "group": "Bloco B · estilo de prova"
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "FELTRE, R. Química, vol. 2: Físico-Química. Moderna.",
+  "USBERCO, J.; SALVADOR, E. Química. Saraiva.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

@@ -155,6 +155,15 @@ AOCP_INTRO = {
             "cobra a **letra do CPP**: **prazos** (inquérito, denúncia, prisão temporária), **requisitos** das prisões e das cautelares, hipóteses de "
             "**flagrante** e regras da **ação penal**. O CPP mudou em 2025 e 2026 (Leis 15.272/2025, 15.280/2025, 15.358/2026 e 15.438/2026): "
             "audiência de custódia por videoconferência, critérios de periculosidade e prazo de 12 meses para a representação na violência doméstica."),
+    'QUI': ("Sua banca: Instituto AOCP",
+            "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP "
+            "combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, "
+            "meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros "
+            "comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."),
+    'BIO': ("Sua banca: Instituto AOCP",
+            "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Biologia, o AOCP "
+            "cobra **conceitos e associações**: organela e função, tecido e característica, órgão e sistema, doença e forma de transmissão, bioma e "
+            "vegetação. As alternativas erradas trocam **uma palavra-chave** (mitocôndria por cloroplasto, artéria por veia, vírus por bactéria)."),
     'EST': ("Sua banca: Instituto AOCP",
             "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Estatística, o AOCP "
             "mistura **conceitos** (classificar variáveis, reconhecer a técnica de amostragem, interpretar erros tipo I e II) com **contas curtas**: "
@@ -179,6 +188,16 @@ AOCP_HOW = {
             "Nas prisões, a alternativa errada troca **um requisito**: a preventiva **não** pode ser decretada de ofício; a temporária só cabe no "
             "**inquérito**; o flagrante **presumido** exige ser encontrado logo depois com objetos.",
             "Na ação penal, ache a **regra**: pública incondicionada (regra), condicionada (representação ou requisição) ou privada (queixa).",
+            "Sem desconto por erro: elimine o que souber e marque a mais provável."],
+    'QUI': ["Nos cálculos, siga sempre o mesmo roteiro: **balancear**, ler a proporção **em mol**, converter (massa molar, 22,4 L, 6,02 × 10²³) e "
+            "só então olhar as alternativas.",
+            "Monte pares que a banca troca: **oxidação/redução**, **ânodo/cátodo** (pilha x eletrólise), **fulgor/combustão/ignição**, **exotérmica/"
+            "endotérmica**, **ácido/base** de Arrhenius e de Brønsted.",
+            "Nas questões de bombeiro, associe **classe de incêndio** ao **agente extintor** e **painel de segurança** ao produto.",
+            "Sem desconto por erro: elimine o que souber e marque a mais provável."],
+    'BIO': ["Faça **tabelas de associação** e revise-as: organela × função, hormônio × glândula × efeito, doença × agente × transmissão.",
+            "Desconfie de alternativas com **generalizações** (“todos os seres vivos”, “sempre”, “apenas”): em Biologia há muitas exceções.",
+            "Nas questões de ecologia e saúde, leia o enunciado procurando o **conceito** pedido (nicho x habitat, endemia x epidemia, vacina x soro).",
             "Sem desconto por erro: elimine o que souber e marque a mais provável."],
     'EST': ["Antes de calcular, **identifique o que se pede**: população ou amostra (N ou n − 1)? Eventos exclusivos ou não (subtrair a interseção)?",
             "Decore as **propriedades**: somar constante não muda a variância; multiplicar por k multiplica a variância por k²; a reta de regressão "

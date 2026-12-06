@@ -1,0 +1,257 @@
+{
+ "id": "qui-aplicada-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:quimica-aplicada-petroleo-polimeros-e-siderurgia"
+ ],
+ "kind": "resumo",
+ "title": "Química aplicada: petróleo, polímeros e siderurgia",
+ "subtitle": "Química · Química aplicada",
+ "minutes": 14,
+ "pdf": "quimica_aplicada.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Frações**, **craqueamento**, **octanagem**, **monômeros** e **gusa x aço**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Destilação",
+       "Leves no topo (GLP, gasolina); pesados na base (asfalto)"
+      ],
+      [
+       "Craqueamento",
+       "Quebra cadeias grandes; mais gasolina"
+      ],
+      [
+       "Octanagem",
+       "Resistência à detonação; isoctano 100"
+      ],
+      [
+       "GLP",
+       "Propano + butano; mais denso que o ar"
+      ],
+      [
+       "Gás natural",
+       "Metano; mais leve que o ar"
+      ],
+      [
+       "Biocombustíveis",
+       "Etanol (fermentação); biodiesel (transesterificação)"
+      ],
+      [
+       "Adição",
+       "Dupla se abre; sem subproduto"
+      ],
+      [
+       "Vinílicos",
+       "PE (eteno), PP, PVC, PS (isopor), teflon"
+      ],
+      [
+       "Acrílico e dienos",
+       "PMMA; borracha (isopreno); vulcanização com S"
+      ],
+      [
+       "Condensação",
+       "PET, náilon; libera água"
+      ],
+      [
+       "Alto-forno",
+       "Minério + coque + calcário; CO reduz o Fe2O3"
+      ],
+      [
+       "Gusa x aço",
+       "≈ 4% de C, quebradiço x < 2% de C, resistente"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Quanto maior a cadeia, **mais embaixo** na torre.",
+      "Octanagem não é **teor de octano**.",
+      "GLP no **chão**; metano **sobe**.",
+      "Isopor = **poliestireno**.",
+      "PVC queimando: **HCl**.",
+      "Aço: gusa **sem** o excesso de carbono."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "QUÍMICA APLICADA",
+  "rootSub": "Indústria",
+  "left": [
+   {
+    "label": "Petróleo",
+    "items": [
+     "Hidrocarbonetos",
+     "Destilação",
+     "Craqueamento"
+    ]
+   },
+   {
+    "label": "Frações",
+    "items": [
+     "GLP e gasolina",
+     "Querosene, diesel",
+     "Asfalto"
+    ]
+   },
+   {
+    "label": "Combustíveis",
+    "items": [
+     "Octanagem",
+     "Gás natural",
+     "Biodiesel"
+    ]
+   },
+   {
+    "label": "Gases",
+    "items": [
+     "GLP: pesado",
+     "Metano: leve",
+     "Odorizante"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Vinílicos",
+    "items": [
+     "PE e PP",
+     "PVC: HCl",
+     "PS: isopor"
+    ]
+   },
+   {
+    "label": "Outros",
+    "items": [
+     "Acrílico",
+     "Borracha",
+     "Vulcanização"
+    ]
+   },
+   {
+    "label": "Condensação",
+    "items": [
+     "PET",
+     "Náilon",
+     "Libera água"
+    ]
+   },
+   {
+    "label": "Siderurgia",
+    "items": [
+     "Alto-forno",
+     "CO redutor",
+     "Gusa x aço"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O asfalto é obtido do resíduo da destilação do petróleo.",
+    "comment": "**Certo.** Fração mais pesada."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O craqueamento une moléculas pequenas formando cadeias maiores.",
+    "comment": "**Errado.** Quebra cadeias grandes."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Cadeias ramificadas tendem a ter maior octanagem.",
+    "comment": "**Certo.** Isoctano."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O gás natural é mais denso que o ar.",
+    "comment": "**Errado.** Metano é mais leve."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O PVC é obtido do cloreto de vinila.",
+    "comment": "**Certo.** Cloroeteno."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O teflon é um polímero de condensação obtido do eteno.",
+    "comment": "**Errado.** Adição do tetrafluoretileno."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A borracha natural é um polímero do isopreno.",
+    "comment": "**Certo.** Dieno."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O ferro-gusa é mais maleável que o aço.",
+    "comment": "**Errado.** É quebradiço."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O coque atua como combustível e fonte do agente redutor no alto-forno.",
+    "comment": "**Certo.** Gera CO."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "O aço inoxidável é uma liga de ferro com chumbo.",
+    "comment": "**Errado.** Ferro com cromo (e níquel)."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Feltre, vol. 3.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "id": "qui-cinetica-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:cinetica-e-equilibrio-quimico"
+ ],
+ "kind": "resumo",
+ "title": "Cinética e equilíbrio químico",
+ "subtitle": "Química · Transformações da matéria",
+ "minutes": 18,
+ "pdf": "quimica_cinetica_equilibrio.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Fatores da velocidade**, **catalisador**, **Le Chatelier** e **pH**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Colisões",
+       "Orientação + energia ≥ Ea"
+      ],
+      [
+       "Aceleram",
+       "Temperatura, concentração, superfície, catalisador"
+      ],
+      [
+       "Catalisador",
+       "Menor Ea; não altera ΔH nem equilíbrio"
+      ],
+      [
+       "Lei da velocidade",
+       "v = k[A]^a[B]^b; etapa lenta manda"
+      ],
+      [
+       "Equilíbrio",
+       "v direta = v inversa; concentrações constantes"
+      ],
+      [
+       "Kc",
+       "Produtos/reagentes; sem sólidos e líquidos puros"
+      ],
+      [
+       "Le Chatelier",
+       "Desloca para reduzir a perturbação"
+      ],
+      [
+       "Pressão ↑",
+       "Lado com menos mols de gás"
+      ],
+      [
+       "Temperatura ↑",
+       "Sentido endotérmico"
+      ],
+      [
+       "pH",
+       "−log[H⁺]; pH + pOH = 14; 7 neutro"
+      ],
+      [
+       "Hidrólise",
+       "NH4Cl ácido; NaHCO3 básico; NaCl neutro"
+      ],
+      [
+       "Tampão e Kps",
+       "Resiste ao pH; precipita se produto > Kps"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Pó queima **mais rápido** que bloco.",
+      "Catalisador: **só acelera**.",
+      "K muda só com a **temperatura**.",
+      "Exotérmica aquecida: equilíbrio vai para a **esquerda**.",
+      "pH 2 é **10 vezes** mais ácido que pH 3.",
+      "Sangue: pH ≈ **7,4** (tampão)."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "CINÉTICA E EQUILÍBRIO",
+  "rootSub": "Velocidade e equilíbrio",
+  "left": [
+   {
+    "label": "Colisões",
+    "items": [
+     "Orientação",
+     "Energia",
+     "Ativação"
+    ]
+   },
+   {
+    "label": "Fatores",
+    "items": [
+     "Temperatura",
+     "Concentração",
+     "Superfície"
+    ]
+   },
+   {
+    "label": "Catalisador",
+    "items": [
+     "Menor Ea",
+     "Não consumido",
+     "Sem efeito no K"
+    ]
+   },
+   {
+    "label": "Velocidade",
+    "items": [
+     "v = k[A]^a",
+     "Etapa lenta",
+     "Elementar"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Equilíbrio",
+    "items": [
+     "Dinâmico",
+     "Kc e Kp",
+     "Sem sólidos"
+    ]
+   },
+   {
+    "label": "Le Chatelier",
+    "items": [
+     "Concentração",
+     "Pressão",
+     "Temperatura"
+    ]
+   },
+   {
+    "label": "pH",
+    "items": [
+     "−log[H+]",
+     "pH + pOH = 14",
+     "Fator 10"
+    ]
+   },
+   {
+    "label": "Iônico",
+    "items": [
+     "Hidrólise",
+     "Tampão",
+     "Kps"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Aumentar a superfície de contato de um sólido aumenta a velocidade da reação.",
+    "comment": "**Certo.** Mais colisões."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "O catalisador aumenta a energia de ativação da reação.",
+    "comment": "**Errado.** Diminui."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "No equilíbrio, as reações direta e inversa continuam ocorrendo.",
+    "comment": "**Certo.** Dinâmico."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "A constante de equilíbrio muda quando se adiciona um reagente.",
+    "comment": "**Errado.** K só muda com a temperatura."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Para uma reação exotérmica, o aumento da temperatura desloca o equilíbrio para os reagentes.",
+    "comment": "**Certo.** Sentido endotérmico."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "O aumento da pressão desloca o equilíbrio para o lado com mais mols de gás.",
+    "comment": "**Errado.** Para o lado com menos."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Uma solução de pOH 3 tem pH 11.",
+    "comment": "**Certo.** 14 − 3."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A solução de bicarbonato de sódio é ácida.",
+    "comment": "**Errado.** Básica (hidrólise)."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "O efeito do íon comum diminui a solubilidade de um sal pouco solúvel.",
+    "comment": "**Certo.** Equilíbrio deslocado."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "Uma solução neutra a 25 °C tem pH 0.",
+    "comment": "**Errado.** pH 7."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Feltre, vol. 2.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

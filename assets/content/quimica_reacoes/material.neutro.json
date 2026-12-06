@@ -1,0 +1,257 @@
+{
+ "id": "qui-reacoes-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "QUI-04"
+ ],
+ "kind": "resumo",
+ "title": "Reações químicas e estequiometria",
+ "subtitle": "Química · Transformações da matéria",
+ "minutes": 20,
+ "pdf": "quimica_reacoes.neutro.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Balancear**, converter **mol ↔ massa ↔ volume** e o sinal do **ΔH**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Síntese / análise",
+       "A + B → AB / AB → A + B"
+      ],
+      [
+       "Simples troca",
+       "Metal mais reativo desloca o menos reativo"
+      ],
+      [
+       "Dupla troca",
+       "Ocorre se formar precipitado, gás ou água"
+      ],
+      [
+       "Lavoisier",
+       "Massa conservada: balancear"
+      ],
+      [
+       "Proust",
+       "Proporções fixas"
+      ],
+      [
+       "Mol",
+       "6,02 × 10²³; n = m/M"
+      ],
+      [
+       "Gases",
+       "22,4 L/mol nas CNTP; PV = nRT"
+      ],
+      [
+       "Metano",
+       "16 g CH4 → 44 g CO2 + 36 g H2O"
+      ],
+      [
+       "Limitante",
+       "Acaba primeiro; o outro sobra"
+      ],
+      [
+       "Pureza / rendimento",
+       "Multiplique pela porcentagem"
+      ],
+      [
+       "ΔH",
+       "Exotérmica < 0; endotérmica > 0"
+      ],
+      [
+       "Hess / ligações",
+       "Soma de etapas; rompidas − formadas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Coeficientes = proporção **em mol**.",
+      "CO2 = **44 g/mol**; H2O = **18 g/mol**.",
+      "1 mol de gás nas CNTP: **22,4 L**.",
+      "Combustão: **exotérmica**.",
+      "Quebrar ligação **absorve** energia.",
+      "Catalisador **não** muda ΔH."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ESTEQUIOMETRIA",
+  "rootSub": "Reações e cálculos",
+  "left": [
+   {
+    "label": "Tipos",
+    "items": [
+     "Síntese",
+     "Decomposição",
+     "Simples e dupla troca"
+    ]
+   },
+   {
+    "label": "Leis",
+    "items": [
+     "Lavoisier",
+     "Proust",
+     "Balanceamento"
+    ]
+   },
+   {
+    "label": "Mol",
+    "items": [
+     "6,02 × 10 a 23",
+     "n = m/M",
+     "22,4 L"
+    ]
+   },
+   {
+    "label": "Cálculo",
+    "items": [
+     "Proporção",
+     "Limitante",
+     "Excesso"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Correções",
+    "items": [
+     "Pureza",
+     "Rendimento",
+     "Porcentagem"
+    ]
+   },
+   {
+    "label": "Exotérmica",
+    "items": [
+     "Libera calor",
+     "Delta H < 0",
+     "Combustão"
+    ]
+   },
+   {
+    "label": "Endotérmica",
+    "items": [
+     "Absorve calor",
+     "Delta H > 0",
+     "Fotossíntese"
+    ]
+   },
+   {
+    "label": "Hess",
+    "items": [
+     "Caminho não importa",
+     "Inverte: troca sinal",
+     "Energia de ligação"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "questões comentadas",
+  "instructions": "Julgue os itens a seguir como certos ou errados. Se a sua banca for o Cebraspe, lembre que lá cada erro anula um acerto.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "Em uma reação de dupla troca, a formação de um precipitado favorece a ocorrência da reação.",
+    "comment": "**Certo.** Força motriz."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "A massa molar do CO2 é 28 g/mol.",
+    "comment": "**Errado.** 44 g/mol."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Nas CNTP, 0,5 mol de um gás ideal ocupa 11,2 L.",
+    "comment": "**Certo.** 0,5 · 22,4."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Na reação CH4 + 2 O2 → CO2 + 2 H2O, a proporção em mol entre CH4 e O2 é 1 : 1.",
+    "comment": "**Errado.** 1 : 2."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O reagente limitante é o que se esgota primeiro na reação.",
+    "comment": "**Certo.** Determina o produto."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "Uma reação com ΔH = +50 kJ libera calor.",
+    "comment": "**Errado.** Absorve (endotérmica)."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A neutralização entre ácido e base é exotérmica.",
+    "comment": "**Certo.** Libera calor."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "O catalisador diminui o ΔH da reação.",
+    "comment": "**Errado.** Não altera o ΔH."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "36 g de água correspondem a 2 mol.",
+    "comment": "**Certo.** 36/18."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A formação de ligações químicas absorve energia.",
+    "comment": "**Errado.** Libera."
+   }
+  ],
+  "penalty": false
+ },
+ "sources": [
+  "Feltre; Usberco e Salvador.",
+  "Texto e questões elaborados para o Taticum (itens inéditos)."
+ ]
+}

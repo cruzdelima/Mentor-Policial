@@ -1,0 +1,308 @@
+{
+ "id": "qui-oxirreducao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:oxirreducao-e-eletroquimica"
+ ],
+ "kind": "resumo",
+ "title": "Oxirredução e eletroquímica",
+ "subtitle": "Química · Eletroquímica",
+ "minutes": 16,
+ "pdf": "quimica_oxirreducao.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Quem oxida e quem reduz**, **polos** da pilha e da eletrólise e **corrosão**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Oxidação",
+       "Perde e⁻; Nox sobe; é o redutor"
+      ],
+      [
+       "Redução",
+       "Ganha e⁻; Nox desce; é o oxidante"
+      ],
+      [
+       "Balanceamento",
+       "e⁻ perdidos = e⁻ ganhos"
+      ],
+      [
+       "Pilha",
+       "Química → elétrica; espontânea"
+      ],
+      [
+       "Ânodo da pilha",
+       "Oxidação; polo negativo; desgasta"
+      ],
+      [
+       "Cátodo da pilha",
+       "Redução; polo positivo; ganha massa"
+      ],
+      [
+       "ddp",
+       "E°(cátodo) − E°(ânodo); Daniell 1,10 V"
+      ],
+      [
+       "Eletrólise",
+       "Elétrica → química; ânodo positivo"
+      ],
+      [
+       "NaCl aquoso",
+       "H2 (cátodo), Cl2 (ânodo), NaOH"
+      ],
+      [
+       "Faraday",
+       "Q = i·t; 96.500 C = 1 mol de e⁻"
+      ],
+      [
+       "Corrosão",
+       "Fe + O2 + água; sal acelera"
+      ],
+      [
+       "Proteção",
+       "Galvanização (Zn); metal de sacrifício (Zn, Mg)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Perde** elétron = **oxida**.",
+      "Oxidante **reduz**; redutor **oxida**.",
+      "Ânodo: sempre **oxidação**.",
+      "Pilha: ânodo **−**; eletrólise: ânodo **+**.",
+      "1 F = **96.500 C**.",
+      "Zinco protege o ferro **oxidando-se**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ELETROQUÍMICA",
+  "rootSub": "Oxirredução",
+  "left": [
+   {
+    "label": "Oxidação",
+    "items": [
+     "Perde elétrons",
+     "Nox sobe",
+     "Agente redutor"
+    ]
+   },
+   {
+    "label": "Redução",
+    "items": [
+     "Ganha elétrons",
+     "Nox desce",
+     "Agente oxidante"
+    ]
+   },
+   {
+    "label": "Pilha",
+    "items": [
+     "Espontânea",
+     "Ânodo negativo",
+     "Ponte salina"
+    ]
+   },
+   {
+    "label": "Daniell",
+    "items": [
+     "Zn oxida",
+     "Cu reduz",
+     "ddp 1,10 V"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Eletrólise",
+    "items": [
+     "Não espontânea",
+     "Ânodo positivo",
+     "Ígnea e aquosa"
+    ]
+   },
+   {
+    "label": "NaCl aquoso",
+    "items": [
+     "H2 no cátodo",
+     "Cl2 no ânodo",
+     "NaOH"
+    ]
+   },
+   {
+    "label": "Faraday",
+    "items": [
+     "Q = i·t",
+     "96.500 C",
+     "Massa depositada"
+    ]
+   },
+   {
+    "label": "Corrosão",
+    "items": [
+     "Ferrugem",
+     "Galvanização",
+     "Sacrifício: Zn, Mg"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A espécie que sofre redução é o agente oxidante.",
+    "comment": "**Certo.** Definição.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na oxidação, o número de oxidação diminui.",
+    "comment": "**Errado.** Aumenta.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na pilha, a oxidação ocorre no ânodo.",
+    "comment": "**Certo.** Sempre.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Na eletrólise, o cátodo é o polo positivo.",
+    "comment": "**Errado.** Negativo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na pilha de Daniell, o zinco é o ânodo.",
+    "comment": "**Certo.** Menor E°.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "B",
+    "text": "O agente oxidante é a espécie que",
+    "options": [
+     "sofre oxidação.",
+     "sofre redução.",
+     "perde elétrons.",
+     "aumenta o Nox.",
+     "não reage."
+    ],
+    "comment": "**Gabarito: B.** Ganha elétrons.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "E",
+    "text": "A eletrólise converte",
+    "options": [
+     "energia química em elétrica.",
+     "calor em trabalho.",
+     "energia elétrica em luz apenas.",
+     "energia nuclear em elétrica.",
+     "energia elétrica em química."
+    ],
+    "comment": "**Gabarito: E.** Não espontânea.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "A",
+    "text": "A galvanização protege o ferro com uma camada de",
+    "options": [
+     "zinco.",
+     "cobre.",
+     "ouro.",
+     "prata.",
+     "chumbo."
+    ],
+    "comment": "**Gabarito: A.** Zinco oxida primeiro.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "C",
+    "text": "A carga de 1 mol de elétrons é de aproximadamente",
+    "options": [
+     "9.650 C.",
+     "6,02 C.",
+     "96.500 C.",
+     "1 C.",
+     "965.000 C."
+    ],
+    "comment": "**Gabarito: C.** 1 faraday.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "A ferrugem forma-se pela reação do ferro com",
+    "options": [
+     "nitrogênio e hélio.",
+     "hidrogênio apenas.",
+     "gás carbônico seco.",
+     "oxigênio e água.",
+     "argônio."
+    ],
+    "comment": "**Gabarito: D.** Corrosão.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Feltre, vol. 2.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}

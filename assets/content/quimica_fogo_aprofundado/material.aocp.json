@@ -1,0 +1,460 @@
+{
+ "id": "qui-fogo-02",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:aspectos-quimicos-do-fogo-e-da-combustao"
+ ],
+ "kind": "aprofundado",
+ "title": "Aspectos químicos do fogo e da combustão",
+ "subtitle": "Química · Química do fogo",
+ "minutes": 90,
+ "pdf": "quimica_fogo_aprofundado.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "Como estudar este material",
+     "text": "Este é o assunto de Química mais ligado à profissão. Fixe as definições de **ponto de fulgor**, **ponto de combustão** e **ponto de ignição**, os quatro elementos do **tetraedro do fogo** e o **método de extinção** que cada agente usa. Entenda também **por que** o CO mata (liga-se à hemoglobina) e **por que** água não vai em metal combustível nem em óleo de cozinha em chamas."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."
+    },
+    {
+     "t": "h2",
+     "text": "1. A reação de combustão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Combustão** é uma reação química de **oxirredução**, **exotérmica**, entre um **combustível** (agente redutor) e um **comburente** (oxidante, em geral o **oxigênio** do ar), que libera **calor** e, normalmente, **luz** (chama).",
+      "**Triângulo do fogo**: **combustível + comburente + calor** (energia de ativação). **Tetraedro do fogo**: acrescenta a **reação em cadeia**, em que **radicais livres** formados na queima mantêm e propagam a reação.",
+      "O ar tem cerca de **21% de O2**. Quando a concentração cai para algo em torno de **16%**, a queima com chamas fica comprometida; em atmosferas **enriquecidas** de oxigênio, a combustão é muito mais violenta.",
+      "Na maioria dos casos, **queimam gases e vapores**: líquidos inflamáveis queimam os **vapores** que liberam; sólidos sofrem **pirólise** (decomposição pelo calor) e liberam gases que queimam. Já as **brasas** são combustão **sem chama**, na superfície do sólido."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "2. Combustíveis: temperaturas e limites"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ponto",
+      "Definição"
+     ],
+     "widths": [
+      0.25,
+      0.75
+     ],
+     "rows": [
+      [
+       "**Fulgor**",
+       "Menor temperatura em que o combustível libera vapores que se **inflamam** em contato com uma **fonte externa**, mas a chama **não se mantém** ao retirá-la (vapores insuficientes)"
+      ],
+      [
+       "**Combustão**",
+       "Temperatura (pouco acima do fulgor) em que os vapores se inflamam com fonte externa e a chama **se mantém**"
+      ],
+      [
+       "**Ignição** (autoignição)",
+       "Temperatura em que os vapores se inflamam **sem fonte externa** de calor, apenas pelo contato com o ar aquecido"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Quanto **menor** o ponto de fulgor, **mais perigoso** o líquido: a **gasolina** tem fulgor **abaixo de zero**, ou seja, libera vapores inflamáveis em qualquer temperatura ambiente; o **óleo diesel** tem fulgor bem acima da temperatura ambiente.",
+      "**Limites de inflamabilidade** (ou de explosividade): a mistura vapor + ar só queima entre o **limite inferior (LII)** e o **superior (LSI)**. Abaixo do LII, a mistura é **pobre**; acima do LSI, **rica** demais. Ex.: o **metano** queima entre cerca de **5% e 15%** no ar.",
+      "**Densidade dos vapores**: GLP e vapores de gasolina são **mais densos que o ar** (acumulam-se em locais baixos); metano e hidrogênio são **mais leves**.",
+      "**Superfície de contato**: materiais fragmentados (pó, serragem) queimam mais rápido; poeiras combustíveis em suspensão podem **explodir**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "3. Produtos da combustão"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Completa** (oxigênio suficiente): hidrocarboneto + O2 → **CO2 + H2O**; chama **azulada**, pouca fuligem. Ex.: CH4 + 2 O2 → CO2 + 2 H2O.",
+      "**Incompleta** (pouco oxigênio): forma **monóxido de carbono (CO)** e/ou **fuligem (carbono)**; chama **amarelada** e **fumaça escura**.",
+      "O **CO** é incolor, inodoro e se liga à **hemoglobina** com afinidade **mais de 200 vezes** maior que a do O2, formando **carboxiemoglobina** e impedindo o transporte de oxigênio. É a principal causa de mortes em incêndios.",
+      "A queima de plásticos e tecidos libera outros gases tóxicos: **HCN** (cianeto de hidrogênio, de lã, espumas de poliuretano e náilon), **HCl** (do **PVC**, corrosivo), óxidos de nitrogênio e de enxofre. A **fumaça** é ao mesmo tempo **tóxica**, **quente** e **inflamável**."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "4. Métodos de extinção"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Método",
+      "Elemento retirado",
+      "Exemplos"
+     ],
+     "widths": [
+      0.22,
+      0.3,
+      0.48
+     ],
+     "rows": [
+      [
+       "**Resfriamento**",
+       "**Calor**",
+       "Água (o mais usado)"
+      ],
+      [
+       "**Abafamento**",
+       "**Comburente** (O2)",
+       "Espuma, CO2, tampa sobre a panela, cobertor"
+      ],
+      [
+       "**Isolamento** (retirada do material)",
+       "**Combustível**",
+       "Fechar a válvula do gás, aceiro em incêndio florestal"
+      ],
+      [
+       "**Extinção química**",
+       "**Reação em cadeia**",
+       "Pós químicos e agentes halogenados capturam os radicais livres"
+      ]
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "5. Classes de incêndio e agentes extintores"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Classe",
+      "Materiais",
+      "Agentes adequados"
+     ],
+     "widths": [
+      0.1,
+      0.42,
+      0.48
+     ],
+     "rows": [
+      [
+       "**A**",
+       "Sólidos comuns que queimam em **superfície e profundidade** e deixam **resíduos** (madeira, papel, tecido)",
+       "**Água** (resfriamento), espuma, pó ABC"
+      ],
+      [
+       "**B**",
+       "**Líquidos e gases inflamáveis** (queimam só na superfície; sem resíduos)",
+       "**Espuma**, **pó BC/ABC**, **CO2** (abafamento); jato d’água espalha o líquido"
+      ],
+      [
+       "**C**",
+       "**Equipamentos elétricos energizados**",
+       "**CO2** e **pó** (não condutores); **nunca água** enquanto houver energia"
+      ],
+      [
+       "**D**",
+       "**Metais combustíveis** (magnésio, sódio, potássio, titânio)",
+       "**Pó especial** (classe D); **água é proibida**"
+      ],
+      [
+       "**K**",
+       "**Óleos e gorduras** de cozinha",
+       "Agente de **classe K** (saponificante); **nunca água**"
+      ]
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Água**: alto **calor específico** e altíssimo **calor latente de vaporização** (≈ 540 cal/g): absorve muito calor; ao virar vapor, **expande-se cerca de 1.700 vezes**, ajudando a deslocar o oxigênio.",
+      "**CO2**: gás inerte, **mais denso que o ar**; age por **abafamento** e, ao sair do cilindro, também **resfria** (expansão). Em ambiente fechado, pode causar **asfixia**.",
+      "**Pó químico BC**: à base de **bicarbonato de sódio** (2 NaHCO3 → Na2CO3 + H2O + CO2: a decomposição absorve calor e os produtos interrompem a reação em cadeia). **Pó ABC**: à base de **fosfato de monoamônio**, que forma camada que isola o sólido.",
+      "**Espuma** (incluindo AFFF): forma película sobre o líquido inflamável, **abafando** e impedindo a saída de vapores; também resfria.",
+      "**Metais alcalinos + água**: 2 Na + 2 H2O → 2 NaOH + **H2** (gás inflamável) com muito calor: por isso **não** se usa água na classe D.",
+      "**Óleo quente + água**: a água afunda, vaporiza instantaneamente e projeta o óleo em chamas (bola de fogo)."
+     ]
+    },
+    {
+     "t": "callout",
+     "style": "trap",
+     "title": "Pegadinha: classe C",
+     "text": "A classe C existe enquanto o equipamento está **energizado**. **Desligada a energia**, o incêndio passa a ser tratado conforme o material que queima (em geral, classe A)."
+    },
+    {
+     "t": "h2",
+     "text": "6. Fenômenos do incêndio"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Combustão espontânea**: oxidação lenta que acumula calor até a ignição, sem fonte externa: panos com **óleo de linhaça**, pilhas de **carvão**, **feno** úmido.",
+      "**Flashover** (inflamação generalizada): no ambiente confinado, o calor irradiado pela camada de fumaça leva **todos** os materiais ao ponto de ignição quase ao mesmo tempo.",
+      "**Backdraft** (explosão ambiental): ambiente fechado, **pobre em oxigênio** e cheio de gases quentes e combustíveis; ao se abrir uma passagem, a entrada de **ar** provoca uma combustão explosiva.",
+      "**BLEVE**: ruptura de um recipiente com **gás liquefeito** pressurizado (como GLP) aquecido pelo fogo, com vaporização súbita e, se inflamável, bola de fogo.",
+      "**Explosão de poeira**: poeira combustível em suspensão (farinha, açúcar, carvão, serragem) com fonte de ignição, em silos e indústrias."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "7. Como o Instituto AOCP cobra"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Nos cálculos, siga sempre o mesmo roteiro: **balancear**, ler a proporção **em mol**, converter (massa molar, 22,4 L, 6,02 × 10²³) e só então olhar as alternativas.",
+      "Monte pares que a banca troca: **oxidação/redução**, **ânodo/cátodo** (pilha x eletrólise), **fulgor/combustão/ignição**, **exotérmica/endotérmica**, **ácido/base** de Arrhenius e de Brønsted.",
+      "Nas questões de bombeiro, associe **classe de incêndio** ao **agente extintor** e **painel de segurança** ao produto.",
+      "Sem desconto por erro: elimine o que souber e marque a mais provável."
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "Combustão: oxirredução **exotérmica**; O2 é o **oxidante**.",
+      "Tetraedro: combustível, comburente, calor e **reação em cadeia**.",
+      "Fulgor: chama **não** se mantém; combustão: **se mantém**; ignição: **sem fonte externa**.",
+      "Incompleta: **CO** e fuligem; CO forma **carboxiemoglobina**.",
+      "Resfriamento tira **calor**; abafamento, **O2**; isolamento, **combustível**; pó químico, **reação em cadeia**.",
+      "Classe C: **sem água**; classe D: **pó especial**; classe K: agente **saponificante**."
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A combustão é uma reação de oxirredução exotérmica em que o comburente atua como agente oxidante.",
+    "comment": "**Certo.** O2 recebe elétrons.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "C",
+    "text": "O tetraedro do fogo acrescenta ao triângulo do fogo a reação em cadeia.",
+    "comment": "**Certo.** Radicais livres.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "E",
+    "text": "Na combustão de líquidos inflamáveis, quem queima é o próprio líquido, e não os seus vapores.",
+    "comment": "**Errado.** Queimam os vapores.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "C",
+    "text": "No ponto de fulgor, os vapores inflamam-se em contato com uma fonte externa, mas a chama não se mantém.",
+    "comment": "**Certo.** Vapores insuficientes.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "E",
+    "text": "O ponto de ignição é a temperatura em que o combustível só queima com uma chama piloto.",
+    "comment": "**Errado.** Na ignição, não há fonte externa.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q6",
+    "answer": "C",
+    "text": "Quanto menor o ponto de fulgor de um líquido, maior o risco de incêndio que ele oferece.",
+    "comment": "**Certo.** Libera vapores com facilidade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "Uma mistura de metano e ar abaixo do limite inferior de inflamabilidade não queima por ser pobre em combustível.",
+    "comment": "**Certo.** Mistura pobre.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "Os vapores de gasolina são mais leves que o ar e tendem a subir.",
+    "comment": "**Errado.** São mais densos e se acumulam embaixo.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "A combustão incompleta de hidrocarbonetos produz monóxido de carbono e fuligem.",
+    "comment": "**Certo.** Pouco O2.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q10",
+    "answer": "C",
+    "text": "O monóxido de carbono é tóxico porque se combina com a hemoglobina, impedindo o transporte de oxigênio.",
+    "comment": "**Certo.** Carboxiemoglobina.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m11",
+    "answer": "C",
+    "text": "O elemento que transforma o triângulo do fogo em tetraedro do fogo é",
+    "options": [
+     "o combustível.",
+     "o calor.",
+     "a reação em cadeia.",
+     "o comburente.",
+     "a fumaça."
+    ],
+    "comment": "**Gabarito: C.** Radicais livres.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m12",
+    "answer": "A",
+    "text": "A temperatura em que um combustível libera vapores que se inflamam com uma fonte externa, mas sem manter a chama, é o ponto de",
+    "options": [
+     "fulgor.",
+     "combustão.",
+     "ignição.",
+     "ebulição.",
+     "fusão."
+    ],
+    "comment": "**Gabarito: A.** Vapores insuficientes.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m13",
+    "answer": "E",
+    "text": "A temperatura em que os vapores se inflamam sem a presença de chama ou centelha é o ponto de",
+    "options": [
+     "fulgor.",
+     "combustão.",
+     "orvalho.",
+     "congelamento.",
+     "ignição."
+    ],
+    "comment": "**Gabarito: E.** Autoignição.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m14",
+    "answer": "B",
+    "text": "Uma mistura de gás combustível e ar com concentração abaixo do limite inferior de inflamabilidade",
+    "options": [
+     "explode com mais força.",
+     "não queima, por ser pobre em combustível.",
+     "queima sem chama.",
+     "é sempre tóxica.",
+     "queima apenas com oxigênio puro."
+    ],
+    "comment": "**Gabarito: B.** Mistura pobre.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m15",
+    "answer": "D",
+    "text": "O monóxido de carbono é perigoso porque",
+    "options": [
+     "é muito denso e corrosivo.",
+     "tem cheiro forte e irrita os olhos.",
+     "reage explosivamente com a água.",
+     "liga-se à hemoglobina e impede o transporte de oxigênio.",
+     "é radioativo."
+    ],
+    "comment": "**Gabarito: D.** Carboxiemoglobina.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m16",
+    "answer": "A",
+    "text": "O método de extinção que retira o calor do fogo é o",
+    "options": [
+     "resfriamento.",
+     "abafamento.",
+     "isolamento.",
+     "extinção química.",
+     "confinamento."
+    ],
+    "comment": "**Gabarito: A.** Água.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m17",
+    "answer": "C",
+    "text": "O agente extintor indicado para incêndio em equipamento elétrico energizado é o",
+    "options": [
+     "jato de água.",
+     "espuma.",
+     "gás carbônico (CO2).",
+     "água com detergente.",
+     "areia molhada."
+    ],
+    "comment": "**Gabarito: C.** Não conduz.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m18",
+    "answer": "E",
+    "text": "Em incêndios de classe D, que envolvem metais como sódio e magnésio, deve-se usar",
+    "options": [
+     "água em jato.",
+     "espuma mecânica.",
+     "água nebulizada.",
+     "CO2 em qualquer caso.",
+     "pó especial para metais."
+    ],
+    "comment": "**Gabarito: E.** Água reage.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m19",
+    "answer": "B",
+    "text": "A decomposição do bicarbonato de sódio no pó químico (2 NaHCO3 → Na2CO3 + H2O + CO2)",
+    "options": [
+     "libera calor e aumenta o fogo.",
+     "absorve calor e contribui para interromper a combustão.",
+     "produz oxigênio.",
+     "forma hidrogênio.",
+     "não ocorre no fogo."
+    ],
+    "comment": "**Gabarito: B.** Endotérmica; captura radicais.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m20",
+    "answer": "D",
+    "text": "A explosão provocada pela entrada repentina de ar em ambiente fechado, pobre em oxigênio e com gases combustíveis aquecidos, é o",
+    "options": [
+     "flashover.",
+     "BLEVE.",
+     "boilover.",
+     "backdraft.",
+     "ponto de fulgor."
+    ],
+    "comment": "**Gabarito: D.** Explosão ambiental.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "Manuais de combate a incêndio dos corpos de bombeiros militares (fenômenos do fogo e agentes extintores).",
+  "ABNT NBR 12693 (sistemas de proteção por extintores de incêndio).",
+  "FELTRE, R. Química. Moderna.",
+  "Os 20 itens foram escritos para o Taticum. O Bloco B segue o padrão de cobrança da banca, mas não reproduz questões de provas."
+ ]
+}

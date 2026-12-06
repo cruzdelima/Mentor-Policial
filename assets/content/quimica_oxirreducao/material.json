@@ -1,0 +1,256 @@
+{
+ "id": "qui-oxirreducao-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:oxirreducao-e-eletroquimica"
+ ],
+ "kind": "resumo",
+ "title": "Oxirredução e eletroquímica",
+ "subtitle": "Química · Eletroquímica",
+ "minutes": 16,
+ "pdf": "quimica_oxirreducao.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Quem oxida e quem reduz**, **polos** da pilha e da eletrólise e **corrosão**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Oxidação",
+       "Perde e⁻; Nox sobe; é o redutor"
+      ],
+      [
+       "Redução",
+       "Ganha e⁻; Nox desce; é o oxidante"
+      ],
+      [
+       "Balanceamento",
+       "e⁻ perdidos = e⁻ ganhos"
+      ],
+      [
+       "Pilha",
+       "Química → elétrica; espontânea"
+      ],
+      [
+       "Ânodo da pilha",
+       "Oxidação; polo negativo; desgasta"
+      ],
+      [
+       "Cátodo da pilha",
+       "Redução; polo positivo; ganha massa"
+      ],
+      [
+       "ddp",
+       "E°(cátodo) − E°(ânodo); Daniell 1,10 V"
+      ],
+      [
+       "Eletrólise",
+       "Elétrica → química; ânodo positivo"
+      ],
+      [
+       "NaCl aquoso",
+       "H2 (cátodo), Cl2 (ânodo), NaOH"
+      ],
+      [
+       "Faraday",
+       "Q = i·t; 96.500 C = 1 mol de e⁻"
+      ],
+      [
+       "Corrosão",
+       "Fe + O2 + água; sal acelera"
+      ],
+      [
+       "Proteção",
+       "Galvanização (Zn); metal de sacrifício (Zn, Mg)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "**Perde** elétron = **oxida**.",
+      "Oxidante **reduz**; redutor **oxida**.",
+      "Ânodo: sempre **oxidação**.",
+      "Pilha: ânodo **−**; eletrólise: ânodo **+**.",
+      "1 F = **96.500 C**.",
+      "Zinco protege o ferro **oxidando-se**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "ELETROQUÍMICA",
+  "rootSub": "Oxirredução",
+  "left": [
+   {
+    "label": "Oxidação",
+    "items": [
+     "Perde elétrons",
+     "Nox sobe",
+     "Agente redutor"
+    ]
+   },
+   {
+    "label": "Redução",
+    "items": [
+     "Ganha elétrons",
+     "Nox desce",
+     "Agente oxidante"
+    ]
+   },
+   {
+    "label": "Pilha",
+    "items": [
+     "Espontânea",
+     "Ânodo negativo",
+     "Ponte salina"
+    ]
+   },
+   {
+    "label": "Daniell",
+    "items": [
+     "Zn oxida",
+     "Cu reduz",
+     "ddp 1,10 V"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Eletrólise",
+    "items": [
+     "Não espontânea",
+     "Ânodo positivo",
+     "Ígnea e aquosa"
+    ]
+   },
+   {
+    "label": "NaCl aquoso",
+    "items": [
+     "H2 no cátodo",
+     "Cl2 no ânodo",
+     "NaOH"
+    ]
+   },
+   {
+    "label": "Faraday",
+    "items": [
+     "Q = i·t",
+     "96.500 C",
+     "Massa depositada"
+    ]
+   },
+   {
+    "label": "Corrosão",
+    "items": [
+     "Ferrugem",
+     "Galvanização",
+     "Sacrifício: Zn, Mg"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "CE",
+  "banca": "estilo Cebraspe",
+  "instructions": "Julgue os itens a seguir. No estilo Cebraspe, cada erro anula um acerto: na dúvida, deixe em branco.",
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "A espécie que sofre redução é o agente oxidante.",
+    "comment": "**Certo.** Definição."
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "Na oxidação, o número de oxidação diminui.",
+    "comment": "**Errado.** Aumenta."
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "Na pilha, a oxidação ocorre no ânodo.",
+    "comment": "**Certo.** Sempre."
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "Na eletrólise, o cátodo é o polo positivo.",
+    "comment": "**Errado.** Negativo."
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "Na pilha de Daniell, o zinco é o ânodo.",
+    "comment": "**Certo.** Menor E°."
+   },
+   {
+    "id": "q6",
+    "answer": "E",
+    "text": "A ddp de uma pilha é calculada somando-se os potenciais de redução dos dois eletrodos.",
+    "comment": "**Errado.** Subtraindo: E°cátodo − E°ânodo."
+   },
+   {
+    "id": "q7",
+    "answer": "C",
+    "text": "A galvanização protege o ferro revestindo-o com zinco.",
+    "comment": "**Certo.** Barreira e sacrifício."
+   },
+   {
+    "id": "q8",
+    "answer": "E",
+    "text": "A corrosão do ferro não depende da presença de água.",
+    "comment": "**Errado.** Exige O2 e água."
+   },
+   {
+    "id": "q9",
+    "answer": "C",
+    "text": "Q = i·t fornece a carga elétrica em coulombs.",
+    "comment": "**Certo.** A · s."
+   },
+   {
+    "id": "q10",
+    "answer": "E",
+    "text": "A eletrólise ígnea do NaCl produz H2 e O2.",
+    "comment": "**Errado.** Produz Na e Cl2."
+   }
+  ]
+ },
+ "sources": [
+  "Feltre, vol. 2.",
+  "Texto e questões elaborados para o Taticum (itens inéditos no estilo Cebraspe)."
+ ]
+}

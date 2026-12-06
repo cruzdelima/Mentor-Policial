@@ -1,0 +1,308 @@
+{
+ "id": "qui-perigosos-01",
+ "version": "0.1.0",
+ "status": "Em revisão pelo autor",
+ "subjectId": "QUI",
+ "topicIds": [
+  "CBMPE26_TEN:produtos-quimicos-perigosos"
+ ],
+ "kind": "resumo",
+ "title": "Produtos químicos perigosos",
+ "subtitle": "Química · Produtos perigosos",
+ "minutes": 14,
+ "pdf": "quimica_produtos_perigosos.aocp.pdf",
+ "sections": [
+  {
+   "id": "teoria",
+   "title": "Teoria",
+   "blocks": [
+    {
+     "t": "callout",
+     "style": "exam",
+     "title": "O que a banca cobra",
+     "text": "**Painel de segurança**, **classes**, **incompatibilidades** e **FDS**."
+    },
+    {
+     "t": "callout",
+     "style": "key",
+     "title": "Sua banca: Instituto AOCP",
+     "text": "Questões de **múltipla escolha com 5 alternativas (A a E)**, sem desconto por erro: **nunca deixe em branco**. Em Química, o AOCP combina **conceitos** (classificar ligações, funções, reações e misturas) com **cálculos curtos** (mol, concentração, diluição, pH, meia-vida) e, para o bombeiro, a **química do fogo** e dos **produtos perigosos**. As alternativas erradas trazem o resultado de erros comuns: esquecer de balancear, não converter mL em L, trocar oxidante por redutor."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Regra"
+     ],
+     "widths": [
+      0.32,
+      0.68
+     ],
+     "rows": [
+      [
+       "Classes 1 a 3",
+       "Explosivos; gases; líquidos inflamáveis"
+      ],
+      [
+       "Classes 4 a 6",
+       "Sólidos inflamáveis; oxidantes e peróxidos; tóxicos e infectantes"
+      ],
+      [
+       "Classes 7 a 9",
+       "Radioativos; corrosivos; diversos"
+      ],
+      [
+       "Painel",
+       "Laranja: risco em cima, ONU embaixo"
+      ],
+      [
+       "Algarismos",
+       "2 gás, 3 líquido inflamável, 5 oxidante, 6 tóxico, 8 corrosivo"
+      ],
+      [
+       "Repetição / X",
+       "Intensificação / reage com água"
+      ],
+      [
+       "Exemplos",
+       "33/1203 gasolina; 30/1202 diesel; 23/1075 GLP"
+      ],
+      [
+       "Hipoclorito",
+       "+ ácido: Cl2; + amônia: cloraminas"
+      ],
+      [
+       "Oxidante",
+       "+ combustível: fogo ou explosão"
+      ],
+      [
+       "Ácido sulfúrico",
+       "Ácido na água, nunca o contrário"
+      ],
+      [
+       "FDS",
+       "Antiga FISPQ; 16 seções; NBR 14725"
+      ],
+      [
+       "Aproximação",
+       "Vento pelas costas, local alto"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resumo",
+   "title": "Resumo + mapa mental",
+   "blocks": [
+    {
+     "t": "h2",
+     "text": "Leve para a prova"
+    },
+    {
+     "t": "bullets",
+     "items": [
+      "ONU **identifica**; número de risco **classifica**.",
+      "**33**: muito inflamável.",
+      "**X**: nada de água.",
+      "Água sanitária **não** se mistura.",
+      "FDS seção 5: **incêndio**; 8: **EPI**.",
+      "Chama sobre círculo: **oxidante**."
+     ]
+    },
+    {
+     "t": "mindmap"
+    }
+   ]
+  }
+ ],
+ "mindmap": {
+  "root": "PRODUTOS PERIGOSOS",
+  "rootSub": "Identificação e riscos",
+  "left": [
+   {
+    "label": "Perigos",
+    "items": [
+     "Inflamáveis",
+     "Oxidantes",
+     "Corrosivos"
+    ]
+   },
+   {
+    "label": "Mais perigos",
+    "items": [
+     "Tóxicos",
+     "Reativos",
+     "Radioativos"
+    ]
+   },
+   {
+    "label": "Classes ONU",
+    "items": [
+     "1 a 3",
+     "4 a 6",
+     "7 a 9"
+    ]
+   },
+   {
+    "label": "Painel",
+    "items": [
+     "Risco em cima",
+     "ONU embaixo",
+     "X: água"
+    ]
+   }
+  ],
+  "right": [
+   {
+    "label": "Exemplos",
+    "items": [
+     "33/1203",
+     "30/1202",
+     "23/1075"
+    ]
+   },
+   {
+    "label": "Incompatíveis",
+    "items": [
+     "Hipoclorito + ácido",
+     "Oxidante + óleo",
+     "Ácido + cianeto"
+    ]
+   },
+   {
+    "label": "FDS",
+    "items": [
+     "16 seções",
+     "Antiga FISPQ",
+     "NBR 14725"
+    ]
+   },
+   {
+    "label": "GHS",
+    "items": [
+     "Chama",
+     "Caveira",
+     "Corrosão"
+    ]
+   }
+  ]
+ },
+ "quiz": {
+  "style": "MISTO",
+  "banca": "certo/errado + padrão Instituto AOCP",
+  "instructions": "O Bloco A treina o conteúdo com itens de certo ou errado. O Bloco B segue o padrão do Instituto AOCP: múltipla escolha com 5 alternativas e uma única resposta. Não há desconto por erro: não deixe questões em branco.",
+  "penalty": false,
+  "questions": [
+   {
+    "id": "q1",
+    "answer": "C",
+    "text": "O número ONU identifica o produto transportado.",
+    "comment": "**Certo.** Parte inferior do painel.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q2",
+    "answer": "E",
+    "text": "No número de risco, o algarismo 8 indica toxicidade.",
+    "comment": "**Errado.** Indica corrosividade; 6 é toxicidade.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q3",
+    "answer": "C",
+    "text": "A classe 1 da ONU corresponde aos explosivos.",
+    "comment": "**Certo.** Classe 1.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q4",
+    "answer": "E",
+    "text": "O painel 23/1075 identifica a gasolina.",
+    "comment": "**Errado.** Identifica o GLP.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "q5",
+    "answer": "C",
+    "text": "O X no painel indica que não se deve usar água no produto.",
+    "comment": "**Certo.** Reage com água.",
+    "group": "Bloco A · treino do conteúdo (certo ou errado)"
+   },
+   {
+    "id": "m6",
+    "answer": "A",
+    "text": "Os corrosivos pertencem à classe ONU",
+    "options": [
+     "8.",
+     "3.",
+     "5.",
+     "6.",
+     "7."
+    ],
+    "comment": "**Gabarito: A.** Classe 8.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m7",
+    "answer": "C",
+    "text": "O número de risco fica, no painel de segurança, na parte",
+    "options": [
+     "inferior.",
+     "lateral.",
+     "superior.",
+     "traseira.",
+     "interna."
+    ],
+    "comment": "**Gabarito: C.** ONU embaixo.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m8",
+    "answer": "E",
+    "text": "A mistura de água sanitária com amônia pode formar",
+    "options": [
+     "oxigênio.",
+     "água pura.",
+     "sal de cozinha.",
+     "gás carbônico.",
+     "cloraminas tóxicas."
+    ],
+    "comment": "**Gabarito: E.** Incompatibilidade.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m9",
+    "answer": "B",
+    "text": "Os equipamentos de proteção individual recomendados para um produto constam da FDS na seção de",
+    "options": [
+     "identificação.",
+     "controle de exposição e proteção individual.",
+     "descarte.",
+     "transporte.",
+     "regulamentação."
+    ],
+    "comment": "**Gabarito: B.** Seção 8.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   },
+   {
+    "id": "m10",
+    "answer": "D",
+    "text": "Os peróxidos orgânicos pertencem à",
+    "options": [
+     "classe 1.",
+     "classe 2.",
+     "classe 3.",
+     "subclasse 5.2.",
+     "classe 9."
+    ],
+    "comment": "**Gabarito: D.** Classe 5.",
+    "group": "Bloco B · padrão Instituto AOCP (múltipla escolha)"
+   }
+  ]
+ },
+ "sources": [
+  "ANTT; ABNT NBR 14725; ABIQUIM.",
+  "Texto e questões elaborados para o Taticum (itens inéditos; o Bloco B segue o padrão do Instituto AOCP)."
+ ]
+}
